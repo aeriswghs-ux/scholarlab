@@ -1,0 +1,124 @@
+{
+  "id": "ap-art-history",
+  "title": "AP Art History",
+  "subject": "arts",
+  "tagline": "250 works, ten cultures, and the skill of looking hard.",
+  "description": "AP Art History is a college-level survey of art from global prehistory to the present, organised into ten units that follow geography and chronology. Students learn to identify required works, describe them formally, place them in context, compare them across cultures, and evaluate the theories used to interpret them. The exam is fully digital and asks for written analysis rather than memorised labels. ScholarLab lessons pair each topic with the looking and writing moves the free-response questions reward.",
+  "level": "Grade 10–12 · no prerequisite",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-art-history",
+  "units": [
+    {
+      "id": "1",
+      "title": "Global Prehistory, 30,000–500 BCE",
+      "weighting": "~4%",
+      "topics": [
+        { "id": "1.1", "title": "Cultural Influences on Prehistoric Art" },
+        { "id": "1.2", "title": "Materials, Processes, and Techniques in Prehistoric Art" },
+        { "id": "1.3", "title": "Theories and Interpretations of Prehistoric Art" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Ancient Mediterranean, 3500 BCE–300 CE",
+      "weighting": "~15%",
+      "topics": [
+        { "id": "2.1", "title": "Cultural Contexts of Ancient Mediterranean Art" },
+        { "id": "2.2", "title": "Interactions Within and Across Cultures in Ancient Mediterranean Art" },
+        { "id": "2.3", "title": "Purpose and Audience in Ancient Mediterranean Art" },
+        { "id": "2.4", "title": "Theories and Interpretations of Ancient Mediterranean Art" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Early Europe and Colonial Americas, 200–1750 CE",
+      "weighting": "~21%",
+      "topics": [
+        { "id": "3.1", "title": "Cultural Contexts of Early European and Colonial American Art" },
+        { "id": "3.2", "title": "Interactions Within and Across Cultures in Early European and Colonial American Art" },
+        { "id": "3.3", "title": "Materials, Processes, and Techniques in Early European and Colonial American Art" },
+        { "id": "3.4", "title": "Purpose and Audience in Early European and Colonial American Art" },
+        { "id": "3.5", "title": "Theories and Interpretations of Early European and Colonial American Art" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Later Europe and Americas, 1750–1980 CE",
+      "weighting": "~21%",
+      "topics": [
+        { "id": "4.1", "title": "Interactions Within and Across Cultures in Later European and American Art" },
+        { "id": "4.2", "title": "Purpose and Audience in Later European and American Art" },
+        { "id": "4.3", "title": "Materials, Processes, and Techniques in Later European and American Art" },
+        { "id": "4.4", "title": "Theories and Interpretations of Later European and American Art" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Indigenous Americas, 1000 BCE–1980 CE",
+      "weighting": "~6%",
+      "topics": [
+        { "id": "5.1", "title": "Interactions Within and Across Cultures in Indigenous American Art" },
+        { "id": "5.2", "title": "Materials, Processes, and Techniques in Indigenous American Art" },
+        { "id": "5.3", "title": "Purpose and Audience in Indigenous American Art" },
+        { "id": "5.4", "title": "Theories and Interpretations of Indigenous American Art" }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Africa, 1100–1980 CE",
+      "weighting": "~6%",
+      "topics": [
+        { "id": "6.1", "title": "Cultural Contexts of African Art" },
+        { "id": "6.2", "title": "Purpose and Audience in African Art" },
+        { "id": "6.3", "title": "Theories and Interpretations of African Art" }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "West and Central Asia, 500 BCE–1980 CE",
+      "weighting": "~4%",
+      "topics": [
+        { "id": "7.1", "title": "Materials, Processes, and Techniques in West and Central Asian Art" },
+        { "id": "7.2", "title": "Purpose and Audience in West and Central Asian Art" },
+        { "id": "7.3", "title": "Interactions Within and Across Cultures in West and Central Asian Art" }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "South, East, and Southeast Asia, 300 BCE–1980 CE",
+      "weighting": "~8%",
+      "topics": [
+        { "id": "8.1", "title": "Materials, Processes, and Techniques in South, East, and Southeast Asian Art" },
+        { "id": "8.2", "title": "Purpose and Audience in South, East, and Southeast Asian Art" },
+        { "id": "8.3", "title": "Interactions Within and Across Cultures in South, East, and Southeast Asian Art" },
+        { "id": "8.4", "title": "Theories and Interpretations of South, East, and Southeast Asian Art" }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "The Pacific, 700–1980 CE",
+      "weighting": "~4%",
+      "topics": [
+        { "id": "9.1", "title": "Materials, Processes, and Techniques in Pacific Art" },
+        { "id": "9.2", "title": "Interactions Within and Across Cultures in Pacific Art" },
+        { "id": "9.3", "title": "Theories and Interpretations of Pacific Art" }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Global Contemporary, 1980 CE to Present",
+      "weighting": "~11%",
+      "topics": [
+        { "id": "10.1", "title": "Materials, Processes, and Techniques in Global Contemporary Art" },
+        { "id": "10.2", "title": "Purpose and Audience in Global Contemporary Art" },
+        { "id": "10.3", "title": "Interactions Within and Across Cultures in Global Contemporary Art" },
+        { "id": "10.4", "title": "Theories and Interpretations of Global Contemporary Art" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP Art History Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-art-history", "type": "official course page" },
+    { "label": "Smarthistory", "url": "https://smarthistory.org/", "type": "video + essay reference" },
+    { "label": "The Met — Heilbrunn Timeline of Art History", "url": "https://www.metmuseum.org/toah/", "type": "reference" },
+    { "label": "Google Arts & Culture", "url": "https://artsandculture.google.com/", "type": "image collections" }
+  ]
+}

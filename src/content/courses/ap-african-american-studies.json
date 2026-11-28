@@ -1,0 +1,119 @@
+{
+  "id": "ap-african-american-studies",
+  "title": "AP African American Studies",
+  "subject": "social-science",
+  "tagline": "Africa, the diaspora, and the long argument over freedom.",
+  "description": "AP African American Studies is an interdisciplinary college-level course that runs from the origins of the African diaspora through enslavement and resistance, Reconstruction and Jim Crow, and the movements and debates of the twentieth and twenty-first centuries. Every topic pairs required primary sources with a learning objective, and the exam draws heavily on those sources. ScholarLab lessons work from the documents outward: what the source says, who made it, and what it lets you argue.",
+  "level": "Grade 10–12 · no prerequisite",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-african-american-studies",
+  "units": [
+    {
+      "id": "1",
+      "title": "Origins of the African Diaspora",
+      "weighting": "20–25%",
+      "topics": [
+        { "id": "1.1", "title": "What Is African American Studies?" },
+        { "id": "1.2", "title": "The African Continent: A Varied Landscape" },
+        { "id": "1.3", "title": "Population Growth and Ethnolinguistic Diversity" },
+        { "id": "1.4", "title": "Africa's Ancient Societies" },
+        { "id": "1.5", "title": "The Sudanic Empires: Ghana, Mali, and Songhai" },
+        { "id": "1.6", "title": "Learning Traditions" },
+        { "id": "1.7", "title": "Indigenous Cosmologies and Religious Syncretism" },
+        { "id": "1.8", "title": "Culture and Trade in Southern and East Africa" },
+        { "id": "1.9", "title": "West Central Africa: The Kingdom of Kongo" },
+        { "id": "1.10", "title": "Kinship and Political Leadership" },
+        { "id": "1.11", "title": "Global Africans" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Freedom, Enslavement, and Resistance",
+      "weighting": "30–35%",
+      "topics": [
+        { "id": "2.1", "title": "African Explorers in the Americas" },
+        { "id": "2.2", "title": "Departure Zones in Africa and the Slave Trade to the United States" },
+        { "id": "2.3", "title": "Capture and the Impact of the Slave Trade on West African Societies" },
+        { "id": "2.4", "title": "African Resistance on Slave Ships and the Antislavery Movement" },
+        { "id": "2.5", "title": "Slave Auctions and the Domestic Slave Trade" },
+        { "id": "2.6", "title": "Labor, Culture, and Economy" },
+        { "id": "2.7", "title": "Slavery and American Law: Slave Codes and Landmark Cases" },
+        { "id": "2.8", "title": "The Social Construction of Race and the Reproduction of Status" },
+        { "id": "2.9", "title": "Creating African American Culture" },
+        { "id": "2.10", "title": "Black Pride, Identity, and the Question of Naming" },
+        { "id": "2.11", "title": "The Stono Rebellion and Fort Mose" },
+        { "id": "2.12", "title": "Legacies of the Haitian Revolution" },
+        { "id": "2.13", "title": "Resistance and Revolts in the United States" },
+        { "id": "2.14", "title": "Black Organizing in the North: Freedom, Women's Rights, and Education" },
+        { "id": "2.15", "title": "Maroon Societies and Autonomous Black Communities" },
+        { "id": "2.16", "title": "Diasporic Connections: Slavery and Freedom in Brazil" },
+        { "id": "2.17", "title": "African Americans in Indigenous Territory" },
+        { "id": "2.18", "title": "Debates About Emigration, Colonization, and Belonging in America" },
+        { "id": "2.19", "title": "Black Political Thought: Radical Resistance" },
+        { "id": "2.20", "title": "Race to the Promised Land: Abolitionism and the Underground Railroad" },
+        { "id": "2.21", "title": "Legacies of Resistance in African American Art and Photography" },
+        { "id": "2.22", "title": "Gender and Resistance in Slave Narratives" },
+        { "id": "2.23", "title": "The Civil War and Black Communities" },
+        { "id": "2.24", "title": "Freedom Days: Commemorating the Ongoing Struggle for Freedom" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "The Practice of Freedom",
+      "weighting": "20–25%",
+      "topics": [
+        { "id": "3.1", "title": "The Reconstruction Amendments" },
+        { "id": "3.2", "title": "Social Life: Reuniting Black Families and the Freedmen's Bureau" },
+        { "id": "3.3", "title": "Black Codes, Land, and Labor" },
+        { "id": "3.4", "title": "The Defeat of Reconstruction" },
+        { "id": "3.5", "title": "Disenfranchisement and Jim Crow Laws" },
+        { "id": "3.6", "title": "White Supremacist Violence and the Red Summer" },
+        { "id": "3.7", "title": "The Color Line and Double Consciousness in American Society" },
+        { "id": "3.8", "title": "Lifting as We Climb: Uplift Ideologies and Black Women's Rights and Leadership" },
+        { "id": "3.9", "title": "Black Organizations and Institutions" },
+        { "id": "3.10", "title": "HBCUs, Black Greek Letter Organizations, and Black Education" },
+        { "id": "3.11", "title": "The New Negro Movement and the Harlem Renaissance" },
+        { "id": "3.12", "title": "Photography and Social Change" },
+        { "id": "3.13", "title": "Envisioning Africa in Harlem Renaissance Poetry" },
+        { "id": "3.14", "title": "Symphony in Black: Black Performance in Music, Theater, and Film" },
+        { "id": "3.15", "title": "Black History Education and African American Studies" },
+        { "id": "3.16", "title": "The Great Migration" },
+        { "id": "3.17", "title": "Afro-Caribbean Migration" },
+        { "id": "3.18", "title": "The Universal Negro Improvement Association" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Movements and Debates",
+      "weighting": "20–25%",
+      "topics": [
+        { "id": "4.1", "title": "The Négritude and Negrismo Movements" },
+        { "id": "4.2", "title": "Anticolonialism and Black Political Thought" },
+        { "id": "4.3", "title": "African Americans and the Second World War: The Double V Campaign and the G.I. Bill" },
+        { "id": "4.4", "title": "Discrimination, Segregation, and the Origins of the Civil Rights Movement" },
+        { "id": "4.5", "title": "Redlining and Housing Discrimination" },
+        { "id": "4.6", "title": "Major Civil Rights Organizations" },
+        { "id": "4.7", "title": "Black Women's Leadership and Grassroots Organizing in the Civil Rights Movement" },
+        { "id": "4.8", "title": "The Arts, Music, and the Politics of Freedom" },
+        { "id": "4.9", "title": "Black Religious Nationalism and the Black Power Movement" },
+        { "id": "4.10", "title": "The Black Arts Movement" },
+        { "id": "4.11", "title": "The Black Panther Party for Self-Defense" },
+        { "id": "4.12", "title": "Black Is Beautiful and Afrocentricity" },
+        { "id": "4.13", "title": "The Black Feminist Movement, Womanism, and Intersectionality" },
+        { "id": "4.14", "title": "Interlocking Systems of Oppression" },
+        { "id": "4.15", "title": "Economic Growth and Black Political Representation" },
+        { "id": "4.16", "title": "Demographic and Religious Diversity in Contemporary Black Communities" },
+        { "id": "4.17", "title": "The Evolution of African American Music: From Spirituals to Hip-Hop" },
+        { "id": "4.18", "title": "Black Life in Theater, TV, and Film" },
+        { "id": "4.19", "title": "African Americans and Sports" },
+        { "id": "4.20", "title": "Science, Medicine, and Technology in Black Communities" },
+        { "id": "4.21", "title": "Black Studies, Black Futures, and Afrofuturism" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP African American Studies Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-african-american-studies", "type": "official course page" },
+    { "label": "National Museum of African American History and Culture", "url": "https://nmaahc.si.edu/", "type": "museum collections" },
+    { "label": "Library of Congress — African American collections", "url": "https://www.loc.gov/collections/?fa=partof:african+american+perspectives", "type": "primary sources" },
+    { "label": "African American Poetry: 250 Years of Struggle and Song (Library of America)", "url": "https://www.loa.org/books/655-african-american-poetry-250-years-of-struggle-and-song/", "type": "anthology" }
+  ]
+}

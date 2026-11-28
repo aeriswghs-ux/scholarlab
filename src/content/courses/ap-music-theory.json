@@ -1,0 +1,119 @@
+{
+  "id": "ap-music-theory",
+  "title": "AP Music Theory",
+  "subject": "arts",
+  "tagline": "Hear it, notate it, and explain why it works.",
+  "description": "AP Music Theory is a college-level course in the materials and grammar of Western tonal music: pitch, rhythm, scales, intervals, chords, voice leading, harmonic progression, embellishments, secondary function, modes, and form. The exam is unusual in that it tests the ear as much as the page — dictation, sight-singing, and part-writing all count. ScholarLab lessons move between the score and the sound, because the exam never lets you stay on one side.",
+  "level": "Grade 10–12 · prerequisite: ability to read music notation",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-music-theory",
+  "units": [
+    {
+      "id": "1",
+      "title": "Music Fundamentals I: Pitch, Major Scales and Key Signatures, Rhythm, Meter, and Expressive Elements",
+      "topics": [
+        { "id": "1.1", "title": "Pitch and Pitch Notation" },
+        { "id": "1.2", "title": "Rhythmic Values" },
+        { "id": "1.3", "title": "Half Steps and Whole Steps" },
+        { "id": "1.4", "title": "Major Scales and Scale Degrees" },
+        { "id": "1.5", "title": "Major Keys and Key Signatures" },
+        { "id": "1.6", "title": "Simple and Compound Beat Division" },
+        { "id": "1.7", "title": "Meter and Time Signature" },
+        { "id": "1.8", "title": "Rhythmic Patterns" },
+        { "id": "1.9", "title": "Tempo" },
+        { "id": "1.10", "title": "Dynamics and Articulation" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Music Fundamentals II: Minor Scales and Key Signatures, Melody, Timbre, and Texture",
+      "topics": [
+        { "id": "2.1", "title": "Minor Scales: Natural, Harmonic, and Melodic" },
+        { "id": "2.2", "title": "Relative Keys: Determining Relative Minor Key and Notating Key Signatures" },
+        { "id": "2.3", "title": "Key Relationships: Parallel, Closely Related, and Distantly Related Keys" },
+        { "id": "2.4", "title": "Other Scales: Chromatic, Whole-Tone, and Pentatonic" },
+        { "id": "2.5", "title": "Interval Size and Quality" },
+        { "id": "2.6", "title": "Interval Inversion and Compound Intervals" },
+        { "id": "2.7", "title": "Transposing Instruments" },
+        { "id": "2.8", "title": "Timbre" },
+        { "id": "2.9", "title": "Melodic Features" },
+        { "id": "2.10", "title": "Melodic Transposition" },
+        { "id": "2.11", "title": "Texture and Texture Types" },
+        { "id": "2.12", "title": "Texture Devices" },
+        { "id": "2.13", "title": "Rhythmic Devices" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Music Fundamentals III: Triads and Seventh Chords",
+      "topics": [
+        { "id": "3.1", "title": "Triad and Chord Qualities (M, m, d, A)" },
+        { "id": "3.2", "title": "Diatonic Chords and Roman Numerals" },
+        { "id": "3.3", "title": "Chord Inversions and Figures: Introduction to Figured Bass" },
+        { "id": "3.4", "title": "Seventh Chords" },
+        { "id": "3.5", "title": "Seventh Chord Inversions and Figures" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Harmony and Voice Leading I: Chord Function, Cadence, and Phrase",
+      "topics": [
+        { "id": "4.1", "title": "Soprano-Bass Counterpoint" },
+        { "id": "4.2", "title": "SATB Voice Leading" },
+        { "id": "4.3", "title": "Harmonic Progression, Functional Harmony, and Cadences" },
+        { "id": "4.4", "title": "Voice Leading with Seventh Chords" },
+        { "id": "4.5", "title": "Voice Leading with Seventh Chords in Inversions" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Harmony and Voice Leading II: Chord Progressions and Predominant Function",
+      "topics": [
+        { "id": "5.1", "title": "Adding Predominant Function IV (iv) and ii (ii°) to a Melodic Phrase" },
+        { "id": "5.2", "title": "The vi (VI) Chord" },
+        { "id": "5.3", "title": "Predominant Seventh Chords" },
+        { "id": "5.4", "title": "The iii (III) Chord" },
+        { "id": "5.5", "title": "Cadences and Predominant Function" },
+        { "id": "5.6", "title": "Cadential 6/4 Chords" },
+        { "id": "5.7", "title": "Additional 6/4 Chords" }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Harmony and Voice Leading III: Embellishments, Motives, and Melodic Devices",
+      "topics": [
+        { "id": "6.1", "title": "Embellishing Tones: Identifying Passing Tones and Neighbor Tones" },
+        { "id": "6.2", "title": "Embellishing Tones: Writing Passing Tones and Neighbor Tones" },
+        { "id": "6.3", "title": "Embellishing Tones: Identifying Anticipations, Escape Tones, Appoggiaturas, and Pedal Points" },
+        { "id": "6.4", "title": "Embellishing Tones: Identifying and Writing Suspensions; Identifying Upward-Resolving Suspensions" },
+        { "id": "6.5", "title": "Motive and Motivic Transformation" },
+        { "id": "6.6", "title": "Melodic Sequence" },
+        { "id": "6.7", "title": "Harmonic Sequence" }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Harmony and Voice Leading IV: Secondary Function",
+      "topics": [
+        { "id": "7.1", "title": "Tonicization through Secondary Dominant Chords" },
+        { "id": "7.2", "title": "Part Writing of Secondary Dominant Chords" },
+        { "id": "7.3", "title": "Tonicization through Secondary Leading Tone Chords" },
+        { "id": "7.4", "title": "Part Writing of Secondary Leading Tone Chords" }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Modes and Form",
+      "topics": [
+        { "id": "8.1", "title": "Modes" },
+        { "id": "8.2", "title": "Phrase Relationships" },
+        { "id": "8.3", "title": "Common Formal Sections" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP Music Theory Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-music-theory", "type": "official course page" },
+    { "label": "Open Music Theory", "url": "https://viva.pressbooks.pub/openmusictheory/", "type": "free textbook" },
+    { "label": "musictheory.net — lessons and trainers", "url": "https://www.musictheory.net/", "type": "drills" },
+    { "label": "IMSLP — public-domain scores", "url": "https://imslp.org/", "type": "primary scores" }
+  ]
+}

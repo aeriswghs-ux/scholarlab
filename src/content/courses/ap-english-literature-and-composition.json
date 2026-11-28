@@ -1,0 +1,110 @@
+{
+  "id": "ap-english-literature-and-composition",
+  "title": "AP English Literature and Composition",
+  "subject": "english",
+  "tagline": "Read closely, argue precisely, and say what a text is doing.",
+  "description": "AP English Literature and Composition is a college-level course in close reading and literary argument. Nine units cycle through short fiction, poetry, and longer fiction or drama three times, and each pass adds skill rather than new content: character, setting, structure, narration, figurative language, and literary argumentation. The exam is three essays and 55 multiple-choice questions about passages the student has never seen. ScholarLab lessons build the habit the exam rewards — a defensible claim supported by specific textual evidence.",
+  "level": "Grade 11–12 · no prerequisite",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-english-literature-and-composition",
+  "units": [
+    {
+      "id": "1",
+      "title": "Short Fiction I",
+      "topics": [
+        { "id": "1.1", "title": "Character in short fiction I" },
+        { "id": "1.2", "title": "Setting in short fiction I" },
+        { "id": "1.3", "title": "Structure in short fiction I" },
+        { "id": "1.4", "title": "Narration in short fiction I" },
+        { "id": "1.5", "title": "Literary argumentation in short fiction I" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Poetry I",
+      "topics": [
+        { "id": "2.1", "title": "Character in poetry I" },
+        { "id": "2.2", "title": "Structure in poetry I" },
+        { "id": "2.3", "title": "Figurative language in poetry I" },
+        { "id": "2.4", "title": "Literary argumentation in poetry I" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Longer Fiction or Drama I",
+      "topics": [
+        { "id": "3.1", "title": "Character in longer fiction or drama I" },
+        { "id": "3.2", "title": "Setting in longer fiction or drama I" },
+        { "id": "3.3", "title": "Structure in longer fiction or drama I" },
+        { "id": "3.4", "title": "Literary argumentation in longer fiction or drama I" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Short Fiction II",
+      "topics": [
+        { "id": "4.1", "title": "Character in short fiction II" },
+        { "id": "4.2", "title": "Setting in short fiction II" },
+        { "id": "4.3", "title": "Structure in short fiction II" },
+        { "id": "4.4", "title": "Narration in short fiction II" },
+        { "id": "4.5", "title": "Literary argumentation in short fiction II" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Poetry II",
+      "topics": [
+        { "id": "5.1", "title": "Structure in poetry II" },
+        { "id": "5.2", "title": "Figurative language in poetry II" },
+        { "id": "5.3", "title": "Literary argumentation in poetry II" }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Longer Fiction or Drama II",
+      "topics": [
+        { "id": "6.1", "title": "Character in longer fiction or drama II" },
+        { "id": "6.2", "title": "Structure in longer fiction or drama II" },
+        { "id": "6.3", "title": "Narration in longer fiction or drama II" },
+        { "id": "6.4", "title": "Figurative language in longer fiction or drama II" },
+        { "id": "6.5", "title": "Literary argumentation in longer fiction or drama II" }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Short Fiction III",
+      "topics": [
+        { "id": "7.1", "title": "Character in short fiction III" },
+        { "id": "7.2", "title": "Setting in short fiction III" },
+        { "id": "7.3", "title": "Structure in short fiction III" },
+        { "id": "7.4", "title": "Narration in short fiction III" },
+        { "id": "7.5", "title": "Figurative language in short fiction III" },
+        { "id": "7.6", "title": "Literary argumentation in short fiction III" }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Poetry III",
+      "topics": [
+        { "id": "8.1", "title": "Structure in poetry III" },
+        { "id": "8.2", "title": "Figurative language in poetry III" },
+        { "id": "8.3", "title": "Literary argumentation in poetry III" }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Longer Fiction or Drama III",
+      "topics": [
+        { "id": "9.1", "title": "Character in longer fiction or drama III" },
+        { "id": "9.2", "title": "Structure in longer fiction or drama III" },
+        { "id": "9.3", "title": "Narration in longer fiction or drama III" },
+        { "id": "9.4", "title": "Literary argumentation in longer fiction or drama III" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP English Literature and Composition Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-english-literature-and-composition", "type": "official course page" },
+    { "label": "Poetry Foundation — poems and poet biographies", "url": "https://www.poetryfoundation.org/", "type": "primary texts" },
+    { "label": "Project Gutenberg — public-domain novels and drama", "url": "https://www.gutenberg.org/", "type": "primary texts" },
+    { "label": "Purdue OWL — writing about literature", "url": "https://owl.purdue.edu/owl/subject_specific_writing/writing_in_literature/index.html", "type": "writing guide" }
+  ]
+}

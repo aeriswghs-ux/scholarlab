@@ -34,16 +34,190 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Limits and Continuity", "examWeighting": "10–15%", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6","1.7","1.8","1.9","1.10","1.11","1.12","1.13","1.14","1.15","1.16"] },
-          { "id": "2", "title": "Differentiation: Definition and Fundamental Properties", "examWeighting": "10–15%", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8","2.9","2.10"] },
-          { "id": "3", "title": "Differentiation: Composite, Implicit, and Inverse Functions", "examWeighting": "5–10%", "topics": ["3.1","3.2","3.3"] },
-          { "id": "4", "title": "Contextual Applications of Differentiation", "examWeighting": "10–15%", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6"] },
-          { "id": "5", "title": "Analytical Applications of Differentiation", "examWeighting": "15–20%", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6","5.7","5.8","5.9","5.10","5.11","5.12","5.13","5.14","5.15"] },
-          { "id": "6", "title": "Integration and Accumulation of Change", "examWeighting": "15–20%", "topics": ["6.1","6.2","6.3","6.4","6.5","6.6","6.7","6.8","6.9","6.10","6.11","6.12","6.13","6.14","6.15","6.16"] },
-          { "id": "7", "title": "Differential Equations", "examWeighting": "5–10%", "topics": ["7.1","7.2","7.3","7.4","7.5","7.6","7.7","7.8"] },
-          { "id": "8", "title": "Applications of Integration", "examWeighting": "10–15%", "topics": ["8.1","8.2","8.3","8.4","8.5","8.6","8.7","8.8","8.9","8.10","8.11","8.12"] },
-          { "id": "9", "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions (BC only)", "examWeighting": "10–15%", "topics": ["9.1","9.2","9.3","9.4","9.5","9.6","9.7","9.8","9.9","9.10","9.11"] },
-          { "id": "10", "title": "Infinite Sequences and Series (BC only)", "examWeighting": "15–20%", "topics": ["10.1","10.2","10.3","10.4","10.5","10.6","10.7","10.8","10.9","10.10","10.11","10.12","10.13","10.14","10.15","10.16","10.17"] }
+          {
+            "id": "1",
+            "title": "Limits and Continuity",
+            "examWeighting": "10–15%",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5",
+              "1.6",
+              "1.7",
+              "1.8",
+              "1.9",
+              "1.10",
+              "1.11",
+              "1.12",
+              "1.13",
+              "1.14",
+              "1.15",
+              "1.16"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Differentiation: Definition and Fundamental Properties",
+            "examWeighting": "10–15%",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6",
+              "2.7",
+              "2.8",
+              "2.9",
+              "2.10"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Differentiation: Composite, Implicit, and Inverse Functions",
+            "examWeighting": "5–10%",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Contextual Applications of Differentiation",
+            "examWeighting": "10–15%",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5",
+              "4.6"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Analytical Applications of Differentiation",
+            "examWeighting": "15–20%",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6",
+              "5.7",
+              "5.8",
+              "5.9",
+              "5.10",
+              "5.11",
+              "5.12",
+              "5.13",
+              "5.14",
+              "5.15"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Integration and Accumulation of Change",
+            "examWeighting": "15–20%",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5",
+              "6.6",
+              "6.7",
+              "6.8",
+              "6.9",
+              "6.10",
+              "6.11",
+              "6.12",
+              "6.13",
+              "6.14",
+              "6.15",
+              "6.16"
+            ]
+          },
+          {
+            "id": "7",
+            "title": "Differential Equations",
+            "examWeighting": "5–10%",
+            "topics": [
+              "7.1",
+              "7.2",
+              "7.3",
+              "7.4",
+              "7.5",
+              "7.6",
+              "7.7",
+              "7.8"
+            ]
+          },
+          {
+            "id": "8",
+            "title": "Applications of Integration",
+            "examWeighting": "10–15%",
+            "topics": [
+              "8.1",
+              "8.2",
+              "8.3",
+              "8.4",
+              "8.5",
+              "8.6",
+              "8.7",
+              "8.8",
+              "8.9",
+              "8.10",
+              "8.11",
+              "8.12"
+            ]
+          },
+          {
+            "id": "9",
+            "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions (BC only)",
+            "examWeighting": "10–15%",
+            "topics": [
+              "9.1",
+              "9.2",
+              "9.3",
+              "9.4",
+              "9.5",
+              "9.6",
+              "9.7",
+              "9.8",
+              "9.9",
+              "9.10",
+              "9.11"
+            ]
+          },
+          {
+            "id": "10",
+            "title": "Infinite Sequences and Series (BC only)",
+            "examWeighting": "15–20%",
+            "topics": [
+              "10.1",
+              "10.2",
+              "10.3",
+              "10.4",
+              "10.5",
+              "10.6",
+              "10.7",
+              "10.8",
+              "10.9",
+              "10.10",
+              "10.11",
+              "10.12",
+              "10.13",
+              "10.14",
+              "10.15",
+              "10.16",
+              "10.17"
+            ]
+          }
         ],
         "exam": {
           "format": "hybrid-digital",
@@ -72,13 +246,96 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Kinematics", "examWeighting": "10–15%", "topics": ["1.1","1.2","1.3","1.4","1.5"] },
-          { "id": "2", "title": "Force and Translational Dynamics", "examWeighting": "20–25%", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8","2.9","2.10"] },
-          { "id": "3", "title": "Work, Energy, and Power", "examWeighting": "15–25%", "topics": ["3.1","3.2","3.3","3.4","3.5"] },
-          { "id": "4", "title": "Linear Momentum", "examWeighting": "10–20%", "topics": ["4.1","4.2","4.3","4.4"] },
-          { "id": "5", "title": "Torque and Rotational Dynamics", "examWeighting": "10–15%", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6"] },
-          { "id": "6", "title": "Energy and Momentum of Rotating Systems", "examWeighting": "10–15%", "topics": ["6.1","6.2","6.3","6.4","6.5","6.6"] },
-          { "id": "7", "title": "Oscillations", "examWeighting": "10–15%", "topics": ["7.1","7.2","7.3","7.4","7.5"] }
+          {
+            "id": "1",
+            "title": "Kinematics",
+            "examWeighting": "10–15%",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Force and Translational Dynamics",
+            "examWeighting": "20–25%",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6",
+              "2.7",
+              "2.8",
+              "2.9",
+              "2.10"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Work, Energy, and Power",
+            "examWeighting": "15–25%",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Linear Momentum",
+            "examWeighting": "10–20%",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Torque and Rotational Dynamics",
+            "examWeighting": "10–15%",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Energy and Momentum of Rotating Systems",
+            "examWeighting": "10–15%",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5",
+              "6.6"
+            ]
+          },
+          {
+            "id": "7",
+            "title": "Oscillations",
+            "examWeighting": "10–15%",
+            "topics": [
+              "7.1",
+              "7.2",
+              "7.3",
+              "7.4",
+              "7.5"
+            ]
+          }
         ],
         "exam": {
           "format": "hybrid-digital",
@@ -107,11 +364,41 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Electrostatics", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "2", "title": "Conductors, Capacitors, and Dielectrics", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "3", "title": "Electric Circuits", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "4", "title": "Magnetic Fields", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "5", "title": "Electromagnetism", "examWeighting": null, "verificationStatus": "pending", "topics": [] }
+          {
+            "id": "1",
+            "title": "Electrostatics",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "2",
+            "title": "Conductors, Capacitors, and Dielectrics",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "3",
+            "title": "Electric Circuits",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "4",
+            "title": "Magnetic Fields",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "5",
+            "title": "Electromagnetism",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          }
         ],
         "exam": {
           "format": "hybrid-digital",
@@ -140,15 +427,69 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Atomic Structure and Properties", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "2", "title": "Molecular and Ionic Compound Structure and Properties", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "3", "title": "Intermolecular Forces and Properties", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "4", "title": "Chemical Reactions", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "5", "title": "Kinetics", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "6", "title": "Thermodynamics", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "7", "title": "Equilibrium", "examWeighting": "7–9%", "verificationStatus": "secondary-source", "topics": [] },
-          { "id": "8", "title": "Acids and Bases", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "9", "title": "Applications of Thermodynamics", "examWeighting": null, "verificationStatus": "pending", "topics": [] }
+          {
+            "id": "1",
+            "title": "Atomic Structure and Properties",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "2",
+            "title": "Molecular and Ionic Compound Structure and Properties",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "3",
+            "title": "Intermolecular Forces and Properties",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "4",
+            "title": "Chemical Reactions",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "5",
+            "title": "Kinetics",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "6",
+            "title": "Thermodynamics",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "7",
+            "title": "Equilibrium",
+            "examWeighting": "7–9%",
+            "verificationStatus": "secondary-source",
+            "topics": []
+          },
+          {
+            "id": "8",
+            "title": "Acids and Bases",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "9",
+            "title": "Applications of Thermodynamics",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          }
         ],
         "exam": {
           "format": "hybrid-digital",
@@ -190,22 +531,93 @@
         ],
         "activeVersion": "ced-fall-2026",
         "units": [
-          { "id": "1", "title": "Exploring One-Variable Data and Collecting Data", "version": "ced-fall-2026", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "2", "title": "Probability, Random Variables, and Probability Distributions", "version": "ced-fall-2026", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "3", "title": "Inference for Categorical Data: Proportions", "version": "ced-fall-2026", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "4", "title": "Inference for Quantitative Data: Means", "version": "ced-fall-2026", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "5", "title": "Regression Analysis", "version": "ced-fall-2026", "examWeighting": null, "verificationStatus": "pending", "topics": [] }
+          {
+            "id": "1",
+            "title": "Exploring One-Variable Data and Collecting Data",
+            "version": "ced-fall-2026",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "2",
+            "title": "Probability, Random Variables, and Probability Distributions",
+            "version": "ced-fall-2026",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "3",
+            "title": "Inference for Categorical Data: Proportions",
+            "version": "ced-fall-2026",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "4",
+            "title": "Inference for Quantitative Data: Means",
+            "version": "ced-fall-2026",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "5",
+            "title": "Regression Analysis",
+            "version": "ced-fall-2026",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          }
         ],
         "legacyUnits": [
-          { "id": "1", "title": "Exploring One-Variable Data", "version": "ced-fall-2020" },
-          { "id": "2", "title": "Exploring Two-Variable Data", "version": "ced-fall-2020" },
-          { "id": "3", "title": "Collecting Data", "version": "ced-fall-2020" },
-          { "id": "4", "title": "Probability, Random Variables, and Probability Distributions", "version": "ced-fall-2020" },
-          { "id": "5", "title": "Sampling Distributions", "version": "ced-fall-2020" },
-          { "id": "6", "title": "Inference for Categorical Data: Proportions", "version": "ced-fall-2020" },
-          { "id": "7", "title": "Inference for Quantitative Data: Means", "version": "ced-fall-2020" },
-          { "id": "8", "title": "Inference for Categorical Data: Chi-Square", "version": "ced-fall-2020" },
-          { "id": "9", "title": "Inference for Quantitative Data: Slopes", "version": "ced-fall-2020" }
+          {
+            "id": "1",
+            "title": "Exploring One-Variable Data",
+            "version": "ced-fall-2020"
+          },
+          {
+            "id": "2",
+            "title": "Exploring Two-Variable Data",
+            "version": "ced-fall-2020"
+          },
+          {
+            "id": "3",
+            "title": "Collecting Data",
+            "version": "ced-fall-2020"
+          },
+          {
+            "id": "4",
+            "title": "Probability, Random Variables, and Probability Distributions",
+            "version": "ced-fall-2020"
+          },
+          {
+            "id": "5",
+            "title": "Sampling Distributions",
+            "version": "ced-fall-2020"
+          },
+          {
+            "id": "6",
+            "title": "Inference for Categorical Data: Proportions",
+            "version": "ced-fall-2020"
+          },
+          {
+            "id": "7",
+            "title": "Inference for Quantitative Data: Means",
+            "version": "ced-fall-2020"
+          },
+          {
+            "id": "8",
+            "title": "Inference for Categorical Data: Chi-Square",
+            "version": "ced-fall-2020"
+          },
+          {
+            "id": "9",
+            "title": "Inference for Quantitative Data: Slopes",
+            "version": "ced-fall-2020"
+          }
         ],
         "exam": {
           "format": "fully-digital-from-2027",
@@ -234,15 +646,69 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Period 1: 1491–1607", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "2", "title": "Period 2: 1607–1754", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "3", "title": "Period 3: 1754–1800", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "4", "title": "Period 4: 1800–1848", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "5", "title": "Period 5: 1844–1877", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "6", "title": "Period 6: 1865–1898", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "7", "title": "Period 7: 1890–1945", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "8", "title": "Period 8: 1945–1980", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "9", "title": "Period 9: 1980–Present", "examWeighting": null, "verificationStatus": "pending", "topics": [] }
+          {
+            "id": "1",
+            "title": "Period 1: 1491–1607",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "2",
+            "title": "Period 2: 1607–1754",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "3",
+            "title": "Period 3: 1754–1800",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "4",
+            "title": "Period 4: 1800–1848",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "5",
+            "title": "Period 5: 1844–1877",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "6",
+            "title": "Period 6: 1865–1898",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "7",
+            "title": "Period 7: 1890–1945",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "8",
+            "title": "Period 8: 1945–1980",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "9",
+            "title": "Period 9: 1980–Present",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          }
         ],
         "exam": {
           "format": "fully-digital",
@@ -271,9 +737,27 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Rhetorical Situation and Claims", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "2", "title": "Evidence and Reasoning", "examWeighting": null, "verificationStatus": "pending", "topics": [] },
-          { "id": "3", "title": "Style and Sophistication", "examWeighting": null, "verificationStatus": "pending", "topics": [] }
+          {
+            "id": "1",
+            "title": "Rhetorical Situation and Claims",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "2",
+            "title": "Evidence and Reasoning",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          },
+          {
+            "id": "3",
+            "title": "Style and Sophistication",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": []
+          }
         ],
         "exam": {
           "format": "fully-digital",
@@ -309,8 +793,20 @@
             "version": "ced-fall-2026",
             "verificationStatus": "pending",
             "topics": [
-              "1.1", "1.2", "1.3", "1.4", "1.5", "1.6", "1.7",
-              "1.8", "1.9", "1.10", "1.11", "1.12", "1.13", "1.14"
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5",
+              "1.6",
+              "1.7",
+              "1.8",
+              "1.9",
+              "1.10",
+              "1.11",
+              "1.12",
+              "1.13",
+              "1.14"
             ]
           },
           {
@@ -319,8 +815,21 @@
             "version": "ced-fall-2026",
             "verificationStatus": "pending",
             "topics": [
-              "2.1", "2.2", "2.3", "2.4", "2.5", "2.6", "2.7", "2.8",
-              "2.9", "2.10", "2.11", "2.12", "2.13", "2.14", "2.15"
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6",
+              "2.7",
+              "2.8",
+              "2.9",
+              "2.10",
+              "2.11",
+              "2.12",
+              "2.13",
+              "2.14",
+              "2.15"
             ]
           },
           {
@@ -329,8 +838,21 @@
             "version": "ced-fall-2026",
             "verificationStatus": "pending",
             "topics": [
-              "3.1", "3.2", "3.3", "3.4", "3.5", "3.6", "3.7", "3.8",
-              "3.9", "3.10", "3.11", "3.12", "3.13", "3.14", "3.15"
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6",
+              "3.7",
+              "3.8",
+              "3.9",
+              "3.10",
+              "3.11",
+              "3.12",
+              "3.13",
+              "3.14",
+              "3.15"
             ]
           }
         ],
@@ -358,12 +880,90 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Basic Economic Concepts", "examWeighting": "12–15%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6"] },
-          { "id": "2", "title": "Supply and Demand", "examWeighting": "20–25%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8","2.9"] },
-          { "id": "3", "title": "Production, Cost, and the Perfect Competition Model", "examWeighting": "22–25%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7"] },
-          { "id": "4", "title": "Imperfect Competition", "examWeighting": "15–22%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5"] },
-          { "id": "5", "title": "Factor Markets", "examWeighting": "10–13%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4"] },
-          { "id": "6", "title": "Market Failure and the Role of Government", "examWeighting": "8–13%", "verificationStatus": "verified", "topics": ["6.1","6.2","6.3","6.4","6.5"] }
+          {
+            "id": "1",
+            "title": "Basic Economic Concepts",
+            "examWeighting": "12–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5",
+              "1.6"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Supply and Demand",
+            "examWeighting": "20–25%",
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6",
+              "2.7",
+              "2.8",
+              "2.9"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Production, Cost, and the Perfect Competition Model",
+            "examWeighting": "22–25%",
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6",
+              "3.7"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Imperfect Competition",
+            "examWeighting": "15–22%",
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Factor Markets",
+            "examWeighting": "10–13%",
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Market Failure and the Role of Government",
+            "examWeighting": "8–13%",
+            "verificationStatus": "verified",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5"
+            ]
+          }
         ],
         "exam": {
           "format": "fully-digital",
@@ -393,12 +993,96 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Basic Economic Concepts", "examWeighting": "5–10%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6"] },
-          { "id": "2", "title": "Economic Indicators and the Business Cycle", "examWeighting": "12–17%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7"] },
-          { "id": "3", "title": "National Income and Price Determination", "examWeighting": null, "verificationStatus": "pending", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8","3.9"] },
-          { "id": "4", "title": "Financial Sector", "examWeighting": null, "verificationStatus": "pending", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6","4.7"] },
-          { "id": "5", "title": "Long-Run Consequences of Stabilization Policies", "examWeighting": null, "verificationStatus": "pending", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6","5.7"] },
-          { "id": "6", "title": "Open Economy—International Trade and Finance", "examWeighting": null, "verificationStatus": "pending", "topics": ["6.1","6.2","6.3","6.4","6.5","6.6"] }
+          {
+            "id": "1",
+            "title": "Basic Economic Concepts",
+            "examWeighting": "5–10%",
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5",
+              "1.6"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Economic Indicators and the Business Cycle",
+            "examWeighting": "12–17%",
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6",
+              "2.7"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "National Income and Price Determination",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6",
+              "3.7",
+              "3.8",
+              "3.9"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Financial Sector",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5",
+              "4.6",
+              "4.7"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Long-Run Consequences of Stabilization Policies",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6",
+              "5.7"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Open Economy—International Trade and Finance",
+            "examWeighting": null,
+            "verificationStatus": "pending",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5",
+              "6.6"
+            ]
+          }
         ],
         "exam": {
           "format": "fully-digital",
@@ -428,10 +1112,91 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Using Objects and Methods", "examWeighting": "15–25%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6","1.7","1.8","1.9","1.10","1.11","1.12","1.13","1.14","1.15"] },
-          { "id": "2", "title": "Selection and Iteration", "examWeighting": "25–35%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8","2.9","2.10","2.11","2.12"] },
-          { "id": "3", "title": "Class Creation", "examWeighting": "10–18%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8","3.9"] },
-          { "id": "4", "title": "Data Collections", "examWeighting": "30–40%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6","4.7","4.8","4.9","4.10","4.11","4.12","4.13","4.14","4.15","4.16","4.17"] }
+          {
+            "id": "1",
+            "title": "Using Objects and Methods",
+            "examWeighting": "15–25%",
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5",
+              "1.6",
+              "1.7",
+              "1.8",
+              "1.9",
+              "1.10",
+              "1.11",
+              "1.12",
+              "1.13",
+              "1.14",
+              "1.15"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Selection and Iteration",
+            "examWeighting": "25–35%",
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6",
+              "2.7",
+              "2.8",
+              "2.9",
+              "2.10",
+              "2.11",
+              "2.12"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Class Creation",
+            "examWeighting": "10–18%",
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6",
+              "3.7",
+              "3.8",
+              "3.9"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Data Collections",
+            "examWeighting": "30–40%",
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5",
+              "4.6",
+              "4.7",
+              "4.8",
+              "4.9",
+              "4.10",
+              "4.11",
+              "4.12",
+              "4.13",
+              "4.14",
+              "4.15",
+              "4.16",
+              "4.17"
+            ]
+          }
         ],
         "exam": {
           "format": "fully-digital",
@@ -461,14 +1226,130 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Chemistry of Life", "examWeighting": "8–11%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6","1.7"] },
-          { "id": "2", "title": "Cells", "examWeighting": "10–13%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8","2.9","2.10"] },
-          { "id": "3", "title": "Cellular Energetics", "examWeighting": "12–16%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5"] },
-          { "id": "4", "title": "Cell Communication and Cell Cycle", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6"] },
-          { "id": "5", "title": "Heredity", "examWeighting": "8–11%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4","5.5"] },
-          { "id": "6", "title": "Gene Expression and Regulation", "examWeighting": "12–16%", "verificationStatus": "verified", "topics": ["6.1","6.2","6.3","6.4","6.5","6.6","6.7","6.8"] },
-          { "id": "7", "title": "Natural Selection", "examWeighting": "13–20%", "verificationStatus": "verified", "topics": ["7.1","7.2","7.3","7.4","7.5","7.6","7.7","7.8","7.9","7.10","7.11","7.12"] },
-          { "id": "8", "title": "Ecology", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["8.1","8.2","8.3","8.4","8.5","8.6","8.7"] }
+          {
+            "id": "1",
+            "title": "Chemistry of Life",
+            "examWeighting": "8–11%",
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5",
+              "1.6",
+              "1.7"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Cells",
+            "examWeighting": "10–13%",
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6",
+              "2.7",
+              "2.8",
+              "2.9",
+              "2.10"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Cellular Energetics",
+            "examWeighting": "12–16%",
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Cell Communication and Cell Cycle",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5",
+              "4.6"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Heredity",
+            "examWeighting": "8–11%",
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Gene Expression and Regulation",
+            "examWeighting": "12–16%",
+            "verificationStatus": "verified",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5",
+              "6.6",
+              "6.7",
+              "6.8"
+            ]
+          },
+          {
+            "id": "7",
+            "title": "Natural Selection",
+            "examWeighting": "13–20%",
+            "verificationStatus": "verified",
+            "topics": [
+              "7.1",
+              "7.2",
+              "7.3",
+              "7.4",
+              "7.5",
+              "7.6",
+              "7.7",
+              "7.8",
+              "7.9",
+              "7.10",
+              "7.11",
+              "7.12"
+            ]
+          },
+          {
+            "id": "8",
+            "title": "Ecology",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "8.1",
+              "8.2",
+              "8.3",
+              "8.4",
+              "8.5",
+              "8.6",
+              "8.7"
+            ]
+          }
         ],
         "exam": {
           "format": "hybrid-digital",
@@ -508,14 +1389,152 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Limits and Continuity", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6","1.7","1.8","1.9","1.10","1.11","1.12","1.13","1.14","1.15","1.16"] },
-          { "id": "2", "title": "Differentiation: Definition and Fundamental Properties", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8","2.9","2.10"] },
-          { "id": "3", "title": "Differentiation: Composite, Implicit, and Inverse Functions", "examWeighting": "5–10%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6"] },
-          { "id": "4", "title": "Contextual Applications of Differentiation", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6","4.7"] },
-          { "id": "5", "title": "Analytical Applications of Differentiation", "examWeighting": "15–20%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6","5.7","5.8","5.9","5.10","5.11","5.12"] },
-          { "id": "6", "title": "Integration and Accumulation of Change", "examWeighting": "15–20%", "verificationStatus": "verified", "topics": ["6.1","6.2","6.3","6.4","6.5","6.6","6.7","6.8","6.9","6.10","6.14"] },
-          { "id": "7", "title": "Differential Equations", "examWeighting": "5–10%", "verificationStatus": "verified", "topics": ["7.1","7.2","7.3","7.4","7.5","7.6","7.7","7.8"] },
-          { "id": "8", "title": "Applications of Integration", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["8.1","8.2","8.3","8.4","8.5","8.6","8.7","8.8","8.9","8.10","8.11","8.12"] }
+          {
+            "id": "1",
+            "title": "Limits and Continuity",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5",
+              "1.6",
+              "1.7",
+              "1.8",
+              "1.9",
+              "1.10",
+              "1.11",
+              "1.12",
+              "1.13",
+              "1.14",
+              "1.15",
+              "1.16"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Differentiation: Definition and Fundamental Properties",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6",
+              "2.7",
+              "2.8",
+              "2.9",
+              "2.10"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Differentiation: Composite, Implicit, and Inverse Functions",
+            "examWeighting": "5–10%",
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Contextual Applications of Differentiation",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5",
+              "4.6",
+              "4.7"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Analytical Applications of Differentiation",
+            "examWeighting": "15–20%",
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6",
+              "5.7",
+              "5.8",
+              "5.9",
+              "5.10",
+              "5.11",
+              "5.12"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Integration and Accumulation of Change",
+            "examWeighting": "15–20%",
+            "verificationStatus": "verified",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5",
+              "6.6",
+              "6.7",
+              "6.8",
+              "6.9",
+              "6.10",
+              "6.14"
+            ]
+          },
+          {
+            "id": "7",
+            "title": "Differential Equations",
+            "examWeighting": "5–10%",
+            "verificationStatus": "verified",
+            "topics": [
+              "7.1",
+              "7.2",
+              "7.3",
+              "7.4",
+              "7.5",
+              "7.6",
+              "7.7",
+              "7.8"
+            ]
+          },
+          {
+            "id": "8",
+            "title": "Applications of Integration",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "8.1",
+              "8.2",
+              "8.3",
+              "8.4",
+              "8.5",
+              "8.6",
+              "8.7",
+              "8.8",
+              "8.9",
+              "8.10",
+              "8.11",
+              "8.12"
+            ]
+          }
         ],
         "exam": {
           "format": "hybrid-digital",
@@ -545,11 +1564,81 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Biological Bases of Behavior", "examWeighting": "15–25%", "verificationStatus": "secondary-source", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6"] },
-          { "id": "2", "title": "Cognition", "examWeighting": "15–25%", "verificationStatus": "secondary-source", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8"] },
-          { "id": "3", "title": "Development and Learning", "examWeighting": "15–25%", "verificationStatus": "secondary-source", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8","3.9"] },
-          { "id": "4", "title": "Social Psychology and Personality", "examWeighting": "15–25%", "verificationStatus": "secondary-source", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6","4.7"] },
-          { "id": "5", "title": "Mental and Physical Health", "examWeighting": "15–25%", "verificationStatus": "secondary-source", "topics": ["5.1","5.2","5.3","5.4","5.5"] }
+          {
+            "id": "1",
+            "title": "Biological Bases of Behavior",
+            "examWeighting": "15–25%",
+            "verificationStatus": "secondary-source",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5",
+              "1.6"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Cognition",
+            "examWeighting": "15–25%",
+            "verificationStatus": "secondary-source",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6",
+              "2.7",
+              "2.8"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Development and Learning",
+            "examWeighting": "15–25%",
+            "verificationStatus": "secondary-source",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6",
+              "3.7",
+              "3.8",
+              "3.9"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Social Psychology and Personality",
+            "examWeighting": "15–25%",
+            "verificationStatus": "secondary-source",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5",
+              "4.6",
+              "4.7"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Mental and Physical Health",
+            "examWeighting": "15–25%",
+            "verificationStatus": "secondary-source",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5"
+            ]
+          }
         ],
         "exam": {
           "format": "hybrid-digital",
@@ -588,11 +1677,104 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Foundations of American Democracy", "examWeighting": "15–22%", "verificationStatus": "secondary-source", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6","1.7","1.8","1.9"] },
-          { "id": "2", "title": "Interactions Among Branches of Government", "examWeighting": "25–36%", "verificationStatus": "secondary-source", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8","2.9","2.10","2.11","2.12","2.13","2.14","2.15"] },
-          { "id": "3", "title": "Civil Liberties and Civil Rights", "examWeighting": "13–18%", "verificationStatus": "secondary-source", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8","3.9","3.10","3.11"] },
-          { "id": "4", "title": "American Political Ideologies and Beliefs", "examWeighting": "10–15%", "verificationStatus": "secondary-source", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6","4.7","4.8","4.9","4.10"] },
-          { "id": "5", "title": "Political Participation", "examWeighting": "20–27%", "verificationStatus": "secondary-source", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6","5.7","5.8","5.9","5.10","5.11","5.12","5.13"] }
+          {
+            "id": "1",
+            "title": "Foundations of American Democracy",
+            "examWeighting": "15–22%",
+            "verificationStatus": "secondary-source",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5",
+              "1.6",
+              "1.7",
+              "1.8",
+              "1.9"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Interactions Among Branches of Government",
+            "examWeighting": "25–36%",
+            "verificationStatus": "secondary-source",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6",
+              "2.7",
+              "2.8",
+              "2.9",
+              "2.10",
+              "2.11",
+              "2.12",
+              "2.13",
+              "2.14",
+              "2.15"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Civil Liberties and Civil Rights",
+            "examWeighting": "13–18%",
+            "verificationStatus": "secondary-source",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6",
+              "3.7",
+              "3.8",
+              "3.9",
+              "3.10",
+              "3.11"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "American Political Ideologies and Beliefs",
+            "examWeighting": "10–15%",
+            "verificationStatus": "secondary-source",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5",
+              "4.6",
+              "4.7",
+              "4.8",
+              "4.9",
+              "4.10"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Political Participation",
+            "examWeighting": "20–27%",
+            "verificationStatus": "secondary-source",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6",
+              "5.7",
+              "5.8",
+              "5.9",
+              "5.10",
+              "5.11",
+              "5.12",
+              "5.13"
+            ]
+          }
         ],
         "exam": {
           "format": "fully-digital",
@@ -622,15 +1804,177 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "The Living World: Ecosystems", "examWeighting": "6–8%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6","1.7","1.8","1.9","1.10","1.11"] },
-          { "id": "2", "title": "The Living World: Biodiversity", "examWeighting": "6–8%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7"] },
-          { "id": "3", "title": "Populations", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8","3.9"] },
-          { "id": "4", "title": "Earth Systems and Resources", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6","4.7","4.8","4.9"] },
-          { "id": "5", "title": "Land and Water Use", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6","5.7","5.8","5.9","5.10","5.11","5.12","5.13","5.14","5.15","5.16","5.17"] },
-          { "id": "6", "title": "Energy Resources and Consumption", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["6.1","6.2","6.3","6.4","6.5","6.6","6.7","6.8","6.9","6.10","6.11","6.12","6.13"] },
-          { "id": "7", "title": "Atmospheric Pollution", "examWeighting": "7–10%", "verificationStatus": "verified", "topics": ["7.1","7.2","7.3","7.4","7.5","7.6","7.7","7.8"] },
-          { "id": "8", "title": "Aquatic and Terrestrial Pollution", "examWeighting": "7–10%", "verificationStatus": "verified", "topics": ["8.1","8.2","8.3","8.4","8.5","8.6","8.7","8.8","8.9","8.10","8.11","8.12","8.13","8.14","8.15"] },
-          { "id": "9", "title": "Global Change", "examWeighting": "15–20%", "verificationStatus": "verified", "topics": ["9.1","9.2","9.3","9.4","9.5","9.6","9.7","9.8","9.9","9.10"] }
+          {
+            "id": "1",
+            "title": "The Living World: Ecosystems",
+            "examWeighting": "6–8%",
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5",
+              "1.6",
+              "1.7",
+              "1.8",
+              "1.9",
+              "1.10",
+              "1.11"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "The Living World: Biodiversity",
+            "examWeighting": "6–8%",
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6",
+              "2.7"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Populations",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6",
+              "3.7",
+              "3.8",
+              "3.9"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Earth Systems and Resources",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5",
+              "4.6",
+              "4.7",
+              "4.8",
+              "4.9"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Land and Water Use",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6",
+              "5.7",
+              "5.8",
+              "5.9",
+              "5.10",
+              "5.11",
+              "5.12",
+              "5.13",
+              "5.14",
+              "5.15",
+              "5.16",
+              "5.17"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Energy Resources and Consumption",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5",
+              "6.6",
+              "6.7",
+              "6.8",
+              "6.9",
+              "6.10",
+              "6.11",
+              "6.12",
+              "6.13"
+            ]
+          },
+          {
+            "id": "7",
+            "title": "Atmospheric Pollution",
+            "examWeighting": "7–10%",
+            "verificationStatus": "verified",
+            "topics": [
+              "7.1",
+              "7.2",
+              "7.3",
+              "7.4",
+              "7.5",
+              "7.6",
+              "7.7",
+              "7.8"
+            ]
+          },
+          {
+            "id": "8",
+            "title": "Aquatic and Terrestrial Pollution",
+            "examWeighting": "7–10%",
+            "verificationStatus": "verified",
+            "topics": [
+              "8.1",
+              "8.2",
+              "8.3",
+              "8.4",
+              "8.5",
+              "8.6",
+              "8.7",
+              "8.8",
+              "8.9",
+              "8.10",
+              "8.11",
+              "8.12",
+              "8.13",
+              "8.14",
+              "8.15"
+            ]
+          },
+          {
+            "id": "9",
+            "title": "Global Change",
+            "examWeighting": "15–20%",
+            "verificationStatus": "verified",
+            "topics": [
+              "9.1",
+              "9.2",
+              "9.3",
+              "9.4",
+              "9.5",
+              "9.6",
+              "9.7",
+              "9.8",
+              "9.9",
+              "9.10"
+            ]
+          }
         ],
         "exam": {
           "format": "hybrid-digital",
@@ -660,14 +2004,114 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Kinematics", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5"] },
-          { "id": "2", "title": "Force and Translational Dynamics", "examWeighting": "18–23%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8","2.9"] },
-          { "id": "3", "title": "Work, Energy, and Power", "examWeighting": "18–23%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5"] },
-          { "id": "4", "title": "Linear Momentum", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5"] },
-          { "id": "5", "title": "Torque and Rotational Dynamics", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6"] },
-          { "id": "6", "title": "Energy and Momentum of Rotating Systems", "examWeighting": "5–8%", "verificationStatus": "verified", "topics": ["6.1","6.2","6.3","6.4","6.5","6.6"] },
-          { "id": "7", "title": "Oscillations", "examWeighting": "5–8%", "verificationStatus": "verified", "topics": ["7.1","7.2","7.3","7.4"] },
-          { "id": "8", "title": "Fluids", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["8.1","8.2","8.3","8.4"] }
+          {
+            "id": "1",
+            "title": "Kinematics",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Force and Translational Dynamics",
+            "examWeighting": "18–23%",
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6",
+              "2.7",
+              "2.8",
+              "2.9"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Work, Energy, and Power",
+            "examWeighting": "18–23%",
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Linear Momentum",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Torque and Rotational Dynamics",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Energy and Momentum of Rotating Systems",
+            "examWeighting": "5–8%",
+            "verificationStatus": "verified",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5",
+              "6.6"
+            ]
+          },
+          {
+            "id": "7",
+            "title": "Oscillations",
+            "examWeighting": "5–8%",
+            "verificationStatus": "verified",
+            "topics": [
+              "7.1",
+              "7.2",
+              "7.3",
+              "7.4"
+            ]
+          },
+          {
+            "id": "8",
+            "title": "Fluids",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "8.1",
+              "8.2",
+              "8.3",
+              "8.4"
+            ]
+          }
         ],
         "exam": {
           "format": "hybrid-digital",
@@ -697,13 +2141,108 @@
           }
         ],
         "units": [
-          { "id": "9", "title": "Thermodynamics", "examWeighting": "15–18%", "verificationStatus": "verified", "topics": ["9.1","9.2","9.3","9.4","9.5","9.6"] },
-          { "id": "10", "title": "Electric Force, Field, and Potential", "examWeighting": "15–18%", "verificationStatus": "verified", "topics": ["10.1","10.2","10.3","10.4","10.5","10.6","10.7"] },
-          { "id": "11", "title": "Electric Circuits", "examWeighting": "15–18%", "verificationStatus": "verified", "topics": ["11.1","11.2","11.3","11.4","11.5","11.6","11.7","11.8"] },
-          { "id": "12", "title": "Magnetism and Electromagnetism", "examWeighting": "12–15%", "verificationStatus": "verified", "topics": ["12.1","12.2","12.3","12.4"] },
-          { "id": "13", "title": "Geometric Optics", "examWeighting": "12–15%", "verificationStatus": "verified", "topics": ["13.1","13.2","13.3","13.4"] },
-          { "id": "14", "title": "Waves, Sound, and Physical Optics", "examWeighting": "12–15%", "verificationStatus": "verified", "topics": ["14.1","14.2","14.3","14.4","14.5","14.6","14.7","14.8","14.9"] },
-          { "id": "15", "title": "Modern Physics", "examWeighting": "12–15%", "verificationStatus": "verified", "topics": ["15.1","15.2","15.3","15.4","15.5","15.6","15.7","15.8"] }
+          {
+            "id": "9",
+            "title": "Thermodynamics",
+            "examWeighting": "15–18%",
+            "verificationStatus": "verified",
+            "topics": [
+              "9.1",
+              "9.2",
+              "9.3",
+              "9.4",
+              "9.5",
+              "9.6"
+            ]
+          },
+          {
+            "id": "10",
+            "title": "Electric Force, Field, and Potential",
+            "examWeighting": "15–18%",
+            "verificationStatus": "verified",
+            "topics": [
+              "10.1",
+              "10.2",
+              "10.3",
+              "10.4",
+              "10.5",
+              "10.6",
+              "10.7"
+            ]
+          },
+          {
+            "id": "11",
+            "title": "Electric Circuits",
+            "examWeighting": "15–18%",
+            "verificationStatus": "verified",
+            "topics": [
+              "11.1",
+              "11.2",
+              "11.3",
+              "11.4",
+              "11.5",
+              "11.6",
+              "11.7",
+              "11.8"
+            ]
+          },
+          {
+            "id": "12",
+            "title": "Magnetism and Electromagnetism",
+            "examWeighting": "12–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "12.1",
+              "12.2",
+              "12.3",
+              "12.4"
+            ]
+          },
+          {
+            "id": "13",
+            "title": "Geometric Optics",
+            "examWeighting": "12–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "13.1",
+              "13.2",
+              "13.3",
+              "13.4"
+            ]
+          },
+          {
+            "id": "14",
+            "title": "Waves, Sound, and Physical Optics",
+            "examWeighting": "12–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "14.1",
+              "14.2",
+              "14.3",
+              "14.4",
+              "14.5",
+              "14.6",
+              "14.7",
+              "14.8",
+              "14.9"
+            ]
+          },
+          {
+            "id": "15",
+            "title": "Modern Physics",
+            "examWeighting": "12–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "15.1",
+              "15.2",
+              "15.3",
+              "15.4",
+              "15.5",
+              "15.6",
+              "15.7",
+              "15.8"
+            ]
+          }
         ],
         "exam": {
           "format": "hybrid-digital",
@@ -733,11 +2272,81 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Creative Development", "examWeighting": "10–13%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4"] },
-          { "id": "2", "title": "Data", "examWeighting": "17–22%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4"] },
-          { "id": "3", "title": "Algorithms and Programming", "examWeighting": "30–35%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8","3.9","3.10","3.11","3.12","3.13","3.14","3.15","3.16","3.17","3.18"] },
-          { "id": "4", "title": "Computer Systems and Networks", "examWeighting": "11–15%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3"] },
-          { "id": "5", "title": "Impact of Computing", "examWeighting": "21–26%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6"] }
+          {
+            "id": "1",
+            "title": "Creative Development",
+            "examWeighting": "10–13%",
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Data",
+            "examWeighting": "17–22%",
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Algorithms and Programming",
+            "examWeighting": "30–35%",
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6",
+              "3.7",
+              "3.8",
+              "3.9",
+              "3.10",
+              "3.11",
+              "3.12",
+              "3.13",
+              "3.14",
+              "3.15",
+              "3.16",
+              "3.17",
+              "3.18"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Computer Systems and Networks",
+            "examWeighting": "11–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Impact of Computing",
+            "examWeighting": "21–26%",
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6"
+            ]
+          }
         ],
         "exam": {
           "format": "hybrid-digital",
@@ -776,15 +2385,149 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "The Global Tapestry", "examWeighting": "8–10%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6","1.7"] },
-          { "id": "2", "title": "Networks of Exchange", "examWeighting": "8–10%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7"] },
-          { "id": "3", "title": "Land-Based Empires", "examWeighting": "12–15%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4"] },
-          { "id": "4", "title": "Transoceanic Interconnections", "examWeighting": "12–15%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6","4.7","4.8"] },
-          { "id": "5", "title": "Revolutions", "examWeighting": "12–15%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6","5.7","5.8","5.9","5.10"] },
-          { "id": "6", "title": "Consequences of Industrialization", "examWeighting": "12–15%", "verificationStatus": "verified", "topics": ["6.1","6.2","6.3","6.4","6.5","6.6","6.7","6.8"] },
-          { "id": "7", "title": "Global Conflict", "examWeighting": "8–10%", "verificationStatus": "verified", "topics": ["7.1","7.2","7.3","7.4","7.5","7.6","7.7","7.8","7.9"] },
-          { "id": "8", "title": "Cold War and Decolonization", "examWeighting": "8–10%", "verificationStatus": "verified", "topics": ["8.1","8.2","8.3","8.4","8.5","8.6","8.7","8.8","8.9"] },
-          { "id": "9", "title": "Globalization", "examWeighting": "8–10%", "verificationStatus": "verified", "topics": ["9.1","9.2","9.3","9.4","9.5","9.6","9.7","9.8","9.9"] }
+          {
+            "id": "1",
+            "title": "The Global Tapestry",
+            "examWeighting": "8–10%",
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5",
+              "1.6",
+              "1.7"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Networks of Exchange",
+            "examWeighting": "8–10%",
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6",
+              "2.7"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Land-Based Empires",
+            "examWeighting": "12–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Transoceanic Interconnections",
+            "examWeighting": "12–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5",
+              "4.6",
+              "4.7",
+              "4.8"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Revolutions",
+            "examWeighting": "12–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6",
+              "5.7",
+              "5.8",
+              "5.9",
+              "5.10"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Consequences of Industrialization",
+            "examWeighting": "12–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5",
+              "6.6",
+              "6.7",
+              "6.8"
+            ]
+          },
+          {
+            "id": "7",
+            "title": "Global Conflict",
+            "examWeighting": "8–10%",
+            "verificationStatus": "verified",
+            "topics": [
+              "7.1",
+              "7.2",
+              "7.3",
+              "7.4",
+              "7.5",
+              "7.6",
+              "7.7",
+              "7.8",
+              "7.9"
+            ]
+          },
+          {
+            "id": "8",
+            "title": "Cold War and Decolonization",
+            "examWeighting": "8–10%",
+            "verificationStatus": "verified",
+            "topics": [
+              "8.1",
+              "8.2",
+              "8.3",
+              "8.4",
+              "8.5",
+              "8.6",
+              "8.7",
+              "8.8",
+              "8.9"
+            ]
+          },
+          {
+            "id": "9",
+            "title": "Globalization",
+            "examWeighting": "8–10%",
+            "verificationStatus": "verified",
+            "topics": [
+              "9.1",
+              "9.2",
+              "9.3",
+              "9.4",
+              "9.5",
+              "9.6",
+              "9.7",
+              "9.8",
+              "9.9"
+            ]
+          }
         ],
         "exam": {
           "format": "hybrid-digital",
@@ -814,13 +2557,130 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Thinking Geographically", "examWeighting": "8–10%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6","1.7"] },
-          { "id": "2", "title": "Population and Migration Patterns and Processes", "examWeighting": "12–17%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8","2.9","2.10","2.11","2.12"] },
-          { "id": "3", "title": "Cultural Patterns and Processes", "examWeighting": "12–17%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8"] },
-          { "id": "4", "title": "Political Patterns and Processes", "examWeighting": "12–17%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6","4.7","4.8","4.9","4.10"] },
-          { "id": "5", "title": "Agriculture and Rural Land-Use Patterns and Processes", "examWeighting": "12–17%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6","5.7","5.8","5.9","5.10","5.11","5.12"] },
-          { "id": "6", "title": "Cities and Urban Land-Use Patterns and Processes", "examWeighting": "12–17%", "verificationStatus": "verified", "topics": ["6.1","6.2","6.3","6.4","6.5","6.6","6.7","6.8","6.9","6.10","6.11"] },
-          { "id": "7", "title": "Industrial and Economic Development Patterns and Processes", "examWeighting": "12–17%", "verificationStatus": "verified", "topics": ["7.1","7.2","7.3","7.4","7.5","7.6","7.7","7.8"] }
+          {
+            "id": "1",
+            "title": "Thinking Geographically",
+            "examWeighting": "8–10%",
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5",
+              "1.6",
+              "1.7"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Population and Migration Patterns and Processes",
+            "examWeighting": "12–17%",
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6",
+              "2.7",
+              "2.8",
+              "2.9",
+              "2.10",
+              "2.11",
+              "2.12"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Cultural Patterns and Processes",
+            "examWeighting": "12–17%",
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6",
+              "3.7",
+              "3.8"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Political Patterns and Processes",
+            "examWeighting": "12–17%",
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5",
+              "4.6",
+              "4.7",
+              "4.8",
+              "4.9",
+              "4.10"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Agriculture and Rural Land-Use Patterns and Processes",
+            "examWeighting": "12–17%",
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6",
+              "5.7",
+              "5.8",
+              "5.9",
+              "5.10",
+              "5.11",
+              "5.12"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Cities and Urban Land-Use Patterns and Processes",
+            "examWeighting": "12–17%",
+            "verificationStatus": "verified",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5",
+              "6.6",
+              "6.7",
+              "6.8",
+              "6.9",
+              "6.10",
+              "6.11"
+            ]
+          },
+          {
+            "id": "7",
+            "title": "Industrial and Economic Development Patterns and Processes",
+            "examWeighting": "12–17%",
+            "verificationStatus": "verified",
+            "topics": [
+              "7.1",
+              "7.2",
+              "7.3",
+              "7.4",
+              "7.5",
+              "7.6",
+              "7.7",
+              "7.8"
+            ]
+          }
         ],
         "exam": {
           "format": "fully-digital",
@@ -859,15 +2719,166 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Renaissance and Exploration", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6","1.7","1.8","1.9","1.10","1.11"] },
-          { "id": "2", "title": "Age of Reformation", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8"] },
-          { "id": "3", "title": "Absolutism and Constitutionalism", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8"] },
-          { "id": "4", "title": "Scientific, Philosophical, and Political Developments", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6","4.7"] },
-          { "id": "5", "title": "Conflict, Crisis, and Reaction in the Late 18th Century", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6","5.7","5.8","5.9"] },
-          { "id": "6", "title": "Industrialization and Its Effects", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["6.1","6.2","6.3","6.4","6.5","6.6","6.7","6.8","6.9","6.10"] },
-          { "id": "7", "title": "19th-Century Perspectives and Political Developments", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["7.1","7.2","7.3","7.4","7.5","7.6","7.7","7.8","7.9"] },
-          { "id": "8", "title": "20th-Century Global Conflicts", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["8.1","8.2","8.3","8.4","8.5","8.6","8.7","8.8","8.9","8.10","8.11"] },
-          { "id": "9", "title": "Cold War and Contemporary Europe", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["9.1","9.2","9.3","9.4","9.5","9.6","9.7","9.8","9.9","9.10","9.11","9.12","9.13","9.14","9.15"] }
+          {
+            "id": "1",
+            "title": "Renaissance and Exploration",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5",
+              "1.6",
+              "1.7",
+              "1.8",
+              "1.9",
+              "1.10",
+              "1.11"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Age of Reformation",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6",
+              "2.7",
+              "2.8"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Absolutism and Constitutionalism",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6",
+              "3.7",
+              "3.8"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Scientific, Philosophical, and Political Developments",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5",
+              "4.6",
+              "4.7"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Conflict, Crisis, and Reaction in the Late 18th Century",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6",
+              "5.7",
+              "5.8",
+              "5.9"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Industrialization and Its Effects",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5",
+              "6.6",
+              "6.7",
+              "6.8",
+              "6.9",
+              "6.10"
+            ]
+          },
+          {
+            "id": "7",
+            "title": "19th-Century Perspectives and Political Developments",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "7.1",
+              "7.2",
+              "7.3",
+              "7.4",
+              "7.5",
+              "7.6",
+              "7.7",
+              "7.8",
+              "7.9"
+            ]
+          },
+          {
+            "id": "8",
+            "title": "20th-Century Global Conflicts",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "8.1",
+              "8.2",
+              "8.3",
+              "8.4",
+              "8.5",
+              "8.6",
+              "8.7",
+              "8.8",
+              "8.9",
+              "8.10",
+              "8.11"
+            ]
+          },
+          {
+            "id": "9",
+            "title": "Cold War and Contemporary Europe",
+            "examWeighting": "10–15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "9.1",
+              "9.2",
+              "9.3",
+              "9.4",
+              "9.5",
+              "9.6",
+              "9.7",
+              "9.8",
+              "9.9",
+              "9.10",
+              "9.11",
+              "9.12",
+              "9.13",
+              "9.14",
+              "9.15"
+            ]
+          }
         ],
         "exam": {
           "format": "hybrid-digital",
@@ -897,16 +2908,671 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Political Systems, Regimes, and Governments", "examWeighting": "18–27%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6","1.7","1.8","1.9","1.10"] },
-          { "id": "2", "title": "Political Institutions", "examWeighting": "22–33%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8","2.9"] },
-          { "id": "3", "title": "Political Culture and Participation", "examWeighting": "11–18%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8","3.9"] },
-          { "id": "4", "title": "Party and Electoral Systems and Citizen Organizations", "examWeighting": "13–18%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6"] },
-          { "id": "5", "title": "Political and Economic Changes and Development", "examWeighting": "16–24%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6","5.7","5.8","5.9"] }
+          {
+            "id": "1",
+            "title": "Political Systems, Regimes, and Governments",
+            "examWeighting": "18–27%",
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5",
+              "1.6",
+              "1.7",
+              "1.8",
+              "1.9",
+              "1.10"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Political Institutions",
+            "examWeighting": "22–33%",
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6",
+              "2.7",
+              "2.8",
+              "2.9"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Political Culture and Participation",
+            "examWeighting": "11–18%",
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6",
+              "3.7",
+              "3.8",
+              "3.9"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Party and Electoral Systems and Citizen Organizations",
+            "examWeighting": "13–18%",
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5",
+              "4.6"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Political and Economic Changes and Development",
+            "examWeighting": "16–24%",
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6",
+              "5.7",
+              "5.8",
+              "5.9"
+            ]
+          }
         ],
         "exam": {
           "format": "fully-digital",
           "asOf": "2026-11-28",
           "notes": "3 hours. Section I: 55 MCQ/80 min, 50% of score. Section II: 4 FRQ/100 min, 50%: conceptual analysis, quantitative analysis, comparative analysis, and argument essay. No calculator."
+        }
+      }
+    },
+    {
+      "id": "ap-english-literature-and-composition",
+      "title": "AP English Literature and Composition",
+      "subject": "english",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2024",
+        "versions": [
+          {
+            "versionId": "ced-fall-2024",
+            "label": "AP English Literature and Composition Course and Exam Description",
+            "effective": "2024-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-english-literature-and-composition",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Nine units — short fiction, poetry, and longer fiction or drama, each taught three times with escalating skill — with unit titles and pacing read from the CED. The CED organises each unit by skill codes (CHR 1.A, SET 2.A, STR 3.A, ...) and does not number topics, so each unit's big-idea strands are listed here as ScholarLab topic slots; only strands the unit actually teaches are included."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "Short Fiction I",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Poetry I",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Longer Fiction or Drama I",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Short Fiction II",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Poetry II",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Longer Fiction or Drama II",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5"
+            ]
+          },
+          {
+            "id": "7",
+            "title": "Short Fiction III",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "7.1",
+              "7.2",
+              "7.3",
+              "7.4",
+              "7.5",
+              "7.6"
+            ]
+          },
+          {
+            "id": "8",
+            "title": "Poetry III",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "8.1",
+              "8.2",
+              "8.3"
+            ]
+          },
+          {
+            "id": "9",
+            "title": "Longer Fiction or Drama III",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "9.1",
+              "9.2",
+              "9.3",
+              "9.4"
+            ]
+          }
+        ],
+        "exam": {
+          "format": "fully-digital",
+          "asOf": "2026-11-28",
+          "notes": "3 hours. Section I: 55 multiple-choice questions/60 min, 45%. Section II: 3 free-response essays (poetry analysis, prose fiction analysis, literary argument), 2 hours, 55%. Fully digital in Bluebook."
+        }
+      }
+    },
+    {
+      "id": "ap-african-american-studies",
+      "title": "AP African American Studies",
+      "subject": "social-science",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2024",
+        "versions": [
+          {
+            "versionId": "ced-fall-2024",
+            "label": "AP African American Studies Course and Exam Description",
+            "effective": "2024-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-african-american-studies",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Four thematic units and 74 topics, each with required primary sources, read from the CED and Course at a Glance. Unit weightings taken from the unit opener pages: 20–25%, 30–35%, 20–25%, 20–25%. First exam May 2024."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "Origins of the African Diaspora",
+            "examWeighting": "20–25%",
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5",
+              "1.6",
+              "1.7",
+              "1.8",
+              "1.9",
+              "1.10",
+              "1.11"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Freedom, Enslavement, and Resistance",
+            "examWeighting": "30–35%",
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6",
+              "2.7",
+              "2.8",
+              "2.9",
+              "2.10",
+              "2.11",
+              "2.12",
+              "2.13",
+              "2.14",
+              "2.15",
+              "2.16",
+              "2.17",
+              "2.18",
+              "2.19",
+              "2.20",
+              "2.21",
+              "2.22",
+              "2.23",
+              "2.24"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "The Practice of Freedom",
+            "examWeighting": "20–25%",
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6",
+              "3.7",
+              "3.8",
+              "3.9",
+              "3.10",
+              "3.11",
+              "3.12",
+              "3.13",
+              "3.14",
+              "3.15",
+              "3.16",
+              "3.17",
+              "3.18"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Movements and Debates",
+            "examWeighting": "20–25%",
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5",
+              "4.6",
+              "4.7",
+              "4.8",
+              "4.9",
+              "4.10",
+              "4.11",
+              "4.12",
+              "4.13",
+              "4.14",
+              "4.15",
+              "4.16",
+              "4.17",
+              "4.18",
+              "4.19",
+              "4.20",
+              "4.21"
+            ]
+          }
+        ],
+        "exam": {
+          "format": "fully-digital",
+          "asOf": "2026-11-28",
+          "notes": "2 hours 45 minutes. Section I: 60 multiple-choice questions, 60%, plus one exam-day validation question on the Individual Student Project, 1.5%. Section II: 3 short-answer questions (18%) and 1 document-based question (12%). The teacher-scored project component is 8.5%. Fully digital in Bluebook."
+        }
+      }
+    },
+    {
+      "id": "ap-art-history",
+      "title": "AP Art History",
+      "subject": "arts",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2020",
+        "versions": [
+          {
+            "versionId": "ced-fall-2020",
+            "label": "AP Art History Course and Exam Description",
+            "effective": "2020-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-art-history",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Ten units and 37 topics, with unit titles, date ranges, and weightings (4, 15, 21, 21, 6, 6, 4, 8, 4, 11 percent) read from the CED and Course at a Glance. The CED lists the 250 required works under each unit; they are not duplicated as topics here."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "Global Prehistory, 30,000–500 BCE",
+            "examWeighting": "~4%",
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Ancient Mediterranean, 3500 BCE–300 CE",
+            "examWeighting": "~15%",
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Early Europe and Colonial Americas, 200–1750 CE",
+            "examWeighting": "~21%",
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Later Europe and Americas, 1750–1980 CE",
+            "examWeighting": "~21%",
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Indigenous Americas, 1000 BCE–1980 CE",
+            "examWeighting": "~6%",
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Africa, 1100–1980 CE",
+            "examWeighting": "~6%",
+            "verificationStatus": "verified",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3"
+            ]
+          },
+          {
+            "id": "7",
+            "title": "West and Central Asia, 500 BCE–1980 CE",
+            "examWeighting": "~4%",
+            "verificationStatus": "verified",
+            "topics": [
+              "7.1",
+              "7.2",
+              "7.3"
+            ]
+          },
+          {
+            "id": "8",
+            "title": "South, East, and Southeast Asia, 300 BCE–1980 CE",
+            "examWeighting": "~8%",
+            "verificationStatus": "verified",
+            "topics": [
+              "8.1",
+              "8.2",
+              "8.3",
+              "8.4"
+            ]
+          },
+          {
+            "id": "9",
+            "title": "The Pacific, 700–1980 CE",
+            "examWeighting": "~4%",
+            "verificationStatus": "verified",
+            "topics": [
+              "9.1",
+              "9.2",
+              "9.3"
+            ]
+          },
+          {
+            "id": "10",
+            "title": "Global Contemporary, 1980 CE to Present",
+            "examWeighting": "~11%",
+            "verificationStatus": "verified",
+            "topics": [
+              "10.1",
+              "10.2",
+              "10.3",
+              "10.4"
+            ]
+          }
+        ],
+        "exam": {
+          "format": "fully-digital",
+          "asOf": "2026-11-28",
+          "notes": "3 hours. Section I: 80 multiple-choice questions/60 min, 50%. Section II: 6 free-response questions/120 min, 50% — comparison long essay (8 pts), visual/contextual analysis long essay (6 pts), and four short essays (visual analysis, contextual analysis, attribution, continuity and change; 5 pts each). Fully digital in Bluebook."
+        }
+      }
+    },
+    {
+      "id": "ap-music-theory",
+      "title": "AP Music Theory",
+      "subject": "arts",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2026",
+        "versions": [
+          {
+            "versionId": "ced-fall-2026",
+            "label": "AP Music Theory Course and Exam Description, Effective Fall 2026",
+            "effective": "2026-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-music-theory",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Eight units and 54 topics read from the Fall 2026 CED. The CED publishes no per-unit exam weighting; the exam samples all eight units through the four big ideas (pitch, rhythm, form, musical design)."
+          },
+          {
+            "versionId": "music-theory-hybrid-digital-2027",
+            "label": "AP Music Theory exam moves to hybrid digital administration",
+            "effective": "2027-05-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-music-theory",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "From the May 2027 exam the multiple-choice section and recorded sight-singing run in Bluebook while written free-response answers stay on paper. Exam structure and course content are unchanged."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "Music Fundamentals I: Pitch, Major Scales and Key Signatures, Rhythm, Meter, and Expressive Elements",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5",
+              "1.6",
+              "1.7",
+              "1.8",
+              "1.9",
+              "1.10"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Music Fundamentals II: Minor Scales and Key Signatures, Melody, Timbre, and Texture",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6",
+              "2.7",
+              "2.8",
+              "2.9",
+              "2.10",
+              "2.11",
+              "2.12",
+              "2.13"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Music Fundamentals III: Triads and Seventh Chords",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Harmony and Voice Leading I: Chord Function, Cadence, and Phrase",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Harmony and Voice Leading II: Chord Progressions and Predominant Function",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6",
+              "5.7"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Harmony and Voice Leading III: Embellishments, Motives, and Melodic Devices",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5",
+              "6.6",
+              "6.7"
+            ]
+          },
+          {
+            "id": "7",
+            "title": "Harmony and Voice Leading IV: Secondary Function",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "7.1",
+              "7.2",
+              "7.3",
+              "7.4"
+            ]
+          },
+          {
+            "id": "8",
+            "title": "Modes and Form",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "8.1",
+              "8.2",
+              "8.3"
+            ]
+          }
+        ],
+        "exam": {
+          "format": "paper",
+          "asOf": "2026-11-28",
+          "notes": "Just over 2 hours. Section I: 75 multiple-choice questions in two parts (41–43 aural, 32–34 nonaural), 45%. Section II: 7 free-response questions — two melodic dictations, two harmonic dictations, part-writing from figured bass, part-writing from Roman numerals, and harmonization of a melody — for 45%, plus 2 sight-singing tasks for 10%. Paper administration through 2026; hybrid digital in Bluebook from the May 2027 exam."
         }
       }
     },
@@ -929,11 +3595,36 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Foundations: Flight Mechanics and Aerodynamics", "verificationStatus": "provisional", "topics": [] },
-          { "id": "2", "title": "Propulsion and Rocketry", "verificationStatus": "provisional", "topics": [] },
-          { "id": "3", "title": "Orbits and Astrodynamics", "verificationStatus": "provisional", "topics": [] },
-          { "id": "4", "title": "Structures and Materials", "verificationStatus": "provisional", "topics": [] },
-          { "id": "5", "title": "Systems, Stability, and Mission Design", "verificationStatus": "provisional", "topics": [] }
+          {
+            "id": "1",
+            "title": "Foundations: Flight Mechanics and Aerodynamics",
+            "verificationStatus": "provisional",
+            "topics": []
+          },
+          {
+            "id": "2",
+            "title": "Propulsion and Rocketry",
+            "verificationStatus": "provisional",
+            "topics": []
+          },
+          {
+            "id": "3",
+            "title": "Orbits and Astrodynamics",
+            "verificationStatus": "provisional",
+            "topics": []
+          },
+          {
+            "id": "4",
+            "title": "Structures and Materials",
+            "verificationStatus": "provisional",
+            "topics": []
+          },
+          {
+            "id": "5",
+            "title": "Systems, Stability, and Mission Design",
+            "verificationStatus": "provisional",
+            "topics": []
+          }
         ],
         "exam": null
       }
@@ -957,11 +3648,36 @@
           }
         ],
         "units": [
-          { "id": "1", "title": "Research Question Development", "verificationStatus": "provisional", "topics": [] },
-          { "id": "2", "title": "Literature Review and Source Evaluation", "verificationStatus": "provisional", "topics": [] },
-          { "id": "3", "title": "Methodology and Experimental Design", "verificationStatus": "provisional", "topics": [] },
-          { "id": "4", "title": "Analysis, Interpretation, and Limitations", "verificationStatus": "provisional", "topics": [] },
-          { "id": "5", "title": "Documentation, Reproducibility, and Presentation", "verificationStatus": "provisional", "topics": [] }
+          {
+            "id": "1",
+            "title": "Research Question Development",
+            "verificationStatus": "provisional",
+            "topics": []
+          },
+          {
+            "id": "2",
+            "title": "Literature Review and Source Evaluation",
+            "verificationStatus": "provisional",
+            "topics": []
+          },
+          {
+            "id": "3",
+            "title": "Methodology and Experimental Design",
+            "verificationStatus": "provisional",
+            "topics": []
+          },
+          {
+            "id": "4",
+            "title": "Analysis, Interpretation, and Limitations",
+            "verificationStatus": "provisional",
+            "topics": []
+          },
+          {
+            "id": "5",
+            "title": "Documentation, Reproducibility, and Presentation",
+            "verificationStatus": "provisional",
+            "topics": []
+          }
         ],
         "exam": null
       }

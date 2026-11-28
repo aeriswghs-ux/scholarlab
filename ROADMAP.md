@@ -74,12 +74,16 @@ Phases follow the project specification. Completed items are marked.
 - [x] AP Human Geography (registry and 68-topic course map; lessons next)
 - [x] AP European History (registry and 88-topic course map; lessons next)
 - [x] AP Comparative Government and Politics (registry and 43-topic course map; lessons next)
+- [x] AP English Literature and Composition (registry and 39-topic course map; lessons next)
+- [x] AP African American Studies (registry and 74-topic course map; lessons next)
+- [x] AP Art History (registry and 37-topic course map; lessons next)
+- [x] AP Music Theory (registry and 54-topic course map; lessons next)
 - [x] SEO foundation: canonical URLs, Open Graph and Twitter metadata, JSON-LD
       (Organization, WebSite, Course, LearningResource, BreadcrumbList),
       generated robots.txt, sitemap priorities, and keyword-rich course/lesson pages
-- [ ] AP English Literature, AP African American Studies, the AP
-      world-language and arts courses, AP Capstone, AP Career Kickstart, and SAT prep
-- [ ] Lessons for the twelve staged course maps above
+- [ ] The AP world-language courses, AP Art and Design (2-D, 3-D, Drawing),
+      AP Capstone, AP Career Kickstart, and SAT prep
+- [ ] Lessons for the sixteen staged course maps above
       (registry already supports adding courses without core changes)
 
 ## Phase 7 — Research academy
