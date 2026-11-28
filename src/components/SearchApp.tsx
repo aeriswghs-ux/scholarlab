@@ -65,12 +65,17 @@ export default function SearchApp() {
 
   return (
     <div>
-      <div className="flex items-center gap-3 border border-line px-4 py-3 mb-8 focus-within:border-ink transition-colors">
-        <label htmlFor="search-input" className="kicker shrink-0">
-          Query
+      <div className="flex items-center gap-3 rounded-2xl border-[1.5px] border-line bg-surface px-4 py-2.5 mb-6 transition-colors focus-within:border-[var(--accent)] focus-within:ring-4 focus-within:ring-[var(--accent-soft)]">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" className="shrink-0 text-mute">
+          <circle cx="9" cy="9" r="6" stroke="currentColor" strokeWidth="1.8" />
+          <path d="m13.5 13.5 3 3" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+        </svg>
+        <label htmlFor="search-input" className="sr-only">
+          Search lessons
         </label>
         <input
           id="search-input"
+          name="search"
           ref={inputRef}
           type="search"
           value={q}
@@ -78,9 +83,10 @@ export default function SearchApp() {
           placeholder={docs ? 'Try “Riemann”, “titration”, “sampling”…' : 'Loading index…'}
           disabled={!docs}
           autoComplete="off"
-          className="w-full bg-transparent outline-none font-serif text-lg placeholder:text-faint"
+          spellCheck={false}
+          className="w-full min-w-0 bg-transparent font-serif text-lg text-ink outline-none placeholder:text-faint"
         />
-        <kbd className="hidden sm:inline font-mono text-[0.65rem] uppercase tracking-[0.12em] text-faint border border-line px-1.5 py-0.5">
+        <kbd className="hidden sm:inline shrink-0 rounded-md border border-line bg-panel px-1.5 py-0.5 font-mono text-[0.65rem] text-faint">
           ⌘K
         </kbd>
       </div>
@@ -94,34 +100,42 @@ export default function SearchApp() {
 
       {docs && (
         <>
-          <p className="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-faint mb-4" aria-live="polite">
-            {q.trim() ? `${results.length} result${results.length === 1 ? '' : 's'}` : `${docs.length} lessons indexed`}
+          <p className="text-sm font-semibold text-mute mb-3" aria-live="polite">
+            {q.trim()
+              ? `${results.length} result${results.length === 1 ? '' : 's'}`
+              : `${docs.length} lessons indexed`}
           </p>
-          <ul className="divide-y divide-line border-y border-line">
+          <ul className="grid gap-2">
             {results.map((r) => (
               <li key={r.slug}>
-                <a href={`${base}lessons/${r.slug}/`} className="block py-4 no-underline group">
-                  <div className="flex items-baseline justify-between gap-4 mb-1">
-                    <span className="font-serif text-lg group-hover:underline decoration-line underline-offset-4">
+                <a
+                  href={`${base}lessons/${r.slug}/`}
+                  className="group block rounded-xl border-[1.5px] border-line bg-surface px-4 py-3.5 no-underline transition-colors hover:border-ink"
+                >
+                  <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 mb-0.5">
+                    <span className="font-serif text-lg leading-snug text-ink group-hover:underline decoration-1 underline-offset-4">
                       {r.title}
                     </span>
-                    <span className="shrink-0 font-mono text-[0.68rem] uppercase tracking-[0.12em] text-faint">
+                    <span className="shrink-0 text-[0.7rem] font-semibold text-mute">
                       {r.courseTitle} · Unit {r.unit}
                     </span>
                   </div>
-                  <p className="text-ink-soft text-sm leading-relaxed">{r.essentialQuestion}</p>
+                  <p className="text-ink-soft text-sm leading-relaxed line-clamp-2">{r.essentialQuestion}</p>
                 </a>
               </li>
             ))}
           </ul>
           {q.trim() && results.length === 0 && (
-            <p className="text-ink-soft text-sm mt-6">
-              No matches. Coverage is still growing — check the{' '}
-              <a className="underline decoration-line underline-offset-4" href={`${base}courses/`}>
-                course catalog
-              </a>{' '}
-              to see what is planned.
-            </p>
+            <div className="mt-6 rounded-xl border-[1.5px] border-line bg-panel p-6">
+              <p className="font-display text-lg font-semibold mb-1">No matches for “{q.trim()}”</p>
+              <p className="text-ink-soft text-sm leading-relaxed">
+                Try a shorter phrase, a topic name, or browse the{' '}
+                <a className="font-semibold underline decoration-line decoration-2 underline-offset-4" href={`${base}courses/`}>
+                  course catalog
+                </a>{' '}
+                to see what is planned.
+              </p>
+            </div>
           )}
         </>
       )}

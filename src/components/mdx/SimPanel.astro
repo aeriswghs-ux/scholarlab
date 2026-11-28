@@ -11,27 +11,28 @@ interface Props {
 }
 const { sim, title, objective, assumptions, units, limitations } = Astro.props;
 ---
-<figure class="my-8 border border-line" aria-label={`Interactive simulation: ${title}`}>
-  <div class="px-5 py-4 border-b border-line flex flex-wrap items-baseline justify-between gap-2">
-    <figcaption class="font-serif text-lg">{title}</figcaption>
-    <span class="kicker">interactive · adjust, predict, verify</span>
+
+<figure class="my-8 overflow-hidden rounded-2xl border-[1.5px] border-line bg-surface" aria-label={`Interactive simulation: ${title}`}>
+  <div class="flex flex-wrap items-center justify-between gap-2 border-b border-line bg-[var(--panel)] px-5 py-3.5">
+    <figcaption class="font-display text-lg font-semibold">{title}</figcaption>
+    <span class="text-xs font-semibold text-mute">Interactive · predict, then verify</span>
   </div>
-  <div class="p-5">
+  <div class="p-4 sm:p-5">
     <SimHost sim={sim} client:load />
   </div>
   <details class="spec px-5 py-3 border-t border-line">
     <summary>Model specification</summary>
-    <dl class="pt-2 grid gap-3 text-sm leading-relaxed sm:grid-cols-2">
-      <div><dt class="kicker mb-1">Objective</dt><dd class="text-ink-soft">{objective}</dd></div>
-      <div><dt class="kicker mb-1">Units</dt><dd class="text-ink-soft">{units}</dd></div>
-      <div><dt class="kicker mb-1">Assumptions</dt><dd class="text-ink-soft">{assumptions}</dd></div>
-      <div><dt class="kicker mb-1">Limitations</dt><dd class="text-ink-soft">{limitations}</dd></div>
+    <dl class="pt-3 grid gap-3 text-sm leading-relaxed sm:grid-cols-2">
+      <div><dt class="text-xs font-bold text-mute mb-0.5">Objective</dt><dd class="text-ink-soft">{objective}</dd></div>
+      <div><dt class="text-xs font-bold text-mute mb-0.5">Units</dt><dd class="text-ink-soft">{units}</dd></div>
+      <div><dt class="text-xs font-bold text-mute mb-0.5">Assumptions</dt><dd class="text-ink-soft">{assumptions}</dd></div>
+      <div><dt class="text-xs font-bold text-mute mb-0.5">Limitations</dt><dd class="text-ink-soft">{limitations}</dd></div>
     </dl>
-    <p class="mt-3 font-mono text-[0.68rem] uppercase tracking-[0.14em] text-faint">
+    <p class="mt-3 text-xs text-mute">
       Conceptual illustration — not a research-grade engineering prediction.
     </p>
   </details>
 </figure>
-<div class="my-6 text-[0.97rem] leading-relaxed text-ink-soft border-l-2 border-l-line pl-5 [&_p:first-child]:mt-0">
+<div class="my-6 border-l-[3px] border-l-[var(--line)] pl-5 text-[0.97rem] leading-relaxed text-ink-soft [&_p:first-child]:mt-0">
   <slot />
 </div>

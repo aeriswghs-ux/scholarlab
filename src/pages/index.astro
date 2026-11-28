@@ -22,12 +22,23 @@ const subjectLabel: Record<string, string> = {
 const cards = courses.map((course) => ({
   id: course.data.id,
   title: course.data.title,
+  subject: course.data.subject,
   subjectLabel: subjectLabel[course.data.subject] ?? course.data.subject,
   tagline: course.data.tagline,
   provisional: course.data.provisional,
   level: course.data.level,
   lessonCount: lessons.filter((l) => l.data.course === course.data.id).length,
 }));
+const courseTitles = Object.fromEntries(courses.map((course) => [course.data.id, course.data.title]));
+const starters: typeof lessons = [];
+const seenCourses = new Set<string>();
+for (const lesson of lessons) {
+  if (!seenCourses.has(lesson.data.course)) {
+    seenCourses.add(lesson.data.course);
+    starters.push(lesson);
+  }
+}
+const base = import.meta.env.BASE_URL;
 ---
 
 <Base
@@ -44,118 +55,154 @@ const cards = courses.map((course) => ({
     'free AP courses',
   ]}
 >
-  <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-14 pb-8">
-    <p class="kicker mb-4">Free · Open-source · Local-first</p>
-    <h1 class="display text-5xl sm:text-7xl leading-[1.02] max-w-4xl mb-6">
-      Understand deeply,<br />not just pass.
-    </h1>
-    <p class="max-w-2xl font-serif text-xl sm:text-2xl text-ink-soft leading-relaxed mb-8">
-      ScholarLab builds real understanding — interactive visualizations you can interrogate,
-      derivations from first principles, and original practice questions — for the courses that
-      matter most.
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-10 sm:pt-16 pb-10 sm:pb-14">
+    <div class="grid lg:grid-cols-[1.15fr_1fr] gap-10 lg:gap-14 items-start">
+      <div>
+        <p class="kicker mb-5">Free AP courses · No account needed</p>
+        <h1 class="display text-[clamp(2.5rem,5.8vw,3.9rem)] leading-[1.02] mb-5">
+          Understand it.<br />Then walk in ready.
+        </h1>
+        <p class="text-lg sm:text-xl text-ink-soft leading-relaxed max-w-xl mb-8">
+          AP lessons written to be understood, not memorised — worked examples, practice with
+          hints, and interactive labs for <span class="mark">12 AP courses</span>.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a class="btn btn-primary" href={`${base}courses/`}>Browse all courses</a>
+          <a class="btn btn-ghost" href={`${base}lab/`}>Open a lab</a>
+        </div>
+        <p class="mt-6 text-sm text-mute">
+          {lessons.length} lessons · No ads · Progress stays in this browser
+        </p>
+      </div>
+
+      <div class="card p-4 sm:p-5 shadow-[6px_6px_0_0_var(--shadow)]">
+        <div class="flex items-center justify-between gap-3 mb-2 px-1">
+          <h2 class="font-display text-lg font-semibold">Start with your course</h2>
+          <span class="text-xs font-semibold text-mute">{cards.length} courses</span>
+        </div>
+        <ul class="grid grid-cols-2 gap-1">
+          {cards.map((card) => (
+            <li>
+              <a class="picker-link" href={`${base}courses/${card.id}/`} data-subject={card.subject}>
+                <span class="picker-dot" aria-hidden="true"></span>
+                <span class="min-w-0">
+                  <span class="block text-[0.85rem] font-semibold leading-snug text-ink">{card.title}</span>
+                  <span class="block text-[0.72rem] text-mute">{card.lessonCount} lessons</span>
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <a
+          class="mt-3 flex items-center justify-center rounded-xl px-3 py-2.5 text-sm font-semibold text-ink-soft no-underline hover:bg-panel hover:text-ink transition-colors"
+          href={`${base}courses/`}
+        >
+          See all courses and pick your list
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-14">
+    <div class="flex flex-wrap items-end justify-between gap-3 mb-5">
+      <div>
+        <h2 class="display text-2xl sm:text-3xl mb-1">Your courses</h2>
+        <p class="text-sm text-ink-soft">
+          Pick the courses you are taking. Everything else stays out of the way.
+        </p>
+      </div>
+      <a
+        class="text-sm font-semibold text-ink-soft no-underline hover:text-ink underline decoration-line decoration-2 underline-offset-4"
+        href={`${base}courses/`}
+      >
+        Change my courses
+      </a>
+    </div>
+    <MyCourses client:load courses={cards} base={base} />
+  </section>
+
+  <section class="border-y border-line bg-panel/45">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <div class="flex flex-wrap items-end justify-between gap-3 mb-5">
+        <div>
+          <h2 class="display text-2xl sm:text-3xl mb-1">Start a course</h2>
+          <p class="text-sm text-ink-soft">The first lesson of six courses — or search the full set.</p>
+        </div>
+        <a
+          class="text-sm font-semibold text-ink-soft no-underline hover:text-ink underline decoration-line decoration-2 underline-offset-4"
+          href={`${base}search/`}
+        >
+          Search all {lessons.length} lessons
+        </a>
+      </div>
+      <ul class="grid gap-2 sm:grid-cols-2">
+        {starters.slice(0, 6).map((lesson) => (
+          <li>
+            <a
+              class="group flex h-full items-center justify-between gap-4 rounded-xl border-[1.5px] border-line bg-surface px-4 py-3.5 no-underline transition-colors hover:border-ink"
+              href={`${base}lessons/${lesson.id}/`}
+            >
+              <span class="min-w-0">
+                <span class="block text-[0.7rem] font-bold text-mute mb-0.5">
+                  {courseTitles[lesson.data.course] ?? lesson.data.course} · Unit {lesson.data.unit}
+                </span>
+                <span class="block font-serif text-[1.02rem] leading-snug text-ink group-hover:underline decoration-1 underline-offset-4">
+                  {lesson.data.title}
+                </span>
+              </span>
+              <span class="shrink-0 text-faint" aria-hidden="true">›</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-14">
+    <h2 class="display text-2xl sm:text-3xl mb-2">Built for actually learning it</h2>
+    <p class="text-ink-soft max-w-2xl mb-7">
+      Three things every lesson gets right, whether you are catching up or reviewing the week
+      before the exam.
     </p>
-    <div class="flex flex-wrap gap-3 mb-14">
-      <a class="mono-tag no-underline px-4! py-2! hover:border-ink transition-colors" href={`${import.meta.env.BASE_URL}courses/`}>
-        Browse the catalog
-      </a>
-      <a class="mono-tag no-underline px-4! py-2! hover:border-ink transition-colors" href={`${import.meta.env.BASE_URL}lab/`}>
-        Enter the laboratory
-      </a>
-    </div>
-  </div>
-
-  <div class="border-t border-line">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
-      <h2 class="display text-3xl mb-3">Free AP study guides by course</h2>
-      <p class="max-w-2xl text-ink-soft text-sm leading-relaxed mb-6">
-        Every course page maps the official CED topics to free lessons with course notes, worked
-        examples, and AP-style practice questions. Start with the course you are taking, or browse
-        the full catalog for exam review.
-      </p>
-      <ul class="grid gap-x-8 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
-        {cards.map((card) => (
-          <li>
-            <a
-              class="group flex items-baseline justify-between gap-3 py-1.5 no-underline"
-              href={`${import.meta.env.BASE_URL}courses/${card.id}/`}
-            >
-              <span class="text-ink-soft group-hover:text-ink group-hover:underline decoration-line underline-offset-4">
-                {card.title} study guide
-              </span>
-              <span class="shrink-0 font-mono text-[0.68rem] uppercase tracking-[0.12em] text-faint">
-                {card.lessonCount} lessons
-              </span>
-            </a>
-          </li>
-        ))}
-      </ul>
-    </div>
-  </div>
-
-  <div class="border-t border-line">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
-      <div class="flex items-baseline justify-between mb-6">
-        <h2 class="display text-3xl">Your courses</h2>
-        <a class="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-mute hover:text-ink no-underline" href={`${import.meta.env.BASE_URL}courses/`}>
-          Full catalog →
-        </a>
-      </div>
-      <MyCourses client:load courses={cards} base={import.meta.env.BASE_URL} />
-    </div>
-  </div>
-
-  <div class="border-t border-line">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
-      <div class="flex items-baseline justify-between mb-6">
-        <h2 class="display text-3xl">Latest lessons</h2>
-        <a class="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-mute hover:text-ink no-underline" href={`${import.meta.env.BASE_URL}search/`}>
-          Search all →
-        </a>
-      </div>
-      <ul class="divide-y divide-line border-y border-line">
-        {lessons.slice(0, 5).map((lesson) => (
-          <li>
-            <a
-              href={`${import.meta.env.BASE_URL}lessons/${lesson.id}/`}
-              class="flex items-baseline justify-between gap-4 py-4 no-underline group"
-            >
-              <span class="font-serif text-lg group-hover:underline decoration-line underline-offset-4">{lesson.data.title}</span>
-              <span class="shrink-0 font-mono text-[0.7rem] uppercase tracking-[0.12em] text-faint">
-                Unit {lesson.data.unit} · {lesson.data.course}
-              </span>
-            </a>
-          </li>
-        ))}
-      </ul>
-      <p class="mt-4 text-sm text-mute">
-        Progress tracking is stored only in your browser — nothing leaves your device.
-      </p>
-    </div>
-  </div>
-
-  <div class="border-t border-line">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 grid gap-8 sm:grid-cols-3">
-      <section>
-        <p class="kicker mb-2">Honest simulations</p>
+    <div class="grid gap-4 sm:grid-cols-3">
+      <section class="card p-6">
+        <span class="inline-flex w-9 h-9 items-center justify-center rounded-xl bg-[var(--accent-soft)] text-[var(--accent)] mb-4" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <path d="M3 15V7m6 8V3m6 12v-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </span>
+        <h3 class="font-display text-lg font-semibold mb-1.5">Labs you can interrogate</h3>
         <p class="text-ink-soft text-sm leading-relaxed">
-          Every visualization discloses its objective, parameters, units, assumptions, equations,
-          expected behavior, limitations, and how to reset. Play, then read the model.
+          Every visualisation states its objective, parameters, units, assumptions, equations, and
+          limitations. Play first, then read the model.
         </p>
       </section>
-      <section>
-        <p class="kicker mb-2">Verified curriculum</p>
+      <section class="card p-6">
+        <span class="inline-flex w-9 h-9 items-center justify-center rounded-xl bg-[var(--accent-soft)] text-[var(--accent)] mb-4" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <path d="M4 2.5h7l3 3v10H4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+            <path d="M6.5 9h5M6.5 12h3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </span>
+        <h3 class="font-display text-lg font-semibold mb-1.5">Mapped to the real CED</h3>
         <p class="text-ink-soft text-sm leading-relaxed">
-          Course structures are mapped to official CEDs — linked and versioned with retrieval
-          dates, never copied. Revised AP Statistics (Fall 2026) is tracked alongside the legacy CED.
+          Course structures are linked and versioned against official Course and Exam
+          Descriptions — never copied. The registry says what is verified and what is pending.
         </p>
       </section>
-      <section>
-        <p class="kicker mb-2">Local-first privacy</p>
+      <section class="card p-6">
+        <span class="inline-flex w-9 h-9 items-center justify-center rounded-xl bg-[var(--accent-soft)] text-[var(--accent)] mb-4" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <rect x="3.5" y="7.5" width="11" height="8" rx="2" stroke="currentColor" stroke-width="1.8" />
+            <path d="M6.2 7.5V6a2.8 2.8 0 1 1 5.6 0v1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </span>
+        <h3 class="font-display text-lg font-semibold mb-1.5">Private by default</h3>
         <p class="text-ink-soft text-sm leading-relaxed">
-          No accounts, no ads, no tracking. Your notes, PDFs, and progress live in your browser's
-          IndexedDB. External processing only ever happens with explicit, per-action consent.
+          No accounts, ads, or tracking. Notes, PDFs, and progress live in your browser. Anything
+          else only ever happens when you explicitly allow it.
         </p>
       </section>
     </div>
-  </div>
+  </section>
 </Base>

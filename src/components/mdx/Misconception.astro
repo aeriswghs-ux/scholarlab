@@ -4,9 +4,10 @@ interface Props {
 }
 const { claim } = Astro.props;
 ---
-<div class="my-6 border-l-2 border-l-faint pl-5">
-  <p class="kicker mb-2">Misconception</p>
-  <p class="font-serif italic text-[1.05rem] leading-relaxed mb-2">“{claim}”</p>
+
+<div class="my-6 rounded-xl border-[1.5px] border-[color-mix(in_srgb,var(--warn)_28%,var(--line))] bg-[var(--warn-soft)] px-5 py-4">
+  <p class="kicker mb-2" style="--subject: var(--warn)">Common misconception</p>
+  <p class="font-serif italic text-[1.05rem] leading-relaxed mb-2 text-ink">“{claim}”</p>
   <div class="text-[0.97rem] leading-relaxed text-ink-soft">
     <slot />
   </div>

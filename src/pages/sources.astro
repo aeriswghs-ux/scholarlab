@@ -34,14 +34,14 @@ const sources: Array<{
       deliberately never mirrored or re-uploaded.
     </p>
 
-    <div class="overflow-x-auto border border-line">
+    <div class="overflow-x-auto rounded-xl border-[1.5px] border-line bg-surface">
       <table class="w-full text-sm">
         <thead>
           <tr class="border-b border-line text-left">
-            <th class="px-4 py-3 kicker font-normal">Resource</th>
-            <th class="px-4 py-3 kicker font-normal">Type</th>
-            <th class="px-4 py-3 kicker font-normal">License / use</th>
-            <th class="px-4 py-3 kicker font-normal">Verified</th>
+            <th class="px-4 py-3 text-left text-xs font-bold text-mute">Resource</th>
+            <th class="px-4 py-3 text-left text-xs font-bold text-mute">Type</th>
+            <th class="px-4 py-3 text-left text-xs font-bold text-mute">License / use</th>
+            <th class="px-4 py-3 text-left text-xs font-bold text-mute">Verified</th>
           </tr>
         </thead>
         <tbody>
@@ -53,11 +53,11 @@ const sources: Array<{
                 </a>
                 <p class="text-mute text-xs mt-0.5">{s.organization} · {s.purpose}</p>
               </td>
-              <td class="px-4 py-3 font-mono text-[0.7rem] uppercase tracking-[0.1em] text-mute whitespace-nowrap">
+              <td class="px-4 py-3 text-xs font-semibold text-mute whitespace-nowrap">
                 {s.resourceType.replace(/-/g, ' ')}
               </td>
               <td class="px-4 py-3 text-ink-soft max-w-[16rem]">{s.license}</td>
-              <td class="px-4 py-3 font-mono text-[0.7rem] text-faint whitespace-nowrap">{s.verificationDate}</td>
+              <td class="px-4 py-3 text-xs text-mute tabular-nums whitespace-nowrap">{s.verificationDate}</td>
             </tr>
           ))}
         </tbody>

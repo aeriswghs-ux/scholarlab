@@ -80,6 +80,7 @@ const lessonStructuredData = [
 const related = siblings
   .filter((item) => item.id !== lesson.id && item.data.unit === lesson.data.unit)
   .slice(0, 3);
+const base = import.meta.env.BASE_URL;
 ---
 
 <Base
@@ -96,94 +97,113 @@ const related = siblings
   ]}
   jsonLd={lessonStructuredData}
 >
-  <div class="max-w-3xl mx-auto px-4 sm:px-6 pt-10 pb-4">
-    <nav class="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-mute mb-6" aria-label="Breadcrumb">
-      <a class="hover:text-ink" href={`${import.meta.env.BASE_URL}courses/`}>Catalog</a>
-      <span class="mx-2 text-faint">/</span>
-      <a class="hover:text-ink" href={`${import.meta.env.BASE_URL}courses/${course?.id}/`}>{course?.data.title ?? lesson.data.course}</a>
-      <span class="mx-2 text-faint">/</span>
+  <div class="max-w-[42rem] mx-auto px-4 sm:px-6 pt-6" data-subject={course?.data.subject}>
+    <nav class="text-[0.8rem] font-semibold text-mute flex flex-wrap items-center gap-x-1.5" aria-label="Breadcrumb">
+      <a class="hover:text-ink" href={`${base}courses/`}>Courses</a>
+      <span class="text-faint" aria-hidden="true">/</span>
+      <a class="hover:text-ink" href={`${base}courses/${course?.id ?? lesson.data.course}/`}>
+        {courseTitle}
+      </a>
+      <span class="text-faint" aria-hidden="true">/</span>
       <span class="text-ink">Unit {lesson.data.unit}</span>
     </nav>
 
-    <p class="kicker mb-3">
-      {course?.data.title} · Unit {lesson.data.unit}
+    <p class="kicker mt-6 mb-3">
+      {courseTitle} · Unit {lesson.data.unit}
       {lesson.data.topics.length > 0 && <> · Topics {lesson.data.topics.join(', ')}</>}
     </p>
-    <h1 class="display text-4xl sm:text-5xl leading-[1.05] mb-4">{lesson.data.title}</h1>
-    <p class="font-serif text-xl text-ink-soft leading-relaxed mb-6">{lesson.data.essentialQuestion}</p>
+    <h1 class="display text-[clamp(2rem,5vw,3rem)] mb-4">{lesson.data.title}</h1>
+    <p class="font-serif text-lg sm:text-xl text-ink-soft leading-relaxed mb-6">
+      {lesson.data.essentialQuestion}
+    </p>
 
-    <div class="flex flex-wrap gap-2 mb-8">
+    <div class="flex flex-wrap items-center gap-2 mb-10">
       <span class="mono-tag">{difficultyLabel[lesson.data.difficulty]}</span>
-      <button
-        id="mark-studied"
-        type="button"
-        class="mono-tag cursor-pointer hover:border-ink transition-colors"
-        data-lesson={lesson.id}
-      >
+      <button id="mark-studied" type="button" class="btn btn-ghost btn-sm" data-lesson={lesson.id}>
         Mark as studied
       </button>
     </div>
   </div>
 
-  <article class="max-w-3xl mx-auto px-4 sm:px-6 lesson-body">
+  <article class="lesson-body mx-auto px-4 sm:px-6" data-subject={course?.data.subject}>
     <Content components={components} />
   </article>
 
-  <div class="max-w-3xl mx-auto px-4 sm:px-6 mt-12">
-    <section class="border border-line p-5" aria-labelledby="mastery-heading">
+  <div class="max-w-[42rem] mx-auto px-4 sm:px-6 mt-12" data-subject={course?.data.subject}>
+    <section class="rounded-2xl border-[1.5px] border-line bg-[color-mix(in_srgb,var(--marker)_18%,var(--surface))] p-5 sm:p-6" aria-labelledby="mastery-heading">
       <p class="kicker mb-2" id="mastery-heading">Mastery check</p>
-      <p class="text-ink-soft leading-relaxed">{lesson.data.masteryCheck}</p>
+      <p class="text-ink leading-relaxed">{lesson.data.masteryCheck}</p>
     </section>
 
     {related.length > 0 && (
-      <section class="mt-8" aria-labelledby="related-heading">
-        <p class="kicker mb-3" id="related-heading">More {courseTitle} lessons in Unit {lesson.data.unit}</p>
-        <ul class="space-y-2 text-sm">
+      <section class="mt-10" aria-labelledby="related-heading">
+        <h2 class="display text-xl mb-3" id="related-heading">
+          More in Unit {lesson.data.unit}
+        </h2>
+        <ul class="grid gap-2">
           {related.map((item) => (
-            <li class="flex gap-2">
-              <span class="text-faint" aria-hidden="true">→</span>
-              <a class="text-ink-soft hover:text-ink underline decoration-line underline-offset-4" href={`${import.meta.env.BASE_URL}lessons/${item.id}/`}>
-                {item.data.title}
+            <li>
+              <a
+                class="flex items-center justify-between gap-3 rounded-xl border-[1.5px] border-line bg-surface px-4 py-3 text-sm font-medium no-underline hover:border-ink"
+                href={`${base}lessons/${item.id}/`}
+              >
+                <span class="text-ink-soft">{item.data.title}</span>
+                <span class="shrink-0 text-faint" aria-hidden="true">›</span>
               </a>
             </li>
           ))}
         </ul>
-        <a class="mt-3 inline-block font-mono text-[0.7rem] uppercase tracking-[0.14em] text-mute hover:text-ink" href={`${import.meta.env.BASE_URL}courses/${lesson.data.course}/`}>
-          All {courseTitle} lessons and notes →
+        <a class="mt-3 inline-block text-sm font-semibold text-ink-soft underline decoration-line decoration-2 underline-offset-4 hover:text-ink" href={`${base}courses/${lesson.data.course}/`}>
+          All {courseTitle} lessons and notes
         </a>
       </section>
     )}
 
     {lesson.data.references.length > 0 && (
-      <section class="mt-8" aria-labelledby="refs-heading">
-        <p class="kicker mb-3" id="refs-heading">Sources &amp; further reading</p>
-        <ul class="space-y-2 text-sm">
+      <section class="mt-10" aria-labelledby="refs-heading">
+        <h2 class="display text-xl mb-3" id="refs-heading">Sources and further reading</h2>
+        <ul class="grid gap-2 text-sm">
           {lesson.data.references.map((ref) => (
-            <li class="flex gap-2">
-              <span class="text-faint" aria-hidden="true">→</span>
-              <a class="text-ink-soft hover:text-ink underline decoration-line underline-offset-4" href={ref.url} rel="noopener noreferrer">
-                {ref.label}
+            <li>
+              <a
+                class="flex items-center justify-between gap-3 rounded-xl border-[1.5px] border-line bg-surface px-4 py-3 no-underline hover:border-ink"
+                href={ref.url}
+                rel="noopener noreferrer"
+              >
+                <span class="text-ink-soft">{ref.label}</span>
+                <span class="shrink-0 text-faint" aria-hidden="true">↗</span>
               </a>
             </li>
           ))}
         </ul>
-        <p class="mt-3 font-mono text-[0.68rem] uppercase tracking-[0.14em] text-faint">
-          Official CEDs are linked, never reproduced. Verify against the current version on AP Central.
+        <p class="mt-3 text-xs text-mute">
+          Official CEDs are linked, never reproduced. Verify against the current version on AP
+          Central.
         </p>
       </section>
     )}
 
-    <nav class="mt-12 grid sm:grid-cols-2 gap-4" aria-label="Lesson navigation">
+    <nav class="mt-12 grid sm:grid-cols-2 gap-3" aria-label="Lesson navigation">
       {prev ? (
-        <a class="border border-line p-4 no-underline hover:border-ink transition-colors" href={`${import.meta.env.BASE_URL}lessons/${prev.id}/`}>
-          <p class="kicker mb-1">← Previous</p>
-          <p class="font-serif">{prev.data.title}</p>
+        <a
+          class="group rounded-2xl border-[1.5px] border-line bg-surface p-4 no-underline transition-colors hover:border-ink"
+          href={`${base}lessons/${prev.id}/`}
+        >
+          <p class="text-xs font-semibold text-mute mb-1">← Previous lesson</p>
+          <p class="font-serif text-ink leading-snug group-hover:underline decoration-1 underline-offset-4">
+            {prev.data.title}
+          </p>
         </a>
       ) : <span />}
       {next ? (
-        <a class="border border-line p-4 no-underline hover:border-ink transition-colors sm:text-right" href={`${import.meta.env.BASE_URL}lessons/${next.id}/`}>
-          <p class="kicker mb-1">Next →</p>
-          <p class="font-serif">{next.data.title}</p>
+        <a
+          class="group rounded-2xl border-[1.5px] border-line bg-surface p-4 no-underline transition-colors hover:border-ink sm:text-right"
+          href={`${base}lessons/${next.id}/`}
+        >
+          <p class="text-xs font-semibold text-mute mb-1">Next lesson →</p>
+          <p class="font-serif text-ink leading-snug group-hover:underline decoration-1 underline-offset-4">
+            {next.data.title}
+          </p>
         </a>
       ) : <span />}
     </nav>

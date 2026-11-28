@@ -23,6 +23,7 @@ const subjectLabel: Record<string, string> = {
 const cards = courses.map((course) => ({
   id: course.data.id,
   title: course.data.title,
+  subject: course.data.subject,
   subjectLabel: subjectLabel[course.data.subject] ?? course.data.subject,
   tagline: course.data.tagline,
   provisional: course.data.provisional,
@@ -56,20 +57,21 @@ const catalogStructuredData = itemListJsonLd(
   ]}
   jsonLd={catalogStructuredData}
 >
-  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
-    <p class="kicker mb-3">Catalog</p>
-    <h1 class="display text-4xl sm:text-5xl mb-4">Courses</h1>
-    <p class="max-w-2xl text-ink-soft leading-relaxed mb-4">
-      Every course is mapped to its official Course and Exam Description — linked and versioned,
-      never reproduced. Lesson coverage grows unit by unit; the registry states exactly what is
-      verified and what is still pending.
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-10 sm:pt-14 pb-8">
+    <p class="kicker mb-4">Course catalog</p>
+    <h1 class="display text-[clamp(2.3rem,5.5vw,3.6rem)] mb-4">Pick your courses</h1>
+    <p class="max-w-2xl text-lg text-ink-soft leading-relaxed mb-3">
+      Your list starts with all {cards.length} courses. Remove the ones you are not taking, and the
+      dashboard stays focused on what you are actually studying.
     </p>
-    <p class="max-w-2xl text-ink-soft leading-relaxed mb-10">
-      Use these free AP study guides for full-course learning or targeted exam review: each course
-      page lists every assessed topic with course notes, worked examples, and practice questions.
-      Choose the courses you are taking to keep your dashboard focused.
+    <p class="max-w-2xl text-sm text-mute leading-relaxed">
+      Each course maps every assessed CED topic to a free lesson with notes, a worked example, and
+      practice questions with hints. Your list is stored in this browser only — no account, no
+      server.
     </p>
+  </div>
 
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 pb-16">
     <CourseCatalog client:load courses={cards} base={import.meta.env.BASE_URL} />
   </div>
 </Base>

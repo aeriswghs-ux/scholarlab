@@ -21,9 +21,9 @@ export default function ThemeToggle() {
       onClick={() => setDark((d) => !d)}
       aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}
       aria-pressed={dark}
-      className="flex items-center justify-center w-9 h-9 text-mute hover:text-ink transition-colors cursor-pointer bg-transparent border-0"
+      className="flex items-center justify-center w-10 h-10 rounded-full border-[1.5px] border-line bg-surface text-ink-soft hover:text-ink hover:border-ink transition-colors cursor-pointer"
     >
-      {dark ? <Sun size={17} strokeWidth={1.5} /> : <Moon size={17} strokeWidth={1.5} />}
+      {dark ? <Sun size={17} strokeWidth={1.8} aria-hidden="true" /> : <Moon size={17} strokeWidth={1.8} aria-hidden="true" />}
     </button>
   );
 }

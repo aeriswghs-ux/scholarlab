@@ -8,13 +8,14 @@ import SearchApp from '../components/SearchApp';
   description="Fuzzy-search every ScholarLab lesson by title, course, topic, or essential question. Runs entirely in your browser."
   path="/search/"
 >
-  <div class="max-w-3xl mx-auto px-4 sm:px-6 py-12">
-    <p class="kicker mb-3">Search</p>
-    <h1 class="display text-4xl sm:text-5xl mb-4">Find a lesson</h1>
-    <p class="text-ink-soft leading-relaxed mb-8">
-      The index is a small static JSON file fetched on demand; matching runs locally with
-      <a class="underline decoration-line underline-offset-4" href="https://fusejs.io" rel="noopener noreferrer">Fuse.js</a>.
-      No query ever leaves your device.
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 pt-10 sm:pt-14 pb-12">
+    <p class="kicker mb-4">Search</p>
+    <h1 class="display text-[clamp(2.2rem,5vw,3.2rem)] mb-3">Find a lesson</h1>
+    <p class="text-ink-soft leading-relaxed mb-7 max-w-2xl">
+      Search by topic, course, or the question a lesson answers. Matching happens in your browser
+      with
+      <a class="font-semibold underline decoration-line decoration-2 underline-offset-4 hover:text-ink" href="https://fusejs.io" rel="noopener noreferrer">Fuse.js</a>
+      — no query ever leaves your device.
     </p>
     <SearchApp client:load />
   </div>

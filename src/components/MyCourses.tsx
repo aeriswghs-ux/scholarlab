@@ -25,13 +25,13 @@ export default function MyCourses({
 
   if (ready && mine.length === 0) {
     return (
-      <div className="border border-line bg-panel p-8">
-        <p className="font-serif text-xl mb-2">Your course list is empty.</p>
-        <p className="text-ink-soft text-sm leading-relaxed mb-4 max-w-lg">
+      <div className="rounded-2xl border-[1.5px] border-line bg-panel p-8">
+        <p className="font-display text-xl font-semibold mb-2">Your course list is empty</p>
+        <p className="text-ink-soft text-sm leading-relaxed mb-5 max-w-lg">
           You have hidden every course. Open the catalog to add the ones you are taking — your
           choices stay in this browser only.
         </p>
-        <a className="mono-tag no-underline hover:border-ink transition-colors" href={`${base}courses/`}>
+        <a className="btn btn-primary btn-sm" href={`${base}courses/`}>
           Choose courses
         </a>
       </div>
@@ -40,16 +40,22 @@ export default function MyCourses({
 
   return (
     <div>
-      <div className="grid gap-px border border-line bg-line sm:grid-cols-3">
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {shown.map((course) => (
           <a
             key={course.id}
             href={`${base}courses/${course.id}/`}
-            className="block bg-paper p-5 no-underline hover:bg-panel transition-colors"
+            data-subject={course.subject}
+            className="course-card no-underline"
           >
-            <p className="kicker mb-2">{course.subjectLabel}</p>
-            <h3 className="display text-xl mb-1">{course.title}</h3>
-            <p className="text-ink-soft text-sm leading-relaxed">{course.tagline}</p>
+            <div className="flex h-full flex-col p-5 pl-6">
+              <p className="text-[0.7rem] font-bold text-mute mb-1">{course.subjectLabel}</p>
+              <h3 className="display text-[1.2rem] leading-tight mb-1 text-ink">{course.title}</h3>
+              <p className="text-[0.85rem] text-ink-soft leading-relaxed line-clamp-2">{course.tagline}</p>
+              <p className="mt-3 text-[0.72rem] font-semibold text-mute tabular-nums">
+                {course.lessonCount} lessons
+              </p>
+            </div>
           </a>
         ))}
       </div>
@@ -58,7 +64,7 @@ export default function MyCourses({
           <>
             Showing {shown.length} of {courses.length} courses
             {hidden.length > 0 && ` · ${hidden.length} hidden`} ·{' '}
-            <a className="underline decoration-line underline-offset-4 hover:decoration-ink" href={`${base}courses/`}>
+            <a className="font-semibold text-ink-soft underline decoration-line decoration-2 underline-offset-4 hover:text-ink" href={`${base}courses/`}>
               change my courses
             </a>
           </>

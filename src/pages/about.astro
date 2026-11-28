@@ -1,5 +1,9 @@
 ---
+import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+
+const courses = await getCollection('courses');
+const lessons = await getCollection('lessons');
 ---
 
 <Base
@@ -39,11 +43,12 @@ import Base from '../layouts/Base.astro';
 
       <h2>Status</h2>
       <p>
-        ScholarLab is in early development (Phase 1–2 of the public roadmap). Nine courses are
-        scaffolded with verified unit structures, one complete lesson each demonstrates the
-        20-element architecture, and the laboratory ships nine validated interactive models.
-        The personal workspace, PDF reader, and practice engine are planned and designed, not
-        yet built. See <code>ROADMAP.md</code> in the repository for the phased plan.
+        ScholarLab is in early development (Phase 1–2 of the public roadmap). {courses.length}{' '}
+        courses are mapped to verified unit structures, {lessons.length} lessons cover their
+        assessed topics with worked examples and practice, and the laboratory ships nine
+        validated interactive models. The personal workspace, PDF reader, and practice engine are
+        planned and designed, not yet built. See <code>ROADMAP.md</code> in the repository for the
+        phased plan.
       </p>
 
       <h2>Contribute</h2>

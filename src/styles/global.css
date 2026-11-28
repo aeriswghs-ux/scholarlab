@@ -3,118 +3,455 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /* ------------------------------------------------------------------
-   ScholarLab design system — near-monochrome editorial.
-   Light: off-white paper #FCFCFC, ink #282828 (reference palette).
-   Dark:  #1E1E1E ground, off-white ink (inverted-state monochrome).
-   Hierarchy comes from type (serif display / grotesque body / mono
-   metadata) and structure, not color.
+   ScholarLab design system — study desk.
+   Warm paper, ink-navy text, highlighter yellow for emphasis, one
+   blue for action. Cards are tactile (soft radius, subject spine,
+   hard offset shadow) so a student can spot their course instantly.
+   Display: Bricolage Grotesque. Reading: Source Serif 4.
+   UI: Archivo. Metadata: system mono.
    ------------------------------------------------------------------ */
 
 @theme inline {
   --color-paper: var(--paper);
+  --color-surface: var(--surface);
   --color-panel: var(--panel);
   --color-ink: var(--ink);
   --color-ink-soft: var(--ink-soft);
   --color-mute: var(--mute);
   --color-faint: var(--faint);
   --color-line: var(--line);
-  --font-serif: var(--font-serif-stack);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-marker: var(--marker);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
   --font-sans: var(--font-sans-stack);
+  --font-serif: var(--font-serif-stack);
+  --font-display: var(--font-display-stack);
   --font-mono: var(--font-mono-stack);
 }
 
 :root {
-  --paper: #fcfcfc;
-  --panel: #f3f3f1;
-  --ink: #282828;
-  --ink-soft: #595959;
-  --mute: #767676;
-  --faint: #9a9a9a;
-  --line: #e3e3e0;
-  --font-serif-stack: "Source Serif 4", "Iowan Old Style", Georgia, serif;
+  --paper: #fbf9f4;
+  --surface: #ffffff;
+  --panel: #f3efe4;
+  --ink: #141a2e;
+  --ink-soft: #454d63;
+  --mute: #565d73;
+  --faint: #666d80;
+  --line: #e3ded0;
+  --accent: #2643d8;
+  --accent-soft: #e8ebff;
+  --on-accent: #ffffff;
+  --marker: #ffd84d;
+  --marker-wash: color-mix(in srgb, #ffd84d 92%, transparent);
+  --warn: #a63c22;
+  --warn-soft: #fdeee8;
+  --shadow: rgba(20, 26, 46, 0.14);
+  --font-display-stack: "Bricolage Grotesque", "Archivo", "Helvetica Neue", Arial, system-ui, sans-serif;
   --font-sans-stack: "Archivo", "Helvetica Neue", Arial, system-ui, sans-serif;
-  --font-mono-stack: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-serif-stack: "Source Serif 4", "Iowan Old Style", Georgia, serif;
+  --font-mono-stack: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
+  color-scheme: light;
 }
 
 .dark {
-  --paper: #1e1e1e;
-  --panel: #262626;
-  --ink: #f2f2f0;
-  --ink-soft: #c9c9c6;
-  --mute: #9c9c99;
-  --faint: #6d6d6b;
-  --line: #3a3a38;
+  --paper: #101320;
+  --surface: #171b29;
+  --panel: #1e2333;
+  --ink: #f6f4ec;
+  --ink-soft: #c3c7d6;
+  --mute: #a3a9bc;
+  --faint: #8d93a6;
+  --line: #2b3143;
+  --accent: #9aabff;
+  --accent-soft: #1d2340;
+  --on-accent: #10142a;
+  --marker: #ffd84d;
+  --marker-wash: color-mix(in srgb, #ffd84d 34%, transparent);
+  --warn: #ffb199;
+  --warn-soft: #3a211a;
+  --shadow: rgba(0, 0, 0, 0.55);
+  color-scheme: dark;
 }
+
+/* Subject identity — the spine and dot on course cards. */
+[data-subject="mathematics"] { --subject: #2a45e0; }
+[data-subject="physics"] { --subject: #7433d6; }
+[data-subject="chemistry"] { --subject: #0b7a5f; }
+[data-subject="statistics"] { --subject: #0d6d97; }
+[data-subject="history"] { --subject: #a53c26; }
+[data-subject="english"] { --subject: #9c2368; }
+[data-subject="engineering"] { --subject: #5c6b00; }
+[data-subject="economics"] { --subject: #96610a; }
+[data-subject="research"] { --subject: #4b5568; }
+[data-subject="aerospace"] { --subject: #0c5f8a; }
+[data-subject="independent-research"] { --subject: #4b5568; }
+
+.dark [data-subject="mathematics"] { --subject: #93a3ff; }
+.dark [data-subject="physics"] { --subject: #bda3ff; }
+.dark [data-subject="chemistry"] { --subject: #5fd6b0; }
+.dark [data-subject="statistics"] { --subject: #6fc9ee; }
+.dark [data-subject="history"] { --subject: #ff9f86; }
+.dark [data-subject="english"] { --subject: #ff9ad2; }
+.dark [data-subject="engineering"] { --subject: #cbdc6a; }
+.dark [data-subject="economics"] { --subject: #f0c164; }
+.dark [data-subject="research"] { --subject: #b3bdd1; }
+.dark [data-subject="aerospace"] { --subject: #6fc3e8; }
+.dark [data-subject="independent-research"] { --subject: #b3bdd1; }
 
 html {
   scroll-behavior: smooth;
 }
 
+summary {
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
 body {
   @apply bg-paper text-ink font-sans antialiased;
   font-size: 1.0625rem;
-  line-height: 1.7;
+  line-height: 1.65;
 }
 
 ::selection {
+  background: var(--marker);
+  color: #141a2e;
+}
+
+a,
+button,
+summary {
+  -webkit-tap-highlight-color: color-mix(in srgb, var(--accent) 18%, transparent);
+  touch-action: manipulation;
+}
+
+:focus-visible {
+  outline: 2.5px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+  scroll-margin-top: 6rem;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* ---- Typography helpers ------------------------------------------ */
+
+.display {
+  font-family: var(--font-display-stack);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+}
+
+/* Sentence-case label with a subject-neutral marker tick — replaces
+   the tracked all-caps eyebrow. */
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-sans-stack);
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--mute);
+}
+
+.kicker::before {
+  content: "";
+  flex: none;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 2px;
+  background: var(--subject, var(--marker));
+}
+
+/* Highlighter sweep. The one loud gesture in the system. */
+.mark {
+  background-image: linear-gradient(
+    transparent 62%,
+    var(--marker-wash) 62%,
+    var(--marker-wash) 94%,
+    transparent 94%
+  );
+  padding: 0 0.08em;
+  white-space: nowrap;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* ---- Controls ---------------------------------------------------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.9rem;
+  padding: 0.6rem 1.15rem;
+  border-radius: 999px;
+  border: 1.5px solid transparent;
+  font-family: var(--font-sans-stack);
+  font-size: 0.95rem;
+  font-weight: 650;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease,
+    transform 0.15s ease;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.btn-primary:hover {
+  background: color-mix(in srgb, var(--accent) 84%, #000);
+}
+
+.dark .btn-primary:hover {
+  background: color-mix(in srgb, var(--accent) 84%, #fff);
+}
+
+.btn-marker {
+  background: var(--marker);
+  color: #231d09;
+  border-color: color-mix(in srgb, #231d09 14%, transparent);
+}
+
+.btn-marker:hover {
+  background: color-mix(in srgb, var(--marker) 88%, #fff);
+}
+
+.btn-ghost {
+  background: var(--surface);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.btn-ghost:hover {
+  border-color: var(--ink);
+  background: var(--panel);
+}
+
+.btn-sm {
+  min-height: 2.4rem;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.85rem;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.5rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
+  background: var(--surface);
+  color: var(--ink-soft);
+  font-family: var(--font-sans-stack);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.chip:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.chip[aria-pressed="true"],
+.chip[data-active="true"] {
   background: var(--ink);
+  border-color: var(--ink);
   color: var(--paper);
 }
 
-/* Visible focus everywhere */
-:focus-visible {
-  outline: 2px solid var(--ink);
-  outline-offset: 2px;
-  border-radius: 2px;
+.chip[aria-pressed="true"] .chip-count,
+.chip[data-active="true"] .chip-count {
+  color: color-mix(in srgb, var(--paper) 70%, transparent);
 }
 
-.dark :focus-visible {
-  outline-color: var(--paper);
-}
-
-/* Typographic furniture */
-.kicker {
-  @apply font-mono uppercase;
-  font-size: 0.6875rem;
-  letter-spacing: 0.18em;
-  color: var(--mute);
-}
-
-.display {
-  font-family: var(--font-serif-stack);
-  font-weight: 400;
-  letter-spacing: -0.015em;
-}
-
+/* Legacy pill used across static pages. */
 .mono-tag {
-  @apply font-mono inline-flex items-center gap-1;
-  font-size: 0.7rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--mute);
-  border: 1px solid var(--line);
-  padding: 0.2rem 0.55rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.2rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
+  background: var(--surface);
+  color: var(--ink-soft);
+  font-family: var(--font-sans-stack);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1.2;
 }
 
-/* Lesson / longform prose */
+a.mono-tag:hover,
+button.mono-tag:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+/* ---- Surfaces ---------------------------------------------------- */
+
+.card {
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  border-radius: 1rem;
+}
+
+.card-quiet {
+  background: var(--panel);
+  border: 1.5px solid var(--line);
+  border-radius: 1rem;
+}
+
+.course-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  border-radius: 1.1rem;
+  overflow: hidden;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.course-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 6px;
+  background: var(--subject, var(--accent));
+}
+
+.course-card:hover,
+.course-card:focus-within {
+  border-color: var(--ink);
+  box-shadow: 5px 5px 0 0 var(--shadow);
+  transform: translateY(-1px);
+}
+
+.course-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 2.4rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
+  background: var(--surface);
+  color: var(--ink-soft);
+  font-family: var(--font-sans-stack);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.course-toggle:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.course-toggle[aria-pressed="true"] {
+  border-color: color-mix(in srgb, var(--subject, var(--accent)) 55%, var(--line));
+  background: color-mix(in srgb, var(--subject, var(--accent)) 12%, var(--surface));
+  color: var(--ink);
+}
+
+.picker-link {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.55rem 0.6rem;
+  border-radius: 0.7rem;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.picker-link:hover {
+  background: var(--panel);
+}
+
+.picker-dot {
+  flex: none;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 999px;
+  background: var(--subject, var(--accent));
+}
+
+.unit-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  min-width: 3.4rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.55rem;
+  background: color-mix(in srgb, var(--subject, var(--accent)) 12%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--subject, var(--accent)) 30%, var(--line));
+  font-family: var(--font-sans-stack);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+}
+
+/* ---- Lesson / longform prose ------------------------------------- */
+/* Base layer so spacing utilities on MDX components still win. */
+@layer base {
 .lesson-body {
-  max-width: 46rem;
+  max-width: 42rem;
+  font-family: var(--font-serif-stack);
+  font-size: 1.0625rem;
+  line-height: 1.78;
 }
 
 .lesson-body h2 {
-  font-family: var(--font-serif-stack);
-  font-size: 1.65rem;
-  line-height: 1.25;
-  font-weight: 500;
-  margin: 3rem 0 1rem;
-  letter-spacing: -0.01em;
+  font-family: var(--font-display-stack);
+  font-size: 1.55rem;
+  line-height: 1.2;
+  font-weight: 600;
+  margin: 2.75rem 0 0.9rem;
+  letter-spacing: -0.02em;
 }
 
 .lesson-body h3 {
-  font-family: var(--font-serif-stack);
-  font-size: 1.2rem;
+  font-family: var(--font-display-stack);
+  font-size: 1.15rem;
   font-weight: 600;
-  margin: 2rem 0 0.75rem;
+  margin: 2rem 0 0.65rem;
+  letter-spacing: -0.01em;
 }
 
 .lesson-body p {
@@ -134,10 +471,15 @@ body {
 }
 
 .lesson-body ul li::before {
-  content: "—";
+  content: "";
   position: absolute;
-  left: -1.5rem;
-  color: var(--faint);
+  left: -1.15rem;
+  top: 0.68em;
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 1px;
+  background: var(--subject, var(--accent));
+  opacity: 0.8;
 }
 
 .lesson-body ol li {
@@ -146,25 +488,28 @@ body {
 }
 
 .lesson-body blockquote {
-  border-left: 2px solid var(--ink);
+  border-left: 3px solid var(--subject, var(--accent));
   padding-left: 1.25rem;
   margin: 1.5rem 0;
   font-family: var(--font-serif-stack);
   font-size: 1.125rem;
+  color: var(--ink-soft);
 }
 
 .lesson-body strong {
-  font-weight: 650;
+  font-weight: 700;
 }
 
 .lesson-body a {
+  color: var(--ink);
   text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--subject, var(--accent)) 55%, transparent);
+  text-decoration-thickness: 1.5px;
   text-underline-offset: 3px;
-  text-decoration-thickness: 1px;
 }
 
 .lesson-body a:hover {
-  text-decoration-thickness: 2px;
+  text-decoration-color: var(--subject, var(--accent));
 }
 
 .lesson-body code {
@@ -172,7 +517,7 @@ body {
   font-size: 0.85em;
   background: var(--panel);
   padding: 0.1em 0.35em;
-  border-radius: 3px;
+  border-radius: 5px;
 }
 
 .lesson-body .katex-display {
@@ -187,21 +532,24 @@ body {
   border-collapse: collapse;
   margin: 1.5rem 0;
   font-size: 0.95rem;
+  font-family: var(--font-sans-stack);
+  font-variant-numeric: tabular-nums;
 }
 
 .lesson-body th {
-  @apply font-mono uppercase;
-  font-size: 0.7rem;
-  letter-spacing: 0.12em;
+  font-size: 0.8rem;
+  font-weight: 700;
   text-align: left;
-  padding: 0.5rem 0.75rem;
-  border-bottom: 2px solid var(--ink);
+  padding: 0.55rem 0.75rem;
+  background: var(--panel);
+  border-bottom: 1.5px solid var(--line);
 }
 
 .lesson-body td {
-  padding: 0.5rem 0.75rem;
+  padding: 0.55rem 0.75rem;
   border-bottom: 1px solid var(--line);
   vertical-align: top;
+}
 }
 
 /* Generic content column */
@@ -210,20 +558,30 @@ body {
   max-width: 65ch;
 }
 
-/* Details / progressive disclosure */
+/* ---- Progressive disclosure -------------------------------------- */
+
 details.practice details {
-  margin: 0.35rem 0;
+  margin: 0.4rem 0;
 }
 
 details.practice summary,
 details.spec summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.35rem;
   cursor: pointer;
-  @apply font-mono uppercase;
-  font-size: 0.7rem;
-  letter-spacing: 0.14em;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
+  background: var(--panel);
+  font-family: var(--font-sans-stack);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0;
   color: var(--ink-soft);
-  padding: 0.35rem 0;
   list-style: none;
+  transition: border-color 0.15s ease, color 0.15s ease;
 }
 
 details.practice summary::-webkit-details-marker,
@@ -235,7 +593,9 @@ details.practice summary::before,
 details.spec summary::before {
   content: "+";
   display: inline-block;
-  width: 1.1em;
+  width: 0.9em;
+  text-align: center;
+  font-weight: 700;
   color: var(--faint);
 }
 
@@ -246,10 +606,33 @@ details.spec[open] summary::before {
 
 details.practice summary:hover,
 details.spec summary:hover {
+  border-color: var(--ink);
   color: var(--ink);
 }
 
-/* Reduced motion */
+details.practice[open] > summary,
+details.spec[open] > summary {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+/* Comfortable touch targets on phones and tablets. */
+@media (pointer: coarse) {
+  .chip,
+  .course-toggle,
+  .btn-sm,
+  details.practice summary,
+  details.spec summary {
+    min-height: 2.75rem;
+  }
+
+  .picker-link {
+    padding-block: 0.7rem;
+  }
+}
+
+/* ---- Motion, focus, chrome --------------------------------------- */
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -262,7 +645,6 @@ details.spec summary:hover {
   }
 }
 
-/* Skip link */
 .skip-link {
   position: absolute;
   left: -9999px;
@@ -270,10 +652,11 @@ details.spec summary:hover {
   z-index: 50;
   background: var(--ink);
   color: var(--paper);
-  padding: 0.5rem 1rem;
-  @apply font-mono uppercase;
-  font-size: 0.75rem;
-  letter-spacing: 0.12em;
+  padding: 0.6rem 1rem;
+  border-radius: 0 0 0.6rem 0;
+  font-family: var(--font-sans-stack);
+  font-size: 0.85rem;
+  font-weight: 600;
 }
 
 .skip-link:focus {

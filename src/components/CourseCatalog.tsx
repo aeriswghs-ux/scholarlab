@@ -9,6 +9,7 @@ import {
 export interface CourseCardData {
   id: string;
   title: string;
+  subject: string;
   subjectLabel: string;
   tagline: string;
   provisional: boolean;
@@ -64,8 +65,7 @@ export default function CourseCatalog({
 
   return (
     <div>
-      <div className="flex flex-wrap items-center gap-x-3 gap-y-2 border-y border-line py-3 mb-2">
-        <span className="kicker">Show</span>
+      <div className="flex flex-wrap items-center gap-2 mb-4">
         {FILTERS.map((tab) => {
           const count =
             tab.id === 'all' ? courses.length : tab.id === 'mine' ? courses.length - hidden.length : hidden.length;
@@ -76,12 +76,10 @@ export default function CourseCatalog({
               type="button"
               onClick={() => setFilter(tab.id)}
               aria-pressed={active}
-              className={`mono-tag cursor-pointer transition-colors ${
-                active ? 'border-ink text-ink' : 'hover:border-ink hover:text-ink'
-              }`}
+              className="chip"
             >
               {tab.label}
-              <span className="text-faint" aria-hidden="true">
+              <span className="chip-count text-faint tabular-nums" aria-hidden="true">
                 {count}
               </span>
             </button>
@@ -94,82 +92,92 @@ export default function CourseCatalog({
               setHidden(showAllCourses());
               setAnnouncement('All courses are visible again.');
             }}
-            className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-mute hover:text-ink underline decoration-line underline-offset-4 cursor-pointer ml-auto"
+            className="ml-auto cursor-pointer rounded-full px-3 py-2 text-sm font-semibold text-ink-soft hover:text-ink underline decoration-line decoration-2 underline-offset-4"
           >
             Show all courses
           </button>
         )}
       </div>
 
-      <p className="text-mute text-sm leading-relaxed mb-6 max-w-2xl">
-        Pick the courses you are actually taking. Your list is stored in this browser only — no
-        account, no server, and independent of anyone else using a different browser profile.
-      </p>
-
       <p className="sr-only" role="status" aria-live="polite">
         {announcement}
       </p>
 
       {visible.length === 0 ? (
-        <div className="border border-line bg-panel p-8 text-center">
-          <p className="font-serif text-xl mb-2">
-            {filter === 'hidden' ? 'Nothing hidden yet.' : 'No courses in your list yet.'}
+        <div className="rounded-2xl border-[1.5px] border-line bg-panel p-8 sm:p-10 text-center">
+          <p className="font-display text-2xl font-semibold mb-2">
+            {filter === 'hidden' ? 'Nothing hidden yet' : 'No courses in your list yet'}
           </p>
-          <p className="text-ink-soft text-sm leading-relaxed mb-4 max-w-md mx-auto">
+          <p className="text-ink-soft text-sm leading-relaxed mb-5 max-w-md mx-auto">
             {filter === 'hidden'
-              ? 'Use “Hidden” only to review what you have removed. Switch to All courses to add something back.'
+              ? 'The Hidden tab is only for reviewing what you removed. Switch to All courses to add something back.'
               : 'Switch to All courses and add the subjects you are taking; everything else stays out of the way.'}
           </p>
-          <button
-            type="button"
-            onClick={() => setFilter('all')}
-            className="mono-tag cursor-pointer hover:border-ink transition-colors"
-          >
+          <button type="button" onClick={() => setFilter('all')} className="btn btn-primary btn-sm">
             Browse all courses
           </button>
         </div>
       ) : (
-        <div className="grid gap-px border border-line bg-line sm:grid-cols-2">
+        <div className="grid gap-4 sm:grid-cols-2">
           {visible.map((course) => {
             const mine = isMine(course.id);
             return (
-              <article key={course.id} className="flex flex-col bg-paper p-6">
-                <div className="flex items-baseline justify-between gap-3 mb-2">
-                  <p className="kicker">{course.subjectLabel}</p>
-                  <p className="font-mono text-[0.68rem] uppercase tracking-[0.14em] text-faint">
-                    {course.lessonCount} lesson{course.lessonCount === 1 ? '' : 's'}
-                  </p>
+              <article key={course.id} className="course-card" data-subject={course.subject}>
+                <div className="flex h-full flex-col p-5 pl-6 sm:p-6 sm:pl-7">
+                  <div className="flex items-center justify-between gap-3 mb-1.5">
+                    <p className="text-[0.72rem] font-bold text-mute">{course.subjectLabel}</p>
+                    <p className="text-[0.72rem] font-semibold text-mute tabular-nums">
+                      {course.lessonCount} lessons
+                    </p>
+                  </div>
+                  <h2 className="display text-[1.45rem] leading-tight mb-1.5">
+                    <a
+                      className="no-underline text-ink hover:underline decoration-[1.5px] underline-offset-4"
+                      href={`${base}courses/${course.id}/`}
+                    >
+                      {course.title}
+                    </a>
+                  </h2>
+                  <p className="text-sm text-ink-soft leading-relaxed mb-4">{course.tagline}</p>
+
+                  {(course.provisional || course.level) && (
+                    <div className="flex flex-wrap gap-2 mb-4">
+                      {course.provisional && <span className="mono-tag">Provisional</span>}
+                      {course.level && <span className="mono-tag">{course.level}</span>}
+                    </div>
+                  )}
+
+                  <div className="mt-auto flex flex-wrap items-center justify-between gap-3 pt-1">
+                    <a
+                      className="text-sm font-semibold text-ink no-underline hover:underline decoration-[1.5px] underline-offset-4"
+                      href={`${base}courses/${course.id}/`}
+                    >
+                      Open course
+                    </a>
+                    <button
+                      type="button"
+                      onClick={() => toggle(course)}
+                      aria-pressed={mine}
+                      aria-label={`${mine ? 'Remove' : 'Add'} ${course.title} ${mine ? 'from' : 'to'} your course list`}
+                      className="course-toggle"
+                    >
+                      <span aria-hidden="true" className="mr-1">
+                        {mine ? '✓' : '+'}
+                      </span>
+                      {mine ? 'In your list' : 'Add to list'}
+                    </button>
+                  </div>
                 </div>
-                <h2 className="display text-2xl mb-2">
-                  <a
-                    className="no-underline hover:underline decoration-line underline-offset-4"
-                    href={`${base}courses/${course.id}/`}
-                  >
-                    {course.title}
-                  </a>
-                </h2>
-                <p className="text-ink-soft text-sm leading-relaxed mb-4">{course.tagline}</p>
-                <div className="flex flex-wrap items-center gap-2 mb-4">
-                  {course.provisional && <span className="mono-tag">Provisional</span>}
-                  {course.level && <span className="mono-tag">{course.level}</span>}
-                </div>
-                <button
-                  type="button"
-                  onClick={() => toggle(course)}
-                  aria-pressed={mine}
-                  aria-label={`${mine ? 'Remove' : 'Add'} ${course.title} ${mine ? 'from' : 'to'} my courses`}
-                  className={`mt-auto self-start mono-tag cursor-pointer transition-colors ${
-                    mine ? 'border-ink text-ink' : 'hover:border-ink hover:text-ink'
-                  }`}
-                >
-                  <span aria-hidden="true">{mine ? '✓' : '+'}</span>
-                  {mine ? 'In my courses' : 'Add to my courses'}
-                </button>
               </article>
             );
           })}
         </div>
       )}
+
+      <p className="mt-5 text-sm text-mute">
+        Picked courses are remembered in this browser profile only. Different people, different
+        devices, different lists.
+      </p>
     </div>
   );
 }

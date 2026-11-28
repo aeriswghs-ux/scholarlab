@@ -4,13 +4,20 @@ interface Props {
 }
 const { type = 'note' } = Astro.props;
 const labels = { insight: 'Insight', warning: 'Watch out', note: 'Note' };
+const accent = {
+  insight: 'var(--accent)',
+  warning: 'var(--warn)',
+  note: 'var(--marker)',
+}[type];
 ---
+
 <aside
-  class="my-6 border border-line border-l-2 border-l-ink bg-panel px-5 py-4"
+  class="my-6 rounded-xl border-[1.5px] border-line bg-[var(--panel)] px-5 py-4"
+  style={`border-left: 5px solid ${accent}`}
   role="note"
   aria-label={labels[type]}
 >
-  <p class="kicker mb-2">{labels[type]}</p>
+  <p class="kicker mb-1.5">{labels[type]}</p>
   <div class="text-[0.98rem] leading-relaxed">
     <slot />
   </div>
