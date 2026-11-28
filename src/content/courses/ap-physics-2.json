@@ -1,0 +1,112 @@
+{
+  "id": "ap-physics-2",
+  "title": "AP Physics 2: Algebra-Based",
+  "subject": "physics",
+  "tagline": "Heat, charge, circuits, light, and the quantum world.",
+  "description": "AP Physics 2 continues the algebra-based sequence into thermodynamics, electric force and potential, circuits, magnetism, optics, waves, and modern physics. Units are numbered 9–15 because the framework continues AP Physics 1. ScholarLab lessons keep the same representation-first approach: sketch the system, draw the field or circuit, then calculate.",
+  "level": "Grade 11–12 · prerequisite: AP Physics 1 or equivalent",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-physics-2",
+  "units": [
+    {
+      "id": "9",
+      "title": "Thermodynamics",
+      "weighting": "15–18%",
+      "topics": [
+        { "id": "9.1", "title": "Kinetic Theory of Temperature and Pressure" },
+        { "id": "9.2", "title": "The Ideal Gas Law" },
+        { "id": "9.3", "title": "Thermal Energy Transfer and Equilibrium" },
+        { "id": "9.4", "title": "The First Law of Thermodynamics" },
+        { "id": "9.5", "title": "Specific Heat and Thermal Conductivity" },
+        { "id": "9.6", "title": "Entropy and the Second Law of Thermodynamics" }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Electric Force, Field, and Potential",
+      "weighting": "15–18%",
+      "topics": [
+        { "id": "10.1", "title": "Electric Charge and Electric Force" },
+        { "id": "10.2", "title": "Conservation of Electric Charge and the Process of Charging" },
+        { "id": "10.3", "title": "Electric Fields" },
+        { "id": "10.4", "title": "Electric Potential Energy" },
+        { "id": "10.5", "title": "Electric Potential" },
+        { "id": "10.6", "title": "Capacitors" },
+        { "id": "10.7", "title": "Conservation of Electric Energy" }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Electric Circuits",
+      "weighting": "15–18%",
+      "topics": [
+        { "id": "11.1", "title": "Electric Current" },
+        { "id": "11.2", "title": "Simple Circuits" },
+        { "id": "11.3", "title": "Resistance, Resistivity, and Ohm's Law" },
+        { "id": "11.4", "title": "Electric Power" },
+        { "id": "11.5", "title": "Compound Direct Current (DC) Circuits" },
+        { "id": "11.6", "title": "Kirchhoff's Loop Rule" },
+        { "id": "11.7", "title": "Kirchhoff's Junction Rule" },
+        { "id": "11.8", "title": "Resistor-Capacitor (RC) Circuits" }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Magnetism and Electromagnetism",
+      "weighting": "12–15%",
+      "topics": [
+        { "id": "12.1", "title": "Magnetic Fields" },
+        { "id": "12.2", "title": "Magnetism and Moving Charges" },
+        { "id": "12.3", "title": "Magnetism and Current-Carrying Wires" },
+        { "id": "12.4", "title": "Electromagnetic Induction and Faraday's Law" }
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Geometric Optics",
+      "weighting": "12–15%",
+      "topics": [
+        { "id": "13.1", "title": "Reflection" },
+        { "id": "13.2", "title": "Images Formed by Mirrors" },
+        { "id": "13.3", "title": "Refraction" },
+        { "id": "13.4", "title": "Images Formed by Lenses" }
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Waves, Sound, and Physical Optics",
+      "weighting": "12–15%",
+      "topics": [
+        { "id": "14.1", "title": "Properties of Wave Pulses and Waves" },
+        { "id": "14.2", "title": "Periodic Waves" },
+        { "id": "14.3", "title": "Boundary Behavior of Waves and Polarization" },
+        { "id": "14.4", "title": "Electromagnetic Waves" },
+        { "id": "14.5", "title": "The Doppler Effect" },
+        { "id": "14.6", "title": "Wave Interference and Standing Waves" },
+        { "id": "14.7", "title": "Diffraction" },
+        { "id": "14.8", "title": "Double-Slit Interference and Diffraction Gratings" },
+        { "id": "14.9", "title": "Thin-Film Interference" }
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Modern Physics",
+      "weighting": "12–15%",
+      "topics": [
+        { "id": "15.1", "title": "Quantum Theory and Wave-Particle Duality" },
+        { "id": "15.2", "title": "The Bohr Model of Atomic Structure" },
+        { "id": "15.3", "title": "Emission and Absorption Spectra" },
+        { "id": "15.4", "title": "Blackbody Radiation" },
+        { "id": "15.5", "title": "The Photoelectric Effect" },
+        { "id": "15.6", "title": "Compton Scattering" },
+        { "id": "15.7", "title": "Fission, Fusion, and Nuclear Decay" },
+        { "id": "15.8", "title": "Types of Radioactive Decay" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP Physics 2 Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-physics-2", "type": "official course page" },
+    { "label": "Khan Academy — AP Physics 2", "url": "https://www.khanacademy.org/science/ap-physics-2", "type": "lessons + practice" },
+    { "label": "PhET Interactive Simulations (University of Colorado)", "url": "https://phet.colorado.edu/en/simulations/filter?subjects=physics", "type": "simulations" },
+    { "label": "OpenStax — College Physics 2e", "url": "https://openstax.org/details/books/college-physics-2e", "type": "free textbook (CC BY)" }
+  ]
+}

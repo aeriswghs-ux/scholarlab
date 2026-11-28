@@ -1,0 +1,87 @@
+{
+  "id": "ap-computer-science-principles",
+  "title": "AP Computer Science Principles",
+  "subject": "computer-science",
+  "tagline": "Build with code, reason about data, and question what computing does to people.",
+  "description": "AP Computer Science Principles is a college-level introduction to computing for students with no prior programming experience. It is organised into five big ideas — creative development, data, algorithms and programming, computer systems and networks, and the impact of computing — and assessed with a multiple-choice exam plus written responses about the student's own program. ScholarLab lessons pair each big idea with the code-reading and data-reasoning the exam rewards.",
+  "level": "Grade 9–12 · no prerequisite",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-computer-science-principles",
+  "units": [
+    {
+      "id": "1",
+      "title": "Creative Development",
+      "weighting": "10–13%",
+      "topics": [
+        { "id": "1.1", "title": "Collaboration" },
+        { "id": "1.2", "title": "Program Function and Purpose" },
+        { "id": "1.3", "title": "Program Design and Development" },
+        { "id": "1.4", "title": "Identifying and Correcting Errors" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Data",
+      "weighting": "17–22%",
+      "topics": [
+        { "id": "2.1", "title": "Binary Numbers" },
+        { "id": "2.2", "title": "Data Compression" },
+        { "id": "2.3", "title": "Extracting Information from Data" },
+        { "id": "2.4", "title": "Using Programs with Data" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Algorithms and Programming",
+      "weighting": "30–35%",
+      "topics": [
+        { "id": "3.1", "title": "Variables and Assignments" },
+        { "id": "3.2", "title": "Data Abstraction" },
+        { "id": "3.3", "title": "Mathematical Expressions" },
+        { "id": "3.4", "title": "Strings" },
+        { "id": "3.5", "title": "Boolean Expressions" },
+        { "id": "3.6", "title": "Conditionals" },
+        { "id": "3.7", "title": "Nested Conditionals" },
+        { "id": "3.8", "title": "Iteration" },
+        { "id": "3.9", "title": "Developing Algorithms" },
+        { "id": "3.10", "title": "Lists" },
+        { "id": "3.11", "title": "Binary Search" },
+        { "id": "3.12", "title": "Calling Procedures" },
+        { "id": "3.13", "title": "Developing Procedures" },
+        { "id": "3.14", "title": "Libraries" },
+        { "id": "3.15", "title": "Random Values" },
+        { "id": "3.16", "title": "Simulations" },
+        { "id": "3.17", "title": "Algorithmic Efficiency" },
+        { "id": "3.18", "title": "Undecidable Problems" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Computer Systems and Networks",
+      "weighting": "11–15%",
+      "topics": [
+        { "id": "4.1", "title": "The Internet" },
+        { "id": "4.2", "title": "Fault Tolerance" },
+        { "id": "4.3", "title": "Parallel and Distributed Computing" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Impact of Computing",
+      "weighting": "21–26%",
+      "topics": [
+        { "id": "5.1", "title": "Beneficial and Harmful Effects" },
+        { "id": "5.2", "title": "Digital Divide" },
+        { "id": "5.3", "title": "Computing Bias" },
+        { "id": "5.4", "title": "Crowdsourcing" },
+        { "id": "5.5", "title": "Legal and Ethical Concerns" },
+        { "id": "5.6", "title": "Safe Computing" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP Computer Science Principles Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-computer-science-principles", "type": "official course page" },
+    { "label": "Code.org — AP CS Principles", "url": "https://code.org/educate/csp", "type": "curriculum" },
+    { "label": "Khan Academy — AP Computer Science Principles", "url": "https://www.khanacademy.org/computing/ap-computer-science-principles", "type": "lessons + practice" },
+    { "label": "Snap! (Berkeley)", "url": "https://snap.berkeley.edu/", "type": "block-based programming" }
+  ]
+}

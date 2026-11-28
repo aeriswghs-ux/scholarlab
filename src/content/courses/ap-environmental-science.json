@@ -1,0 +1,179 @@
+{
+  "id": "ap-environmental-science",
+  "title": "AP Environmental Science",
+  "subject": "environmental-science",
+  "tagline": "How Earth's systems work — and what human demand does to them.",
+  "description": "AP Environmental Science is a college-level study of natural systems and the human impact on them. The course moves from ecosystems and biodiversity through populations, Earth systems, land and water use, energy, pollution, and global change, with quantitative reasoning and experimental design woven throughout. ScholarLab lessons treat every environmental claim as a system with inputs, outputs, and trade-offs.",
+  "level": "Grade 11–12 · prerequisite: algebra and one lab science",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-environmental-science",
+  "units": [
+    {
+      "id": "1",
+      "title": "The Living World: Ecosystems",
+      "weighting": "6–8%",
+      "topics": [
+        { "id": "1.1", "title": "Introduction to Ecosystems" },
+        { "id": "1.2", "title": "Terrestrial Biomes" },
+        { "id": "1.3", "title": "Aquatic Biomes" },
+        { "id": "1.4", "title": "The Carbon Cycle" },
+        { "id": "1.5", "title": "The Nitrogen Cycle" },
+        { "id": "1.6", "title": "The Phosphorus Cycle" },
+        { "id": "1.7", "title": "The Hydrologic (Water) Cycle" },
+        { "id": "1.8", "title": "Primary Productivity" },
+        { "id": "1.9", "title": "Trophic Levels" },
+        { "id": "1.10", "title": "Energy Flow and the 10% Rule" },
+        { "id": "1.11", "title": "Food Chains and Food Webs" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "The Living World: Biodiversity",
+      "weighting": "6–8%",
+      "topics": [
+        { "id": "2.1", "title": "Introduction to Biodiversity" },
+        { "id": "2.2", "title": "Ecosystem Services" },
+        { "id": "2.3", "title": "Island Biogeography" },
+        { "id": "2.4", "title": "Ecological Tolerance" },
+        { "id": "2.5", "title": "Natural Disruptions to Ecosystems" },
+        { "id": "2.6", "title": "Adaptations" },
+        { "id": "2.7", "title": "Ecological Succession" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Populations",
+      "weighting": "10–15%",
+      "topics": [
+        { "id": "3.1", "title": "Generalist and Specialist Species" },
+        { "id": "3.2", "title": "K-Selected and r-Selected Species" },
+        { "id": "3.3", "title": "Survivorship Curves" },
+        { "id": "3.4", "title": "Carrying Capacity" },
+        { "id": "3.5", "title": "Population Growth and Resource Availability" },
+        { "id": "3.6", "title": "Age Structure Diagrams" },
+        { "id": "3.7", "title": "Total Fertility Rate" },
+        { "id": "3.8", "title": "Human Population Dynamics" },
+        { "id": "3.9", "title": "Demographic Transition" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Earth Systems and Resources",
+      "weighting": "10–15%",
+      "topics": [
+        { "id": "4.1", "title": "Plate Tectonics" },
+        { "id": "4.2", "title": "Soil Formation and Erosion" },
+        { "id": "4.3", "title": "Soil Composition and Properties" },
+        { "id": "4.4", "title": "Earth's Atmosphere" },
+        { "id": "4.5", "title": "Global Wind Patterns" },
+        { "id": "4.6", "title": "Watersheds" },
+        { "id": "4.7", "title": "Solar Radiation and Earth's Seasons" },
+        { "id": "4.8", "title": "Earth's Geography and Climate" },
+        { "id": "4.9", "title": "El Niño and La Niña" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Land and Water Use",
+      "weighting": "10–15%",
+      "topics": [
+        { "id": "5.1", "title": "The Tragedy of the Commons" },
+        { "id": "5.2", "title": "Clearcutting" },
+        { "id": "5.3", "title": "The Green Revolution" },
+        { "id": "5.4", "title": "Impacts of Agricultural Practices" },
+        { "id": "5.5", "title": "Irrigation Methods" },
+        { "id": "5.6", "title": "Pest Control Methods" },
+        { "id": "5.7", "title": "Meat Production Methods" },
+        { "id": "5.8", "title": "Impacts of Overfishing" },
+        { "id": "5.9", "title": "Impacts of Mining" },
+        { "id": "5.10", "title": "Impacts of Urbanization" },
+        { "id": "5.11", "title": "Ecological Footprints" },
+        { "id": "5.12", "title": "Introduction to Sustainability" },
+        { "id": "5.13", "title": "Methods to Reduce Urban Runoff" },
+        { "id": "5.14", "title": "Integrated Pest Management" },
+        { "id": "5.15", "title": "Sustainable Agriculture" },
+        { "id": "5.16", "title": "Aquaculture" },
+        { "id": "5.17", "title": "Sustainable Forestry" }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Energy Resources and Consumption",
+      "weighting": "10–15%",
+      "topics": [
+        { "id": "6.1", "title": "Renewable and Nonrenewable Resources" },
+        { "id": "6.2", "title": "Global Energy Consumption" },
+        { "id": "6.3", "title": "Fuel Types and Uses" },
+        { "id": "6.4", "title": "Distribution of Natural Energy Resources" },
+        { "id": "6.5", "title": "Fossil Fuels" },
+        { "id": "6.6", "title": "Nuclear Power" },
+        { "id": "6.7", "title": "Energy from Biomass" },
+        { "id": "6.8", "title": "Solar Energy" },
+        { "id": "6.9", "title": "Hydroelectric Power" },
+        { "id": "6.10", "title": "Geothermal Energy" },
+        { "id": "6.11", "title": "Hydrogen Fuel Cell" },
+        { "id": "6.12", "title": "Wind Energy" },
+        { "id": "6.13", "title": "Energy Conservation" }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Atmospheric Pollution",
+      "weighting": "7–10%",
+      "topics": [
+        { "id": "7.1", "title": "Introduction to Air Pollution" },
+        { "id": "7.2", "title": "Photochemical Smog" },
+        { "id": "7.3", "title": "Thermal Inversion" },
+        { "id": "7.4", "title": "Atmospheric CO2 and Particulates" },
+        { "id": "7.5", "title": "Indoor Air Pollutants" },
+        { "id": "7.6", "title": "Reduction of Air Pollutants" },
+        { "id": "7.7", "title": "Acid Rain" },
+        { "id": "7.8", "title": "Noise Pollution" }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Aquatic and Terrestrial Pollution",
+      "weighting": "7–10%",
+      "topics": [
+        { "id": "8.1", "title": "Sources of Pollution" },
+        { "id": "8.2", "title": "Human Impacts on Ecosystems" },
+        { "id": "8.3", "title": "Endocrine Disruptors" },
+        { "id": "8.4", "title": "Human Impacts on Wetlands and Mangroves" },
+        { "id": "8.5", "title": "Eutrophication" },
+        { "id": "8.6", "title": "Thermal Pollution" },
+        { "id": "8.7", "title": "Persistent Organic Pollutants (POPs)" },
+        { "id": "8.8", "title": "Bioaccumulation and Biomagnification" },
+        { "id": "8.9", "title": "Solid Waste Disposal" },
+        { "id": "8.10", "title": "Waste Reduction Methods" },
+        { "id": "8.11", "title": "Sewage Treatment" },
+        { "id": "8.12", "title": "Lethal Dose 50% (LD50)" },
+        { "id": "8.13", "title": "Dose-Response Curve" },
+        { "id": "8.14", "title": "Pollution and Human Health" },
+        { "id": "8.15", "title": "Pathogens and Infectious Diseases" }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Global Change",
+      "weighting": "15–20%",
+      "topics": [
+        { "id": "9.1", "title": "Stratospheric Ozone Depletion" },
+        { "id": "9.2", "title": "Reducing Ozone Depletion" },
+        { "id": "9.3", "title": "The Greenhouse Effect" },
+        { "id": "9.4", "title": "Increases in Greenhouse Gases" },
+        { "id": "9.5", "title": "Global Climate Change" },
+        { "id": "9.6", "title": "Ocean Warming" },
+        { "id": "9.7", "title": "Ocean Acidification" },
+        { "id": "9.8", "title": "Invasive Species" },
+        { "id": "9.9", "title": "Endangered Species" },
+        { "id": "9.10", "title": "Human Impacts on Biodiversity" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP Environmental Science Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-environmental-science", "type": "official course page" },
+    { "label": "Khan Academy — AP Environmental Science", "url": "https://www.khanacademy.org/science/ap-college-environmental-science", "type": "lessons + practice" },
+    { "label": "NOAA Climate.gov", "url": "https://www.climate.gov/", "type": "data + explainers" },
+    { "label": "OpenStax — Environmental Biology", "url": "https://openstax.org/details/books/environmental-biology", "type": "free textbook (CC BY)" }
+  ]
+}

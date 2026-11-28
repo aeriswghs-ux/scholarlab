@@ -66,15 +66,18 @@ Phases follow the project specification. Completed items are marked.
 - [x] AP Calculus AB (registry and 82-topic course map; lessons next)
 - [x] AP Psychology (registry and 35-topic course map; lessons next)
 - [x] AP U.S. Government and Politics (registry and 58-topic course map; lessons next)
+- [x] AP Environmental Science (registry and 99-topic course map; lessons next)
+- [x] AP Physics 1: Algebra-Based (registry and 44-topic course map; lessons next)
+- [x] AP Physics 2: Algebra-Based (registry and 46-topic course map; lessons next)
+- [x] AP Computer Science Principles (registry and 35-topic course map; lessons next)
 - [x] SEO foundation: canonical URLs, Open Graph and Twitter metadata, JSON-LD
       (Organization, WebSite, Course, LearningResource, BreadcrumbList),
       generated robots.txt, sitemap priorities, and keyword-rich course/lesson pages
-- [ ] AP World History, AP Environmental Science, AP Physics 1/2, AP Computer
-      Science Principles, AP Human Geography, AP European History, AP
+- [ ] AP World History, AP Human Geography, AP European History, AP
       Comparative Government, AP English Literature, AP African American Studies,
       the AP world-language and arts courses, AP Capstone, AP Career Kickstart,
       and SAT prep
-- [ ] Lessons for the four staged course maps above
+- [ ] Lessons for the eight staged course maps above
       (registry already supports adding courses without core changes)
 
 ## Phase 7 — Research academy

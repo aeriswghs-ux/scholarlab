@@ -602,6 +602,151 @@
       }
     },
     {
+      "id": "ap-environmental-science",
+      "title": "AP Environmental Science",
+      "subject": "environmental-science",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2025",
+        "versions": [
+          {
+            "versionId": "ced-fall-2025",
+            "label": "AP Environmental Science Course and Exam Description, Effective Fall 2025",
+            "effective": "2025-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-environmental-science",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Nine units and 99 topics transcribed from the CED and its Course at a Glance. Unit titles, unit weighting, and topic numbering verified from the CED text."
+          }
+        ],
+        "units": [
+          { "id": "1", "title": "The Living World: Ecosystems", "examWeighting": "6–8%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6","1.7","1.8","1.9","1.10","1.11"] },
+          { "id": "2", "title": "The Living World: Biodiversity", "examWeighting": "6–8%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7"] },
+          { "id": "3", "title": "Populations", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8","3.9"] },
+          { "id": "4", "title": "Earth Systems and Resources", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6","4.7","4.8","4.9"] },
+          { "id": "5", "title": "Land and Water Use", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6","5.7","5.8","5.9","5.10","5.11","5.12","5.13","5.14","5.15","5.16","5.17"] },
+          { "id": "6", "title": "Energy Resources and Consumption", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["6.1","6.2","6.3","6.4","6.5","6.6","6.7","6.8","6.9","6.10","6.11","6.12","6.13"] },
+          { "id": "7", "title": "Atmospheric Pollution", "examWeighting": "7–10%", "verificationStatus": "verified", "topics": ["7.1","7.2","7.3","7.4","7.5","7.6","7.7","7.8"] },
+          { "id": "8", "title": "Aquatic and Terrestrial Pollution", "examWeighting": "7–10%", "verificationStatus": "verified", "topics": ["8.1","8.2","8.3","8.4","8.5","8.6","8.7","8.8","8.9","8.10","8.11","8.12","8.13","8.14","8.15"] },
+          { "id": "9", "title": "Global Change", "examWeighting": "15–20%", "verificationStatus": "verified", "topics": ["9.1","9.2","9.3","9.4","9.5","9.6","9.7","9.8","9.9","9.10"] }
+        ],
+        "exam": {
+          "format": "hybrid-digital",
+          "asOf": "2026-11-28",
+          "notes": "2h 40m. Section I: 80 MCQ/90 min, 60% of score. Section II: 3 FRQ/70 min, 40%: design an investigation, analyze an environmental problem and propose a solution, and analyze data. Four-function calculator permitted."
+        }
+      }
+    },
+    {
+      "id": "ap-physics-1",
+      "title": "AP Physics 1: Algebra-Based",
+      "subject": "physics",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2025",
+        "versions": [
+          {
+            "versionId": "ced-fall-2025",
+            "label": "AP Physics 1: Algebra-Based Course and Exam Description",
+            "effective": "2025-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-physics-1",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Revised eight-unit framework (44 topics) that adds rotational dynamics and fluids. Unit titles, weights, and topics read from the CED Course at a Glance."
+          }
+        ],
+        "units": [
+          { "id": "1", "title": "Kinematics", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5"] },
+          { "id": "2", "title": "Force and Translational Dynamics", "examWeighting": "18–23%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8","2.9"] },
+          { "id": "3", "title": "Work, Energy, and Power", "examWeighting": "18–23%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5"] },
+          { "id": "4", "title": "Linear Momentum", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5"] },
+          { "id": "5", "title": "Torque and Rotational Dynamics", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6"] },
+          { "id": "6", "title": "Energy and Momentum of Rotating Systems", "examWeighting": "5–8%", "verificationStatus": "verified", "topics": ["6.1","6.2","6.3","6.4","6.5","6.6"] },
+          { "id": "7", "title": "Oscillations", "examWeighting": "5–8%", "verificationStatus": "verified", "topics": ["7.1","7.2","7.3","7.4"] },
+          { "id": "8", "title": "Fluids", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["8.1","8.2","8.3","8.4"] }
+        ],
+        "exam": {
+          "format": "hybrid-digital",
+          "asOf": "2026-11-28",
+          "notes": "3 hours. Section I: 40 MCQ/80 min, 50% of score. Section II: 4 FRQ/100 min, 50%: mathematical routines, translation between representations, experimental design and analysis, and qualitative/quantitative translation. Scientific or graphing calculator permitted."
+        }
+      }
+    },
+    {
+      "id": "ap-physics-2",
+      "title": "AP Physics 2: Algebra-Based",
+      "subject": "physics",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2025",
+        "versions": [
+          {
+            "versionId": "ced-fall-2025",
+            "label": "AP Physics 2: Algebra-Based Course and Exam Description",
+            "effective": "2025-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-physics-2",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Units 9–15 (46 topics), continuing the numbering of the AP Physics 1 framework. Unit titles, weights, and topics read from the CED Course at a Glance."
+          }
+        ],
+        "units": [
+          { "id": "9", "title": "Thermodynamics", "examWeighting": "15–18%", "verificationStatus": "verified", "topics": ["9.1","9.2","9.3","9.4","9.5","9.6"] },
+          { "id": "10", "title": "Electric Force, Field, and Potential", "examWeighting": "15–18%", "verificationStatus": "verified", "topics": ["10.1","10.2","10.3","10.4","10.5","10.6","10.7"] },
+          { "id": "11", "title": "Electric Circuits", "examWeighting": "15–18%", "verificationStatus": "verified", "topics": ["11.1","11.2","11.3","11.4","11.5","11.6","11.7","11.8"] },
+          { "id": "12", "title": "Magnetism and Electromagnetism", "examWeighting": "12–15%", "verificationStatus": "verified", "topics": ["12.1","12.2","12.3","12.4"] },
+          { "id": "13", "title": "Geometric Optics", "examWeighting": "12–15%", "verificationStatus": "verified", "topics": ["13.1","13.2","13.3","13.4"] },
+          { "id": "14", "title": "Waves, Sound, and Physical Optics", "examWeighting": "12–15%", "verificationStatus": "verified", "topics": ["14.1","14.2","14.3","14.4","14.5","14.6","14.7","14.8","14.9"] },
+          { "id": "15", "title": "Modern Physics", "examWeighting": "12–15%", "verificationStatus": "verified", "topics": ["15.1","15.2","15.3","15.4","15.5","15.6","15.7","15.8"] }
+        ],
+        "exam": {
+          "format": "hybrid-digital",
+          "asOf": "2026-11-28",
+          "notes": "3 hours. Section I: 40 MCQ/80 min, 50% of score. Section II: 4 FRQ/100 min, 50%: mathematical routines, translation between representations, experimental design and analysis, and qualitative/quantitative translation. Scientific or graphing calculator permitted."
+        }
+      }
+    },
+    {
+      "id": "ap-computer-science-principles",
+      "title": "AP Computer Science Principles",
+      "subject": "computer-science",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2020",
+        "versions": [
+          {
+            "versionId": "ced-fall-2020",
+            "label": "AP Computer Science Principles Course and Exam Description",
+            "effective": "2020-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-computer-science-principles",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Organised by five big ideas (35 topics) rather than instructional units. Big-idea titles, weights, and topics read from the CED and Course at a Glance."
+          }
+        ],
+        "units": [
+          { "id": "1", "title": "Creative Development", "examWeighting": "10–13%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4"] },
+          { "id": "2", "title": "Data", "examWeighting": "17–22%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4"] },
+          { "id": "3", "title": "Algorithms and Programming", "examWeighting": "30–35%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8","3.9","3.10","3.11","3.12","3.13","3.14","3.15","3.16","3.17","3.18"] },
+          { "id": "4", "title": "Computer Systems and Networks", "examWeighting": "11–15%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3"] },
+          { "id": "5", "title": "Impact of Computing", "examWeighting": "21–26%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6"] }
+        ],
+        "exam": {
+          "format": "hybrid-digital",
+          "asOf": "2026-11-28",
+          "notes": "3 hours, plus the Create performance task completed in class (at least 9 hours). Section I: 70 MCQ/120 min, 70% of score (57 single-select, 5 single-select with a computing-innovation passage, 8 multi-select). Section II: 2 written responses/60 min, 30% of score, answered using the student's Personalized Project Reference."
+        }
+      }
+    },
+    {
       "id": "aerospace",
       "title": "Aerospace Engineering",
       "subject": "engineering",
