@@ -1,0 +1,86 @@
+---
+title: "Banking and the Money Multiplier"
+course: ap-macroeconomics
+unit: "4"
+topics: ["4.4"]
+objectives:
+  - "Explain fractional-reserve banking and money creation."
+  - "Compute the money multiplier and the change in the money supply."
+prerequisites:
+  - "Money: Functions, Types, and Measures (4.3)"
+essentialQuestion: "How does a bank loan create money?"
+difficulty: core
+order: 26
+masteryCheck: "I can use a bank balance sheet and the reserve ratio to compute the money supply change."
+references:
+  - label: "AP Macroeconomics Course and Exam Description — Unit 4 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-macroeconomics"
+  - label: "OpenStax Principles of Economics 2e, Ch. 16.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/principles-economics-2e"
+---
+
+## The idea
+
+Banks practice **fractional-reserve banking**: they hold reserves equal to a fraction of deposits and lend the rest. A deposit does not sit in a vault; most of it is lent out, and the borrower's spending becomes someone else's deposit. This is how banks create money.
+
+With a **required reserve ratio** $rr$, the **money multiplier** is
+
+$$m = \frac{1}{rr}.$$
+
+If the reserve ratio is 10%, a $1,000 new deposit can support up to $10,000 of money supply, because each round lends 90% of the previous deposit. The formula assumes banks hold no excess reserves and the public holds no cash — both assumptions overstate the multiplier in practice.
+
+A bank's balance sheet lists assets (reserves, loans, securities) and liabilities (deposits). A loan creates an asset for the bank and a deposit liability simultaneously — the accounting identity behind money creation.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** The reserve ratio is 20%. A customer deposits &#36;5,000. Compute excess reserves, the maximum new loans, and the total change in the money supply.
+
+<Solution>
+
+Required reserves are 1,000 dollars; excess reserves are 4,000 dollars. The bank can lend 4,000 dollars. The money multiplier is $1/0.2 = 5$, so the maximum total increase in the money supply is 25,000 dollars, of which 5,000 dollars is the original deposit and 20,000 dollars is created through successive lending. In reality, cash holdings and excess reserves reduce this. The multiplier describes a ceiling, not a forecast.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+The central bank buys &#36;2,000 of bonds from a bank and the reserve ratio is 25%. What is the maximum change in the money supply?
+
+<Hint>New reserves times the money multiplier.</Hint>
+
+<Answer>$8,000. The multiplier is 4, and the new reserves can support $2,000 × 4 in deposits.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is the actual money multiplier smaller than 1/rr?
+
+<Hint>What do banks and households do that the formula ignores?</Hint>
+
+<Answer>Because banks hold excess reserves rather than lending every possible dollar, and households hold cash rather than redepositing all receipts. Both leak from the expansion process.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Misconceptions
+
+<Misconception claim="Banks lend out deposits dollar for dollar.">
+
+They keep reserves and lend the rest. The lending creates new deposits, expanding the money supply.
+
+</Misconception>
+
+<Misconception claim="The money multiplier is exact.">
+
+It is a maximum under simplified assumptions. Actual expansion depends on excess reserves, cash holdings, and demand for loans.
+</Misconception>
+
+## Mastery check
+
+From a deposit and a reserve ratio, compute required and excess reserves and the maximum money-supply change.

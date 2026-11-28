@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import MyCourses from '../components/MyCourses';
+import { SITE_TAGLINE } from '../lib/seo';
 
 const courses = (await getCollection('courses')).sort((a, b) => a.data.title.localeCompare(b.data.title));
 const lessons = (await getCollection('lessons')).sort((a, b) => a.data.order - b.data.order);
@@ -15,6 +16,7 @@ const subjectLabel: Record<string, string> = {
   english: 'English',
   engineering: 'Engineering',
   research: 'Research methods',
+  economics: 'Economics',
 };
 
 const cards = courses.map((course) => ({
@@ -29,9 +31,18 @@ const cards = courses.map((course) => ({
 ---
 
 <Base
-  title="Understand deeply, not just pass"
-  description="ScholarLab is a free, open-source academic learning platform: interactive lessons, an honest laboratory, original practice, and local-first privacy for high school students."
+  title="Free AP lessons, notes & practice questions"
+  description="Free AP lessons for Calculus BC, Precalculus, Microeconomics, Macroeconomics, Chemistry, Physics C, Statistics, US History, and English Language — course notes, worked examples, practice questions with hints, and local-first privacy."
   path="/"
+  keywords={[
+    SITE_TAGLINE,
+    'AP lessons',
+    'AP study guide',
+    'AP exam prep',
+    'AP practice questions',
+    'AP course notes',
+    'free AP courses',
+  ]}
 >
   <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-14 pb-8">
     <p class="kicker mb-4">Free · Open-source · Local-first</p>
@@ -50,6 +61,34 @@ const cards = courses.map((course) => ({
       <a class="mono-tag no-underline px-4! py-2! hover:border-ink transition-colors" href={`${import.meta.env.BASE_URL}lab/`}>
         Enter the laboratory
       </a>
+    </div>
+  </div>
+
+  <div class="border-t border-line">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <h2 class="display text-3xl mb-3">Free AP study guides by course</h2>
+      <p class="max-w-2xl text-ink-soft text-sm leading-relaxed mb-6">
+        Every course page maps the official CED topics to free lessons with course notes, worked
+        examples, and AP-style practice questions. Start with the course you are taking, or browse
+        the full catalog for exam review.
+      </p>
+      <ul class="grid gap-x-8 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
+        {cards.map((card) => (
+          <li>
+            <a
+              class="group flex items-baseline justify-between gap-3 py-1.5 no-underline"
+              href={`${import.meta.env.BASE_URL}courses/${card.id}/`}
+            >
+              <span class="text-ink-soft group-hover:text-ink group-hover:underline decoration-line underline-offset-4">
+                {card.title} study guide
+              </span>
+              <span class="shrink-0 font-mono text-[0.68rem] uppercase tracking-[0.12em] text-faint">
+                {card.lessonCount} lessons
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
     </div>
   </div>
 

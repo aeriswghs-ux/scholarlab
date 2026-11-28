@@ -1,0 +1,93 @@
+{
+  "id": "ap-microeconomics",
+  "title": "AP Microeconomics",
+  "subject": "economics",
+  "tagline": "How prices coordinate decisions — and what happens when markets fail.",
+  "description": "AP Microeconomics studies how individuals and firms make choices under scarcity: supply and demand, elasticity, production and cost, market structures from perfect competition to monopoly, factor markets, and the role of government when markets fail. Every CED topic is paired with a free lesson containing a worked example, practice with hints, and the misconceptions AP readers see most often. Use the course as a full study guide or as targeted exam review.",
+  "level": "Grades 9–12 · no prerequisites",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-microeconomics",
+  "units": [
+    {
+      "id": "1",
+      "title": "Basic Economic Concepts",
+      "weighting": "12–15%",
+      "topics": [
+        { "id": "1.1", "title": "Scarcity", "lesson": "scarcity-and-tradeoffs" },
+        { "id": "1.2", "title": "Resource Allocation and Economic Systems", "lesson": "economic-systems" },
+        { "id": "1.3", "title": "Production Possibilities Curve", "lesson": "production-possibilities-curve" },
+        { "id": "1.4", "title": "Comparative Advantage and Trade", "lesson": "comparative-advantage-trade" },
+        { "id": "1.5", "title": "Cost-Benefit Analysis", "lesson": "cost-benefit-analysis" },
+        { "id": "1.6", "title": "Marginal Analysis and Consumer Choice", "lesson": "marginal-analysis-consumer-choice" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Supply and Demand",
+      "weighting": "20–25%",
+      "topics": [
+        { "id": "2.1", "title": "Demand", "lesson": "demand-curve-shifts" },
+        { "id": "2.2", "title": "Supply", "lesson": "supply-curve-shifts" },
+        { "id": "2.3", "title": "Price Elasticity of Demand", "lesson": "price-elasticity-of-demand" },
+        { "id": "2.4", "title": "Price Elasticity of Supply", "lesson": "price-elasticity-of-supply" },
+        { "id": "2.5", "title": "Other Elasticities", "lesson": "income-cross-price-elasticity" },
+        { "id": "2.6", "title": "Market Equilibrium and Consumer and Producer Surplus", "lesson": "consumer-producer-surplus" },
+        { "id": "2.7", "title": "Market Disequilibrium and Changes in Equilibrium", "lesson": "market-disequilibrium" },
+        { "id": "2.8", "title": "The Effects of Government Intervention in Markets", "lesson": "price-controls-and-taxes" },
+        { "id": "2.9", "title": "International Trade and Public Policy", "lesson": "international-trade-policy" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Production, Cost, and the Perfect Competition Model",
+      "weighting": "22–25%",
+      "topics": [
+        { "id": "3.1", "title": "The Production Function", "lesson": "production-function" },
+        { "id": "3.2", "title": "Short-Run Production Costs", "lesson": "short-run-costs" },
+        { "id": "3.3", "title": "Long-Run Production Costs", "lesson": "long-run-costs" },
+        { "id": "3.4", "title": "Types of Profit", "lesson": "economic-vs-accounting-profit" },
+        { "id": "3.5", "title": "Profit Maximization", "lesson": "profit-maximization-marginal" },
+        { "id": "3.6", "title": "Firms' Short-Run Decisions to Produce and Long-Run Decisions to Enter or Exit a Market", "lesson": "shutdown-and-exit-decisions" },
+        { "id": "3.7", "title": "Perfect Competition", "lesson": "perfect-competition-graphs" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Imperfect Competition",
+      "weighting": "15–22%",
+      "topics": [
+        { "id": "4.1", "title": "Introduction to Imperfectly Competitive Markets", "lesson": "imperfect-competition-intro" },
+        { "id": "4.2", "title": "Monopoly", "lesson": "monopoly-pricing" },
+        { "id": "4.3", "title": "Price Discrimination", "lesson": "price-discrimination" },
+        { "id": "4.4", "title": "Monopolistic Competition", "lesson": "monopolistic-competition" },
+        { "id": "4.5", "title": "Oligopoly and Game Theory", "lesson": "oligopoly-game-theory" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Factor Markets",
+      "weighting": "10–13%",
+      "topics": [
+        { "id": "5.1", "title": "Introduction to Factor Markets", "lesson": "factor-markets-intro" },
+        { "id": "5.2", "title": "Changes in Factor Demand and Factor Supply", "lesson": "factor-demand-supply-changes" },
+        { "id": "5.3", "title": "Profit-Maximizing Behavior in Perfectly Competitive Factor Markets", "lesson": "profit-maximizing-factor-hiring" },
+        { "id": "5.4", "title": "Monopsonistic Markets", "lesson": "monopsony" }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Market Failure and the Role of Government",
+      "weighting": "8–13%",
+      "topics": [
+        { "id": "6.1", "title": "Socially Efficient and Inefficient Market Outcomes", "lesson": "socially-efficient-outcomes" },
+        { "id": "6.2", "title": "Externalities", "lesson": "externalities" },
+        { "id": "6.3", "title": "Public and Private Goods", "lesson": "public-private-goods" },
+        { "id": "6.4", "title": "The Effects of Government Intervention in Different Market Structures", "lesson": "government-intervention-market-structures" },
+        { "id": "6.5", "title": "Inequality", "lesson": "income-inequality" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP Microeconomics Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-microeconomics", "type": "official CED" },
+    { "label": "OpenStax Principles of Economics 2e (CC BY 4.0)", "url": "https://openstax.org/books/principles-economics-2e", "type": "open textbook" }
+  ]
+}

@@ -6,7 +6,7 @@ const courses = defineCollection({
   schema: z.object({
     id: z.string().regex(/^[a-z0-9-]+$/),
     title: z.string(),
-    subject: z.enum(['mathematics', 'physics', 'chemistry', 'statistics', 'history', 'english', 'engineering', 'research']),
+    subject: z.enum(['mathematics', 'physics', 'chemistry', 'statistics', 'history', 'english', 'engineering', 'research', 'economics']),
     tagline: z.string(),
     description: z.string(),
     level: z.string().optional(),

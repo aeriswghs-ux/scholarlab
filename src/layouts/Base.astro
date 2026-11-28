@@ -2,17 +2,41 @@
 import 'katex/dist/katex.min.css';
 import '../styles/global.css';
 import ThemeToggle from '../components/ThemeToggle';
+import {
+  SITE_NAME,
+  clip,
+  organizationJsonLd,
+  websiteJsonLd,
+} from '../lib/seo';
 
 interface Props {
   title: string;
   description: string;
   path?: string;
   noindex?: boolean;
+  type?: 'website' | 'article';
+  keywords?: string[];
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
-const { title, description, path = Astro.url.pathname, noindex = false } = Astro.props;
+const {
+  title,
+  description,
+  path = Astro.url.pathname,
+  noindex = false,
+  type = 'website',
+  keywords = [],
+  jsonLd = [],
+} = Astro.props;
 const site = Astro.site ?? new URL('https://scholarlab-edu.github.io');
 const canonical = new URL(path, site).href;
+const siteUrl = new URL('/', site).href;
+const metaDescription = clip(description);
+const structuredData = [
+  organizationJsonLd(siteUrl),
+  websiteJsonLd(siteUrl),
+  ...(Array.isArray(jsonLd) ? jsonLd : [jsonLd]),
+];
 const nav = [
   { href: '/', label: 'Dashboard' },
   { href: '/courses/', label: 'Catalog' },
@@ -27,13 +51,23 @@ const nav = [
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title} · ScholarLab</title>
-    <meta name="description" content={description} />
+    <meta name="description" content={metaDescription} />
+    {keywords.length > 0 && <meta name="keywords" content={keywords.join(', ')} />}
     <link rel="canonical" href={canonical} />
-    {noindex && <meta name="robots" content="noindex" />}
+    <meta
+      name="robots"
+      content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1'}
+    />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:title" content={`${title} · ScholarLab`} />
-    <meta property="og:description" content={description} />
-    <meta property="og:type" content="website" />
+    <meta property="og:description" content={metaDescription} />
+    <meta property="og:type" content={type} />
     <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={`${title} · ScholarLab`} />
+    <meta name="twitter:description" content={metaDescription} />
+    <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
     <meta name="theme-color" content="#fcfcfc" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#1e1e1e" media="(prefers-color-scheme: dark)" />
     <link rel="icon" type="image/svg+xml" href={`${import.meta.env.BASE_URL}favicon.svg`} />

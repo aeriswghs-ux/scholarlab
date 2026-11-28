@@ -10,6 +10,12 @@ import PracticeItem from '../../components/mdx/PracticeItem.astro';
 import Hint from '../../components/mdx/Hint.astro';
 import Answer from '../../components/mdx/Answer.astro';
 import SimPanel from '../../components/mdx/SimPanel.astro';
+import {
+  absoluteUrl,
+  breadcrumbJsonLd,
+  clip,
+  lessonJsonLd,
+} from '../../lib/seo';
 
 export async function getStaticPaths() {
   const lessons = await getCollection('lessons');
@@ -48,12 +54,47 @@ const difficultyLabel: Record<string, string> = {
   core: 'Core',
   advanced: 'Advanced',
 };
+
+const courseTitle = course?.data.title ?? lesson.data.course;
+const lessonUrl = absoluteUrl(`/lessons/${lesson.id}/`, Astro.site);
+const courseUrl = course ? absoluteUrl(`/courses/${course.id}/`, Astro.site) : absoluteUrl('/courses/', Astro.site);
+const seoDescription = clip(
+  `${lesson.data.title}: ${lesson.data.essentialQuestion} A free ${courseTitle} lesson with a worked example, practice questions, and common misconceptions.`
+);
+const lessonStructuredData = [
+  lessonJsonLd({
+    title: lesson.data.title,
+    description: seoDescription,
+    url: lessonUrl,
+    courseName: courseTitle,
+    courseUrl,
+    difficulty: difficultyLabel[lesson.data.difficulty] ?? lesson.data.difficulty,
+    topics: lesson.data.topics,
+  }),
+  breadcrumbJsonLd([
+    { name: 'Courses', url: absoluteUrl('/courses/', Astro.site) },
+    { name: courseTitle, url: courseUrl },
+    { name: lesson.data.title, url: lessonUrl },
+  ]),
+];
+const related = siblings
+  .filter((item) => item.id !== lesson.id && item.data.unit === lesson.data.unit)
+  .slice(0, 3);
 ---
 
 <Base
   title={lesson.data.title}
-  description={lesson.data.essentialQuestion}
+  description={seoDescription}
   path={`/lessons/${lesson.id}/`}
+  type="article"
+  keywords={[
+    lesson.data.title,
+    `${courseTitle} lesson`,
+    `${courseTitle} notes`,
+    `${courseTitle} practice questions`,
+    ...lesson.data.topics.map((topic) => `${courseTitle} topic ${topic}`),
+  ]}
+  jsonLd={lessonStructuredData}
 >
   <div class="max-w-3xl mx-auto px-4 sm:px-6 pt-10 pb-4">
     <nav class="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-mute mb-6" aria-label="Breadcrumb">
@@ -93,6 +134,25 @@ const difficultyLabel: Record<string, string> = {
       <p class="kicker mb-2" id="mastery-heading">Mastery check</p>
       <p class="text-ink-soft leading-relaxed">{lesson.data.masteryCheck}</p>
     </section>
+
+    {related.length > 0 && (
+      <section class="mt-8" aria-labelledby="related-heading">
+        <p class="kicker mb-3" id="related-heading">More {courseTitle} lessons in Unit {lesson.data.unit}</p>
+        <ul class="space-y-2 text-sm">
+          {related.map((item) => (
+            <li class="flex gap-2">
+              <span class="text-faint" aria-hidden="true">→</span>
+              <a class="text-ink-soft hover:text-ink underline decoration-line underline-offset-4" href={`${import.meta.env.BASE_URL}lessons/${item.id}/`}>
+                {item.data.title}
+              </a>
+            </li>
+          ))}
+        </ul>
+        <a class="mt-3 inline-block font-mono text-[0.7rem] uppercase tracking-[0.14em] text-mute hover:text-ink" href={`${import.meta.env.BASE_URL}courses/${lesson.data.course}/`}>
+          All {courseTitle} lessons and notes →
+        </a>
+      </section>
+    )}
 
     {lesson.data.references.length > 0 && (
       <section class="mt-8" aria-labelledby="refs-heading">

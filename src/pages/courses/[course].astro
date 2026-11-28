@@ -1,6 +1,13 @@
 ---
 import { getCollection, getEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import {
+  absoluteUrl,
+  breadcrumbJsonLd,
+  clip,
+  courseJsonLd,
+  courseKeywords,
+} from '../../lib/seo';
 
 export async function getStaticPaths() {
   const courses = await getCollection('courses');
@@ -14,12 +21,34 @@ const { course } = Astro.props;
 const lessons = (await getCollection('lessons'))
   .filter((l) => l.data.course === course.data.id)
   .sort((a, b) => a.data.order - b.data.order);
+
+const courseUrl = absoluteUrl(`/courses/${course.data.id}/`, Astro.site);
+const seoTitle = `${course.data.title}: lessons, notes & practice`;
+const seoDescription = clip(
+  `Free ${course.data.title} lessons for every assessed CED topic: worked examples, practice questions with hints, and the misconceptions AP readers see most. A complete course study guide.`
+);
+const courseStructuredData = [
+  courseJsonLd({
+    name: course.data.title,
+    description: seoDescription,
+    url: courseUrl,
+    siteUrl: absoluteUrl('/', Astro.site),
+    lessonCount: lessons.length,
+    level: course.data.level,
+  }),
+  breadcrumbJsonLd([
+    { name: 'Courses', url: absoluteUrl('/courses/', Astro.site) },
+    { name: course.data.title, url: courseUrl },
+  ]),
+];
 ---
 
 <Base
-  title={course.data.title}
-  description={course.data.description}
+  title={seoTitle}
+  description={seoDescription}
   path={`/courses/${course.data.id}/`}
+  keywords={courseKeywords(course.data.title)}
+  jsonLd={courseStructuredData}
 >
   <div class="max-w-4xl mx-auto px-4 sm:px-6 py-12">
     <nav class="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-mute mb-6" aria-label="Breadcrumb">
@@ -31,7 +60,10 @@ const lessons = (await getCollection('lessons'))
     <p class="kicker mb-3">Course</p>
     <h1 class="display text-4xl sm:text-5xl mb-3">{course.data.title}</h1>
     <p class="max-w-2xl font-serif text-xl text-ink-soft leading-relaxed mb-4">{course.data.tagline}</p>
-    <p class="max-w-2xl text-ink-soft leading-relaxed mb-6">{course.data.description}</p>
+    <p class="max-w-2xl text-ink-soft leading-relaxed mb-4">{course.data.description}</p>
+    <p class="max-w-2xl font-mono text-[0.7rem] uppercase tracking-[0.14em] text-mute leading-relaxed mb-6">
+      Free lessons · {lessons.length} topics covered · worked examples · practice with hints
+    </p>
 
     <div class="flex flex-wrap gap-2 mb-10">
       {course.data.provisional && <span class="mono-tag">Provisional course</span>}
@@ -43,7 +75,7 @@ const lessons = (await getCollection('lessons'))
       )}
     </div>
 
-    <h2 class="display text-2xl mb-4">Units &amp; topics</h2>
+    <h2 class="display text-2xl mb-4">Units, topics, and lessons</h2>
     <div class="space-y-6 mb-12">
       {course.data.units.map((unit) => (
         <section class="border border-line">
@@ -83,6 +115,20 @@ const lessons = (await getCollection('lessons'))
         </section>
       ))}
     </div>
+
+    <section class="mb-12" aria-labelledby="study-guide-heading">
+      <h2 class="display text-2xl mb-4" id="study-guide-heading">How to use this {course.data.title} study guide</h2>
+      <p class="max-w-2xl text-ink-soft leading-relaxed mb-4">
+        Every listed topic links to a free lesson you can read in order or jump into for targeted
+        AP exam review. Each lesson pairs course notes with a worked example, practice questions and
+        hints, and the misconceptions that cost students points.
+      </p>
+      <ul class="max-w-2xl text-ink-soft text-sm leading-relaxed space-y-2">
+        <li><strong class="text-ink">Start with the unit you are studying</strong> — lessons follow the CED sequence, so the prerequisite chain holds.</li>
+        <li><strong class="text-ink">Use the practice sections as retrieval practice</strong> — answer before opening the hint, then check the worked reasoning.</li>
+        <li><strong class="text-ink">Review the misconceptions before a test</strong> — they name the specific errors AP readers see most often.</li>
+      </ul>
+    </section>
 
     {course.data.resources.length > 0 && (
       <section aria-labelledby="resources-heading">

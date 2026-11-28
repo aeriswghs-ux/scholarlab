@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import CourseCatalog from '../../components/CourseCatalog';
+import { absoluteUrl, clip, itemListJsonLd, SITE_TAGLINE } from '../../lib/seo';
 
 const courses = (await getCollection('courses')).sort((a, b) => a.data.title.localeCompare(b.data.title));
 const lessons = await getCollection('lessons');
@@ -16,6 +17,7 @@ const subjectLabel: Record<string, string> = {
   english: 'English',
   engineering: 'Engineering',
   research: 'Research methods',
+  economics: 'Economics',
 };
 
 const cards = courses.map((course) => ({
@@ -27,20 +29,45 @@ const cards = courses.map((course) => ({
   level: course.data.level,
   lessonCount: countFor(course.data.id),
 }));
+
+const seoDescription = clip(
+  'Free AP study guides and course notes: AP Calculus BC, AP Precalculus, AP Microeconomics, AP Macroeconomics, AP Chemistry, AP Physics C, AP Statistics, AP US History, AP English Language, AP Biology and more. Practice questions with hints, worked examples, and complete CED topic coverage.'
+);
+const catalogStructuredData = itemListJsonLd(
+  cards.map((card) => ({
+    name: `${card.title} lessons, notes & practice`,
+    url: absoluteUrl(`/courses/${card.id}/`, Astro.site),
+  }))
+);
 ---
 
 <Base
-  title="Course catalog"
-  description="All ScholarLab courses: AP Calculus BC, AP Precalculus, AP Physics C, AP Chemistry, AP Statistics, AP US History, AP English Language, Aerospace Engineering, and research methods."
+  title="AP course catalog: free lessons, notes & practice"
+  description={seoDescription}
   path="/courses/"
+  keywords={[
+    'AP courses',
+    'AP study guides',
+    'free AP lessons',
+    'AP exam review',
+    'AP practice questions',
+    'AP course notes',
+    SITE_TAGLINE,
+  ]}
+  jsonLd={catalogStructuredData}
 >
   <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
     <p class="kicker mb-3">Catalog</p>
     <h1 class="display text-4xl sm:text-5xl mb-4">Courses</h1>
-    <p class="max-w-2xl text-ink-soft leading-relaxed mb-10">
+    <p class="max-w-2xl text-ink-soft leading-relaxed mb-4">
       Every course is mapped to its official Course and Exam Description — linked and versioned,
       never reproduced. Lesson coverage grows unit by unit; the registry states exactly what is
       verified and what is still pending.
+    </p>
+    <p class="max-w-2xl text-ink-soft leading-relaxed mb-10">
+      Use these free AP study guides for full-course learning or targeted exam review: each course
+      page lists every assessed topic with course notes, worked examples, and practice questions.
+      Choose the courses you are taking to keep your dashboard focused.
     </p>
 
     <CourseCatalog client:load courses={cards} base={import.meta.env.BASE_URL} />

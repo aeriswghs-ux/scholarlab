@@ -18,7 +18,20 @@ export default defineConfig({
   integrations: [
     mdx({ remarkPlugins: [remarkMath], rehypePlugins: [rehypeKatex] }),
     react(),
-    sitemap(),
+    sitemap({
+      // Stable crawl hints: course hubs matter most, then lessons, then docs.
+      serialize(item) {
+        const path = new URL(item.url).pathname;
+        const isLesson = path.startsWith('/lessons/');
+        const isCourse = path.startsWith('/courses/');
+        return {
+          ...item,
+          changefreq: isLesson ? 'monthly' : 'weekly',
+          priority: path === '/' ? 1 : isCourse ? 0.9 : isLesson ? 0.7 : 0.5,
+          lastmod: new Date().toISOString(),
+        };
+      },
+    }),
   ],
   markdown: {
     remarkPlugins: [remarkMath],

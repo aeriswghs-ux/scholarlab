@@ -338,6 +338,76 @@
       }
     },
     {
+      "id": "ap-microeconomics",
+      "title": "AP Microeconomics",
+      "subject": "economics",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2026",
+        "versions": [
+          {
+            "versionId": "ced-fall-2026",
+            "label": "AP Microeconomics Course and Exam Description",
+            "effective": "2026-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-microeconomics",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "partial",
+            "notes": "Six units and multiple-choice weightings transcribed from AP Central (12–15%, 20–25%, 22–25%, 15–22%, 10–13%, 8–13%). Topic wording and exam counts still require line-by-line verification against the CED PDF."
+          }
+        ],
+        "units": [
+          { "id": "1", "title": "Basic Economic Concepts", "examWeighting": "12–15%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6"] },
+          { "id": "2", "title": "Supply and Demand", "examWeighting": "20–25%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8","2.9"] },
+          { "id": "3", "title": "Production, Cost, and the Perfect Competition Model", "examWeighting": "22–25%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7"] },
+          { "id": "4", "title": "Imperfect Competition", "examWeighting": "15–22%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5"] },
+          { "id": "5", "title": "Factor Markets", "examWeighting": "10–13%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4"] },
+          { "id": "6", "title": "Market Failure and the Role of Government", "examWeighting": "8–13%", "verificationStatus": "verified", "topics": ["6.1","6.2","6.3","6.4","6.5"] }
+        ],
+        "exam": {
+          "format": "fully-digital",
+          "asOf": "2026-11-28",
+          "notes": "PENDING: 60 MCQ/70 min + 3 FRQ (1 long, 2 short)/60 min, 2h10m, fully digital in Bluebook. Counts and timing require verification against the official exam page before student-facing use."
+        }
+      }
+    },
+    {
+      "id": "ap-macroeconomics",
+      "title": "AP Macroeconomics",
+      "subject": "economics",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2026",
+        "versions": [
+          {
+            "versionId": "ced-fall-2026",
+            "label": "AP Macroeconomics Course and Exam Description",
+            "effective": "2026-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-macroeconomics",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "partial",
+            "notes": "Six units and Units 1–2 multiple-choice weightings transcribed from AP Central (5–10%, 12–17%). Weightings for Units 3–6 are left null rather than guessed. Topic wording and exam counts still require line-by-line verification."
+          }
+        ],
+        "units": [
+          { "id": "1", "title": "Basic Economic Concepts", "examWeighting": "5–10%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6"] },
+          { "id": "2", "title": "Economic Indicators and the Business Cycle", "examWeighting": "12–17%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7"] },
+          { "id": "3", "title": "National Income and Price Determination", "examWeighting": null, "verificationStatus": "pending", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8","3.9"] },
+          { "id": "4", "title": "Financial Sector", "examWeighting": null, "verificationStatus": "pending", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6","4.7"] },
+          { "id": "5", "title": "Long-Run Consequences of Stabilization Policies", "examWeighting": null, "verificationStatus": "pending", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6","5.7"] },
+          { "id": "6", "title": "Open Economy—International Trade and Finance", "examWeighting": null, "verificationStatus": "pending", "topics": ["6.1","6.2","6.3","6.4","6.5","6.6"] }
+        ],
+        "exam": {
+          "format": "fully-digital",
+          "asOf": "2026-11-28",
+          "notes": "PENDING: 60 MCQ/70 min + 3 FRQ (1 long, 2 short)/60 min, 2h10m, fully digital in Bluebook. Counts and timing require verification against the official exam page before student-facing use."
+        }
+      }
+    },
+    {
       "id": "aerospace",
       "title": "Aerospace Engineering",
       "subject": "engineering",

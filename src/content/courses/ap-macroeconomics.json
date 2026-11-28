@@ -1,0 +1,95 @@
+{
+  "id": "ap-macroeconomics",
+  "title": "AP Macroeconomics",
+  "subject": "economics",
+  "tagline": "Output, unemployment, inflation, and the policy tools that steer them.",
+  "description": "AP Macroeconomics explains economy-wide outcomes: how GDP and unemployment are measured, why inflation happens, how aggregate demand and supply interact, and how fiscal and monetary policy respond. Units 4–6 cover money and banking, the Phillips curve, deficits and debt, growth, and open-economy flows. Each of the 42 CED topics has a free lesson with a worked example, practice questions with hints, and exam-focused misconceptions — a complete AP Macroeconomics study guide.",
+  "level": "Grades 9–12 · no prerequisites",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-macroeconomics",
+  "units": [
+    {
+      "id": "1",
+      "title": "Basic Economic Concepts",
+      "weighting": "5–10%",
+      "topics": [
+        { "id": "1.1", "title": "Scarcity", "lesson": "macro-scarcity-opportunity-cost" },
+        { "id": "1.2", "title": "Opportunity Cost and the Production Possibilities Curve", "lesson": "macro-ppc" },
+        { "id": "1.3", "title": "Comparative Advantage and Gains from Trade", "lesson": "macro-comparative-advantage" },
+        { "id": "1.4", "title": "Demand", "lesson": "macro-demand" },
+        { "id": "1.5", "title": "Supply", "lesson": "macro-supply" },
+        { "id": "1.6", "title": "Market Equilibrium, Disequilibrium, and Changes in Equilibrium", "lesson": "macro-market-equilibrium" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Economic Indicators and the Business Cycle",
+      "weighting": "12–17%",
+      "topics": [
+        { "id": "2.1", "title": "The Circular Flow and GDP", "lesson": "circular-flow-gdp" },
+        { "id": "2.2", "title": "Limitations of GDP", "lesson": "gdp-limitations" },
+        { "id": "2.3", "title": "Unemployment", "lesson": "unemployment" },
+        { "id": "2.4", "title": "Price Indices and Inflation", "lesson": "price-indices-inflation" },
+        { "id": "2.5", "title": "Costs of Inflation", "lesson": "costs-of-inflation" },
+        { "id": "2.6", "title": "Real v. Nominal GDP", "lesson": "real-vs-nominal-gdp" },
+        { "id": "2.7", "title": "Business Cycles", "lesson": "business-cycle" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "National Income and Price Determination",
+      "topics": [
+        { "id": "3.1", "title": "Aggregate Demand", "lesson": "aggregate-demand" },
+        { "id": "3.2", "title": "Multipliers", "lesson": "spending-multipliers" },
+        { "id": "3.3", "title": "Short-Run Aggregate Supply", "lesson": "short-run-aggregate-supply" },
+        { "id": "3.4", "title": "Long-Run Aggregate Supply", "lesson": "long-run-aggregate-supply" },
+        { "id": "3.5", "title": "Equilibrium in the Aggregate Demand–Aggregate Supply Model", "lesson": "ad-as-equilibrium" },
+        { "id": "3.6", "title": "Short-Run Changes in the Aggregate Demand–Aggregate Supply Model", "lesson": "ad-as-shocks" },
+        { "id": "3.7", "title": "Long-Run Self-Adjustment", "lesson": "long-run-self-adjustment" },
+        { "id": "3.8", "title": "Fiscal Policy", "lesson": "fiscal-policy" },
+        { "id": "3.9", "title": "Automatic Stabilizers", "lesson": "automatic-stabilizers" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Financial Sector",
+      "topics": [
+        { "id": "4.1", "title": "Financial Assets", "lesson": "financial-assets" },
+        { "id": "4.2", "title": "Nominal v. Real Interest Rates", "lesson": "nominal-real-interest-rates" },
+        { "id": "4.3", "title": "Definition, Measurement, and Functions of Money", "lesson": "money-functions" },
+        { "id": "4.4", "title": "Banking and the Expansion of the Money Supply", "lesson": "money-multiplier-banking" },
+        { "id": "4.5", "title": "The Money Market", "lesson": "money-market" },
+        { "id": "4.6", "title": "Monetary Policy", "lesson": "monetary-policy" },
+        { "id": "4.7", "title": "The Loanable Funds Market", "lesson": "loanable-funds-market" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Long-Run Consequences of Stabilization Policies",
+      "topics": [
+        { "id": "5.1", "title": "Fiscal and Monetary Policy Actions in the Short Run", "lesson": "policy-mix-short-run" },
+        { "id": "5.2", "title": "The Phillips Curve", "lesson": "phillips-curve" },
+        { "id": "5.3", "title": "Money Growth and Inflation", "lesson": "money-growth-inflation" },
+        { "id": "5.4", "title": "Government Deficits and the National Debt", "lesson": "deficits-national-debt" },
+        { "id": "5.5", "title": "Crowding Out", "lesson": "crowding-out" },
+        { "id": "5.6", "title": "Economic Growth", "lesson": "economic-growth" },
+        { "id": "5.7", "title": "Public Policy and Economic Growth", "lesson": "growth-public-policy" }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Open Economy—International Trade and Finance",
+      "topics": [
+        { "id": "6.1", "title": "Balance of Payments Accounts", "lesson": "balance-of-payments" },
+        { "id": "6.2", "title": "Exchange Rates", "lesson": "exchange-rates" },
+        { "id": "6.3", "title": "The Foreign Exchange Market", "lesson": "foreign-exchange-market" },
+        { "id": "6.4", "title": "Effect of Changes in Policies and Economic Conditions on the Foreign Exchange Market", "lesson": "forex-policy-effects" },
+        { "id": "6.5", "title": "Changes in the Foreign Exchange Market and Net Exports", "lesson": "forex-net-exports" },
+        { "id": "6.6", "title": "Real Interest Rates and International Capital Flows", "lesson": "real-interest-capital-flows" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP Macroeconomics Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-macroeconomics", "type": "official CED" },
+    { "label": "OpenStax Principles of Economics 2e (CC BY 4.0)", "url": "https://openstax.org/books/principles-economics-2e", "type": "open textbook" }
+  ]
+}

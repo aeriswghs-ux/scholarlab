@@ -1,0 +1,89 @@
+---
+title: "Price Indices, Inflation, and Real Values"
+course: ap-macroeconomics
+unit: "2"
+topics: ["2.4"]
+objectives:
+  - "Compute a price index and an inflation rate."
+  - "Convert nominal values to real values using a deflator."
+prerequisites:
+  - "Unemployment: Measurement and Types (2.3)"
+essentialQuestion: "How do we compare a dollar today with a dollar ten years ago?"
+difficulty: core
+order: 10
+masteryCheck: "I can build a simple price index, compute inflation, and deflate a nominal value."
+references:
+  - label: "AP Macroeconomics Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-macroeconomics"
+  - label: "OpenStax Principles of Economics 2e, Ch. 9 (CC BY 4.0)"
+    url: "https://openstax.org/books/principles-economics-2e"
+---
+
+## The idea
+
+A **price index** tracks the cost of a fixed basket relative to a base year:
+
+$$\text{index} = \frac{\text{cost of basket in current year}}{\text{cost of basket in base year}} \times 100.$$
+
+The **inflation rate** is the percentage change in the index:
+
+$$\pi_t = \frac{index_t - index_{t-1}}{index_{t-1}} \times 100.$$
+
+The **Consumer Price Index (CPI)** uses a household basket; the **GDP deflator** covers all domestically produced output and uses the formula $deflator = (nominal\ GDP / real\ GDP) \times 100$.
+
+To convert a nominal value to a real value, divide by the index and multiply by 100. Indexes suffer from **substitution bias** when consumers switch away from goods that become relatively expensive, and from quality-change problems.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A basket costs 200 dollars in the base year and 230 dollars this year. Last year's index was 108 and this year's is 115. Compute this year's index from the basket, the inflation rate, and the real value of a 46,000-dollar nominal salary.
+
+<Solution>
+
+The basket index is $(230/200)\times100 = 115$, matching the stated index. Inflation is $(115-108)/108 \approx 6.5\%$. Real salary is about 40,000 dollars in base-year terms ($46,000 \times 100/115$). Nominal pay rose, but purchasing power is lower than the base year unless nominal growth exceeded 15%. Always state which year's dollars you are using.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Nominal GDP rises 8% while the GDP deflator rises 5%. What is real growth?
+
+<Hint>Approximate real growth as nominal growth minus inflation.</Hint>
+
+<Answer>About 3%. Real GDP growth isolates the increase in output from the increase in prices.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does the CPI tend to overstate inflation slightly?
+
+<Hint>Think about how the basket is fixed.</Hint>
+
+<Answer>Because the basket is fixed while consumers substitute away from goods whose prices rise, and because quality improvements are hard to capture. The index holds quantities constant rather than allowing adjustment.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Misconceptions
+
+<Misconception claim="Inflation means every price rises.">
+
+It is an average change. Some prices rise, some fall; the index summarizes the basket.
+
+</Misconception>
+
+<Misconception claim="A higher nominal wage means higher real pay.">
+
+Only if it outpaces inflation. Real pay depends on the nominal change relative to the price index.
+
+</Misconception>
+
+## Mastery check
+
+Build an index from basket costs, compute inflation between two years, and deflate a nominal amount.
