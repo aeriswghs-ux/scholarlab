@@ -1,0 +1,91 @@
+---
+title: "The Math Class"
+course: ap-computer-science-a
+unit: "1"
+topics: ["1.11"]
+objectives:
+  - "Use Math.abs, Math.pow, Math.sqrt, and Math.random correctly."
+  - "Generate random integers in a specified range."
+prerequisites: ["calling-class-methods"]
+essentialQuestion: "How do you turn a library of numeric tools into a value you actually need?"
+difficulty: core
+order: 11
+masteryCheck: "I can write a random-integer expression for any inclusive range and predict each Math method's return type."
+references:
+  - label: "AP Computer Science A CED, Topic 1.11 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+  - label: "Math — Java SE 21 API"
+    url: "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Math.html"
+---
+
+`Math` is a utility class: you never create a `Math` object, and every method is static.
+
+## The idea
+
+| Call | Returns | Notes |
+| --- | --- | --- |
+| `Math.abs(x)` | same type as argument | distance from zero |
+| `Math.pow(base, exp)` | `double` | even for integer arguments |
+| `Math.sqrt(x)` | `double` | negative input gives `NaN` |
+| `Math.random()` | `double` | in `[0, 1)`, never 1 |
+
+To generate a random integer in an inclusive range, scale by the number of possible values, cast, then shift:
+
+```java
+int die = (int) (Math.random() * 6) + 1;        // 1..6
+int zeroToNine = (int) (Math.random() * 10);    // 0..9
+int tenToTwenty = (int) (Math.random() * 11) + 10; // 10..20
+```
+
+The multiplier is the count of values, not the maximum. For 10 through 20 there are 11 values, which is why the multiplier is 11.
+
+Because `Math.pow` and `Math.sqrt` return `double`, code that needs an `int` requires a cast. `Math.abs` is overloaded, so `Math.abs(-3)` is an `int` while `Math.abs(-3.0)` is a `double`.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Write an expression that simulates a coin flip, and one that picks a random multiple of 5 from 5 to 50 inclusive.
+
+<Solution>
+
+Coin flip: `(int) (Math.random() * 2)` gives `0` or `1`, so `((int) (Math.random() * 2) == 0)` is a boolean. Or use `Math.random() < 0.5`.
+
+Multiple of 5: there are 10 multiples from 5 to 50, so `(int) (Math.random() * 10) * 5 + 5`. The cast happens before multiplying by 5 to keep the result an integer multiple.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+What values can `(int) (Math.random() * 4) + 3` produce?
+
+<Hint>Start from the unscaled interval `[0, 1)`.</Hint>
+
+<Answer>`3`, `4`, `5`, or `6`. There are four values, and the shift moves the interval to `[3, 7)` in real numbers, which truncates to those four integers.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does `int x = Math.sqrt(25);` fail to compile?
+
+<Hint>Check the declared return type.</Hint>
+
+<Answer>`Math.sqrt` returns a `double`, and a `double` cannot be assigned to an `int` without a cast. `int x = (int) Math.sqrt(25);` compiles and stores `5`.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="`Math.random()` can return 1.">
+
+It returns a value in `[0, 1)` — zero is possible, one is not. That is why multiplying by `n` and truncating gives exactly `0` through `n - 1`.
+
+</Misconception>
+
+## Mastery check
+
+Write random-integer expressions for a die roll, a percentage, and an odd number from 1 to 99.

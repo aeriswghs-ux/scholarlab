@@ -1,0 +1,100 @@
+---
+title: "Writing Constructors"
+course: ap-computer-science-a
+unit: "3"
+topics: ["3.4"]
+objectives:
+  - "Write constructors that initialize every instance variable."
+  - "Overload constructors and explain the lost default constructor."
+prerequisites: ["anatomy-of-a-class"]
+essentialQuestion: "What state must a new object be in before anyone uses it?"
+difficulty: core
+order: 31
+masteryCheck: "I can write and choose between overloaded constructors and spot an uninitialized field."
+references:
+  - label: "AP Computer Science A CED, Topic 3.4 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+A constructor's job is to leave the object in a valid state. That means assigning every instance variable that callers will rely on.
+
+## The idea
+
+```java
+public class Student {
+    private String name;
+    private int grade;
+
+    public Student(String name, int grade) {
+        this.name = name;
+        this.grade = grade;
+    }
+
+    public Student(String name) {
+        this(name, 9);        // calls the other constructor
+    }
+}
+```
+
+Rules that matter on the exam:
+
+- The constructor name must match the class and have **no return type**.
+- Parameters are local to the constructor; `this.name` refers to the field.
+- Overloading works by parameter list, just like methods.
+- If you declare any constructor, Java no longer supplies the no-argument one.
+- Fields not assigned keep their default (`0`, `0.0`, `false`, `null`), which is legal but often an invalid state.
+
+`this(name, 9)` chains to another constructor and must be the first statement of the constructor.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A `Rectangle` class has `private double width, height;` and only `public Rectangle(double w, double h)`. A caller writes `new Rectangle()`. What happens, and what are two fixes?
+
+<Solution>
+
+It fails to compile: declaring the two-argument constructor removed the implicit no-argument one. Fixes: add `public Rectangle() { this(1, 1); }`, or change every caller to pass dimensions. Which fix is right depends on whether a default size is meaningful — that is a design decision, not a syntax one.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+What is wrong with this constructor?
+
+```java
+public void Account(String owner) {
+    this.owner = owner;
+}
+```
+
+<Hint>What is the return type doing there?</Hint>
+
+<Answer>`void` makes it a method, not a constructor, so it never runs on `new` and the field stays `null`. Remove `void`.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Given `private boolean active;` and a constructor that sets only `name`, what is `active` immediately after construction?
+
+<Hint>What is the default for a boolean field?</Hint>
+
+<Answer>`false`. Fields get default values, but relying on a default instead of stating the intended initial state makes the class fragile.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Declaring a constructor keeps the default one.">
+
+It replaces it. Once any constructor exists, `new ClassName()` is a compile error unless you write a no-argument constructor yourself.
+
+</Misconception>
+
+## Mastery check
+
+Write two overloaded constructors for a `Book` class, one of which chains to the other.

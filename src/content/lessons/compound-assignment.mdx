@@ -1,0 +1,107 @@
+---
+title: "Compound Assignment Operators"
+course: ap-computer-science-a
+unit: "1"
+topics: ["1.6"]
+objectives:
+  - "Rewrite compound assignments as equivalent simple assignments."
+  - "Predict results when a compound assignment mixes int and double."
+prerequisites: ["casting-and-ranges"]
+essentialQuestion: "When is `x += y` not the same as `x = x + y`?"
+difficulty: core
+order: 6
+masteryCheck: "I can evaluate +=, -=, *=, /=, and %= including the implicit cast they perform."
+references:
+  - label: "AP Computer Science A CED, Topic 1.6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Compound assignment is shorthand that reads the variable, applies an operation, and stores the result back into the same variable.
+
+## The idea
+
+| Shorthand | Meaning |
+| --- | --- |
+| `x += 3;` | `x = x + 3;` |
+| `x -= 3;` | `x = x - 3;` |
+| `x *= 3;` | `x = x * 3;` |
+| `x /= 3;` | `x = x / 3;` |
+| `x %= 3;` | `x = x % 3;` |
+
+The subtle part is that compound assignment includes an **implicit cast** back to the variable's type:
+
+```java
+int x = 5;
+x += 2.7;        // x becomes 7, not 7.7
+```
+
+`x = x + 2.7;` would not compile because the result is a `double`. `x += 2.7;` compiles because Java casts the result back to `int`, truncating.
+
+Integer division still applies with `/=`:
+
+```java
+int items = 10;
+int boxes = 3;
+items /= boxes;  // 3
+```
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Trace the value of `n`.
+
+```java
+int n = 17;
+n %= 5;
+n *= 3;
+n -= 2;
+n /= 2;
+```
+
+<Solution>
+
+`17 % 5` is `2`. `2 * 3` is `6`. `6 - 2` is `4`. `4 / 2` is `2`. The final value is `2`. Each step stores an `int`, so no truncation surprises appear — but if the last line had been `n /= 3;`, the result would truncate to `1`.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+What is the final value of `score`?
+
+```java
+double score = 10.0;
+score /= 4;
+score += 0.5;
+```
+
+<Hint>`score` is a `double` the whole time.</Hint>
+
+<Answer>`3.0`. `10.0 / 4` is `2.5`, and `2.5 + 0.5` is `3.0`.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Explain why `int count = 10; count *= 1.5;` compiles while `count = count * 1.5;` does not.
+
+<Hint>Which operator performs an implicit narrowing conversion?</Hint>
+
+<Answer>The compound form casts the `double` result back to `int` automatically, producing `15`. The simple form has no implicit narrowing, so assigning a `double` to an `int` is a compile error.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="`x += y` is always textually identical to `x = x + y`.">
+
+They differ in typing. Compound assignment performs an implicit cast to the left variable's type, which is why it can compile when the expanded form would not.
+
+</Misconception>
+
+## Mastery check
+
+Trace a five-line sequence of compound assignments on an `int` and state the final value without running it.

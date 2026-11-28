@@ -1,0 +1,104 @@
+---
+title: "Scope and Access"
+course: ap-computer-science-a
+unit: "3"
+topics: ["3.8"]
+objectives:
+  - "Determine where a variable is visible."
+  - "Diagnose shadowing and access errors."
+prerequisites: ["class-variables-and-methods"]
+essentialQuestion: "Which variable does a name refer to at this exact line?"
+difficulty: advanced
+order: 35
+masteryCheck: "I can trace a name to its declaration and fix a shadowing or access bug."
+references:
+  - label: "AP Computer Science A CED, Topic 3.8 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Scope is the region where a name is visible. Access is who may use a member. They are different questions, and both appear in exam code.
+
+## The idea
+
+From narrowest to widest:
+
+1. **Local variables and parameters** — visible only inside their block or method.
+2. **Instance and class variables** — visible throughout the class, subject to access modifiers.
+3. **Static members** — visible through the class name.
+
+When a local variable has the same name as a field, the local **shadows** the field inside that block:
+
+```java
+private int score = 10;
+
+public void reset(int score) {
+    score = 0;        // changes the parameter, not the field
+}
+```
+
+The field is still 10 after `reset`. `this.score = 0` would change the field.
+
+Access rules: `private` members are usable only inside the declaring class; `public` members are usable anywhere the class is visible. A subclass detail is out of scope here, but note that `private` is not inherited for direct access.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** What is printed?
+
+```java
+public class Quiz {
+    private int points = 5;
+
+    public void bump(int points) {
+        points++;
+    }
+
+    public int getPoints() { return points; }
+}
+
+Quiz q = new Quiz();
+q.bump(100);
+System.out.println(q.getPoints());
+```
+
+<Solution>
+
+It prints `5`. `bump` increments the parameter, which is discarded when the method returns. The field is untouched. Changing the body to `this.points++` would print `6` — that is the shadowing bug the exam likes to test.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+Why does a method in another class fail to compile when it calls `account.balance` on a `private double balance` field?
+
+<Hint>Where is `private` enforced?</Hint>
+
+<Answer>`private` restricts access to the declaring class. The other class must call a public accessor instead.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A loop declares `int i = 0` in its header, and the method also has a field `i`. Which `i` does the loop body update?
+
+<Hint>Nearest declaration wins.</Hint>
+
+<Answer>The loop's local `i`. The field is shadowed for the whole loop, so the field is unchanged unless the code uses `this.i`.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="A variable declared in a loop is visible after the loop.">
+
+Its scope ends with the block. Reusing the same name after the loop requires a new declaration.
+
+</Misconception>
+
+## Mastery check
+
+Write a method with a parameter that shadows a field, then correct it so the field is updated.

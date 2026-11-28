@@ -1,0 +1,85 @@
+---
+title: "ArrayList Traversals"
+course: ap-computer-science-a
+unit: "4"
+topics: ["4.9"]
+objectives:
+  - "Traverse an ArrayList with index and enhanced loops."
+  - "Remove elements safely while traversing."
+prerequisites: ["arraylist-methods"]
+essentialQuestion: "Why does removing inside a loop behave differently in a list than in an array?"
+difficulty: advanced
+order: 45
+masteryCheck: "I can traverse an ArrayList and remove matching elements without skipping any."
+references:
+  - label: "AP Computer Science A CED, Topic 4.9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+ArrayList traversal looks like array traversal, with two differences: the bound is `size()` and the list can shrink while you walk it.
+
+## The idea
+
+```java
+for (int i = 0; i < list.size(); i++) {
+    if (list.get(i) < 0) {
+        list.remove(i);
+        i--;               // recheck the element that shifted into i
+    }
+}
+```
+
+Without `i--`, the element that shifts into position `i` is skipped. That is the single most tested ArrayList bug.
+
+The enhanced for loop cannot remove elements: the list's internal iterator is invalidated and Java throws `ConcurrentModificationException`. Use an index loop when the traversal changes the structure.
+
+`size()` is re-evaluated each pass in `i < list.size()`, which is what makes it correct after a removal. Storing the size in a variable beforehand would read stale values.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** `list` is `[3, -1, -4, 8, -2]`. What remains after the remove loop above?
+
+<Solution>
+
+Index 0 is 3, kept. Index 1 is -1, removed; the list becomes `[3, -4, 8, -2]` and the loop rechecks index 1, now -4, removes it; the list becomes `[3, 8, -2]`, rechecks index 1 (8), keeps it, then index 2 (-2), removes it. The result is `[3, 8]`.
+
+Without `i--`, the -4 would be skipped and the result would still contain a negative value.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+Why does removing with an enhanced for loop throw an exception?
+
+<Hint>The loop uses an iterator behind the scenes.</Hint>
+
+<Answer>The enhanced loop iterates through an internal iterator; removing directly from the list changes its structure behind the iterator's back, so Java throws `ConcurrentModificationException`.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Write a loop that counts how many strings in a list start with "A".
+
+<Hint>Read each element and use `substring` or `startsWith`.</Hint>
+
+<Answer>`for (int i = 0; i < list.size(); i++) { if (list.get(i).startsWith("A")) count++; }` — or an enhanced for loop, since no structural change is needed.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="The loop bound should be captured before traversing.">
+
+For a list that may shrink, call `size()` in the condition each pass so the bound stays current.
+
+</Misconception>
+
+## Mastery check
+
+Remove every even number from an ArrayList of integers, then verify the result by tracing two elements.

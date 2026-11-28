@@ -1,0 +1,97 @@
+---
+title: "Object Creation and Instantiation"
+course: ap-computer-science-a
+unit: "1"
+topics: ["1.13"]
+objectives:
+  - "Create objects with new and the correct constructor."
+  - "Match arguments to a constructor signature, including no-argument constructors."
+prerequisites: ["objects-and-classes"]
+essentialQuestion: "How does `new` decide which constructor to run?"
+difficulty: core
+order: 13
+masteryCheck: "I can choose the constructor that matches a call and explain what happens when no constructor is declared."
+references:
+  - label: "AP Computer Science A CED, Topic 1.13 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+`new` allocates an object and runs a constructor. The constructor's job is to put the new object into a valid starting state.
+
+## The idea
+
+A constructor has the same name as the class and no return type:
+
+```java
+ArrayList<String> names = new ArrayList<String>();
+Scanner in = new Scanner(System.in);
+```
+
+The type on the left is the reference type; the call after `new` must match a constructor signature.
+
+If a class declares **no constructor**, Java supplies a no-argument default constructor. If you declare any constructor yourself, the default disappears:
+
+```java
+public class Counter {
+    private int value;
+    public Counter(int start) { value = start; }
+}
+
+new Counter();    // compile error: no no-argument constructor
+new Counter(5);   // valid
+```
+
+The variable holds a reference. Two variables can refer to the same object, and the object exists independently of any single variable name.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A class `Ticket` declares only `public Ticket(String event, double price)`. Which of these compile?
+
+```java
+Ticket a = new Ticket("Jazz", 12.5);
+Ticket b = new Ticket("Jazz");
+Ticket c = new Ticket(12.5, "Jazz");
+```
+
+<Solution>
+
+Only `a` compiles. Constructor signatures include parameter order and types, so `b` is missing an argument and `c` has the types reversed. Declaring a constructor also removes the implicit no-argument constructor, which is why `b` is an error rather than a default construction.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+A student writes `new ArrayList<String>();` without storing it. Is that legal, and is it useful?
+
+<Hint>Consider what is discarded.</Hint>
+
+<Answer>It is legal: an object is created and immediately becomes unreachable. It is not useful here, because there is no reference left to call methods on.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why can `String s = "hi";` work without `new`, even though `String` is a class?
+
+<Hint>Java treats string literals specially.</Hint>
+
+<Answer>A string literal is already a `String` object; the compiler creates it and the variable receives a reference. `new` is required for most other classes but optional for strings, and `new String("hi")` creates a separate object.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="A constructor creates a reference variable.">
+
+`new` creates the object and returns a reference; the declaration creates the variable. The two steps are separate, which is why you can call `new` without storing the result.
+
+</Misconception>
+
+## Mastery check
+
+Given a class with two constructors, write two valid instantiations and one that fails, and say why it fails.

@@ -1,0 +1,99 @@
+---
+title: "if Statements"
+course: ap-computer-science-a
+unit: "2"
+topics: ["2.3"]
+objectives:
+  - "Write if, if-else, and else-if chains with correct logic."
+  - "Trace which branch executes for a given value."
+prerequisites: ["boolean-expressions"]
+essentialQuestion: "When should a decision have two outcomes, and when does it need a chain?"
+difficulty: introductory
+order: 18
+masteryCheck: "I can choose between separate if statements and an else-if chain and justify the difference."
+references:
+  - label: "AP Computer Science A CED, Topic 2.3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Selection lets a program take different paths. The shape you choose changes how many branches can run.
+
+## The idea
+
+```java
+if (score >= 90) {
+    grade = "A";
+} else if (score >= 80) {
+    grade = "B";
+} else {
+    grade = "C or below";
+}
+```
+
+An `else if` chain tests conditions in order and stops at the first true one. That matters when conditions overlap: with `score = 95`, a chain assigns `"A"` once, while three separate `if` statements could assign more than one grade.
+
+An `if` without `else` may do nothing. An `if-else` always takes exactly one branch.
+
+Braces are optional for a single statement, but omitting them is a common source of bugs, because only the first statement is controlled by the condition.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** What is printed for `temperature = 30`?
+
+```java
+if (temperature > 80) {
+    System.out.println("hot");
+} else if (temperature > 50) {
+    System.out.println("mild");
+} else if (temperature > 32) {
+    System.out.println("cold");
+}
+```
+
+<Solution>
+
+Nothing is printed. All three conditions are false for `30`, and there is no `else`. Adding a final `else` would cover the remaining values. This is why a chain that is meant to be exhaustive should end in `else`.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+What is printed for `n = 10`?
+
+```java
+if (n > 5) System.out.println("big");
+if (n > 8) System.out.println("huge");
+```
+
+<Hint>These are separate statements, not a chain.</Hint>
+
+<Answer>Both lines print: `big` then `huge`. Independent `if` statements are each evaluated.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A student writes `if (x > 0); { System.out.println("positive"); }`. What happens?
+
+<Hint>Look at the semicolon after the condition.</Hint>
+
+<Answer>The semicolon ends the `if` with an empty body, so the block always runs regardless of `x`. The condition has no effect — a logic bug that compiles cleanly.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="`else if` conditions are all evaluated.">
+
+No. Once a branch is taken, the rest of the chain is skipped. Ordering conditions from most to least specific is therefore a design decision, not a style choice.
+
+</Misconception>
+
+## Mastery check
+
+Write a three-branch chain for a shipping cost and explain why it should end with `else`.

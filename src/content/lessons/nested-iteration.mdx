@@ -1,0 +1,102 @@
+---
+title: "Nested Iteration"
+course: ap-computer-science-a
+unit: "2"
+topics: ["2.11"]
+objectives:
+  - "Trace nested loops and count total iterations."
+  - "Use an inner loop to build rows or compare every pair."
+prerequisites: ["string-algorithms"]
+essentialQuestion: "What does it mean for one loop to run inside another?"
+difficulty: advanced
+order: 26
+masteryCheck: "I can count nested-loop executions and predict the printed pattern."
+references:
+  - label: "AP Computer Science A CED, Topic 2.11 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Nested iteration runs a complete inner loop for every single pass of the outer loop. That multiplication is the whole idea.
+
+## The idea
+
+```java
+for (int row = 1; row <= 3; row++) {
+    for (int col = 1; col <= 4; col++) {
+        System.out.print(row * col + " ");
+    }
+    System.out.println();
+}
+```
+
+The inner loop runs 4 times per outer pass, so the body executes 12 times and prints three rows.
+
+When the inner loop depends on the outer variable, the iteration count changes per row:
+
+```java
+for (int i = 0; i < 4; i++) {
+    for (int j = 0; j <= i; j++) {
+        System.out.print("*");
+    }
+    System.out.println();
+}
+```
+
+That prints a triangle: 1, 2, 3, and 4 stars. The inner bound `j <= i` is what makes the rows grow.
+
+Nested loops are also how you compare every pair of elements, which is why they appear in search, duplicate detection, and 2D array work.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** How many times does the `System.out.print` run?
+
+```java
+for (int i = 1; i <= 5; i++) {
+    for (int j = 5; j >= i; j--) {
+        System.out.print("*");
+    }
+}
+```
+
+<Solution>
+
+For `i = 1` the inner loop runs 5 times; for `i = 2`, 4 times; then 3, 2, and 1. The total is `5 + 4 + 3 + 2 + 1 = 15`. There is no newline, so the output is a single line of 15 stars.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+How many times does the inner body run: `for (i = 0; i < 3; i++) for (j = 0; j < 3; j++)`?
+
+<Hint>Multiply the iteration counts.</Hint>
+
+<Answer>Nine. Three outer passes times three inner passes.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Rewrite a loop that prints 4 rows of 3 asterisks using a single loop and string concatenation.
+
+<Hint>Build a row string, then print it.</Hint>
+
+<Answer>Build `"***"` once (or with a small loop) and print it inside `for (int r = 0; r < 4; r++)`. The nested version is still clearer when each cell depends on both indices.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="The inner loop resets only once.">
+
+The inner loop reinitializes on every outer pass. That is why the total is a product, not a sum, when the bounds are independent.
+
+</Misconception>
+
+## Mastery check
+
+Write nested loops that print a 3-by-3 multiplication table and state the total number of printed values.

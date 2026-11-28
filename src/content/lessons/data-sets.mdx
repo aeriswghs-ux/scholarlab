@@ -1,0 +1,95 @@
+---
+title: "Introduction to Using Data Sets"
+course: ap-computer-science-a
+unit: "4"
+topics: ["4.2"]
+objectives:
+  - "Describe a data set's structure and choose one suited to a question."
+  - "Extract a value or a summary from tabular data."
+prerequisites: ["data-ethics"]
+essentialQuestion: "What can a data set tell you, and what can it not tell you?"
+difficulty: introductory
+order: 38
+masteryCheck: "I can read a table into arrays and explain why a given data set does or does not answer a question."
+references:
+  - label: "AP Computer Science A CED, Topic 4.2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+A data set is a collection of related values, usually organized in rows and columns. Choosing the right one is half the work.
+
+## The idea
+
+```text
+city,high,low
+Austin,94,72
+Denver,88,61
+Seattle,79,55
+```
+
+Each row is a record; each column is a field. In Java, the same structure is often two parallel arrays or an array of objects.
+
+Questions to ask before using a data set:
+
+- **Does it measure the thing I need?** A data set of average temperatures cannot answer a question about daily extremes.
+- **Is it complete?** Missing rows bias any summary.
+- **Is it current?** An old data set may describe a world that no longer exists.
+- **What is the sample?** A survey of one class is not a survey of the school.
+
+Once the data is chosen, extraction is mechanical: select a column, filter rows, compute a summary. The exam often gives a small table and asks what a given loop would compute from it.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** The table above is stored as `int[] high` and `int[] low`, aligned by index. Write code that finds the city index with the largest daily range and explain what the result means.
+
+<Solution>
+
+```java
+int best = 0;
+for (int i = 1; i < high.length; i++) {
+    if (high[i] - low[i] > high[best] - low[best]) {
+        best = i;
+    }
+}
+```
+
+`best` holds the index of the largest range — Austin, at 22 degrees. If the arrays also had a `city` array, the same index would give the name. This is why alignment matters: one index must mean the same record in every parallel array.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+A data set contains only students who finished an optional summer program. Can it estimate the effect of the program on all students?
+
+<Hint>Who is missing from the sample?</Hint>
+
+<Answer>Not reliably. Students who chose to attend may differ from those who did not, so the sample is self-selected and not representative of all students.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is a parallel-array design fragile when one record is removed?
+
+<Hint>What must stay true across the arrays?</Hint>
+
+<Answer>The arrays must stay aligned by index. Removing from one array shifts its indices and silently mismatches every later record unless all arrays are updated together.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="More data always means better conclusions.">
+
+Volume does not fix a biased sample or a mismeasured field. A million answers from the wrong population are still the wrong population.
+
+</Misconception>
+
+## Mastery check
+
+Given a small table, write the loop that computes a column average and state one question the table cannot answer.

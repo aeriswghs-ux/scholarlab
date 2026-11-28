@@ -1,0 +1,102 @@
+---
+title: "ArrayList Methods"
+course: ap-computer-science-a
+unit: "4"
+topics: ["4.8"]
+objectives:
+  - "Create and modify an ArrayList using the methods on the Java Quick Reference."
+  - "Predict how add and remove shift indices."
+prerequisites: ["wrapper-classes"]
+essentialQuestion: "What actually happens to every other element when you insert or remove one?"
+difficulty: core
+order: 44
+masteryCheck: "I can trace a sequence of add, set, and remove calls and state the final list and size."
+references:
+  - label: "AP Computer Science A CED, Topic 4.8 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+An `ArrayList` is a resizable list of object references. Unlike an array, its size changes as you add and remove.
+
+## The idea
+
+```java
+import java.util.ArrayList;
+
+ArrayList<String> names = new ArrayList<String>();
+names.add("Ada");            // append
+names.add(0, "Grace");       // insert at index 0
+names.set(1, "Alan");        // replace index 1
+String removed = names.remove(0); // remove index 0, return it
+int size = names.size();     // 1
+```
+
+| Method | Result |
+| --- | --- |
+| `add(E obj)` | appends, returns `true` |
+| `add(int i, E obj)` | inserts at `i`, shifts right |
+| `get(int i)` | returns element at `i` |
+| `set(int i, E obj)` | replaces, returns the old element |
+| `remove(int i)` | removes at `i`, shifts left, returns it |
+| `size()` | number of elements |
+
+Indices run from `0` to `size() - 1`. Removing shifts every later element down one index, which is why deleting during a forward loop skips elements.
+
+`ArrayList` holds references, so `ArrayList<Integer>` is required for numbers.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Trace the list and its size.
+
+```java
+ArrayList<Integer> list = new ArrayList<Integer>();
+list.add(10);
+list.add(20);
+list.add(30);
+list.add(1, 15);
+list.remove(2);
+list.set(0, 5);
+```
+
+<Solution>
+
+After the three appends: `[10, 20, 30]`. Inserting `15` at index 1 gives `[10, 15, 20, 30]`. `remove(2)` deletes `20`, giving `[10, 15, 30]`. `set(0, 5)` replaces `10`, so the list is `[5, 15, 30]` with size 3. Every insert and remove after index 0 shifts the tail.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+What is returned by `list.remove(0)` and what changes?
+
+<Hint>Read the return type in the table.</Hint>
+
+<Answer>It returns the element that was at index 0, and every later element shifts left by one; `size()` decreases by one.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A list is `[4, 8, 12]`. After `list.add(3, 16)`, what is the list?
+
+<Hint>Appending at index size is legal.</Hint>
+
+<Answer>`[4, 8, 12, 16]`. Index 3 equals the current size, so this appends; inserting beyond `size()` would throw.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="`set` and `add` both insert.">
+
+`set` replaces an existing element and keeps the size. `add` inserts and increases the size by one.
+
+</Misconception>
+
+## Mastery check
+
+Write five operations that build a three-element list and then change its first and last elements.

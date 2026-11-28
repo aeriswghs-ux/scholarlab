@@ -1,0 +1,99 @@
+---
+title: "Casting and the Range of Variables"
+course: ap-computer-science-a
+unit: "1"
+topics: ["1.5"]
+objectives:
+  - "Convert between int and double with casts and widening."
+  - "Explain integer overflow and truncation."
+prerequisites: ["assignment-and-input"]
+essentialQuestion: "What happens when a value does not fit the type you chose?"
+difficulty: core
+order: 5
+masteryCheck: "I can predict truncation and overflow results and place a cast so it changes the right operation."
+references:
+  - label: "AP Computer Science A CED, Topic 1.5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+A cast tells Java to treat a value as a different type. Some conversions are safe and automatic; others lose information and must be explicit.
+
+## The idea
+
+An `int` is 32 bits, so it holds values from `-2,147,483,648` to `2,147,483,647`. Adding 1 to `Integer.MAX_VALUE` wraps around to the minimum value — no error is thrown.
+
+Widening (`int` to `double`) is automatic:
+
+```java
+int n = 7;
+double d = n;        // 7.0
+```
+
+Narrowing (`double` to `int`) requires a cast and **truncates toward zero**:
+
+```java
+int a = (int) 3.99;   // 3
+int b = (int) -3.99;  // -3
+```
+
+Casting binds tightly, so placement matters:
+
+```java
+double avg = (double) total / count;  // floating-point division
+double bad = (double) (total / count); // integer division, then converted
+```
+
+`Math.round(x)` returns a `long`, and AP-style code usually casts it: `(int) Math.round(3.5)` gives `4`.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A store computes a 15% discount as `int price = 1999; int discount = (int) (price * 0.15);`. What is `discount`, and is the customer helped or hurt?
+
+<Solution>
+
+`price * 0.15` is `299.85000000000002` in floating point, and the cast truncates to `299`. Truncation always moves toward zero, so the discount is rounded down and the customer pays one cent-ish more than an exact 15% would suggest. Casting is not rounding; use `Math.round` when the nearest whole value is intended.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+What does `System.out.println((int) (2.9) + (int) (2.9));` print?
+
+<Hint>Each cast happens before the addition.</Hint>
+
+<Answer>`4`. Each `2.9` becomes `2` before the `+`, so the sum is `2 + 2`.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Write an expression that converts `total` and `count` (both `int`) into a `double` average rounded to one decimal place.
+
+<Hint>Cast before dividing, then scale, round, and scale back.</Hint>
+
+<Answer>`Math.round((double) total / count * 10) / 10.0`. The cast must come before the division; multiplying by 10 moves the desired digit into the units place.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Casting rounds to the nearest integer.">
+
+A cast truncates toward zero. `(int) 2.9` is `2` and `(int) -2.9` is `-2`. Rounding requires `Math.round`.
+
+</Misconception>
+
+<Misconception claim="Overflow throws an exception.">
+
+Integer overflow silently wraps around in Java. Only floating-point division by zero produces special values rather than an exception; integer division by zero does throw.
+
+</Misconception>
+
+## Mastery check
+
+Given a `double` measurement, write code that prints its integer part and its rounded value, and explain why they can differ.

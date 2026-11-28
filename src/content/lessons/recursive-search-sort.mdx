@@ -1,0 +1,97 @@
+---
+title: "Recursive Searching and Sorting"
+course: ap-computer-science-a
+unit: "4"
+topics: ["4.17"]
+objectives:
+  - "Trace binary search iterations on a sorted array."
+  - "Trace merge sort's splits and merges."
+prerequisites: ["recursion"]
+essentialQuestion: "How does halving the problem change the number of steps?"
+difficulty: advanced
+order: 53
+masteryCheck: "I can trace binary search to a found or missing value and describe merge sort's intermediate arrays."
+references:
+  - label: "AP Computer Science A CED, Topic 4.17 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Binary search and merge sort both divide the problem in half. That is why they scale better than linear search and quadratic sorts.
+
+## The idea
+
+**Binary search** works only on sorted data. Compare the middle element, then discard the half that cannot contain the target.
+
+```java
+public static int binarySearch(int[] arr, int target) {
+    int low = 0;
+    int high = arr.length - 1;
+    while (low <= high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] == target) return mid;
+        if (arr[mid] < target) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}
+```
+
+With `{2, 5, 8, 12, 16, 23, 38, 56, 72, 91}` and target `23`: mid is index 4 (16), so search right; mid is index 7 (56), so search left; mid is index 5 (23) — found. Three comparisons for ten elements.
+
+**Merge sort** splits the array in half, sorts each half recursively, then merges the sorted halves. Merging compares the fronts of both halves and takes the smaller each time.
+
+```text
+{5, 2, 9, 1}
+→ {5, 2} and {9, 1}
+→ {2, 5} and {1, 9}
+→ {1, 2, 5, 9}
+```
+
+Binary search is logarithmic; merge sort is `n log n`, which is better than the quadratic sorts for large inputs.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Trace binary search for `7` in `{1, 3, 5, 7, 9, 11}`.
+
+<Solution>
+
+`low = 0`, `high = 5`, `mid = 2` → `5`, which is less than 7, so `low = 3`. `mid = 4` → `9`, which is greater, so `high = 3`. `mid = 3` → `7`, found at index 3. Three iterations. If the target were `8`, the loop would end with `low > high` and return `-1`.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+Why can binary search not be used on an unsorted array?
+
+<Hint>What does discarding half assume?</Hint>
+
+<Answer>The discard step assumes everything left of the midpoint is smaller and everything right is larger. Without sorted order, the target could be in either half.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+After the first split in merge sort on eight elements, how many subarrays are being sorted?
+
+<Hint>Recursion splits both halves again.</Hint>
+
+<Answer>Eventually eight single-element arrays. The first split makes two halves of four, then four of two, then eight of one — the base case is a single element, which is already sorted.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Binary search halves the array by removing elements.">
+
+It halves the *search interval* by moving `low` or `high`. No elements are removed, and the array is unchanged.
+
+</Misconception>
+
+## Mastery check
+
+Trace binary search for a value that is absent, and state the final values of `low` and `high`.

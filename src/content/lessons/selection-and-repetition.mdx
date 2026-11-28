@@ -1,0 +1,94 @@
+---
+title: "Algorithms with Selection and Repetition"
+course: ap-computer-science-a
+unit: "2"
+topics: ["2.1"]
+objectives:
+  - "Identify sequencing, selection, and iteration in an algorithm."
+  - "Express a simple algorithm in pseudocode before coding it."
+prerequisites: ["string-manipulation"]
+essentialQuestion: "How do three simple control structures produce every algorithm you will write?"
+difficulty: introductory
+order: 16
+masteryCheck: "I can read pseudocode with a loop and a condition and state what the algorithm returns."
+references:
+  - label: "AP Computer Science A CED, Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Every algorithm in this course is built from three control structures. Recognizing which one an algorithm uses is often enough to predict its result.
+
+## The idea
+
+- **Sequencing** — steps run in order, once each.
+- **Selection** — a condition chooses which step runs.
+- **Iteration** — a condition or counter repeats a step.
+
+Pseudocode lets you design before worrying about Java syntax:
+
+```text
+set total to 0
+for each score in the list:
+    if score is passing:
+        add score to total
+return total
+```
+
+The Java version adds types, braces, and a loop header, but the shape is identical. The exam often gives pseudocode and asks for its output, so practice reading the shape rather than the punctuation.
+
+Two details decide most answers: how many times the loop runs, and which branch the condition selects on the final pass.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** What does this algorithm return for `n = 4`?
+
+```text
+set result to 1
+repeat while n is greater than 0:
+    multiply result by n
+    subtract 1 from n
+return result
+```
+
+<Solution>
+
+The loop multiplies `1 * 4`, then `* 3`, then `* 2`, then `* 1`, and stops when `n` reaches 0. The result is `24` — a factorial. The loop runs exactly `n` times, and the condition is checked before each pass.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+An algorithm says "while the list has an unread item, read it and add it to the total." Which control structure is doing the repetition, and what ends it?
+
+<Hint>Look at the condition in the while clause.</Hint>
+
+<Answer>Iteration, ended by the list becoming fully read. The condition is checked before each pass, so an empty list performs zero iterations.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Rewrite "if the score is at least 90, print A; otherwise print B" as pseudocode with explicit selection.
+
+<Hint>Name the condition and both branches.</Hint>
+
+<Answer>For example: `if score >= 90 then print "A" else print "B"`. The condition is evaluated once, and exactly one branch runs.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="A loop always runs at least once.">
+
+A `while` loop checks its condition first and can run zero times. Only a `do-while` loop guarantees one pass, and that form is not part of this course.
+
+</Misconception>
+
+## Mastery check
+
+Write pseudocode for an algorithm that counts how many values in a list exceed a threshold, then name the control structures you used.

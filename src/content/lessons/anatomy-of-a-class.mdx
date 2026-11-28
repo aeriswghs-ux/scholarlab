@@ -1,0 +1,107 @@
+---
+title: "Anatomy of a Class"
+course: ap-computer-science-a
+unit: "3"
+topics: ["3.3"]
+objectives:
+  - "Identify the parts of a class declaration."
+  - "Apply private and public correctly for encapsulation."
+prerequisites: ["impact-of-program-design"]
+essentialQuestion: "What are the minimum pieces of a well-formed class?"
+difficulty: core
+order: 30
+masteryCheck: "I can read a class declaration and name every part, including an access or syntax error."
+references:
+  - label: "AP Computer Science A CED, Topic 3.3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+A class declaration has a header, instance variables, constructors, and methods. The order is conventional, not mandatory, but every part has a job.
+
+## The idea
+
+```java
+public class Counter {
+    private int value;          // instance variable
+
+    public Counter() {           // constructor
+        value = 0;
+    }
+
+    public void increment() {    // mutator
+        value++;
+    }
+
+    public int getValue() {      // accessor
+        return value;
+    }
+}
+```
+
+- `public class Counter` — the header. The file is `Counter.java`.
+- `private int value` — data each object owns.
+- `public Counter()` — initializes new objects.
+- `public int getValue()` — exposes a value without exposing the field.
+
+**Encapsulation** keeps fields private and behavior public. `private` limits access to the declaring class; `public` allows access from anywhere. A class can also be package-private, but AP code uses the two keywords above.
+
+Common syntax errors: a constructor with a return type, a method missing its return type, a missing brace, or a class name that does not match the file name.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the errors.
+
+```java
+public class Score {
+    private int points;
+    public void Score(int start) {
+        points = start;
+    }
+    public int getPoints {
+        return points;
+    }
+}
+```
+
+<Solution>
+
+`public void Score(int start)` declares a *method* named `Score` with a return type, so it is not a constructor; the class has no constructor and `new Score(10)` will not compile. `getPoints` is missing its parentheses. Fix both: remove `void` from the constructor and write `public int getPoints()`. The field and access modifier are fine.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+Why does `private int points;` prevent another class from writing `score.points = 10;`?
+
+<Hint>Where is `private` enforced?</Hint>
+
+<Answer>`private` restricts access to the declaring class, so the compiler rejects the assignment from outside. The other class must use a public method.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Should a mutator that changes a field return the new value? Explain.
+
+<Hint>Consider how callers combine operations.</Hint>
+
+<Answer>Usually not: mutators are commonly `void`, and callers use a separate accessor if they need the value. Returning a value is legal but makes the method's purpose less predictable.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="A constructor is just a method with the class name.">
+
+A constructor has no return type at all — not even `void`. Adding `void` turns it into an ordinary method that does not run on `new`.
+
+</Misconception>
+
+## Mastery check
+
+Write a complete class with one private field, a constructor, a mutator, and an accessor.

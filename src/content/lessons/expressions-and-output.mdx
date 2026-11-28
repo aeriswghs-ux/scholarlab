@@ -1,0 +1,97 @@
+---
+title: "Expressions and Output"
+course: ap-computer-science-a
+unit: "1"
+topics: ["1.3"]
+objectives:
+  - "Evaluate arithmetic expressions using Java's precedence rules."
+  - "Predict the output of print and println statements, including concatenation."
+prerequisites: ["variables-and-data-types"]
+essentialQuestion: "How does Java decide what an expression means before it prints anything?"
+difficulty: introductory
+order: 3
+masteryCheck: "I can evaluate mixed int and double expressions and predict concatenated output exactly."
+references:
+  - label: "AP Computer Science A CED, Topic 1.3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+An expression is a combination of values and operators that produces a single value. Output is what happens when you hand that value to `System.out`.
+
+## The idea
+
+Java evaluates `*`, `/`, and `%` before `+` and `-`, and evaluates left to right within the same precedence level. Parentheses override everything.
+
+```java
+System.out.println(2 + 3 * 4);     // 14
+System.out.println((2 + 3) * 4);   // 20
+System.out.println(7 / 2);         // 3
+System.out.println(7 % 2);         // 1
+System.out.println(7.0 / 2);       // 3.5
+```
+
+`%` is remainder, and it is useful for even/odd tests and wrapping values. The sign of the result follows the left operand in Java: `-7 % 2` is `-1`.
+
+The `+` operator is overloaded. If either operand is a `String`, `+` means concatenation, and everything after it is converted to text:
+
+```java
+System.out.println("Total: " + 3 + 4);   // Total: 34
+System.out.println("Total: " + (3 + 4)); // Total: 7
+```
+
+`print` leaves the cursor on the same line; `println` ends the line. Escape sequences such as `\n`, `\"`, and `\\` are written inside string literals but act as single characters.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Predict the output of `System.out.println(1 + 2 + "3" + 4 + 5);`.
+
+<Solution>
+
+Evaluation is left to right. `1 + 2` is `3` because both operands are numbers. Then `3 + "3"` becomes the string `"33"`, and from that point every `+` is concatenation: `"334"`, then `"3345"`. The output is `3345`.
+
+The trap is assuming the numeric part keeps adding. Once a `String` enters the chain, everything after it is text.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+What does `System.out.println(5 + 2 + "" + 5 + 2);` print?
+
+<Hint>Find the moment the expression stops being numeric.</Hint>
+
+<Answer>`75 2` without the space — that is, `752`. `5 + 2` is `7`, `7 + ""` is `"7"`, then `"7" + 5` is `"75"` and `"75" + 2` is `"752"`.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Write one expression that produces a random-looking digit from 0 to 9, given that `Math.random()` returns a value in `[0, 1)`.
+
+<Hint>Scale first, then cast, then check the endpoints.</Hint>
+
+<Answer>`(int) (Math.random() * 10)`. Multiplying by 10 gives `[0, 10)`, so truncating yields 0 through 9; 10 itself is impossible because `Math.random()` never returns 1.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Java's `/` always produces a decimal.">
+
+It depends on the operand types. `int / int` is integer division and truncates toward zero. At least one operand must be a `double` for the result to keep a fractional part.
+
+</Misconception>
+
+<Misconception claim="`+` adds whenever one side is a number.">
+
+If either operand is a `String`, `+` concatenates. `"1" + 2` is `"12"`, and every later `+` in the chain stays textual.
+
+</Misconception>
+
+## Mastery check
+
+Predict the exact output of three print statements that mix integer division, remainder, and string concatenation.

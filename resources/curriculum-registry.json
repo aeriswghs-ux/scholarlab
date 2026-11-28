@@ -408,6 +408,39 @@
       }
     },
     {
+      "id": "ap-computer-science-a",
+      "title": "AP Computer Science A",
+      "subject": "computer-science",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2025",
+        "versions": [
+          {
+            "versionId": "ced-fall-2025",
+            "label": "AP Computer Science A Course and Exam Description, Effective Fall 2025",
+            "effective": "2025-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-computer-science-a",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Four-unit framework with 53 topics transcribed from the CED effective Fall 2025 PDF. This version consolidated the retired ten-unit framework: inheritance (old Unit 9) removed; text files, data sets, and recursion added. Unit titles, topic numbers/titles, MCQ weightings, and exam structure verified against the PDF."
+          }
+        ],
+        "units": [
+          { "id": "1", "title": "Using Objects and Methods", "examWeighting": "15–25%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6","1.7","1.8","1.9","1.10","1.11","1.12","1.13","1.14","1.15"] },
+          { "id": "2", "title": "Selection and Iteration", "examWeighting": "25–35%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8","2.9","2.10","2.11","2.12"] },
+          { "id": "3", "title": "Class Creation", "examWeighting": "10–18%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8","3.9"] },
+          { "id": "4", "title": "Data Collections", "examWeighting": "30–40%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6","4.7","4.8","4.9","4.10","4.11","4.12","4.13","4.14","4.15","4.16","4.17"] }
+        ],
+        "exam": {
+          "format": "fully-digital",
+          "asOf": "2026-11-28",
+          "notes": "3 hours, digital in Bluebook. Section I: 42 MCQ/90 min, 4 answer choices, 55% of score. Section II: 4 FRQ/90 min, 45%: Methods and Control Structures (7 points), Class Design (7), Data Analysis with ArrayList (5), 2D Array (6). Java Quick Reference provided in both sections; no calculator permitted (except approved accommodation: four-function)."
+        }
+      }
+    },
+    {
       "id": "aerospace",
       "title": "Aerospace Engineering",
       "subject": "engineering",

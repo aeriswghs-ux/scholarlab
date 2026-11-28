@@ -1,0 +1,97 @@
+{
+  "id": "ap-computer-science-a",
+  "title": "AP Computer Science A",
+  "subject": "computer-science",
+  "tagline": "Java, algorithms, and the design decisions behind code that works.",
+  "description": "AP Computer Science A is an introductory Java course built around algorithms, object-oriented design, and data collections. This free study guide covers all 53 topics in the Fall 2025 CED: variables and expressions, selection and iteration, writing your own classes, arrays, ArrayList, 2D arrays, searching, sorting, and recursion — each with a worked example, practice questions with hints, and the mistakes that cost students exam points.",
+  "level": "Grades 9–12 · Algebra 1 recommended",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-computer-science-a",
+  "units": [
+    {
+      "id": "1",
+      "title": "Using Objects and Methods",
+      "weighting": "15–25%",
+      "topics": [
+        { "id": "1.1", "title": "Introduction to Algorithms, Programming, and Compilers", "lesson": "algorithms-and-compilers" },
+        { "id": "1.2", "title": "Variables and Data Types", "lesson": "variables-and-data-types" },
+        { "id": "1.3", "title": "Expressions and Output", "lesson": "expressions-and-output" },
+        { "id": "1.4", "title": "Assignment Statements and Input", "lesson": "assignment-and-input" },
+        { "id": "1.5", "title": "Casting and Range of Variables", "lesson": "casting-and-ranges" },
+        { "id": "1.6", "title": "Compound Assignment Operators", "lesson": "compound-assignment" },
+        { "id": "1.7", "title": "Application Program Interface (API) and Libraries", "lesson": "apis-and-libraries" },
+        { "id": "1.8", "title": "Documentation with Comments", "lesson": "comments-and-documentation" },
+        { "id": "1.9", "title": "Method Signatures", "lesson": "method-signatures" },
+        { "id": "1.10", "title": "Calling Class Methods", "lesson": "calling-class-methods" },
+        { "id": "1.11", "title": "Math Class", "lesson": "math-class" },
+        { "id": "1.12", "title": "Objects: Instances of Classes", "lesson": "objects-and-classes" },
+        { "id": "1.13", "title": "Object Creation and Storage (Instantiation)", "lesson": "constructors-and-instantiation" },
+        { "id": "1.14", "title": "Calling Instance Methods", "lesson": "calling-instance-methods" },
+        { "id": "1.15", "title": "String Manipulation", "lesson": "string-manipulation" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Selection and Iteration",
+      "weighting": "25–35%",
+      "topics": [
+        { "id": "2.1", "title": "Algorithms with Selection and Repetition", "lesson": "selection-and-repetition" },
+        { "id": "2.2", "title": "Boolean Expressions", "lesson": "boolean-expressions" },
+        { "id": "2.3", "title": "if Statements", "lesson": "if-statements" },
+        { "id": "2.4", "title": "Nested if Statements", "lesson": "nested-ifs" },
+        { "id": "2.5", "title": "Compound Boolean Expressions", "lesson": "compound-boolean-expressions" },
+        { "id": "2.6", "title": "Comparing Boolean Expressions", "lesson": "comparing-booleans" },
+        { "id": "2.7", "title": "while Loops", "lesson": "while-loops" },
+        { "id": "2.8", "title": "for Loops", "lesson": "for-loops" },
+        { "id": "2.9", "title": "Implementing Selection and Iteration Algorithms", "lesson": "selection-iteration-algorithms" },
+        { "id": "2.10", "title": "Implementing String Algorithms", "lesson": "string-algorithms" },
+        { "id": "2.11", "title": "Nested Iteration", "lesson": "nested-iteration" },
+        { "id": "2.12", "title": "Informal Run-Time Analysis", "lesson": "runtime-analysis" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Class Creation",
+      "weighting": "10–18%",
+      "topics": [
+        { "id": "3.1", "title": "Abstraction and Program Design", "lesson": "abstraction-and-design" },
+        { "id": "3.2", "title": "Impact of Program Design", "lesson": "impact-of-program-design" },
+        { "id": "3.3", "title": "Anatomy of a Class", "lesson": "anatomy-of-a-class" },
+        { "id": "3.4", "title": "Constructors", "lesson": "writing-constructors" },
+        { "id": "3.5", "title": "Methods: How to Write Them", "lesson": "writing-methods" },
+        { "id": "3.6", "title": "Methods: Passing and Returning References of an Object", "lesson": "passing-object-references" },
+        { "id": "3.7", "title": "Class Variables and Methods", "lesson": "class-variables-and-methods" },
+        { "id": "3.8", "title": "Scope and Access", "lesson": "scope-and-access" },
+        { "id": "3.9", "title": "this Keyword", "lesson": "this-keyword" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Data Collections",
+      "weighting": "30–40%",
+      "topics": [
+        { "id": "4.1", "title": "Ethical and Social Issues Around Data Collection", "lesson": "data-ethics" },
+        { "id": "4.2", "title": "Introduction to Using Data Sets", "lesson": "data-sets" },
+        { "id": "4.3", "title": "Array Creation and Access", "lesson": "array-creation" },
+        { "id": "4.4", "title": "Array Traversals", "lesson": "array-traversals" },
+        { "id": "4.5", "title": "Implementing Array Algorithms", "lesson": "array-algorithms" },
+        { "id": "4.6", "title": "Using Text Files", "lesson": "text-files" },
+        { "id": "4.7", "title": "Wrapper Classes", "lesson": "wrapper-classes" },
+        { "id": "4.8", "title": "ArrayList Methods", "lesson": "arraylist-methods" },
+        { "id": "4.9", "title": "ArrayList Traversals", "lesson": "arraylist-traversals" },
+        { "id": "4.10", "title": "Implementing ArrayList Algorithms", "lesson": "arraylist-algorithms" },
+        { "id": "4.11", "title": "2D Array Creation and Access", "lesson": "2d-array-creation" },
+        { "id": "4.12", "title": "2D Array Traversals", "lesson": "2d-array-traversals" },
+        { "id": "4.13", "title": "Implementing 2D Array Algorithms", "lesson": "2d-array-algorithms" },
+        { "id": "4.14", "title": "Searching Algorithms", "lesson": "searching-algorithms" },
+        { "id": "4.15", "title": "Sorting Algorithms", "lesson": "sorting-algorithms" },
+        { "id": "4.16", "title": "Recursion", "lesson": "recursion" },
+        { "id": "4.17", "title": "Recursive Searching and Sorting", "lesson": "recursive-search-sort" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP Computer Science A Course and Exam Description, Effective Fall 2025 (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-computer-science-a", "type": "official CED" },
+    { "label": "Java SE 21 API documentation (Oracle)", "url": "https://docs.oracle.com/en/java/javase/21/docs/api/index.html", "type": "language reference" },
+    { "label": "CodingBat Java practice problems", "url": "https://codingbat.com/java", "type": "practice" }
+  ]
+}

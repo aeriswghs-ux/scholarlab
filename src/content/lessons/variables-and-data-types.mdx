@@ -1,0 +1,113 @@
+---
+title: "Variables and Data Types"
+course: ap-computer-science-a
+unit: "1"
+topics: ["1.2"]
+objectives:
+  - "Declare and initialize int, double, and boolean variables."
+  - "Explain what assignment does to a variable's value."
+prerequisites: ["algorithms-and-compilers"]
+essentialQuestion: "How does a program remember a value, and what kind of value can it remember?"
+difficulty: introductory
+order: 2
+masteryCheck: "I can choose int, double, or boolean for a given quantity and predict the value after a sequence of assignments."
+references:
+  - label: "AP Computer Science A CED, Topic 1.2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+  - label: "Java SE 21 API documentation — primitive types"
+    url: "https://docs.oracle.com/en/java/javase/21/docs/api/index.html"
+---
+
+A variable is a named box in memory. Its **type** decides what fits in the box and which operations are legal. AP Computer Science A uses three primitive types, and only three.
+
+## The idea
+
+| Type | Stores | Example |
+| --- | --- | --- |
+| `int` | whole numbers | `int score = 42;` |
+| `double` | decimal numbers | `double ratio = 0.75;` |
+| `boolean` | `true` or `false` | `boolean passed = true;` |
+
+The other primitive types (`long`, `short`, `byte`, `float`, `char`) are outside the scope of the course.
+
+Declaration creates the variable; initialization gives it a first value:
+
+```java
+int attempts;          // declaration
+attempts = 3;          // initialization
+double average = 0.0;  // both at once
+```
+
+A local variable must be initialized before it is used. Java rejects `int x; System.out.println(x);` because the compiler cannot prove `x` has a value.
+
+Assignment is not a statement of equality. It evaluates the right side, then stores the result in the variable on the left:
+
+```java
+int a = 5;
+int b = a;   // b gets a copy of 5
+a = 9;       // b is still 5
+```
+
+Names are case-sensitive and cannot start with a digit. `total`, `totalScore`, and `total_score` are legal; `2ndPlace` and `total score` are not.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Predict the output.
+
+```java
+int x = 4;
+int y = x;
+x = x + 1;
+y = y * 2;
+System.out.println(x + " " + y);
+```
+
+<Solution>
+
+`y = x` copies the value `4`, not a link to `x`. Then `x` becomes `5` and `y` becomes `8`. The output is `5 8`. Notice that changing `x` afterwards has no effect on `y` — primitives are copied by value.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+Which declarations are illegal, and why?
+
+```java
+int count = 12.0;
+double price = 12;
+boolean ready = "true";
+int 1stPlace = 1;
+```
+
+<Hint>Check the type on each side of the equals sign, and check the naming rules.</Hint>
+
+<Answer>`int count = 12.0;` is illegal because a `double` does not fit in an `int` without a cast. `boolean ready = "true";` is illegal because `"true"` is a `String`, not a boolean. `int 1stPlace = 1;` is illegal because a name cannot begin with a digit. `double price = 12;` is legal: the `int` widens to `12.0` automatically.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A student writes `int population = 8000000000;`. Does this compile, and is it a good choice of type?
+
+<Hint>An `int` is 32 bits. The maximum is about 2.1 billion.</Hint>
+
+<Answer>It compiles because 8 billion is below `Integer.MAX_VALUE` (2,147,483,647). But a population count has no fractional part, so `int` is reasonable here; if the value could exceed 2.1 billion, the type would need to change.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="`double` is always safer than `int`.">
+
+`double` cannot represent every value exactly, and money or counts usually want exact arithmetic. Choose the type that matches the quantity: whole counts use `int`, measurements and averages use `double`, yes/no flags use `boolean`.
+
+</Misconception>
+
+## Mastery check
+
+Declare variables for a player's name, score, and win status, then write two assignments that update the score without changing the other two.

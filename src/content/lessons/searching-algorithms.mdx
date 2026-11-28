@@ -1,0 +1,89 @@
+---
+title: "Searching Algorithms"
+course: ap-computer-science-a
+unit: "4"
+topics: ["4.14"]
+objectives:
+  - "Implement linear search on arrays and ArrayLists."
+  - "Explain what the return value means when the target is absent."
+prerequisites: ["2d-array-algorithms"]
+essentialQuestion: "How do you prove a value is not there?"
+difficulty: core
+order: 50
+masteryCheck: "I can write a linear search that returns -1 for absence and explain its worst case."
+references:
+  - label: "AP Computer Science A CED, Topic 4.14 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Linear search checks elements one at a time until it finds the target or runs out of data.
+
+## The idea
+
+```java
+public static int indexOf(int[] arr, int target) {
+    for (int i = 0; i < arr.length; i++) {
+        if (arr[i] == target) {
+            return i;
+        }
+    }
+    return -1;
+}
+```
+
+Returning `-1` is a convention: indices are never negative, so it is a safe "not found" marker. Returning `0` would be ambiguous with a match at the first position.
+
+For objects, compare with `equals`:
+
+```java
+if (list.get(i).equals(target)) return i;
+```
+
+Worst case is `n` comparisons (target last or absent); best case is 1. Linear search works on unsorted data, which is its advantage over binary search.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** What does `indexOf(new int[]{4, 8, 4, 2}, 4)` return, and what would you change to find the last occurrence?
+
+<Solution>
+
+It returns `0` — the first match ends the search early. For the last occurrence, either loop backward from the end and return the first match found, or keep scanning and record the index in a variable, returning the final recorded value.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+A search method returns the count of matches instead of an index. What should it return when none are found?
+
+<Hint>A count has a natural zero.</Hint>
+
+<Answer>`0`. Unlike an index, a count of zero is unambiguous, so special markers such as `-1` are unnecessary.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does early `return` make linear search faster on average without changing the worst case?
+
+<Hint>Where is the target likely to be?</Hint>
+
+<Answer>On average the target appears near the middle, so about half the array is scanned. The worst case is still the full array, when the target is last or missing.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Linear search requires sorted data.">
+
+It works on any order. Sorting enables binary search, but linear search is the fallback precisely because it needs no ordering.
+
+</Misconception>
+
+## Mastery check
+
+Write a search that returns how many times a target appears, and explain its result for an empty array.

@@ -1,0 +1,76 @@
+---
+title: "Ethical and Social Issues Around Data Collection"
+course: ap-computer-science-a
+unit: "4"
+topics: ["4.1"]
+objectives:
+  - "Explain privacy risks from collecting and storing personal data."
+  - "Identify algorithmic bias and data-quality problems in a data set."
+prerequisites: ["this-keyword"]
+essentialQuestion: "What should a programmer consider before collecting someone else's data?"
+difficulty: introductory
+order: 37
+masteryCheck: "I can name a privacy risk, a bias risk, and a data-quality risk for a given data set."
+references:
+  - label: "AP Computer Science A CED, Topic 4.1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Programs collect data constantly. The AP exam asks you to reason about the consequences, not to memorize rules.
+
+## The idea
+
+**Privacy.** Personal data — location, messages, health, browsing — can be exposed by a breach, sold, or repurposed. Collecting less, storing it locally, encrypting it, and deleting it when it is no longer needed all reduce risk. A program should minimize what it gathers.
+
+**Algorithmic bias.** A program trained on unrepresentative or historically skewed data reproduces that skew systematically. It is not one wrong output; it is a repeated pattern affecting a group. The collection method matters as much as the data set size.
+
+**Data quality.** Data sets can be incomplete, outdated, or inaccurate. A missing field, a mistyped value, or a sample that excludes part of the population will distort conclusions. Always ask how the data was gathered and what it leaves out.
+
+**Appropriateness.** A data set answers the question it was collected for. Using it for a different question — inferring income from shopping habits, say — is a validity problem, not just a privacy one.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A school wants to predict which students need tutoring, using grades, attendance, and disciplinary records. Identify one benefit, two risks, and one safeguard.
+
+<Solution>
+
+Benefit: earlier support for students who are falling behind. Risks: the model may reproduce bias if disciplinary data is unevenly applied across groups, and predictions can become labels that stick. Safeguard: keep the output advisory, limit access to counselors, include a way to correct records, and evaluate outcomes by group before deployment.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+A survey about after-school programs is sent only by email at 9 a.m. on a weekday. Which group is likely underrepresented, and what is the effect?
+
+<Hint>Who can answer email at that hour?</Hint>
+
+<Answer>Students without reliable email access or who are in class — often those the program aims to serve. Conclusions will be biased toward students with more resources and free time.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is deleting data after it is no longer needed a privacy safeguard?
+
+<Hint>Consider what a breach can expose.</Hint>
+
+<Answer>Data that no longer exists cannot leak. Retention limits reduce the impact of a future breach and the temptation to reuse data for unrelated purposes.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Removing names makes a data set anonymous.">
+
+Combining fields — age, ZIP code, school, date — can re-identify people. Anonymity is a property of the whole data set, not the absence of a name column.
+
+</Misconception>
+
+## Mastery check
+
+Take one app you use and state what data it collects, one benefit, one risk, and one change you would make.

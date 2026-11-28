@@ -1,0 +1,103 @@
+---
+title: "2D Array Traversals"
+course: ap-computer-science-a
+unit: "4"
+topics: ["4.12"]
+objectives:
+  - "Traverse a 2D array row-major and column-major."
+  - "Use nested enhanced loops without losing index information."
+prerequisites: ["2d-array-creation"]
+essentialQuestion: "Which loop is the row and which is the column?"
+difficulty: advanced
+order: 48
+masteryCheck: "I can write both traversal orders and state the visit sequence for a small grid."
+references:
+  - label: "AP Computer Science A CED, Topic 4.12 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Visiting every cell requires two loops. The outer loop picks the row and the inner loop walks across it — or the reverse.
+
+## The idea
+
+**Row-major** (the usual choice):
+
+```java
+for (int r = 0; r < grid.length; r++) {
+    for (int c = 0; c < grid[r].length; c++) {
+        System.out.print(grid[r][c] + " ");
+    }
+    System.out.println();
+}
+```
+
+**Column-major** swaps the loops, which is what you need for column sums:
+
+```java
+for (int c = 0; c < grid[0].length; c++) {
+    for (int r = 0; r < grid.length; r++) {
+        total += grid[r][c];
+    }
+}
+```
+
+Enhanced loops work for reading:
+
+```java
+for (int[] row : grid) {
+    for (int value : row) {
+        sum += value;
+    }
+}
+```
+
+They cannot tell you the row or column index, so use index loops when position matters.
+
+Row-major order visits `(0,0), (0,1), … (0,last), (1,0), …`. Column-major visits `(0,0), (1,0), … (last,0), (0,1), …`.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 3-by-3 grid is filled by `grid[r][c] = r * 3 + c;` in row-major order. What is `grid[2][1]`, and which visit number is it?
+
+<Solution>
+
+`grid[2][1] = 2 * 3 + 1 = 7`. Row-major visits 0 through 8, so 7 is the eighth cell visited (index 7 in visit order). This mapping between cell coordinates and visit order is the basis of many "what is printed" questions.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+Why can the column loop use `grid[0].length`?
+
+<Hint>The course assumes rectangular arrays.</Hint>
+
+<Answer>Every row has the same length in a rectangular array, so the first row's length is the column count.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Write the loop header that traverses a grid column by column.
+
+<Hint>Columns are the outer loop.</Hint>
+
+<Answer>`for (int c = 0; c < grid[0].length; c++)` outside, then `for (int r = 0; r < grid.length; r++)` inside.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Swapping the loop order changes only performance.">
+
+It changes the visit sequence, which changes output for anything order-dependent — printing, accumulating into a single string, or early termination.
+
+</Misconception>
+
+## Mastery check
+
+Write both traversal orders over the same 2-by-3 grid and state the first three cells each visits.

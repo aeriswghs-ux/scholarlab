@@ -1,0 +1,90 @@
+---
+title: "Class Variables and Methods"
+course: ap-computer-science-a
+unit: "3"
+topics: ["3.7"]
+objectives:
+  - "Use static fields and methods for state shared by all instances."
+  - "Declare and use final constants."
+prerequisites: ["passing-object-references"]
+essentialQuestion: "When should data belong to the class instead of an object?"
+difficulty: advanced
+order: 34
+masteryCheck: "I can write a class that counts its instances and explain why the counter must be static."
+references:
+  - label: "AP Computer Science A CED, Topic 3.7 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+A `static` member belongs to the class. There is exactly one copy, no matter how many objects exist.
+
+## The idea
+
+```java
+public class Ticket {
+    private static int ticketsSold = 0;
+    private final int number;
+
+    public Ticket() {
+        ticketsSold++;
+        number = ticketsSold;
+    }
+
+    public static int getTicketsSold() {
+        return ticketsSold;
+    }
+}
+```
+
+Each `Ticket` gets its own `number`, but all of them share `ticketsSold`. A static method can access static fields directly; it cannot access instance fields without an object, because there is no `this`.
+
+`final` means the value cannot be reassigned after initialization. `private static final int MAX = 100;` is the conventional constant. `final` on an object reference prevents reassignment, not mutation of the object.
+
+Static methods are called through the class: `Ticket.getTicketsSold()`. Calling them through an object compiles but misleads readers.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** After `new Ticket(); new Ticket(); new Ticket();`, what does `Ticket.getTicketsSold()` return, and what is the third ticket's number?
+
+<Solution>
+
+Both are `3`. The static counter is incremented by each constructor, so it reflects all objects ever created. The third constructor reads the counter after incrementing, so its `number` is 3. Notice this makes ticket numbers unique without any external bookkeeping.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+Why does `public static int getValue() { return value; }` fail when `value` is an instance field?
+
+<Hint>Which object would the value come from?</Hint>
+
+<Answer>A static method has no `this`, so there is no particular object to read `value` from. It is a compile error; the method needs an object parameter or the field must be static.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Is `private static final ArrayList<String> NAMES = new ArrayList<String>();` truly immutable?
+
+<Hint>What does `final` protect?</Hint>
+
+<Answer>No. `final` prevents reassigning `NAMES`, but the list's contents can still be added to or removed. Immutability of the object is a separate design choice.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="`static` means the value cannot change.">
+
+`static` means shared by the class, and static fields can change. `final` is the keyword that prevents reassignment.
+
+</Misconception>
+
+## Mastery check
+
+Write a class with a static count, a static accessor, and a final constant, and explain which parts are shared.

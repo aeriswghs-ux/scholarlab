@@ -1,0 +1,100 @@
+---
+title: "Wrapper Classes"
+course: ap-computer-science-a
+unit: "4"
+topics: ["4.7"]
+objectives:
+  - "Convert between primitives and wrapper objects."
+  - "Explain why ArrayList requires Integer rather than int."
+prerequisites: ["text-files"]
+essentialQuestion: "Why can a collection hold objects but not primitives?"
+difficulty: core
+order: 43
+masteryCheck: "I can explain autoboxing and unboxing and use Integer.MIN_VALUE correctly."
+references:
+  - label: "AP Computer Science A CED, Topic 4.7 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+  - label: "Integer — Java SE 21 API"
+    url: "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Integer.html"
+---
+
+Java's collections store object references. Wrapper classes let primitives travel as objects.
+
+## The idea
+
+| Primitive | Wrapper |
+| --- | --- |
+| `int` | `Integer` |
+| `double` | `Double` |
+| `boolean` | `Boolean` |
+
+```java
+Integer boxed = 42;        // autoboxing
+int unboxed = boxed;       // unboxing
+ArrayList<Integer> nums = new ArrayList<Integer>();
+nums.add(7);               // autoboxed
+int first = nums.get(0);   // unboxed
+```
+
+Autoboxing wraps automatically; unboxing unwraps. It is convenient, but unboxing a `null` `Integer` throws `NullPointerException`:
+
+```java
+Integer n = null;
+int x = n;    // NullPointerException
+```
+
+Useful constants and methods: `Integer.MIN_VALUE`, `Integer.MAX_VALUE`, `Integer.parseInt(String)`, and `Double.parseDouble(String)`. For `ArrayList<Integer>`, comparisons must use `equals` or unbox first — `==` compares references for objects.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** What is wrong here?
+
+```java
+ArrayList<Integer> scores = new ArrayList<Integer>();
+scores.add(90);
+scores.add(85);
+if (scores.get(0) == scores.get(1)) { ... }
+```
+
+<Solution>
+
+`get` returns an `Integer`, so `==` compares references, not numeric values. The comparison may be false even for equal scores. Use `scores.get(0).equals(scores.get(1))` or unbox both: `scores.get(0).intValue() == scores.get(1).intValue()`.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+Why does `ArrayList<int>` not compile?
+
+<Hint>What can a generic type parameter be?</Hint>
+
+<Answer>Generic type parameters must be reference types. Use `ArrayList<Integer>`; autoboxing handles the conversion.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What does `Integer.MIN_VALUE - 1` evaluate to, and why is that surprising?
+
+<Hint>Consider the int range and overflow.</Hint>
+
+<Answer>It wraps to `Integer.MAX_VALUE`. Integer overflow is silent, so a "very negative" sentinel can flip sign without warning.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Autoboxing means `Integer` and `int` are interchangeable everywhere.">
+
+They are different types with different semantics. `==` on two `Integer` values compares references, and unboxing `null` throws.
+
+</Misconception>
+
+## Mastery check
+
+Store three `int` values in an `ArrayList<Integer>`, sum them, and explain where boxing occurs.

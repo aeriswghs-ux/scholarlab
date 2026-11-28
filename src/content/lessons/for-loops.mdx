@@ -1,0 +1,101 @@
+---
+title: "for Loops"
+course: ap-computer-science-a
+unit: "2"
+topics: ["2.8"]
+objectives:
+  - "Write for loops with correct initialization, condition, and update."
+  - "Convert between equivalent for and while loops."
+prerequisites: ["while-loops"]
+essentialQuestion: "When is a for loop clearer than a while loop?"
+difficulty: core
+order: 23
+masteryCheck: "I can translate between loop forms and predict the number of iterations from the header alone."
+references:
+  - label: "AP Computer Science A CED, Topic 2.8 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+A `for` loop packages the three loop controls into one header. It is the natural choice when the number of iterations is known.
+
+## The idea
+
+```java
+for (int i = 0; i < 5; i++) {
+    System.out.print(i);
+}
+// 01234
+```
+
+Execution order: initialize once, check the condition, run the body, update, check again. The loop variable declared in the header is scoped to the loop and does not exist afterwards.
+
+Count iterations from the header:
+
+- `i = 0; i < 5; i++` runs 5 times (0–4).
+- `i = 1; i <= 5; i++` runs 5 times (1–5).
+- `i = 0; i < 10; i += 2` runs 5 times (0, 2, 4, 6, 8).
+
+The equivalent while loop moves the controls out:
+
+```java
+int i = 0;
+while (i < 5) {
+    System.out.print(i);
+    i++;
+}
+```
+
+Iterating backwards uses `i--` with a lower bound: `for (int i = 4; i >= 0; i--)`.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** What does this loop print?
+
+```java
+for (int i = 10; i > 0; i -= 3) {
+    System.out.print(i + " ");
+}
+```
+
+<Solution>
+
+`i` takes 10, 7, 4, 1, then becomes `-2` and the condition fails. Output: `10 7 4 1`. There are four iterations. Counting backwards by 3 does not land on 0, which is fine — the condition, not an exact endpoint, ends the loop.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+How many times does this run: `for (int i = 2; i <= 20; i += 4)`?
+
+<Hint>List the values.</Hint>
+
+<Answer>Five times: 2, 6, 10, 14, 18. The next value is 22, which fails the condition.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does `for (int i = 0; i < 3; i++) { }` followed by `System.out.println(i);` fail to compile?
+
+<Hint>Where is `i` declared?</Hint>
+
+<Answer>`i` is declared in the loop header, so its scope ends with the loop. Declare it before the loop if you need it afterwards.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="The update runs before the body.">
+
+The order is initialize, check, body, update, check. The update happens after each pass, which is why the first iteration uses the initial value.
+
+</Misconception>
+
+## Mastery check
+
+Write a for loop that prints every third number from 3 to 30, then rewrite it as a while loop.

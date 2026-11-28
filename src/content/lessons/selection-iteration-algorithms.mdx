@@ -1,0 +1,87 @@
+---
+title: "Implementing Selection and Iteration Algorithms"
+course: ap-computer-science-a
+unit: "2"
+topics: ["2.9"]
+objectives:
+  - "Combine loops and conditions to count, accumulate, and find extremes."
+  - "Trace an algorithm that updates state inside a loop."
+prerequisites: ["for-loops"]
+essentialQuestion: "How do a loop and a condition work together to answer a question about a sequence?"
+difficulty: core
+order: 24
+masteryCheck: "I can write and trace a loop that counts matches, sums values, or finds a maximum."
+references:
+  - label: "AP Computer Science A CED, Topic 2.9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Most exam algorithms are a loop plus a condition that updates an accumulator. There are only a few patterns, and they repeat all year.
+
+## The idea
+
+**Count** — start at 0, add 1 when a condition holds.
+
+**Sum** — start at 0, add the value when a condition holds.
+
+**Maximum** — start with the first value (or a sentinel), replace when a larger value appears.
+
+```java
+int count = 0;
+int sum = 0;
+for (int i = 0; i < values.length; i++) {
+    if (values[i] > 0) {
+        count++;
+        sum += values[i];
+    }
+}
+```
+
+The initialization is part of the algorithm. Starting a maximum at `0` is wrong when every value is negative; starting a count at `1` double-counts.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** What are `count` and `sum` after the loop, given `values = {-2, 5, 3, -1, 4}`?
+
+<Solution>
+
+Positive values are 5, 3, and 4. `count` is `3` and `sum` is `12`. The loop still visits all five elements; the condition only controls the updates. This is the key mental model: iteration decides *how many looks*, selection decides *what counts*.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+Write the initialization for a maximum of an `int` array that may contain only negative numbers.
+
+<Hint>Zero is not a safe starting point.</Hint>
+
+<Answer>Initialize with `values[0]` and loop from index 1, or use `Integer.MIN_VALUE`. Starting at 0 would incorrectly report 0 as the maximum.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A loop is meant to count even numbers but returns one too many. Give two plausible causes.
+
+<Hint>Check the condition and the counter.</Hint>
+
+<Answer>The condition may use `i % 2 != 0` instead of `== 0`, or the counter may be initialized to 1 instead of 0. Both produce a consistent off-by-one.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="The accumulator should always start at 0.">
+
+That is right for counts and sums, wrong for products (start at 1) and maxima (start at the first value or a sentinel). Choose the identity for the operation.
+
+</Misconception>
+
+## Mastery check
+
+Write an algorithm that returns the average of the positive values in an array, and state what it should do when there are none.

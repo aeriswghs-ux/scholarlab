@@ -1,0 +1,96 @@
+---
+title: "Sorting Algorithms"
+course: ap-computer-science-a
+unit: "4"
+topics: ["4.15"]
+objectives:
+  - "Trace selection sort and insertion sort step by step."
+  - "Compare their intermediate states after a given number of passes."
+prerequisites: ["searching-algorithms"]
+essentialQuestion: "What does the array look like halfway through a sort?"
+difficulty: advanced
+order: 51
+masteryCheck: "I can trace both sorts and identify the array state after k passes."
+references:
+  - label: "AP Computer Science A CED, Topic 4.15 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+The exam asks you to trace sorts, not to write them from memory. Knowing what each pass guarantees is enough.
+
+## The idea
+
+**Selection sort** repeatedly finds the smallest remaining value and swaps it into the next position. After `k` passes, the first `k` positions are final.
+
+```java
+for (int i = 0; i < arr.length - 1; i++) {
+    int min = i;
+    for (int j = i + 1; j < arr.length; j++) {
+        if (arr[j] < arr[min]) min = j;
+    }
+    int temp = arr[i]; arr[i] = arr[min]; arr[min] = temp;
+}
+```
+
+**Insertion sort** takes the next value and shifts larger sorted values right to make room. After `k` passes, the first `k + 1` positions are sorted among themselves but not final — later values can still be inserted among them.
+
+```java
+for (int i = 1; i < arr.length; i++) {
+    int key = arr[i];
+    int j = i - 1;
+    while (j >= 0 && arr[j] > key) {
+        arr[j + 1] = arr[j];
+        j--;
+    }
+    arr[j + 1] = key;
+}
+```
+
+Both are quadratic in the worst case and both sort in place.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Trace selection sort on `{5, 2, 9, 1}` after each pass.
+
+<Solution>
+
+Pass 1: smallest is 1, swap with index 0 → `{1, 2, 9, 5}`. Pass 2: smallest of the rest is 2, already in place → `{1, 2, 9, 5}`. Pass 3: smallest of the last two is 5, swap with 9 → `{1, 2, 5, 9}`. Three passes for four elements: `n - 1` passes, because the last element is correct once the others are.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+After two passes of insertion sort on `{4, 3, 2, 1}`, what is the array?
+
+<Hint>Insert each new value into the sorted prefix.</Hint>
+
+<Answer>`{2, 3, 4, 1}`. Pass 1 inserts 3 before 4; pass 2 inserts 2 at the front. The 1 is still unprocessed.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Which sort makes fewer swaps on an already sorted array?
+
+<Hint>Selection sort swaps on every pass; insertion sort shifts only when needed.</Hint>
+
+<Answer>Insertion sort: with no inversions it performs no shifts and no swaps, while selection sort still scans and may swap. Both still do quadratic comparisons.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Insertion sort's sorted prefix is final.">
+
+It is sorted but not final; later elements can be inserted into it. Only selection sort's prefix is guaranteed final after each pass.
+
+</Misconception>
+
+## Mastery check
+
+Given an array and a sort, state its contents after one pass and explain which part is guaranteed.

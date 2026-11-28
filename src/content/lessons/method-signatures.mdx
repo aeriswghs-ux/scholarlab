@@ -1,0 +1,97 @@
+---
+title: "Method Signatures and Overloading"
+course: ap-computer-science-a
+unit: "1"
+topics: ["1.9"]
+objectives:
+  - "Identify a method's signature from its header."
+  - "Explain why return type alone cannot distinguish overloaded methods."
+prerequisites: ["comments-and-documentation"]
+essentialQuestion: "How does Java know which version of a method you mean?"
+difficulty: core
+order: 9
+masteryCheck: "I can match a call to the correct overload and explain why two methods with the same name can coexist."
+references:
+  - label: "AP Computer Science A CED, Topic 1.9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+A method signature is its name plus the ordered list of its parameter types. That pair is what Java uses to pick a method at the call site.
+
+## The idea
+
+```java
+public static double average(int a, int b)     // signature: average(int, int)
+public static double average(double a, double b) // signature: average(double, double)
+```
+
+The return type and parameter names are **not** part of the signature. Two methods may share a name if their parameter lists differ in number, type, or order — that is **overloading**.
+
+```java
+average(3, 4)        // matches average(int, int)
+average(3.0, 4)      // matches average(double, double); 3.0 promotes the int
+```
+
+When no exact match exists, Java widens arguments (`int` to `double`) to find one. It does not narrow automatically, so passing a `double` where an `int` is required is a compile error.
+
+Ambiguity is a compile error too: two overloads that both require the same conversions leave Java unable to choose.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Which call compiles, and which overload runs?
+
+```java
+public static void show(int x)    { System.out.println("int"); }
+public static void show(double x) { System.out.println("double"); }
+
+show(5);
+show(5.0);
+```
+
+<Solution>
+
+`show(5)` prints `int` — an exact match beats widening. `show(5.0)` prints `double`. The rule to carry into the exam is: exact match first, then widening. Narrowing never happens implicitly, so a `double` argument can never select an `int` parameter.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+Can these two methods exist in the same class? Explain.
+
+```java
+public static int f(int x) { return x; }
+public static double f(int x) { return x; }
+```
+
+<Hint>Compare the signatures, not the return types.</Hint>
+
+<Answer>No. Both have the signature `f(int)`. Return type alone is not enough to distinguish overloads, so this is a duplicate-method compile error.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Given only `double area(double r)` and `double area(double w, double h)`, which call is valid: `area(2)` or `area(2, 3, 4)`?
+
+<Hint>Match the number of parameters, then check types.</Hint>
+
+<Answer>`area(2)` is valid: the `int` widens to `double`. `area(2, 3, 4)` is invalid because no overload takes three parameters.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Two methods can differ only by return type.">
+
+They cannot. The signature is name plus parameter types; changing only the return type creates a duplicate method.
+
+</Misconception>
+
+## Mastery check
+
+Given three overloads, predict which one runs for two calls and justify each with the exact-match-then-widening rule.

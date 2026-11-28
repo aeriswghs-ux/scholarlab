@@ -1,0 +1,92 @@
+---
+title: "APIs and Libraries"
+course: ap-computer-science-a
+unit: "1"
+topics: ["1.7"]
+objectives:
+  - "Explain what a library, package, and API specification are."
+  - "Use an import statement and read a method signature from documentation."
+prerequisites: ["compound-assignment"]
+essentialQuestion: "How do you use code someone else wrote without reading all of it?"
+difficulty: core
+order: 7
+masteryCheck: "I can decide whether an import is needed and read an API entry to call a method correctly."
+references:
+  - label: "AP Computer Science A CED, Topic 1.7 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+  - label: "Java SE 21 API documentation"
+    url: "https://docs.oracle.com/en/java/javase/21/docs/api/index.html"
+---
+
+A library is a collection of classes you can use. An API specification tells you how to use them without showing you the implementation.
+
+## The idea
+
+- A **class** defines a reference type: what data it holds and what it can do.
+- A **library** groups related classes.
+- An **API** (application programming interface) documents the public constructors and methods of those classes.
+- A **package** is a namespace inside a library, such as `java.util`.
+
+Classes in `java.lang` — including `String`, `Math`, and `Integer` — are available automatically. Anything else needs an import:
+
+```java
+import java.util.Scanner;   // needed
+// Math and String need no import
+```
+
+API entries show a return type, a name, and parameter types:
+
+```text
+int indexOf(String str)
+```
+
+Reading that line: it returns an `int`, is called `indexOf`, and takes one `String`. That signature is enough to call it correctly and to predict the type of the result.
+
+The AP exam supplies a **Java Quick Reference** containing the methods you may assume exist. You are not expected to memorize every library method, but you are expected to use the listed ones precisely — including return types.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A student writes `double root = Math.sqrt(16);` and then `int r = Math.sqrt(16);`. Which compiles?
+
+<Solution>
+
+The first compiles: `Math.sqrt` returns a `double`, so `4.0` is stored correctly. The second does not compile, because a `double` cannot be assigned to an `int` without a cast. `int r = (int) Math.sqrt(16);` works and stores `4`. This is the practical reason to read return types in the API rather than assuming a "number" comes back.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+Which of these need an import: `Math.abs(-3)`, `Scanner`, `String.length()`, `ArrayList`?
+
+<Hint>Only `java.lang` is imported automatically.</Hint>
+
+<Answer>`Math` and `String` do not need one. `Scanner` (`java.util`) and `ArrayList` (`java.util`) do.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+An API lists `boolean equals(Object obj)`. What does a call to it produce, and can you store that in an `int`?
+
+<Hint>Read the first word of the signature.</Hint>
+
+<Answer>It produces a `boolean`, so it cannot be stored in an `int` without a conversion — and none is appropriate here. Use it directly in a condition.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="An import runs the library's code.">
+
+An import only makes a class name available to the compiler. Nothing executes until you create an object or call a method.
+
+</Misconception>
+
+## Mastery check
+
+Pick two methods from the Java Quick Reference, state each return type, and write a correct call for each.

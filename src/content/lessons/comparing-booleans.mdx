@@ -1,0 +1,93 @@
+---
+title: "Comparing Boolean Expressions"
+course: ap-computer-science-a
+unit: "2"
+topics: ["2.6"]
+objectives:
+  - "Determine when two boolean expressions are equivalent."
+  - "Apply De Morgan's laws to negate a compound condition."
+prerequisites: ["compound-boolean-expressions"]
+essentialQuestion: "How do you know two different-looking conditions mean the same thing?"
+difficulty: advanced
+order: 21
+masteryCheck: "I can negate any compound condition correctly and prove two conditions equivalent with a truth table."
+references:
+  - label: "AP Computer Science A CED, Topic 2.6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Two boolean expressions are equivalent when they produce the same value for every possible input. The exam asks you to recognize equivalents without running code.
+
+## The idea
+
+De Morgan's laws turn negation inside out:
+
+- `!(a && b)` is equivalent to `!a || !b`
+- `!(a || b)` is equivalent to `!a && !b`
+
+Negating a comparison also flips its operator:
+
+| Original | Negation |
+| --- | --- |
+| `x > 5` | `x <= 5` |
+| `x < 5` | `x >= 5` |
+| `x == y` | `x != y` |
+
+Two traps: `!(x > 5)` is **not** `x < 5`, and `!(a && b)` is **not** `!a && !b`.
+
+Truth tables settle equivalence. With two variables there are four rows; if the columns match in every row, the expressions are equivalent.
+
+`b == true` is legal but redundant; use `b`. Similarly, `b == false` is `!b`.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A guard rejects a login when the username is empty or the password is wrong: `if (!(name.length() > 0 && correct))`. Rewrite it without the outer `!`.
+
+<Solution>
+
+By De Morgan, the negation becomes `name.length() <= 0 || !correct`. So the condition is:
+
+```java
+if (name.length() <= 0 || !correct) {
+```
+
+Check the boundary: `!(length > 0)` is `length <= 0`, which includes the empty string. Writing `length < 0` would *not* reject an empty username, because length is never negative.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+Simplify `!(x >= 10 && y != 3)`.
+
+<Hint>Negate each part and flip `&&` to `||`.</Hint>
+
+<Answer>`x < 10 || y == 3`. Both the operators and the comparisons flip.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Are `a || b` and `!(!a && !b)` equivalent?
+
+<Hint>Apply De Morgan to the inner expression.</Hint>
+
+<Answer>Yes. `!(!a && !b)` becomes `!!a || !!b`, which is `a || b`.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="`!(a && b)` means `!a && !b`.">
+
+That is the negation of `a || b`, not `a && b`. De Morgan flips the operator: `!(a && b)` is `!a || !b`.
+
+</Misconception>
+
+## Mastery check
+
+Write the negation of `age >= 16 && (permit || supervised)` and simplify it fully.

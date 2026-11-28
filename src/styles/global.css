@@ -47,6 +47,8 @@
   --marker-wash: color-mix(in srgb, #ffd84d 92%, transparent);
   --warn: #a63c22;
   --warn-soft: #fdeee8;
+  --code-bg: #141a2e;
+  --code-ink: #f2f0e8;
   --shadow: rgba(20, 26, 46, 0.14);
   --font-display-stack: "Bricolage Grotesque", "Archivo", "Helvetica Neue", Arial, system-ui, sans-serif;
   --font-sans-stack: "Archivo", "Helvetica Neue", Arial, system-ui, sans-serif;
@@ -71,6 +73,8 @@
   --marker-wash: color-mix(in srgb, #ffd84d 34%, transparent);
   --warn: #ffb199;
   --warn-soft: #3a211a;
+  --code-bg: #0a0d17;
+  --code-ink: #e9e7de;
   --shadow: rgba(0, 0, 0, 0.55);
   color-scheme: dark;
 }
@@ -84,6 +88,7 @@
 [data-subject="english"] { --subject: #9c2368; }
 [data-subject="engineering"] { --subject: #5c6b00; }
 [data-subject="economics"] { --subject: #96610a; }
+[data-subject="computer-science"] { --subject: #0f766e; }
 [data-subject="research"] { --subject: #4b5568; }
 [data-subject="aerospace"] { --subject: #0c5f8a; }
 [data-subject="independent-research"] { --subject: #4b5568; }
@@ -96,6 +101,7 @@
 .dark [data-subject="english"] { --subject: #ff9ad2; }
 .dark [data-subject="engineering"] { --subject: #cbdc6a; }
 .dark [data-subject="economics"] { --subject: #f0c164; }
+.dark [data-subject="computer-science"] { --subject: #5eead4; }
 .dark [data-subject="research"] { --subject: #b3bdd1; }
 .dark [data-subject="aerospace"] { --subject: #6fc3e8; }
 .dark [data-subject="independent-research"] { --subject: #b3bdd1; }
@@ -518,6 +524,26 @@ button.mono-tag:hover {
   background: var(--panel);
   padding: 0.1em 0.35em;
   border-radius: 5px;
+}
+
+.lesson-body pre {
+  background: var(--code-bg);
+  color: var(--code-ink);
+  padding: 1rem 1.1rem;
+  border-radius: 0.85rem;
+  overflow-x: auto;
+  margin: 1.25rem 0;
+  font-size: 0.875rem;
+  line-height: 1.65;
+  tab-size: 4;
+}
+
+.lesson-body pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+  border-radius: 0;
+  font-size: inherit;
 }
 
 .lesson-body .katex-display {

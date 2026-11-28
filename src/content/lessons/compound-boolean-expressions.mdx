@@ -1,0 +1,90 @@
+---
+title: "Compound Boolean Expressions"
+course: ap-computer-science-a
+unit: "2"
+topics: ["2.5"]
+objectives:
+  - "Combine conditions with &&, ||, and !."
+  - "Apply short-circuit evaluation to avoid errors and predict side effects."
+prerequisites: ["nested-ifs"]
+essentialQuestion: "How can one condition depend on another safely?"
+difficulty: core
+order: 20
+masteryCheck: "I can evaluate a mixed && and || expression in the right order and explain short-circuiting."
+references:
+  - label: "AP Computer Science A CED, Topic 2.5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Compound conditions let one expression encode several requirements. The operators are `&&` (and), `||` (or), and `!` (not).
+
+## The idea
+
+`&&` is true only when both sides are true. `||` is true when at least one side is true. `!` flips a boolean.
+
+`&&` binds more tightly than `||`, so `a || b && c` means `a || (b && c)`. Parenthesize when you mean something else.
+
+Java uses **short-circuit evaluation**:
+
+```java
+if (name != null && name.length() > 0) {
+    System.out.println("ok");
+}
+```
+
+If `name` is `null`, the left side is false and the right side is never evaluated, so no `NullPointerException`. Reversing the order would crash. This is the standard safe-guard pattern, and the exam tests it.
+
+With `||`, a true left side skips the right side for the same reason.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Evaluate `true || false && false`, then `(true || false) && false`.
+
+<Solution>
+
+`&&` runs first in the first expression: `false && false` is `false`, so `true || false` is `true`. With parentheses, `true || false` is `true`, then `true && false` is `false`. The two expressions differ, which is exactly why precedence questions appear on the exam.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+A student writes `if (name.length() > 0 && name != null)`. What can go wrong?
+
+<Hint>Which side runs first?</Hint>
+
+<Answer>If `name` is `null`, `name.length()` is evaluated first and throws `NullPointerException`. Put the null check first: `name != null && name.length() > 0`.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Simplify `!(x > 5)`.
+
+<Hint>Negate the comparison.</Hint>
+
+<Answer>`x <= 5`. Negating "greater than" gives "less than or equal to", not "less than".</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Both sides of `&&` always execute.">
+
+They do not. Short-circuiting means the right side may never run, which is both a safety feature and a source of surprising results if the right side has side effects.
+
+</Misconception>
+
+<Misconception claim="`!` distributes over `&&` without changing the operator.">
+
+`!(a && b)` is `!a || !b`, not `!a && !b`. De Morgan's laws flip the operator as well as the terms.
+
+</Misconception>
+
+## Mastery check
+
+Write a validity check that is safe for a possibly-null String and explain the order you chose.

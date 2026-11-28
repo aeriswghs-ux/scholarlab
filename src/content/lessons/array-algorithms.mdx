@@ -1,0 +1,102 @@
+---
+title: "Implementing Array Algorithms"
+course: ap-computer-science-a
+unit: "4"
+topics: ["4.5"]
+objectives:
+  - "Implement search, count, sum, and extreme-value algorithms on arrays."
+  - "Shift, reverse, and build new arrays without losing data."
+prerequisites: ["array-traversals"]
+essentialQuestion: "What changes when the same algorithm has to modify the array instead of just read it?"
+difficulty: advanced
+order: 41
+masteryCheck: "I can implement a shift and a reverse correctly and explain the direction that avoids overwriting."
+references:
+  - label: "AP Computer Science A CED, Topic 4.5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Array algorithms combine a traversal with an accumulator, a comparison, or a write. The write direction is where most bugs live.
+
+## The idea
+
+**Linear search** returns the first matching index or `-1`:
+
+```java
+public static int find(int[] arr, int target) {
+    for (int i = 0; i < arr.length; i++) {
+        if (arr[i] == target) return i;
+    }
+    return -1;
+}
+```
+
+**Shift left** removes the element at `index` by moving later elements down:
+
+```java
+for (int i = index; i < arr.length - 1; i++) {
+    arr[i] = arr[i + 1];
+}
+arr[arr.length - 1] = 0;   // clear the duplicate at the end
+```
+
+Shifting left goes forward; shifting right must go backward, or each write overwrites the value you still need.
+
+**Reverse** swaps symmetric pairs and stops at the middle:
+
+```java
+for (int i = 0; i < arr.length / 2; i++) {
+    int temp = arr[i];
+    arr[i] = arr[arr.length - 1 - i];
+    arr[arr.length - 1 - i] = temp;
+}
+```
+
+Running the swap past the midpoint would undo the work.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** An array has a duplicate value at index 2. Explain why `for (int i = 2; i < arr.length - 1; i++) arr[i + 1] = arr[i];` is wrong, and fix it.
+
+<Solution>
+
+That loop copies each element to the right, overwriting the next value before it is read: `arr[3] = arr[2]`, then `arr[4] = arr[3]` (which now holds the old `arr[2]`). The result is a run of copies. For a left shift, copy from the right: `arr[i] = arr[i + 1]`, moving each later element one position down.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+Why does the reverse loop stop at `arr.length / 2`?
+
+<Hint>What happens if you swap pairs twice?</Hint>
+
+<Answer>Swapping pairs twice restores the original order. Stopping at the midpoint swaps each pair exactly once; for odd lengths the middle element is already in place.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Write the condition for a loop that counts values greater than the average of the array.
+
+<Hint>You need the average first, then a second pass.</Hint>
+
+<Answer>Compute `sum` and `average` in one pass, then use `if (arr[i] > average) count++;` in a second pass. The comparison must happen after the average is known.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="An array can grow to fit a new element.">
+
+Its length is fixed at creation. Adding an element means building a larger array or using `ArrayList`.
+
+</Misconception>
+
+## Mastery check
+
+Write a method that removes the first occurrence of a value by shifting, and explain the final element's value.

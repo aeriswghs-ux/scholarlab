@@ -1,0 +1,101 @@
+---
+title: "Methods: Passing and Returning Object References"
+course: ap-computer-science-a
+unit: "3"
+topics: ["3.6"]
+objectives:
+  - "Trace how object parameters alias the caller's object."
+  - "Distinguish reassigning a parameter from mutating the object."
+prerequisites: ["writing-methods"]
+essentialQuestion: "When a method receives an object, what exactly did it receive?"
+difficulty: advanced
+order: 33
+masteryCheck: "I can predict whether a method call changes the caller's object and explain why."
+references:
+  - label: "AP Computer Science A CED, Topic 3.6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Java passes everything by value. For objects, the value passed is a copy of the **reference**, which is why the method and the caller can end up looking at the same object.
+
+## The idea
+
+```java
+public static void reset(Counter c) {
+    c.setValue(0);       // changes the caller's object
+}
+
+public static void replace(Counter c) {
+    c = new Counter(99); // changes only the local parameter
+}
+```
+
+After `reset`, the caller sees 0. After `replace`, the caller still sees the original object, because the parameter was reassigned to a new reference and that assignment never left the method.
+
+The same rule explains why a `String` parameter cannot be modified in place: `String` is immutable, so any "change" creates a new object and reassigning the local reference does nothing to the caller.
+
+A method can return a reference, which is how you hand an object back:
+
+```java
+public static Counter copy(Counter c) {
+    return new Counter(c.getValue());
+}
+```
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** What does this print?
+
+```java
+int[] data = {3, 1, 4};
+change(data);
+System.out.println(data[0]);
+
+public static void change(int[] arr) {
+    arr[0] = 9;
+    arr = new int[] {0, 0, 0};
+}
+```
+
+<Solution>
+
+It prints `9`. `arr[0] = 9` mutates the array object the caller also references. The later reassignment points the local parameter at a new array, but the caller's reference is untouched. Mutation travels back; reassignment does not.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+A method takes a `Counter` and calls `c.increment()`. Does the caller see the change?
+
+<Hint>Was the object mutated or the reference reassigned?</Hint>
+
+<Answer>Yes. `increment()` changes the object both references point to. Only reassigning the parameter would be invisible to the caller.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why can a method not change the contents of a `String` argument?
+
+<Hint>What does immutability mean for the object the parameter points at?</Hint>
+
+<Answer>`String` objects cannot be modified. Operations such as concatenation create a new object, and the method's local reference to it is discarded on return.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Objects are passed by reference, so methods can replace the caller's object.">
+
+The reference is passed by value. The method can mutate the object, but reassigning its parameter does not change the caller's variable.
+
+</Misconception>
+
+## Mastery check
+
+Explain the difference between mutating an object parameter and reassigning it, with one example of each.

@@ -1,0 +1,93 @@
+---
+title: "The this Keyword"
+course: ap-computer-science-a
+unit: "3"
+topics: ["3.9"]
+objectives:
+  - "Use this to refer to the current object's fields and methods."
+  - "Resolve shadowing with this and chain constructors with this(...)."
+prerequisites: ["scope-and-access"]
+essentialQuestion: "How does an object refer to itself?"
+difficulty: advanced
+order: 36
+masteryCheck: "I can use this to disambiguate a parameter from a field and predict when it is required."
+references:
+  - label: "AP Computer Science A CED, Topic 3.9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+`this` is a reference to the object whose method is currently running. It is how an object names itself.
+
+## The idea
+
+```java
+public class Player {
+    private String name;
+    private int score;
+
+    public Player(String name) {
+        this.name = name;       // field = parameter
+    }
+
+    public void addPoints(int amount) {
+        this.score += amount;   // not required, but explicit
+    }
+
+    public Player copy() {
+        return new Player(this.name);
+    }
+}
+```
+
+`this` is **required** when a parameter or local variable shadows the field you mean. Without it, `name = name` assigns the parameter to itself and leaves the field null.
+
+`this` is **optional** for method calls and unshadowed fields. Style guides differ on whether to write it always; the exam cares that you can tell when removing it changes the program.
+
+`this(...)` inside a constructor calls another constructor of the same class and must be the first statement.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A constructor is written `public Point(int x, int y) { x = x; y = y; }`. What state is the object in, and why?
+
+<Solution>
+
+Both fields keep their default value `0`. Each assignment sets the parameter to itself; the fields are never touched because the parameters shadow them. The fix is `this.x = x; this.y = y;`. This is the canonical shadowing bug.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+What is wrong with `public Student(String name) { this(name, 0); name = name; }`?
+
+<Hint>Constructor chaining has a placement rule.</Hint>
+
+<Answer>`this(...)` must be the first statement, so placing it first is correct; the following `name = name;` does nothing useful because it assigns the parameter to itself. The chained constructor already sets the name.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does `this` refer to the class or to an object?
+
+<Hint>How many objects can call the same method?</Hint>
+
+<Answer>To the current object. Each call gets its own `this` referring to the instance whose method was invoked.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="`this` is only needed in constructors.">
+
+It is needed wherever a local name shadows a field — constructors, setters, and any method with a colliding parameter. It is also useful for passing the current object to another method.
+
+</Misconception>
+
+## Mastery check
+
+Write a setter that uses `this` to resolve shadowing, and explain what would happen without it.

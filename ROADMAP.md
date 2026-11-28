@@ -60,10 +60,12 @@ Phases follow the project specification. Completed items are marked.
 - [x] AP Precalculus (registry, course map, and 44 lessons)
 - [x] AP Microeconomics (registry, course map, and 36 lessons)
 - [x] AP Macroeconomics (registry, course map, and 42 lessons)
+- [x] AP Computer Science A (registry, course map, and 53 lessons against the
+      Fall 2025 four-unit CED)
 - [x] SEO foundation: canonical URLs, Open Graph and Twitter metadata, JSON-LD
       (Organization, WebSite, Course, LearningResource, BreadcrumbList),
       generated robots.txt, sitemap priorities, and keyword-rich course/lesson pages
-- [ ] AP Biology, AP Computer Science A, AP World History, SAT prep
+- [ ] AP Biology, AP World History, SAT prep
       (registry already supports adding courses without core changes)
 
 ## Phase 7 — Research academy

@@ -1,0 +1,103 @@
+---
+title: "Assignment Statements and Input"
+course: ap-computer-science-a
+unit: "1"
+topics: ["1.4"]
+objectives:
+  - "Trace assignment statements, including chained assignments."
+  - "Read numbers and text from the console with Scanner."
+prerequisites: ["expressions-and-output"]
+essentialQuestion: "How does a value get into a variable, and where does input come from?"
+difficulty: introductory
+order: 4
+masteryCheck: "I can trace a sequence of assignments and read mixed numeric and text input without leaving the buffer in a bad state."
+references:
+  - label: "AP Computer Science A CED, Topic 1.4 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+  - label: "Scanner — Java SE 21 API"
+    url: "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Scanner.html"
+---
+
+Assignment stores a value. Input is how a program gets values it did not already know.
+
+## The idea
+
+`=` evaluates the right side, then stores it in the variable on the left. Assignments are right-associative, so `a = b = 5;` stores `5` in `b`, then copies `b` into `a`.
+
+Reading input uses `Scanner`:
+
+```java
+import java.util.Scanner;
+
+Scanner in = new Scanner(System.in);
+System.out.print("How old are you? ");
+int age = in.nextInt();
+double height = in.nextDouble();
+in.nextLine();                  // consume the rest of the line
+String name = in.nextLine();
+```
+
+`nextInt()` and `nextDouble()` read a token and stop before the newline. `nextLine()` reads everything up to and including the newline. Calling `nextLine()` immediately after a number therefore returns an empty string unless you consume the leftover newline first.
+
+`Integer.parseInt("42")` converts text to an `int` when input arrives as a `String`, for example from `nextLine()` or a command-line argument.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A program asks for a birth year as text, then prints the age in 2030. Write the input and output lines, and explain why `nextLine()` is the safer choice here.
+
+<Solution>
+
+```java
+System.out.print("Birth year: ");
+String raw = in.nextLine();
+int year = Integer.parseInt(raw.trim());
+System.out.println("In 2030 you will be " + (2030 - year));
+```
+
+`nextLine()` reads the whole line, including spaces the user accidentally types, and leaves the buffer clean for the next read. `nextInt()` would work too, but it leaves the newline behind and a later `nextLine()` would return `""`.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+What is stored in `x` and `y` after this code runs?
+
+```java
+int x = 3;
+int y = 4;
+x = y;
+y = x;
+```
+
+<Hint>Trace one line at a time; assignment replaces, it does not swap.</Hint>
+
+<Answer>Both are `4`. `x = y` copies 4 into `x`, then `y = x` copies the same 4 back into `y`. Swapping requires a temporary variable.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A student reads an age with `nextInt()` and then immediately calls `nextLine()` for a name, which comes back empty. Give the smallest fix.
+
+<Hint>What character did `nextInt()` leave unread?</Hint>
+
+<Answer>Add `in.nextLine();` immediately after `nextInt()` to consume the rest of that line, then call `nextLine()` again for the name.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="`=` checks whether two values are equal.">
+
+In Java, `=` assigns and `==` compares. Using `=` in a condition is a compile error for booleans and a silent bug for other types.
+
+</Misconception>
+
+## Mastery check
+
+Write a short program that reads two integers and prints their sum, difference, product, and quotient with a decimal result.

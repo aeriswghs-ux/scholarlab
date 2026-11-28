@@ -1,0 +1,104 @@
+---
+title: "Implementing 2D Array Algorithms"
+course: ap-computer-science-a
+unit: "4"
+topics: ["4.13"]
+objectives:
+  - "Compute row and column summaries."
+  - "Search a 2D array and count neighbours correctly."
+prerequisites: ["2d-array-traversals"]
+essentialQuestion: "How do you keep a per-row result separate from a per-column one?"
+difficulty: advanced
+order: 49
+masteryCheck: "I can write row sums and column sums and explain why their loop orders differ."
+references:
+  - label: "AP Computer Science A CED, Topic 4.13 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Most 2D algorithms are one of three shapes: per-row, per-column, or whole-grid.
+
+## The idea
+
+**Per-row sum** — reset the accumulator inside the outer loop:
+
+```java
+for (int r = 0; r < grid.length; r++) {
+    int sum = 0;
+    for (int c = 0; c < grid[r].length; c++) {
+        sum += grid[r][c];
+    }
+    System.out.println("Row " + r + ": " + sum);
+}
+```
+
+**Per-column sum** — outer loop over columns; the accumulator resets per column, and the inner loop walks rows.
+
+**Whole-grid maximum** — one accumulator initialized from `grid[0][0]`; the visit order does not matter.
+
+The classic bug is placing the accumulator outside the loop that should reset it. Row sums become cumulative totals, and each printed value includes all previous rows.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Write a method that returns the column index with the largest sum.
+
+<Solution>
+
+```java
+public static int largestColumn(int[][] grid) {
+    int best = 0;
+    int bestSum = Integer.MIN_VALUE;
+    for (int c = 0; c < grid[0].length; c++) {
+        int sum = 0;
+        for (int r = 0; r < grid.length; r++) {
+            sum += grid[r][c];
+        }
+        if (sum > bestSum) {
+            bestSum = sum;
+            best = c;
+        }
+    }
+    return best;
+}
+```
+
+`Integer.MIN_VALUE` makes the first column win even when every sum is negative. Using `0` would return column 0 incorrectly.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+Why is `grid[0][0]` a better initialization for a grid maximum than `0`?
+
+<Hint>What if every value is negative?</Hint>
+
+<Answer>`grid[0][0]` is guaranteed to be an element, so the maximum is correct even for all-negative grids. Starting at 0 would report a value that may not exist in the grid.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+How would you count how many cells are greater than the average of the whole grid?
+
+<Hint>Two passes are needed.</Hint>
+
+<Answer>First compute the total and average with one nested traversal, then traverse again counting `grid[r][c] > average`. The average must be known before the comparison.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Row sums and column sums use the same loop order.">
+
+Row sums keep the row outer and reset per row; column sums keep the column outer. Swapping without moving the reset produces wrong totals.
+
+</Misconception>
+
+## Mastery check
+
+Write a method that returns the sum of a given row and a method that returns the sum of a given column.

@@ -1,0 +1,107 @@
+---
+title: "Using Text Files"
+course: ap-computer-science-a
+unit: "4"
+topics: ["4.6"]
+objectives:
+  - "Read a text file line by line with Scanner and File."
+  - "Handle file-not-found errors and end-of-file correctly."
+prerequisites: ["array-algorithms"]
+essentialQuestion: "How does a program read data that was not typed in while it runs?"
+difficulty: core
+order: 42
+masteryCheck: "I can write a loop that reads every line of a file and explain the checked exception."
+references:
+  - label: "AP Computer Science A CED, Topic 4.6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+  - label: "File — Java SE 21 API"
+    url: "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/io/File.html"
+---
+
+A file is storage that survives after the program stops. Reading it lets a program work with data larger than a hand-typed test case.
+
+## The idea
+
+```java
+import java.io.File;
+import java.io.FileNotFoundException;
+import java.util.Scanner;
+
+public static int countLines(String path) throws FileNotFoundException {
+    Scanner in = new Scanner(new File(path));
+    int count = 0;
+    while (in.hasNextLine()) {
+        in.nextLine();
+        count++;
+    }
+    in.close();
+    return count;
+}
+```
+
+Key points:
+
+- `new File(path)` names the file; `new Scanner(file)` opens it for reading.
+- `hasNextLine()` checks before reading, so the loop handles an empty file and stops at the end.
+- `nextLine()` returns the whole line as a `String`; parse numbers with `Integer.parseInt` or `Double.parseDouble`.
+- `FileNotFoundException` is a checked exception: the method must declare `throws` or handle it.
+- Call `close()` when finished so the operating system releases the file.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A file has one integer per line. Write code that sums them and explain what happens on a blank line.
+
+<Solution>
+
+```java
+Scanner in = new Scanner(new File("numbers.txt"));
+int sum = 0;
+while (in.hasNextLine()) {
+    String line = in.nextLine().trim();
+    if (line.length() > 0) {
+        sum += Integer.parseInt(line);
+    }
+}
+in.close();
+```
+
+A blank line would make `parseInt` throw `NumberFormatException`, so it is skipped explicitly. `trim()` also removes stray whitespace that would otherwise break the parse.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+Why is `while (in.hasNext())` often safer than a fixed-count loop?
+
+<Hint>What happens if the file has fewer lines than expected?</Hint>
+
+<Answer>`hasNext()` reflects the actual file contents. A fixed count can read past the end (throwing an exception) or stop early and silently miss data.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What does `throws FileNotFoundException` do?
+
+<Hint>Is this exception checked or unchecked?</Hint>
+
+<Answer>It declares that the method may fail with that checked exception, so callers must handle or declare it. Without it, code that opens a file does not compile.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="`Scanner` can read a file without an import.">
+
+`Scanner` is in `java.util` and `File` is in `java.io`; both need imports. Only `java.lang` is automatic.
+
+</Misconception>
+
+## Mastery check
+
+Write a method that reads a file of names and returns how many are longer than five characters.

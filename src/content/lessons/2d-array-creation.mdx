@@ -1,0 +1,84 @@
+---
+title: "2D Array Creation and Access"
+course: ap-computer-science-a
+unit: "4"
+topics: ["4.11"]
+objectives:
+  - "Create rectangular 2D arrays and access elements by row and column."
+  - "Use length for rows and length of a row for columns."
+prerequisites: ["arraylist-algorithms"]
+essentialQuestion: "How is a table stored when the language only has one-dimensional arrays?"
+difficulty: core
+order: 47
+masteryCheck: "I can create a 2D array, explain its default values, and index the last element correctly."
+references:
+  - label: "AP Computer Science A CED, Topic 4.11 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+A 2D array is an array of arrays. That single fact explains indexing, lengths, and traversal order.
+
+## The idea
+
+```java
+int[][] grid = new int[3][4];      // 3 rows, 4 columns, all zeros
+int[][] scores = { {90, 85}, {72, 88}, {95, 91} };
+
+grid[0][0] = 5;
+int last = scores[scores.length - 1][scores[0].length - 1];  // 91
+```
+
+- `grid.length` is the number of **rows**.
+- `grid[0].length` is the number of **columns**.
+- The first index selects a row; the second selects a position in that row.
+
+A 2D array created with `new` fills with defaults: `0`, `0.0`, `false`, or `null`.
+
+The AP course covers only **rectangular** arrays — every row has the same length. Non-rectangular arrays are excluded, so `grid[0].length` is a safe column count.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** What is `scores[1][0]`, and what does `scores[1]` refer to?
+
+<Solution>
+
+`scores[1][0]` is `72` — row 1, column 0. `scores[1]` refers to the entire second row, the 1D array `{72, 88}`. You can pass that row to a method expecting `int[]`, which is why "array of arrays" is more accurate than "grid".
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+How many elements does `new int[2][5]` hold, and what is `arr[1][3]` initially?
+
+<Hint>Multiply rows by columns.</Hint>
+
+<Answer>Ten elements; `arr[1][3]` is `0` because `new` fills with defaults.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is `grid[0].length` used instead of `grid.length` for the column count?
+
+<Hint>What does each `length` measure?</Hint>
+
+<Answer>`grid.length` is the number of rows; `grid[0].length` is the length of one row, which is the column count for a rectangular array.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="`new int[3][4]` creates 3 columns and 4 rows.">
+
+The first dimension is rows. `new int[3][4]` is 3 rows of 4 columns.
+
+</Misconception>
+
+## Mastery check
+
+Create a 2-by-3 array, set the bottom-right element, and print it using expressions for both indices.

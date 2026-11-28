@@ -1,0 +1,84 @@
+---
+title: "Abstraction and Program Design"
+course: ap-computer-science-a
+unit: "3"
+topics: ["3.1"]
+objectives:
+  - "Identify attributes and behaviors for a class from a scenario."
+  - "Explain how data and procedural abstraction reduce complexity."
+prerequisites: ["runtime-analysis"]
+essentialQuestion: "How do you decide what belongs in a class before writing any code?"
+difficulty: core
+order: 28
+masteryCheck: "I can turn a scenario into a class design with private data and public behavior."
+references:
+  - label: "AP Computer Science A CED, Topic 3.1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Abstraction means hiding detail that does not matter for the current question. In object-oriented design, it means naming the data and behavior a program needs, then hiding how they are implemented.
+
+## The idea
+
+- **Data abstraction** gives data a name and a type without exposing its representation. A `Student` has a `gpa`, not "three doubles and a list".
+- **Procedural abstraction** gives a process a name. `average()` hides the loop and the division.
+- An **attribute** is data defined in the class. An **instance variable** is unique per object; a **class variable** is shared.
+
+Design usually starts from nouns and verbs in the scenario:
+
+| Scenario phrase | Design element |
+| --- | --- |
+| "each ticket has a price" | private `double price` |
+| "a ticket can be discounted" | public `void applyDiscount(double rate)` |
+| "two tickets are equal if same seat" | public `boolean equals(...)` |
+
+A useful design keeps instance variables `private` and exposes only the operations other classes need. That boundary is what lets you change the implementation later without breaking callers.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Design a `Locker` class for a school scenario where each locker has a number, a combination, and can be opened or closed. List attributes and behaviors, and say what should be private.
+
+<Solution>
+
+Attributes: `private int number`, `private String combination`, `private boolean open`. Behaviors: `public boolean open(String combo)` returns whether the attempt succeeded, `public void close()`, and `public int getNumber()`.
+
+Keep the combination private: no getter, because exposing it defeats the abstraction. The methods form the contract; the fields are implementation. `open` returning a boolean lets the caller react without knowing how the comparison is done.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+A scenario says "a playlist has songs and can shuffle." Which is the attribute and which is the behavior?
+
+<Hint>Nouns suggest data; verbs suggest methods.</Hint>
+
+<Answer>The songs collection is the attribute; `shuffle()` is the behavior. The shuffle algorithm is hidden behind the method name.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is a `public` instance variable usually a design problem?
+
+<Hint>What happens if its type or representation changes later?</Hint>
+
+<Answer>Any other class can read or change it directly, so changing its type or meaning breaks all of them. Private fields with public methods keep that dependency behind a controllable boundary.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Abstraction means writing less code.">
+
+It means exposing less *detail*, not necessarily less code. A well-abstracted class may have more lines, but callers depend on a smaller, stabler surface.
+
+</Misconception>
+
+## Mastery check
+
+Design a class for a food order with three attributes and three behaviors, marking which are public.

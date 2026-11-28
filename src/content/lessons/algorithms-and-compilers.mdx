@@ -1,0 +1,102 @@
+---
+title: "Algorithms, Programs, and Compilers"
+course: ap-computer-science-a
+unit: "1"
+topics: ["1.1"]
+objectives:
+  - "Define an algorithm and distinguish it from a program."
+  - "Describe the compile-and-run pipeline for Java."
+  - "Tell a syntax error from a logic error."
+prerequisites: []
+essentialQuestion: "What has to happen between writing a line of Java and seeing it run?"
+difficulty: introductory
+order: 1
+masteryCheck: "I can explain why Java compiles to bytecode and classify a failure as a syntax, runtime, or logic error."
+references:
+  - label: "AP Computer Science A CED, Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+  - label: "Java SE 21 API documentation"
+    url: "https://docs.oracle.com/en/java/javase/21/docs/api/index.html"
+---
+
+An algorithm is a finite sequence of unambiguous steps that solves a problem. A program is that algorithm written in a language a machine can execute. The distinction matters on the exam: you are often asked what an algorithm *does*, separately from whether the Java code compiles.
+
+## The idea
+
+Algorithms are described in terms of **sequencing**, **selection**, and **iteration**. Every program you write this year is built from those three ideas plus data.
+
+Java is compiled to **bytecode**, not directly to machine code:
+
+```java
+// Hello.java
+public class Hello {
+    public static void main(String[] args) {
+        System.out.println("Hello, world!");
+    }
+}
+```
+
+Running `javac Hello.java` produces `Hello.class`, which the Java Virtual Machine executes. That is why the same `.class` file can run on different operating systems: the JVM translates bytecode for the local machine.
+
+Three kinds of failure are worth naming precisely:
+
+- **Syntax error** — the code cannot compile. A missing semicolon, an unmatched brace, a misspelled keyword.
+- **Runtime error** — the code compiles but fails while running. An array index out of bounds, division by zero for integers.
+- **Logic error** — the code runs and produces the wrong answer. Nothing crashes; the reasoning is wrong.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A student writes `average = total / count;` where `total` and `count` are both `int`, and is surprised that `(7, 2)` gives `3` instead of `3.5`. Classify the error and fix it.
+
+<Solution>
+
+This is a **logic error**, not a syntax error: the program compiles and runs, but integer division discards the fractional part. Java evaluates `int / int` as an `int`, so `7 / 2` is `3`.
+
+Two correct fixes: declare `total` as a `double`, or force the division into floating point with `average = (double) total / count;`. Note that `(double) (total / count)` would be too late — the integer division already happened inside the parentheses.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A program prints `null` for every student name because it reads names after reading an integer with `Scanner`. Is that a syntax error, a runtime error, or a logic error?
+
+<Hint>The program compiles and does not crash. Ask what `nextInt()` leaves in the input buffer.</Hint>
+
+<Answer>A logic error. `nextInt()` consumes the number but leaves the newline, so the following `nextLine()` reads an empty string. The fix is to consume the leftover newline, for example with an extra `nextLine()` call.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Explain in one sentence why a `.class` file cannot simply be run on any machine without a JVM.
+
+<Hint>Bytecode is an intermediate representation, not native machine code.</Hint>
+
+<Answer>Bytecode is not native to any processor; the JVM must translate it into machine instructions for the host, which is exactly what makes the same bytecode portable.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Misconceptions
+
+<Misconception claim="If the code compiles, the algorithm is correct.">
+
+Compiling only proves the code follows Java's grammar. A compiled program can still divide when it should multiply, loop one time too many, or lose precision in integer division. The AP exam tests reading behaviour, not just syntax.
+
+</Misconception>
+
+<Misconception claim="Algorithms must be written in code.">
+
+An algorithm can be written in pseudocode or plain English. The CED frequently asks you to describe an algorithm before implementing it, because the design decision is separate from the Java syntax.
+
+</Misconception>
+
+## Mastery check
+
+Take a two-line program that computes a discounted price, and describe one syntax error, one runtime error, and one logic error it could contain.

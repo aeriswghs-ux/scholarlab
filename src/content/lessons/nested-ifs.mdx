@@ -1,0 +1,102 @@
+---
+title: "Nested if Statements"
+course: ap-computer-science-a
+unit: "2"
+topics: ["2.4"]
+objectives:
+  - "Trace nested selection, including which else belongs to which if."
+  - "Simplify nested conditions when they are equivalent to a compound condition."
+prerequisites: ["if-statements"]
+essentialQuestion: "When does a decision depend on a previous decision?"
+difficulty: core
+order: 19
+masteryCheck: "I can trace a nested if exactly and rewrite an equivalent compound condition."
+references:
+  - label: "AP Computer Science A CED, Topic 2.4 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Nesting puts one selection inside another. The inner decision only exists on the path that reaches it.
+
+## The idea
+
+```java
+if (age >= 16) {
+    if (hasPermit) {
+        canDrive = true;
+    } else {
+        canDrive = false;
+    }
+}
+```
+
+The inner `else` binds to the nearest unmatched `if`. That is why braces matter: without them, an `else` can attach to the wrong condition and change the logic.
+
+Nested selection is often equivalent to a compound condition:
+
+```java
+if (age >= 16 && hasPermit) {
+    canDrive = true;
+}
+```
+
+The versions differ when the inner branch has its own `else`. The nested form can do something different for "old enough but no permit", while the compound form simply skips.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Trace the output for `x = 4`.
+
+```java
+if (x > 0) {
+    if (x % 2 == 0) {
+        System.out.println("positive even");
+    } else {
+        System.out.println("positive odd");
+    }
+} else {
+    System.out.println("not positive");
+}
+```
+
+<Solution>
+
+`x > 0` is true, so the inner block runs. `4 % 2` is `0`, so the inner condition is true and the output is `positive even`. The outer `else` is skipped entirely. Note that the inner `else` belongs to the inner `if`, not the outer one.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+For `x = -3`, what prints in the example above?
+
+<Hint>Evaluate the outer condition first.</Hint>
+
+<Answer>`not positive`. The outer condition is false, so neither inner branch is reached.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Rewrite this as a single compound condition: `if (a) { if (b) { run(); } }`.
+
+<Hint>`&&` expresses "both must hold".</Hint>
+
+<Answer>`if (a && b) { run(); }`. The compound form is equivalent because the inner block contains no `else`.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Indentation decides which `if` an `else` belongs to.">
+
+Java ignores indentation. The `else` binds to the nearest preceding unmatched `if`, which is why braces are the reliable way to express intent.
+
+</Misconception>
+
+## Mastery check
+
+Write a nested decision for a password check, then state one input that reaches each leaf.

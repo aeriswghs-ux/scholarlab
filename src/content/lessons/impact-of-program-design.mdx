@@ -1,0 +1,79 @@
+---
+title: "Impact of Program Design"
+course: ap-computer-science-a
+unit: "3"
+topics: ["3.2"]
+objectives:
+  - "Explain how design decisions affect users and society."
+  - "Identify privacy, bias, and accessibility concerns in a program."
+prerequisites: ["abstraction-and-design"]
+essentialQuestion: "Who is affected by the choices you make inside a class?"
+difficulty: introductory
+order: 29
+masteryCheck: "I can name a concrete design decision and describe a benefit, a risk, and a mitigation."
+references:
+  - label: "AP Computer Science A CED, Topic 3.2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Programs shape what people can do and what happens to their data. The AP exam asks you to explain impact, not just compute output.
+
+## The idea
+
+Design decisions with social consequences include:
+
+- **What data is collected** — a fitness app that stores location history creates risk even if the feature is optional.
+- **Who is included** — an interface that relies only on color excludes colorblind users.
+- **How defaults behave** — sharing enabled by default changes outcomes for everyone who never opens settings.
+- **What the algorithm optimizes** — a recommendation system trained on biased data can reproduce that bias at scale.
+
+**Algorithmic bias** is systematic, repeated unfairness produced by a program, often inherited from its data or its objective. It is not a single bad output; it is a pattern.
+
+Responsible design names the trade-off explicitly: the benefit (personalized routes), the risk (location tracking), and the mitigation (local storage, opt-in, retention limits).
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A school app ranks students by predicted college success and displays the ranking to teachers. Identify two design risks and one mitigation.
+
+<Solution>
+
+Risks: the model may encode bias from historical data, and a visible ranking can become a self-fulfilling label that affects teaching. A mitigation is to show the factors and uncertainty rather than a single rank, keep the data private to the counselor, and allow corrections. The point is that the *design* — not the algorithm's accuracy — determines whether the tool helps or harms.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+A program stores passwords in plain text. Is that primarily an efficiency problem or a design problem?
+
+<Hint>Think about what happens when the file leaks.</Hint>
+
+<Answer>A design problem. Hashing at storage time is a design commitment; no amount of speed fixes a leaked plaintext password.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Give one accessibility improvement for an app that signals errors only with a red border.
+
+<Hint>Color alone is one channel.</Hint>
+
+<Answer>Add text and an icon so the error is conveyed without color, and ensure the message is announced to screen readers.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="A program is neutral if it only does what it is told.">
+
+What it is told to optimize and which data it uses are human choices with distributional effects. Neutrality is a design claim that has to be argued, not assumed.
+
+</Misconception>
+
+## Mastery check
+
+Describe a feature you use daily, its benefit, one risk, and one design change that would reduce the risk.

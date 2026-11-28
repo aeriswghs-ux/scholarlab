@@ -1,0 +1,95 @@
+---
+title: "Array Traversals"
+course: ap-computer-science-a
+unit: "4"
+topics: ["4.4"]
+objectives:
+  - "Traverse an array with a standard for loop and an enhanced for loop."
+  - "Choose the loop form that matches whether you need indices or mutation."
+prerequisites: ["array-creation"]
+essentialQuestion: "When do you need the index, and when is the value enough?"
+difficulty: core
+order: 40
+masteryCheck: "I can traverse an array with both loop forms and explain why enhanced for cannot modify elements."
+references:
+  - label: "AP Computer Science A CED, Topic 4.4 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Traversal means visiting every element in order. Java offers two forms, and the exam expects you to pick correctly.
+
+## The idea
+
+```java
+int[] scores = {90, 75, 88};
+
+for (int i = 0; i < scores.length; i++) {   // index loop
+    scores[i] += 5;                         // can modify
+}
+
+int total = 0;
+for (int value : scores) {                  // enhanced for
+    total += value;                         // read-only copy
+}
+```
+
+The enhanced for loop gives you each **value**, not a position. Assigning to `value` changes only the local copy, so it cannot update the array. It also cannot visit every other element, go backwards, or compare neighbours by index.
+
+Use the index loop when you need positions, mutation, or a non-standard order. Use enhanced `for` when you only need to read each value.
+
+The index loop condition is `i < arr.length`. Using `<=` throws at the last iteration.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** What does this print?
+
+```java
+int[] nums = {4, 8, 2};
+for (int n : nums) {
+    n = n * 2;
+}
+System.out.println(nums[0] + " " + nums[2]);
+```
+
+<Solution>
+
+It prints `4 2`. The loop variable `n` is a copy of each element. Doubling it never writes back to the array. To double the array in place, use `nums[i] *= 2;` in an index loop.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+Write a loop that prints every element except the first.
+
+<Hint>Start the index at 1.</Hint>
+
+<Answer>`for (int i = 1; i < arr.length; i++) { System.out.println(arr[i]); }`. An enhanced for loop cannot skip the first element without a separate counter.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does the enhanced for loop fail to find the index of the maximum?
+
+<Hint>What information does it not provide?</Hint>
+
+<Answer>It yields values but not positions. Tracking a maximum value is possible, but returning its index requires an index loop or a separate counter.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Changing the enhanced-for variable changes the array.">
+
+The variable is a copy. The array changes only through `arr[i]` or a mutating method on the element object.
+
+</Misconception>
+
+## Mastery check
+
+Write both traversal forms over the same array, using one to sum and one to increment every element.

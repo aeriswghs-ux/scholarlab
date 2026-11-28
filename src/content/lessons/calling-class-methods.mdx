@@ -1,0 +1,96 @@
+---
+title: "Calling Class Methods"
+course: ap-computer-science-a
+unit: "1"
+topics: ["1.10"]
+objectives:
+  - "Call static methods through their class name."
+  - "Distinguish arguments from parameters and track return values."
+prerequisites: ["method-signatures"]
+essentialQuestion: "What exactly travels into a method, and what comes back out?"
+difficulty: core
+order: 10
+masteryCheck: "I can write and trace static method calls, including nested calls and discarded return values."
+references:
+  - label: "AP Computer Science A CED, Topic 1.10 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+A static method belongs to the class, not to an object. You call it with the class name, and it can run without anything being constructed.
+
+## The idea
+
+```java
+int digits = Integer.parseInt("2048");
+double root = Math.sqrt(81);
+double power = Math.pow(2, 10);
+int bigger = Math.max(7, 12);
+```
+
+The values you pass are **arguments**; the variables declared in the method header are **parameters**. Java evaluates each argument, copies the value into the matching parameter, runs the method, and hands back the return value.
+
+A return value that nobody stores simply disappears:
+
+```java
+Math.abs(-9);            // legal, but the 9 is discarded
+int x = Math.abs(-9);    // the 9 is stored
+```
+
+Nested calls evaluate inside out: `Math.max(Math.abs(-3), 5)` computes `Math.abs(-3)` first.
+
+The exam's Java Quick Reference lists which static methods you may use. Return types matter: `Math.pow` returns a `double` even when both arguments are `int`.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** What is stored in `result`?
+
+```java
+int result = (int) Math.pow(2, 3) + Math.max(4, 9) / 2;
+```
+
+<Solution>
+
+`Math.pow(2, 3)` is `8.0`; the cast makes it `8`. `Math.max(4, 9)` is `9`, and `9 / 2` is `4` because both are `int`. The expression is `8 + 4`, so `result` is `12`. The cast applies only to the `pow` result — a common trap when reading precedence inside a longer expression.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+What does this print?
+
+```java
+System.out.println(Math.abs(-2) + Math.pow(2, 2));
+```
+
+<Hint>`Math.pow` returns a `double`, and `+` with a double produces a double.</Hint>
+
+<Answer>`6.0`. `Math.abs(-2)` is `2`, `Math.pow(2, 2)` is `4.0`, and the sum is the `double` `6.0`.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Write one statement that stores the larger of `Math.abs(-15)` and `Math.sqrt(100)` in an `int`.
+
+<Hint>The two candidates have different types; normalize before comparing.</Hint>
+
+<Answer>`int best = (int) Math.max(Math.abs(-15), Math.sqrt(100));` — `Math.max` has a `double` overload, and the final cast narrows the result to `15`.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Calling a method without storing its result is a compile error.">
+
+It is legal to ignore a return value; Java simply discards it. That is often useful for side effects, and occasionally a silent bug when you meant to keep the value.
+
+</Misconception>
+
+## Mastery check
+
+Write a static call with two nested method calls, then state the type and value of the result.

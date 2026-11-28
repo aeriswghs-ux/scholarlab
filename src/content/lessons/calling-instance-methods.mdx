@@ -1,0 +1,99 @@
+---
+title: "Calling Instance Methods"
+course: ap-computer-science-a
+unit: "1"
+topics: ["1.14"]
+objectives:
+  - "Call instance methods with the dot operator."
+  - "Distinguish void methods from methods that return a value."
+prerequisites: ["constructors-and-instantiation"]
+essentialQuestion: "What does the object on the left of the dot actually do?"
+difficulty: core
+order: 14
+masteryCheck: "I can predict calls to instance methods and tell when a return value must be stored or printed."
+references:
+  - label: "AP Computer Science A CED, Topic 1.14 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Instance methods belong to an object. The object before the dot is the one whose data the method works with.
+
+## The idea
+
+```java
+String word = "biology";
+int n = word.length();          // returns an int
+String part = word.substring(0, 3); // returns "bio"
+boolean same = word.equals("biology"); // returns a boolean
+```
+
+`void` methods return nothing, so their call is a statement:
+
+```java
+System.out.println("hi");   // println is void
+```
+
+Trying to store a `void` result is a compile error; ignoring a returned value is legal but discards it.
+
+Chaining calls works when each call returns an object:
+
+```java
+int last = "biology".substring(1).length();  // 6
+```
+
+The object is evaluated left to right: `substring(1)` returns `"iology"`, then `length()` counts it.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Trace the result.
+
+```java
+String s = "AP Computer Science";
+String t = s.substring(3, 11).toLowerCase();
+System.out.println(t + " " + t.length());
+```
+
+<Solution>
+
+`substring(3, 11)` takes characters at indices 3 through 10, exclusive of 11: `"Computer"` (the space at index 2 is skipped). `toLowerCase()` returns `"computer"`. The output is `computer 8`.
+
+The end index is exclusive — the single most common off-by-one error in string questions.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+What does `"hello".substring(2)` return, and how is it different from `substring(2, 4)`?
+
+<Hint>A one-argument substring runs to the end.</Hint>
+
+<Answer>`substring(2)` returns `"llo"`, everything from index 2 onward. `substring(2, 4)` returns `"ll"`, indices 2 and 3 only.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does `int x = System.out.println("hi");` fail?
+
+<Hint>Look at the method's return type.</Hint>
+
+<Answer>`println` is `void`, so it produces no value to assign. The call must stand alone as a statement.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Calling a method on an object changes that object.">
+
+Not necessarily. Many methods — especially `String` methods — return a new object and leave the original untouched. A method changes state only if its class is mutable and its code assigns to instance variables.
+
+</Misconception>
+
+## Mastery check
+
+Explain the difference between a void call and a value-returning call, using one example of each from `String` or `System.out`.

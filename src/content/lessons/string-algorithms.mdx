@@ -1,0 +1,109 @@
+---
+title: "Implementing String Algorithms"
+course: ap-computer-science-a
+unit: "2"
+topics: ["2.10"]
+objectives:
+  - "Traverse a String by index and build a result."
+  - "Count, filter, and reverse characters without off-by-one errors."
+prerequisites: ["selection-iteration-algorithms"]
+essentialQuestion: "How do you examine a string one piece at a time?"
+difficulty: core
+order: 25
+masteryCheck: "I can write a string traversal with correct bounds and build a filtered result."
+references:
+  - label: "AP Computer Science A CED, Topic 2.10 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+A `String` is a sequence, so the same loop patterns apply — with one extra rule: indices run from `0` to `length() - 1`.
+
+## The idea
+
+```java
+String word = "banana";
+int vowels = 0;
+for (int i = 0; i < word.length(); i++) {
+    String ch = word.substring(i, i + 1);
+    if ("aeiou".indexOf(ch) >= 0) {
+        vowels++;
+    }
+}
+```
+
+Three details decide correctness:
+
+- The condition is `i < length()`, not `i <= length()`.
+- `substring(i, i + 1)` is a one-character slice; the end index is exclusive.
+- `indexOf` returns `-1` when absent, so test `>= 0`.
+
+Building a result is the same loop with a `String` accumulator:
+
+```java
+String reversed = "";
+for (int i = word.length() - 1; i >= 0; i--) {
+    reversed += word.substring(i, i + 1);
+}
+```
+
+Repeated concatenation is fine for exam-sized strings, though it creates a new object each pass.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** What does this return for `"Level"?`
+
+```java
+public static boolean isPalindrome(String s) {
+    for (int i = 0; i < s.length() / 2; i++) {
+        String front = s.substring(i, i + 1);
+        String back = s.substring(s.length() - 1 - i, s.length() - i);
+        if (!front.equalsIgnoreCase(back)) {
+            return false;
+        }
+    }
+    return true;
+}
+```
+
+<Solution>
+
+It compares index 0 with index 4 (`"L"`/`"l"`) and index 1 with index 3 (`"e"`/`"e"`), ignoring case, and never inspects the middle character. It returns `true`. For an odd-length string the middle character is compared with itself at most, so it does not need special handling.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+What is `"stressed".substring(3, 3)`?
+
+<Hint>An empty range is legal.</Hint>
+
+<Answer>The empty string `""`. When the start and end indices are equal, `substring` returns no characters.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a loop with `i <= word.length()` throw an exception?
+
+<Hint>What is the largest valid index?</Hint>
+
+<Answer>The last valid index is `length() - 1`. At `i == length()`, `substring(i, i + 1)` asks for a character past the end, so Java throws `StringIndexOutOfBoundsException`.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="`indexOf` returns 0 when the character is missing.">
+
+It returns `-1`. Testing `if (indexOf(ch))` or `if (indexOf(ch) > 0)` therefore mishandles a match at index 0.
+
+</Misconception>
+
+## Mastery check
+
+Write a loop that removes every space from a string and returns the result.

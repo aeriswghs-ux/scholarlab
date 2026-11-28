@@ -1,0 +1,95 @@
+---
+title: "Informal Run-Time Analysis"
+course: ap-computer-science-a
+unit: "2"
+topics: ["2.12"]
+objectives:
+  - "Estimate how the number of operations grows with input size."
+  - "Distinguish constant, linear, and quadratic loop patterns."
+prerequisites: ["nested-iteration"]
+essentialQuestion: "Why does the same algorithm feel instant on ten items and slow on ten thousand?"
+difficulty: advanced
+order: 27
+masteryCheck: "I can classify a loop's cost as constant, linear, or quadratic from its structure."
+references:
+  - label: "AP Computer Science A CED, Topic 2.12 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Run-time analysis asks how the work grows as the input grows. The AP exam keeps this informal: count the loops and how they depend on `n`.
+
+## The idea
+
+- **Constant** — work does not depend on `n`.
+- **Linear** — one loop over the data, about `n` operations.
+- **Quadratic** — a loop inside a loop, about `n * n` operations.
+
+```java
+int first = values[0];                       // constant
+for (int i = 0; i < values.length; i++) { }  // linear
+for (int i = 0; i < values.length; i++) {    // quadratic
+    for (int j = 0; j < values.length; j++) { }
+}
+```
+
+Two loops in sequence add rather than multiply: linear plus linear is still linear. Two loops nested multiply.
+
+Halving the data each pass is logarithmic, which is why binary search beats linear search on sorted data — but the CED treats that informally, so focus on identifying whether work grows proportionally or with the square.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Classify the cost of this method.
+
+```java
+public static boolean hasDuplicate(int[] values) {
+    for (int i = 0; i < values.length; i++) {
+        for (int j = i + 1; j < values.length; j++) {
+            if (values[i] == values[j]) return true;
+        }
+    }
+    return false;
+}
+```
+
+<Solution>
+
+The inner loop starts at `i + 1`, so it does slightly fewer than `n` comparisons per outer pass: about `n(n - 1)/2`. That is still quadratic in growth — doubling the input roughly quadruples the work. The early `return` can make it faster in practice, but the worst case is quadratic.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+A method contains one loop from 0 to `n` and, after it, a second loop from 0 to `n`. Is the cost linear or quadratic?
+
+<Hint>Sequential loops add; nested loops multiply.</Hint>
+
+<Answer>Linear. The work is about `2n`, which grows proportionally to `n`.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+An algorithm takes 1 second for 1,000 items. If it is quadratic, roughly how long for 2,000 items?
+
+<Hint>Quadratic means four times the work when the input doubles.</Hint>
+
+<Answer>About 4 seconds. Doubling `n` quadruples `n²`.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Any loop over an array is quadratic.">
+
+A single loop is linear. Quadratic requires nested loops that both scale with the input, or an inner loop whose total work grows with `n` for each outer pass.
+
+</Misconception>
+
+## Mastery check
+
+Given three methods, identify which is constant, linear, and quadratic, and justify each from its loop structure.

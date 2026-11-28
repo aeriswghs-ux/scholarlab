@@ -1,0 +1,103 @@
+---
+title: "Boolean Expressions"
+course: ap-computer-science-a
+unit: "2"
+topics: ["2.2"]
+objectives:
+  - "Write relational expressions using the six comparison operators."
+  - "Evaluate boolean expressions involving primitives and references."
+prerequisites: ["selection-and-repetition"]
+essentialQuestion: "How does a program turn a comparison into a decision?"
+difficulty: introductory
+order: 17
+masteryCheck: "I can evaluate any comparison and explain why `==` behaves differently for objects."
+references:
+  - label: "AP Computer Science A CED, Topic 2.2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+A boolean expression evaluates to `true` or `false`. That value is what every selection and loop condition consumes.
+
+## The idea
+
+| Operator | Meaning |
+| --- | --- |
+| `==` | equal to |
+| `!=` | not equal to |
+| `<` | less than |
+| `<=` | less than or equal to |
+| `>` | greater than |
+| `>=` | greater than or equal to |
+
+```java
+int score = 87;
+boolean passed = score >= 60;       // true
+boolean perfect = score == 100;     // false
+boolean retry = score != 87;        // false
+```
+
+`!` negates a boolean:
+
+```java
+boolean failed = !passed;           // false
+```
+
+Comparisons produce booleans, so `score >= 60` cannot be stored in an `int`. Conversely, an `int` cannot be used as a condition: `if (score)` does not compile.
+
+For reference types, `==` compares references rather than contents, so `s1 == s2` asks whether both point at the same object. Use `equals` for text equality. For primitives, `==` compares values and is correct.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Evaluate each expression.
+
+```java
+int a = 5, b = 8;
+a + 3 == b
+a < b && b < 10
+!(a == 5)
+```
+
+<Solution>
+
+`a + 3` is `8`, so the first is `true`. The second is `true && true`, which is `true`. The third negates `true`, giving `false`.
+
+Arithmetic happens before comparison: `a + 3 == b` groups as `(a + 3) == b`, not `a + (3 == b)` — the latter would not even type-check.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+What is the value of `!(4 > 5) || 2 == 2`?
+
+<Hint>Evaluate the parentheses and comparisons before the logical operators.</Hint>
+
+<Answer>`true`. `4 > 5` is `false`, so `!(false)` is `true`; `2 == 2` is also `true`; `true || true` is `true`.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is `if (name == "Ada")` unreliable when `name` is a `String`?
+
+<Hint>What does `==` compare for references?</Hint>
+
+<Answer>It compares references, not characters. Two `"Ada"` strings can be distinct objects, so the condition may be false even when the text matches. Use `name.equals("Ada")`.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="`!=` is the opposite of `equals` for objects.">
+
+`!=` is the opposite of `==`, which compares references. For content inequality, write `!s1.equals(s2)`.
+
+</Misconception>
+
+## Mastery check
+
+Write four comparisons on the same pair of numbers that produce two `true` and two `false` results.

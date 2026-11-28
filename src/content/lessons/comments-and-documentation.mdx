@@ -1,0 +1,93 @@
+---
+title: "Documentation with Comments"
+course: ap-computer-science-a
+unit: "1"
+topics: ["1.8"]
+objectives:
+  - "Distinguish line, block, and Javadoc comments."
+  - "Write a precondition and a postcondition for a method."
+prerequisites: ["apis-and-libraries"]
+essentialQuestion: "What should a comment say that the code cannot say by itself?"
+difficulty: introductory
+order: 8
+masteryCheck: "I can document a method's purpose, parameters, and preconditions without restating the code."
+references:
+  - label: "AP Computer Science A CED, Topic 1.8 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+Comments are for humans. The compiler discards them, so they cannot change what a program does — only what a reader understands.
+
+## The idea
+
+```java
+// A single line.
+
+/*
+   A block comment,
+   useful for temporarily disabling code.
+*/
+
+/**
+ * Javadoc: documents a class or method for generated documentation.
+ * @param radius the circle's radius, must be positive
+ * @return the area of the circle
+ */
+public static double area(double radius) {
+    return Math.PI * radius * radius;
+}
+```
+
+Good comments answer questions the code cannot: **why** a choice was made, what a method assumes, and what it guarantees.
+
+- A **precondition** is what must be true before the method runs — for example, `radius > 0`.
+- A **postcondition** is what will be true afterwards — for example, the returned area is positive.
+
+The AP exam tests whether you can read a comment and use it to determine initial conditions. A comment that says "requires a non-empty String" is a precondition you are expected to honor when tracing.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A method `int countVowels(String s)` is documented as "returns the number of vowels in s; s must not be null." A student calls it with `null` and gets a `NullPointerException`. Is the method buggy?
+
+<Solution>
+
+Not by its own contract. The comment states a precondition, and the caller violated it. That does not make the program correct, but it locates the fault: either the caller must check for `null`, or the method's contract should say it handles `null` and return `0`. Writing the precondition down is what makes the responsibility explicit.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+Rewrite this comment so it adds information rather than repeating the code: `// increments i by 1` above `i++;`.
+
+<Hint>Say why the increment happens.</Hint>
+
+<Answer>For example: `// move to the next unread character` — it explains intent, which the code alone does not reveal.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does removing a `//` comment change a program's output? Explain.
+
+<Hint>Consider when comments are processed.</Hint>
+
+<Answer>No. Comments are removed during compilation and never execute, so output is identical.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="More comments always mean better code.">
+
+Comments that restate the code add noise and go stale when the code changes. Prefer clear names and small methods; reserve comments for intent, contracts, and non-obvious decisions.
+
+</Misconception>
+
+## Mastery check
+
+Write a method signature plus a Javadoc block that states one precondition and one postcondition.

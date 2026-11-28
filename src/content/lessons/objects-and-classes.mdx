@@ -1,0 +1,102 @@
+---
+title: "Objects: Instances of Classes"
+course: ap-computer-science-a
+unit: "1"
+topics: ["1.12"]
+objectives:
+  - "Distinguish a class from an object."
+  - "Explain what a reference variable stores and what null means."
+prerequisites: ["math-class"]
+essentialQuestion: "What is the difference between a blueprint and the thing built from it?"
+difficulty: core
+order: 12
+masteryCheck: "I can explain why two reference variables can point at one object, and predict a NullPointerException."
+references:
+  - label: "AP Computer Science A CED, Topic 1.12 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+A class is a type you define: attributes plus behaviors. An object is one value of that type, created at runtime.
+
+## The idea
+
+```java
+String greeting = "hello";
+```
+
+`String` is the class; `greeting` is a **reference variable**, and `"hello"` is the object it refers to. The variable does not contain the characters — it contains a reference to an object that does.
+
+Reference variables can hold `null`, meaning "refers to no object":
+
+```java
+String name = null;
+name.length();       // compiles, throws NullPointerException at runtime
+```
+
+That is a runtime error, not a syntax error: the compiler cannot know whether the reference will be set.
+
+The distinction between primitives and references shows up in assignment:
+
+```java
+int a = 5;
+int b = a;        // copy of the value
+
+String s = "hi";
+String t = s;     // copy of the reference: both name the same object
+```
+
+With references, both variables point at one object. `String` is immutable, so you cannot change the shared object's contents — any "change" creates a new object. For mutable classes you write yourself, two references to one object really do see each other's changes.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Predict the output.
+
+```java
+String s = "run";
+String t = s;
+s = s + "ning";
+System.out.println(s + " " + t);
+```
+
+<Solution>
+
+`s = s + "ning"` creates a **new** string `"running"` and stores its reference in `s`. `t` still refers to the original `"run"`. Output: `running run`. Concatenation on `String` never modifies the original object.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+A method receives a `String` parameter and appends to it. Does the caller's variable change? Explain.
+
+<Hint>The parameter is a copy of the reference, and `String` is immutable.</Hint>
+
+<Answer>No. The method gets a copy of the reference, and any `+` creates a new `String` inside the method. The caller's reference still points at the original object.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What is the difference between `String s = "";` and `String s = null;`?
+
+<Hint>One refers to an object; the other refers to nothing.</Hint>
+
+<Answer>`""` is a real, empty `String` object, so `s.length()` returns `0`. `null` means there is no object, so calling any method throws `NullPointerException`.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="Comparing two objects with `==` compares their contents.">
+
+For references, `==` compares whether both point at the same object. Content comparison uses `equals`. This is one of the most common exam traps with `String`.
+
+</Misconception>
+
+## Mastery check
+
+Explain, using a `String` example, why two variables can refer to one object and still appear to change independently.

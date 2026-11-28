@@ -1,0 +1,110 @@
+---
+title: "Implementing ArrayList Algorithms"
+course: ap-computer-science-a
+unit: "4"
+topics: ["4.10"]
+objectives:
+  - "Filter, transform, and summarize an ArrayList."
+  - "Build a new list without mutating the original."
+prerequisites: ["arraylist-traversals"]
+essentialQuestion: "Should an algorithm change the list it was given, or return a new one?"
+difficulty: advanced
+order: 46
+masteryCheck: "I can implement a filter into a new list and a remove-in-place filter correctly."
+references:
+  - label: "AP Computer Science A CED, Topic 4.10 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+ArrayList algorithms follow the same patterns as array algorithms, but you must choose whether to mutate the caller's list.
+
+## The idea
+
+**Build a new list** (non-destructive):
+
+```java
+public static ArrayList<String> longNames(ArrayList<String> names) {
+    ArrayList<String> result = new ArrayList<String>();
+    for (String name : names) {
+        if (name.length() > 6) {
+            result.add(name);
+        }
+    }
+    return result;
+}
+```
+
+**Remove in place** (destructive):
+
+```java
+for (int i = 0; i < names.size(); i++) {
+    if (names.get(i).length() <= 6) {
+        names.remove(i);
+        i--;
+    }
+}
+```
+
+Both are correct; they answer different questions. The non-destructive version leaves the input usable, which is usually safer. The in-place version is expected when the specification says the method modifies its parameter.
+
+An empty result is a valid answer: returning an empty list beats returning `null`, because callers can loop over it without a null check.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Write a method that returns the average of an `ArrayList<Integer>`, or `0.0` when empty.
+
+<Solution>
+
+```java
+public static double average(ArrayList<Integer> values) {
+    if (values.size() == 0) {
+        return 0.0;
+    }
+    int sum = 0;
+    for (int v : values) {
+        sum += v;
+    }
+    return (double) sum / values.size();
+}
+```
+
+The enhanced loop is fine because nothing structural changes. The cast prevents integer division, and the size check prevents dividing by zero.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+A method removes duplicates in place. Why is a backward loop sometimes simpler than a forward loop?
+
+<Hint>Think about what happens to the index after a removal.</Hint>
+
+<Answer>Walking backward means a removal only affects elements already visited, so the next index is still valid and no `i--` adjustment is needed.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why should a filter method return an empty list rather than `null` when nothing matches?
+
+<Hint>What must every caller do with a `null` return?</Hint>
+
+<Answer>Callers can iterate an empty list safely. A `null` return forces every caller to check for it, and forgetting the check causes a `NullPointerException`.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="A method that returns a list must modify the original.">
+
+It can build and return a new list. Stating which behavior is intended is part of the method's contract.
+
+</Misconception>
+
+## Mastery check
+
+Write a method that returns a new list containing only the positive values of the input list.

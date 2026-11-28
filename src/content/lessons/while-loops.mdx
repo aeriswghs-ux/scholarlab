@@ -1,0 +1,114 @@
+---
+title: "while Loops"
+course: ap-computer-science-a
+unit: "2"
+topics: ["2.7"]
+objectives:
+  - "Write a while loop with a correct condition and update."
+  - "Trace a loop and count its iterations."
+prerequisites: ["comparing-booleans"]
+essentialQuestion: "How does a loop know when to stop?"
+difficulty: core
+order: 22
+masteryCheck: "I can trace a while loop's iterations and spot the missing update that makes it infinite."
+references:
+  - label: "AP Computer Science A CED, Topic 2.7 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+A `while` loop repeats while its condition is true. The condition is checked before every pass, including the first.
+
+## The idea
+
+```java
+int n = 5;
+int total = 0;
+while (n > 0) {
+    total += n;
+    n--;
+}
+// total is 15
+```
+
+Three things must be right:
+
+1. **Initialization** before the loop.
+2. **Condition** that eventually becomes false.
+3. **Update** inside the loop that moves toward that false condition.
+
+Break any one and the loop misbehaves. Forgetting the update gives an infinite loop; an off-by-one in the condition gives one pass too many or too few.
+
+The loop body executes zero times if the condition is false initially:
+
+```java
+int n = 0;
+while (n > 0) { total += n; n--; }   // never runs
+```
+
+A `while` loop is the right tool when the number of iterations is not known in advance, such as reading until a sentinel value appears.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** How many times does the body run, and what is `count` at the end?
+
+```java
+int count = 0;
+int i = 1;
+while (i <= 10) {
+    if (i % 3 == 0) {
+        count++;
+    }
+    i++;
+}
+```
+
+<Solution>
+
+`i` runs from 1 to 10, so the body runs 10 times. Multiples of 3 in that range are 3, 6, and 9, so `count` ends at `3`. The loop condition is checked 11 times: once more, when `i` is 11, to decide to stop.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+What is printed?
+
+```java
+int x = 8;
+while (x > 0) {
+    System.out.print(x % 2);
+    x /= 2;
+}
+```
+
+<Hint>Track `x`: 8, 4, 2, 1, then 0.</Hint>
+
+<Answer>`0001`. The remainders are 0, 0, 0, and 1 as `x` halves. This is binary in reverse order, which is a useful pattern for base-conversion questions.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does this loop never end: `int i = 0; while (i < 10) { total += i; }`?
+
+<Hint>What changes `i`?</Hint>
+
+<Answer>Nothing updates `i`, so the condition stays true forever. Add `i++;` inside the body.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="A while loop always executes its body at least once.">
+
+The condition is tested first. If it is false initially, the body runs zero times.
+
+</Misconception>
+
+## Mastery check
+
+Write a while loop that sums the digits of an integer and state how many iterations it takes for 2026.

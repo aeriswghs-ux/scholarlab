@@ -1,0 +1,102 @@
+---
+title: "String Manipulation"
+course: ap-computer-science-a
+unit: "1"
+topics: ["1.15"]
+objectives:
+  - "Use length, substring, indexOf, equals, and compareTo correctly."
+  - "Explain why String methods never modify the original string."
+prerequisites: ["calling-instance-methods"]
+essentialQuestion: "How do you take a string apart and put it back together?"
+difficulty: core
+order: 15
+masteryCheck: "I can predict the result of chained String calls and avoid the substring boundary and equals mistakes."
+references:
+  - label: "AP Computer Science A CED, Topic 1.15 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+  - label: "String — Java SE 21 API"
+    url: "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html"
+---
+
+`String` is a class, not a primitive, but you use it constantly. Its methods are on the Java Quick Reference, and the exam expects you to know their exact behaviour.
+
+## The idea
+
+| Method | Returns | Notes |
+| --- | --- | --- |
+| `length()` | `int` | number of characters |
+| `substring(a, b)` | `String` | indices `a` to `b - 1` |
+| `substring(a)` | `String` | from `a` to the end |
+| `indexOf(str)` | `int` | first index, or `-1` |
+| `equals(other)` | `boolean` | content comparison |
+| `compareTo(other)` | `int` | negative, zero, or positive |
+| `toLowerCase()` | `String` | new string |
+
+Indices start at 0. `substring`'s second argument is **exclusive**, so `"java".substring(0, 2)` is `"ja"`, and `"java".length()` is `4` with valid indices `0` to `3`.
+
+Strings are **immutable**: no method changes the original.
+
+```java
+String s = "java";
+s.toUpperCase();        // returns "JAVA", discarded
+System.out.println(s);  // still "java"
+
+s = s.toUpperCase();    // reassignment is what changes s
+```
+
+`compareTo` returns `0` for equal strings, a negative number when the receiver sorts before the argument, and a positive number otherwise. Compare with `equals`, never with `==`, when you mean content.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Predict the output.
+
+```java
+String s = "racecar";
+System.out.println(s.indexOf("car"));
+System.out.println(s.substring(0, 4));
+System.out.println(s.indexOf("z"));
+```
+
+<Solution>
+
+`"car"` starts at index 4: `r a c e c a r` has indices 0–6, and the second `c` is index 4. `substring(0, 4)` gives indices 0–3, `"race"`. `indexOf("z")` returns `-1` because the substring is absent. Output is `4`, `race`, `-1`.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+What is `"APCS".compareTo("AP")`, and what does the sign tell you?
+
+<Hint>`compareTo` is lexicographic.</Hint>
+
+<Answer>A positive number, because `"APCS"` has extra characters after a matching prefix and therefore sorts after `"AP"`. The exact value is `2`, the difference in length in this case, but the sign is what the exam asks about.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A student checks `if (s == "yes")`. Why is this unreliable?
+
+<Hint>What does `==` compare for reference types?</Hint>
+
+<Answer>It compares references, not contents. Two equal strings can be different objects, so the condition can be false for text that looks identical. Use `s.equals("yes")`.</Answer>
+</PracticeItem>
+</ol>
+
+## Misconceptions
+
+<Misconception claim="`substring(2, 4)` includes index 4.">
+
+The end index is exclusive. `substring(2, 4)` returns characters at indices 2 and 3 — two characters.
+
+</Misconception>
+
+## Mastery check
+
+Write three String expressions that extract, search, and compare, and state each return type.

@@ -1,0 +1,119 @@
+---
+title: "Methods: How to Write Them"
+course: ap-computer-science-a
+unit: "3"
+topics: ["3.5"]
+objectives:
+  - "Write accessors and mutators with correct return types."
+  - "Use a method's parameters and fields together."
+prerequisites: ["writing-constructors"]
+essentialQuestion: "Should a method return a value, change the object, or both?"
+difficulty: core
+order: 32
+masteryCheck: "I can write a method from a specification and choose void versus a return type deliberately."
+references:
+  - label: "AP Computer Science A CED, Topic 3.5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-computer-science-a"
+---
+
+A method header promises what goes in and what comes out. The body must keep that promise on every path.
+
+## The idea
+
+```java
+public class BankAccount {
+    private double balance;
+
+    public double getBalance() {      // accessor
+        return balance;
+    }
+
+    public void deposit(double amount) {  // mutator
+        if (amount > 0) {
+            balance += amount;
+        }
+    }
+
+    public boolean withdraw(double amount) {
+        if (amount > balance) {
+            return false;
+        }
+        balance -= amount;
+        return true;
+    }
+}
+```
+
+- `void` methods act through side effects.
+- Non-void methods must `return` a value of the declared type on every reachable path.
+- Methods can read and write fields directly; parameters are separate local variables.
+- A method should have one job. `withdraw` both changes state and reports success, which is the common exception.
+
+Returning a field directly is fine for primitives. Returning a mutable object reference lets the caller modify your internal state — a design leak worth naming.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Write `public double average(int[] scores)` that returns 0.0 for an empty array.
+
+<Solution>
+
+```java
+public double average(int[] scores) {
+    if (scores.length == 0) {
+        return 0.0;
+    }
+    int sum = 0;
+    for (int i = 0; i < scores.length; i++) {
+        sum += scores[i];
+    }
+    return (double) sum / scores.length;
+}
+```
+
+The cast is essential: `sum / scores.length` would be integer division and silently drop the fraction. The early return handles the empty case without dividing by zero.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<PracticeItem>
+
+Why does this fail to compile?
+
+```java
+public int sign(int x) {
+    if (x > 0) return 1;
+    if (x < 0) return -1;
+}
+```
+
+<Hint>What happens when `x` is 0?</Hint>
+
+<Answer>There is a path with no `return`, so the compiler rejects the method. Add `return 0;` for the remaining case.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A method is specified to "return true if the list contains the value, otherwise print a warning." Is one method the right design?
+
+<Hint>Mixing a return value with output complicates callers.</Hint>
+
+<Answer>Not ideal. A method that returns a boolean should focus on that answer; printing is a separate concern. Callers that want to warn can do so based on the returned value.</Answer>
+
+</PracticeItem>
+
+## Misconceptions
+
+<Misconception claim="A non-void method needs a `return` only at the end.">
+
+`return` must be reachable on every path the compiler can see. A branch that ends without returning is a compile error.
+
+</Misconception>
+
+## Mastery check
+
+Write an accessor, a mutator, and a method that computes something from two fields, all in one class.
