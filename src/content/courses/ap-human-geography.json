@@ -1,0 +1,134 @@
+{
+  "id": "ap-human-geography",
+  "title": "AP Human Geography",
+  "subject": "social-science",
+  "tagline": "Why people and power end up where they do.",
+  "description": "AP Human Geography is a college-level course about spatial patterns: where people live, how culture spreads, how borders and states work, how food and cities are organised, and why development is uneven. The exam asks you to read maps and data and explain the process behind the pattern. ScholarLab lessons work from the pattern to the mechanism.",
+  "level": "Grade 9–12 · no prerequisite",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-human-geography",
+  "units": [
+    {
+      "id": "1",
+      "title": "Thinking Geographically",
+      "weighting": "8–10%",
+      "topics": [
+        { "id": "1.1", "title": "Introduction to Maps" },
+        { "id": "1.2", "title": "Geographic Data" },
+        { "id": "1.3", "title": "The Power of Geographic Data" },
+        { "id": "1.4", "title": "Spatial Concepts" },
+        { "id": "1.5", "title": "Human-Environmental Interaction" },
+        { "id": "1.6", "title": "Scales of Analysis" },
+        { "id": "1.7", "title": "Regional Analysis" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Population and Migration Patterns and Processes",
+      "weighting": "12–17%",
+      "topics": [
+        { "id": "2.1", "title": "Population Distribution" },
+        { "id": "2.2", "title": "Consequences of Population Distribution" },
+        { "id": "2.3", "title": "Population Composition" },
+        { "id": "2.4", "title": "Population Dynamics" },
+        { "id": "2.5", "title": "The Demographic Transition Model" },
+        { "id": "2.6", "title": "Malthusian Theory" },
+        { "id": "2.7", "title": "Population Policies" },
+        { "id": "2.8", "title": "Women and Demographic Change" },
+        { "id": "2.9", "title": "Aging Populations" },
+        { "id": "2.10", "title": "Causes of Migration" },
+        { "id": "2.11", "title": "Forced and Voluntary Migration" },
+        { "id": "2.12", "title": "Effects of Migration" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Cultural Patterns and Processes",
+      "weighting": "12–17%",
+      "topics": [
+        { "id": "3.1", "title": "Introduction to Culture" },
+        { "id": "3.2", "title": "Cultural Landscapes" },
+        { "id": "3.3", "title": "Cultural Patterns" },
+        { "id": "3.4", "title": "Types of Diffusion" },
+        { "id": "3.5", "title": "Historical Causes of Diffusion" },
+        { "id": "3.6", "title": "Contemporary Causes of Diffusion" },
+        { "id": "3.7", "title": "Diffusion of Religion and Language" },
+        { "id": "3.8", "title": "Effects of Diffusion" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Political Patterns and Processes",
+      "weighting": "12–17%",
+      "topics": [
+        { "id": "4.1", "title": "Introduction to Political Geography" },
+        { "id": "4.2", "title": "Political Processes" },
+        { "id": "4.3", "title": "Political Power and Territoriality" },
+        { "id": "4.4", "title": "Defining Political Boundaries" },
+        { "id": "4.5", "title": "The Function of Political Boundaries" },
+        { "id": "4.6", "title": "Internal Boundaries" },
+        { "id": "4.7", "title": "Forms of Governance" },
+        { "id": "4.8", "title": "Defining Devolutionary Factors" },
+        { "id": "4.9", "title": "Challenges to Sovereignty" },
+        { "id": "4.10", "title": "Consequences of Centrifugal and Centripetal Forces" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Agriculture and Rural Land-Use Patterns and Processes",
+      "weighting": "12–17%",
+      "topics": [
+        { "id": "5.1", "title": "Introduction to Agriculture" },
+        { "id": "5.2", "title": "Settlement Patterns and Survey Methods" },
+        { "id": "5.3", "title": "Agricultural Origins and Diffusions" },
+        { "id": "5.4", "title": "The Second Agricultural Revolution" },
+        { "id": "5.5", "title": "The Green Revolution" },
+        { "id": "5.6", "title": "Agricultural Production Regions" },
+        { "id": "5.7", "title": "Spatial Organization of Agriculture" },
+        { "id": "5.8", "title": "Von Thünen Model" },
+        { "id": "5.9", "title": "Global System of Agriculture" },
+        { "id": "5.10", "title": "Consequences of Agricultural Practices" },
+        { "id": "5.11", "title": "Challenges of Contemporary Agriculture" },
+        { "id": "5.12", "title": "Women in Agriculture" }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Cities and Urban Land-Use Patterns and Processes",
+      "weighting": "12–17%",
+      "topics": [
+        { "id": "6.1", "title": "The Origin and Influences of Urbanization" },
+        { "id": "6.2", "title": "Cities Across the World" },
+        { "id": "6.3", "title": "Cities and Globalization" },
+        { "id": "6.4", "title": "The Size and Distribution of Cities" },
+        { "id": "6.5", "title": "The Internal Structure of Cities" },
+        { "id": "6.6", "title": "Density and Land Use" },
+        { "id": "6.7", "title": "Infrastructure" },
+        { "id": "6.8", "title": "Urban Sustainability" },
+        { "id": "6.9", "title": "Urban Data" },
+        { "id": "6.10", "title": "Challenges of Urban Changes" },
+        { "id": "6.11", "title": "Challenges of Urban Sustainability" }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Industrial and Economic Development Patterns and Processes",
+      "weighting": "12–17%",
+      "topics": [
+        { "id": "7.1", "title": "The Industrial Revolution" },
+        { "id": "7.2", "title": "Economic Sectors and Patterns" },
+        { "id": "7.3", "title": "Measures of Development" },
+        { "id": "7.4", "title": "Women and Economic Development" },
+        { "id": "7.5", "title": "Theories of Development" },
+        { "id": "7.6", "title": "Trade and the World Economy" },
+        { "id": "7.7", "title": "Changes as a Result of the World Economy" },
+        { "id": "7.8", "title": "Sustainable Development" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP Human Geography Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-human-geography", "type": "official course page" },
+    { "label": "Khan Academy — AP Human Geography", "url": "https://www.khanacademy.org/humanities/ap-human-geography", "type": "lessons + practice" },
+    { "label": "Population Reference Bureau", "url": "https://www.prb.org/", "type": "data" },
+    { "label": "Gapminder", "url": "https://www.gapminder.org/tools/", "type": "data visualisation" }
+  ]
+}

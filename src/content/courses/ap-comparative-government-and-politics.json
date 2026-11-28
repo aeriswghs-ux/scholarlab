@@ -1,0 +1,95 @@
+{
+  "id": "ap-comparative-government-and-politics",
+  "title": "AP Comparative Government and Politics",
+  "subject": "social-science",
+  "tagline": "Six countries, one set of questions: who rules, and how?",
+  "description": "AP Comparative Government and Politics compares the political systems of China, Iran, Mexico, Nigeria, Russia, and the United Kingdom. Students learn to describe institutions, explain political change, and compare across cases using concepts such as legitimacy, sovereignty, and democratisation. ScholarLab lessons keep the six-country comparison explicit in every unit.",
+  "level": "Grade 10–12 · no prerequisite",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-comparative-government-and-politics",
+  "units": [
+    {
+      "id": "1",
+      "title": "Political Systems, Regimes, and Governments",
+      "weighting": "18–27%",
+      "topics": [
+        { "id": "1.1", "title": "The Practice of Political Scientists" },
+        { "id": "1.2", "title": "Defining Political Organizations" },
+        { "id": "1.3", "title": "Democracy vs. Authoritarianism" },
+        { "id": "1.4", "title": "Democratization" },
+        { "id": "1.5", "title": "Sources of Power and Authority" },
+        { "id": "1.6", "title": "Change in Power and Authority" },
+        { "id": "1.7", "title": "Federal and Unitary Systems" },
+        { "id": "1.8", "title": "Political Legitimacy" },
+        { "id": "1.9", "title": "Sustaining Legitimacy" },
+        { "id": "1.10", "title": "Political Stability" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Political Institutions",
+      "weighting": "22–33%",
+      "topics": [
+        { "id": "2.1", "title": "Parliamentary, Presidential, and Semi-Presidential Systems" },
+        { "id": "2.2", "title": "Comparing Parliamentary, Presidential, and Semi-Presidential Systems" },
+        { "id": "2.3", "title": "Executive Systems" },
+        { "id": "2.4", "title": "Executive Term Limits" },
+        { "id": "2.5", "title": "Removal of Executives" },
+        { "id": "2.6", "title": "Legislative Systems" },
+        { "id": "2.7", "title": "Independent Legislatures" },
+        { "id": "2.8", "title": "Judicial Systems" },
+        { "id": "2.9", "title": "Independent Judiciaries" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Political Culture and Participation",
+      "weighting": "11–18%",
+      "topics": [
+        { "id": "3.1", "title": "Civil Society" },
+        { "id": "3.2", "title": "Political Culture" },
+        { "id": "3.3", "title": "Political Ideologies" },
+        { "id": "3.4", "title": "Political Values and Beliefs" },
+        { "id": "3.5", "title": "Nature and Role of Political Participation" },
+        { "id": "3.6", "title": "Forces that Impact Political Participation" },
+        { "id": "3.7", "title": "Civil Rights and Civil Liberties" },
+        { "id": "3.8", "title": "Political and Social Cleavages" },
+        { "id": "3.9", "title": "Challenges from Political and Social Cleavages" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Party and Electoral Systems and Citizen Organizations",
+      "weighting": "13–18%",
+      "topics": [
+        { "id": "4.1", "title": "Electoral Systems and Rules" },
+        { "id": "4.2", "title": "Objectives of Election Rules" },
+        { "id": "4.3", "title": "Political Party Systems" },
+        { "id": "4.4", "title": "Role of Political Party Systems" },
+        { "id": "4.5", "title": "Impact of Social Movements and Interest Groups" },
+        { "id": "4.6", "title": "Pluralist and Corporatist Interests" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Political and Economic Changes and Development",
+      "weighting": "16–24%",
+      "topics": [
+        { "id": "5.1", "title": "Impact of Global Economic and Technological Forces" },
+        { "id": "5.2", "title": "Political Responses to Global Market Forces" },
+        { "id": "5.3", "title": "Challenges from Globalization" },
+        { "id": "5.4", "title": "Policies and Economic Liberalization" },
+        { "id": "5.5", "title": "International and Supranational Organizations" },
+        { "id": "5.6", "title": "Adaptation of Social Policies" },
+        { "id": "5.7", "title": "Impact of Industrialization and Economic Development" },
+        { "id": "5.8", "title": "Causes and Effects of Demographic Change" },
+        { "id": "5.9", "title": "Impact of Natural Resources" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP Comparative Government and Politics Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-comparative-government-and-politics", "type": "official course page" },
+    { "label": "Khan Academy — AP Comparative Government", "url": "https://www.khanacademy.org/humanities/ap-us-government-and-politics", "type": "lessons + practice" },
+    { "label": "Freedom House — Nations in Transit", "url": "https://freedomhouse.org/report/nations-transit", "type": "data + reports" },
+    { "label": "World Bank Open Data", "url": "https://data.worldbank.org/", "type": "data" }
+  ]
+}

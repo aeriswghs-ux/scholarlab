@@ -1,0 +1,168 @@
+{
+  "id": "ap-european-history",
+  "title": "AP European History",
+  "subject": "history",
+  "tagline": "Five centuries of ideas, power, and upheaval, from 1450 to today.",
+  "description": "AP European History runs from the Renaissance to the present, tracking the interaction of Europe with the world, economic and commercial change, culture and ideas, states and institutions, social organisation, identity, and technology. The exam asks you to argue from evidence and to explain change over time. ScholarLab lessons pair each period with the sources and reasoning the essays require.",
+  "level": "Grade 10–12 · no prerequisite",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-european-history",
+  "units": [
+    {
+      "id": "1",
+      "title": "Renaissance and Exploration",
+      "weighting": "10–15%",
+      "topics": [
+        { "id": "1.1", "title": "Contextualizing Renaissance and Discovery" },
+        { "id": "1.2", "title": "Italian Renaissance" },
+        { "id": "1.3", "title": "Northern Renaissance" },
+        { "id": "1.4", "title": "Printing" },
+        { "id": "1.5", "title": "New Monarchies" },
+        { "id": "1.6", "title": "Technological Advances and the Age of Exploration" },
+        { "id": "1.7", "title": "Rivals on the World Stage" },
+        { "id": "1.8", "title": "Colonial Expansion and the Columbian Exchange" },
+        { "id": "1.9", "title": "The Slave Trade" },
+        { "id": "1.10", "title": "The Commercial Revolution" },
+        { "id": "1.11", "title": "Causation in the Renaissance and Age of Discovery" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Age of Reformation",
+      "weighting": "10–15%",
+      "topics": [
+        { "id": "2.1", "title": "Contextualizing 16th- and 17th-Century Challenges and Developments" },
+        { "id": "2.2", "title": "Luther and the Protestant Reformation" },
+        { "id": "2.3", "title": "Protestant Reform Continues" },
+        { "id": "2.4", "title": "Wars of Religion" },
+        { "id": "2.5", "title": "The Catholic Reformation" },
+        { "id": "2.6", "title": "16th-Century Society and Politics" },
+        { "id": "2.7", "title": "Art of the 16th Century: Mannerism and Baroque Art" },
+        { "id": "2.8", "title": "Causation in the Age of Reformation and the Wars of Religion" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Absolutism and Constitutionalism",
+      "weighting": "10–15%",
+      "topics": [
+        { "id": "3.1", "title": "Contextualizing State Building" },
+        { "id": "3.2", "title": "The English Civil War and the Glorious Revolution" },
+        { "id": "3.3", "title": "Continuities and Changes to Economic Practice and Development" },
+        { "id": "3.4", "title": "Economic Development and Mercantilism" },
+        { "id": "3.5", "title": "The Dutch Golden Age" },
+        { "id": "3.6", "title": "Balance of Power" },
+        { "id": "3.7", "title": "Absolutist Approaches to Power" },
+        { "id": "3.8", "title": "Comparison in the Age of Absolutism and Constitutionalism" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Scientific, Philosophical, and Political Developments",
+      "weighting": "10–15%",
+      "topics": [
+        { "id": "4.1", "title": "The Scientific Revolution" },
+        { "id": "4.2", "title": "The Enlightenment" },
+        { "id": "4.3", "title": "Causation in the Age of the Scientific Revolution and the Enlightenment" },
+        { "id": "4.4", "title": "18th-Century Society and Demographics" },
+        { "id": "4.5", "title": "18th-Century Art" },
+        { "id": "4.6", "title": "Enlightened and Other Approaches to Power" },
+        { "id": "4.7", "title": "Causation in 18th-Century Politics and Society" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Conflict, Crisis, and Reaction in the Late 18th Century",
+      "weighting": "10–15%",
+      "topics": [
+        { "id": "5.1", "title": "Contextualizing 18th-Century States" },
+        { "id": "5.2", "title": "The Rise of Global Markets" },
+        { "id": "5.3", "title": "Britain's Ascendency" },
+        { "id": "5.4", "title": "The French Revolution" },
+        { "id": "5.5", "title": "The French Revolution's Effects" },
+        { "id": "5.6", "title": "Napoleon's Rise, Dominance, and Defeat" },
+        { "id": "5.7", "title": "The Congress of Vienna" },
+        { "id": "5.8", "title": "Romanticism" },
+        { "id": "5.9", "title": "Continuity and Change in the 18th Century" }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Industrialization and Its Effects",
+      "weighting": "10–15%",
+      "topics": [
+        { "id": "6.1", "title": "Contextualizing Industrialization and Its Origins and Effects" },
+        { "id": "6.2", "title": "The Spread of Industry Throughout Europe" },
+        { "id": "6.3", "title": "Second Wave Industrialization and Its Effects" },
+        { "id": "6.4", "title": "Social Effects of Industrialization" },
+        { "id": "6.5", "title": "The Concert of Europe and European Conservatism" },
+        { "id": "6.6", "title": "Reactions and Revolutions" },
+        { "id": "6.7", "title": "Ideologies of Change and Reform Movements" },
+        { "id": "6.8", "title": "19th-Century Social Reform" },
+        { "id": "6.9", "title": "Institutional Responses and Reform" },
+        { "id": "6.10", "title": "Causation in the Age of Industrialization" }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "19th-Century Perspectives and Political Developments",
+      "weighting": "10–15%",
+      "topics": [
+        { "id": "7.1", "title": "Contextualizing 19th-Century Perspectives and Political Developments" },
+        { "id": "7.2", "title": "Nationalism" },
+        { "id": "7.3", "title": "National Unification and Diplomatic Tensions" },
+        { "id": "7.4", "title": "Darwinism and Social Darwinism" },
+        { "id": "7.5", "title": "The Age of Progress and Modernity" },
+        { "id": "7.6", "title": "New Imperialism: Motivations and Methods" },
+        { "id": "7.7", "title": "Imperialism's Global Effects" },
+        { "id": "7.8", "title": "19th-Century Culture and Arts" },
+        { "id": "7.9", "title": "Causation in 19th-Century Perspectives and Political Developments" }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "20th-Century Global Conflicts",
+      "weighting": "10–15%",
+      "topics": [
+        { "id": "8.1", "title": "Contextualizing 20th-Century Global Conflicts" },
+        { "id": "8.2", "title": "The First World War" },
+        { "id": "8.3", "title": "The Russian Revolution and Its Effects" },
+        { "id": "8.4", "title": "Versailles Conference and Peace Settlement" },
+        { "id": "8.5", "title": "Global Economic Crisis" },
+        { "id": "8.6", "title": "Fascism and Totalitarianism" },
+        { "id": "8.7", "title": "Europe During the Interwar Period" },
+        { "id": "8.8", "title": "World War II" },
+        { "id": "8.9", "title": "The Holocaust" },
+        { "id": "8.10", "title": "20th-Century Cultural, Intellectual, and Artistic Developments" },
+        { "id": "8.11", "title": "Continuity and Changes in an Age of Global Conflict" }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Cold War and Contemporary Europe",
+      "weighting": "10–15%",
+      "topics": [
+        { "id": "9.1", "title": "Contextualizing Cold War and Contemporary Europe" },
+        { "id": "9.2", "title": "Rebuilding Europe" },
+        { "id": "9.3", "title": "The Cold War" },
+        { "id": "9.4", "title": "Two Superpowers Emerge" },
+        { "id": "9.5", "title": "Postwar Nationalism, Ethnic Conflict, and Atrocities" },
+        { "id": "9.6", "title": "Contemporary Western Democracies" },
+        { "id": "9.7", "title": "The Fall of Communism" },
+        { "id": "9.8", "title": "20th-Century Feminism" },
+        { "id": "9.9", "title": "Decolonization" },
+        { "id": "9.10", "title": "The European Union" },
+        { "id": "9.11", "title": "Migration and Immigration" },
+        { "id": "9.12", "title": "Technology" },
+        { "id": "9.13", "title": "Globalization" },
+        { "id": "9.14", "title": "20th- and 21st-Century Culture, Arts, and Demographic Trends" },
+        { "id": "9.15", "title": "Continuity and Change in the 20th and 21st Centuries" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP European History Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-european-history", "type": "official course page" },
+    { "label": "Heimler's History — AP European History", "url": "https://heimlershistory.com/", "type": "video review" },
+    { "label": "EuroDocs (BYU)", "url": "https://eudocs.lib.byu.edu/", "type": "primary sources" },
+    { "label": "Internet History Sourcebooks (Fordham)", "url": "https://sourcebooks.fordham.edu/", "type": "primary sources" }
+  ]
+}

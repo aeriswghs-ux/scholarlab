@@ -747,6 +747,170 @@
       }
     },
     {
+      "id": "ap-world-history",
+      "title": "AP World History: Modern",
+      "subject": "history",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2019",
+        "versions": [
+          {
+            "versionId": "ced-fall-2019",
+            "label": "AP World History: Modern Course and Exam Description",
+            "effective": "2019-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-world-history",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Nine units and 71 topics covering c. 1200 to the present. Unit titles, chronological periods, weights, and topics read from the CED and Course at a Glance."
+          },
+          {
+            "versionId": "history-exam-update-2027",
+            "label": "AP History exam updates effective May 2027",
+            "effective": "2027-05-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-world-history",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Short-answer and long-essay questions revised for 2027 to give back time and reposition choice. Course content unchanged."
+          }
+        ],
+        "units": [
+          { "id": "1", "title": "The Global Tapestry", "examWeighting": "8–10%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6","1.7"] },
+          { "id": "2", "title": "Networks of Exchange", "examWeighting": "8–10%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7"] },
+          { "id": "3", "title": "Land-Based Empires", "examWeighting": "12–15%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4"] },
+          { "id": "4", "title": "Transoceanic Interconnections", "examWeighting": "12–15%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6","4.7","4.8"] },
+          { "id": "5", "title": "Revolutions", "examWeighting": "12–15%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6","5.7","5.8","5.9","5.10"] },
+          { "id": "6", "title": "Consequences of Industrialization", "examWeighting": "12–15%", "verificationStatus": "verified", "topics": ["6.1","6.2","6.3","6.4","6.5","6.6","6.7","6.8"] },
+          { "id": "7", "title": "Global Conflict", "examWeighting": "8–10%", "verificationStatus": "verified", "topics": ["7.1","7.2","7.3","7.4","7.5","7.6","7.7","7.8","7.9"] },
+          { "id": "8", "title": "Cold War and Decolonization", "examWeighting": "8–10%", "verificationStatus": "verified", "topics": ["8.1","8.2","8.3","8.4","8.5","8.6","8.7","8.8","8.9"] },
+          { "id": "9", "title": "Globalization", "examWeighting": "8–10%", "verificationStatus": "verified", "topics": ["9.1","9.2","9.3","9.4","9.5","9.6","9.7","9.8","9.9"] }
+        ],
+        "exam": {
+          "format": "hybrid-digital",
+          "asOf": "2026-11-28",
+          "notes": "3h 5m. Section I: 55 MCQ/55 min, 40% of score. Section II: 3 SAQ/40 min (20%), 1 DBQ/60 min (25%), 1 LEQ/40 min (15%). Digital exam with handwritten written responses."
+        }
+      }
+    },
+    {
+      "id": "ap-human-geography",
+      "title": "AP Human Geography",
+      "subject": "social-science",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2020",
+        "versions": [
+          {
+            "versionId": "ced-fall-2020",
+            "label": "AP Human Geography Course and Exam Description",
+            "effective": "2020-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-human-geography",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Seven units and 68 topics. Unit titles, weights, and topic numbering verified from the CED and Course at a Glance."
+          }
+        ],
+        "units": [
+          { "id": "1", "title": "Thinking Geographically", "examWeighting": "8–10%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6","1.7"] },
+          { "id": "2", "title": "Population and Migration Patterns and Processes", "examWeighting": "12–17%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8","2.9","2.10","2.11","2.12"] },
+          { "id": "3", "title": "Cultural Patterns and Processes", "examWeighting": "12–17%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8"] },
+          { "id": "4", "title": "Political Patterns and Processes", "examWeighting": "12–17%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6","4.7","4.8","4.9","4.10"] },
+          { "id": "5", "title": "Agriculture and Rural Land-Use Patterns and Processes", "examWeighting": "12–17%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6","5.7","5.8","5.9","5.10","5.11","5.12"] },
+          { "id": "6", "title": "Cities and Urban Land-Use Patterns and Processes", "examWeighting": "12–17%", "verificationStatus": "verified", "topics": ["6.1","6.2","6.3","6.4","6.5","6.6","6.7","6.8","6.9","6.10","6.11"] },
+          { "id": "7", "title": "Industrial and Economic Development Patterns and Processes", "examWeighting": "12–17%", "verificationStatus": "verified", "topics": ["7.1","7.2","7.3","7.4","7.5","7.6","7.7","7.8"] }
+        ],
+        "exam": {
+          "format": "fully-digital",
+          "asOf": "2026-11-28",
+          "notes": "2h 15m. Section I: 60 MCQ/60 min, 50% of score. Section II: 3 FRQ/75 min, 50%: one no-stimulus question and two with stimuli. No calculator."
+        }
+      }
+    },
+    {
+      "id": "ap-european-history",
+      "title": "AP European History",
+      "subject": "history",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2019",
+        "versions": [
+          {
+            "versionId": "ced-fall-2019",
+            "label": "AP European History Course and Exam Description",
+            "effective": "2019-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-european-history",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Nine units and 88 topics covering c. 1450 to the present. Unit titles, periods, weights, and topics read from the CED and Course at a Glance."
+          },
+          {
+            "versionId": "history-exam-update-2027",
+            "label": "AP History exam updates effective May 2027",
+            "effective": "2027-05-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-european-history",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Short-answer and long-essay questions revised for 2027. Course content unchanged."
+          }
+        ],
+        "units": [
+          { "id": "1", "title": "Renaissance and Exploration", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6","1.7","1.8","1.9","1.10","1.11"] },
+          { "id": "2", "title": "Age of Reformation", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8"] },
+          { "id": "3", "title": "Absolutism and Constitutionalism", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8"] },
+          { "id": "4", "title": "Scientific, Philosophical, and Political Developments", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6","4.7"] },
+          { "id": "5", "title": "Conflict, Crisis, and Reaction in the Late 18th Century", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6","5.7","5.8","5.9"] },
+          { "id": "6", "title": "Industrialization and Its Effects", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["6.1","6.2","6.3","6.4","6.5","6.6","6.7","6.8","6.9","6.10"] },
+          { "id": "7", "title": "19th-Century Perspectives and Political Developments", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["7.1","7.2","7.3","7.4","7.5","7.6","7.7","7.8","7.9"] },
+          { "id": "8", "title": "20th-Century Global Conflicts", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["8.1","8.2","8.3","8.4","8.5","8.6","8.7","8.8","8.9","8.10","8.11"] },
+          { "id": "9", "title": "Cold War and Contemporary Europe", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["9.1","9.2","9.3","9.4","9.5","9.6","9.7","9.8","9.9","9.10","9.11","9.12","9.13","9.14","9.15"] }
+        ],
+        "exam": {
+          "format": "hybrid-digital",
+          "asOf": "2026-11-28",
+          "notes": "3h 5m. Section I: 55 MCQ/55 min, 40% of score. Section II: 3 SAQ/40 min (20%), 1 DBQ/60 min (25%), 1 LEQ/40 min (15%). Digital exam with handwritten written responses."
+        }
+      }
+    },
+    {
+      "id": "ap-comparative-government-and-politics",
+      "title": "AP Comparative Government and Politics",
+      "subject": "social-science",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2019",
+        "versions": [
+          {
+            "versionId": "ced-fall-2019",
+            "label": "AP Comparative Government and Politics Course and Exam Description",
+            "effective": "2019-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-comparative-government-and-politics",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Five units and 43 topics comparing China, Iran, Mexico, Nigeria, Russia, and the United Kingdom. Units, weights, and topics read from the CED and Course at a Glance."
+          }
+        ],
+        "units": [
+          { "id": "1", "title": "Political Systems, Regimes, and Governments", "examWeighting": "18–27%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6","1.7","1.8","1.9","1.10"] },
+          { "id": "2", "title": "Political Institutions", "examWeighting": "22–33%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8","2.9"] },
+          { "id": "3", "title": "Political Culture and Participation", "examWeighting": "11–18%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8","3.9"] },
+          { "id": "4", "title": "Party and Electoral Systems and Citizen Organizations", "examWeighting": "13–18%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6"] },
+          { "id": "5", "title": "Political and Economic Changes and Development", "examWeighting": "16–24%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6","5.7","5.8","5.9"] }
+        ],
+        "exam": {
+          "format": "fully-digital",
+          "asOf": "2026-11-28",
+          "notes": "3 hours. Section I: 55 MCQ/80 min, 50% of score. Section II: 4 FRQ/100 min, 50%: conceptual analysis, quantitative analysis, comparative analysis, and argument essay. No calculator."
+        }
+      }
+    },
+    {
       "id": "aerospace",
       "title": "Aerospace Engineering",
       "subject": "engineering",
