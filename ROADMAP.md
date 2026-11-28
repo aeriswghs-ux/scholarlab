@@ -62,10 +62,19 @@ Phases follow the project specification. Completed items are marked.
 - [x] AP Macroeconomics (registry, course map, and 42 lessons)
 - [x] AP Computer Science A (registry, course map, and 53 lessons against the
       Fall 2025 four-unit CED)
+- [x] AP Biology (registry and 60-topic course map; lessons next)
+- [x] AP Calculus AB (registry and 82-topic course map; lessons next)
+- [x] AP Psychology (registry and 35-topic course map; lessons next)
+- [x] AP U.S. Government and Politics (registry and 58-topic course map; lessons next)
 - [x] SEO foundation: canonical URLs, Open Graph and Twitter metadata, JSON-LD
       (Organization, WebSite, Course, LearningResource, BreadcrumbList),
       generated robots.txt, sitemap priorities, and keyword-rich course/lesson pages
-- [ ] AP Biology, AP World History, SAT prep
+- [ ] AP World History, AP Environmental Science, AP Physics 1/2, AP Computer
+      Science Principles, AP Human Geography, AP European History, AP
+      Comparative Government, AP English Literature, AP African American Studies,
+      the AP world-language and arts courses, AP Capstone, AP Career Kickstart,
+      and SAT prep
+- [ ] Lessons for the four staged course maps above
       (registry already supports adding courses without core changes)
 
 ## Phase 7 — Research academy

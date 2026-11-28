@@ -83,9 +83,11 @@
 [data-subject="mathematics"] { --subject: #2a45e0; }
 [data-subject="physics"] { --subject: #7433d6; }
 [data-subject="chemistry"] { --subject: #0b7a5f; }
+[data-subject="biology"] { --subject: #2f7d32; }
 [data-subject="statistics"] { --subject: #0d6d97; }
 [data-subject="history"] { --subject: #a53c26; }
 [data-subject="english"] { --subject: #9c2368; }
+[data-subject="social-science"] { --subject: #5b21b6; }
 [data-subject="engineering"] { --subject: #5c6b00; }
 [data-subject="economics"] { --subject: #96610a; }
 [data-subject="computer-science"] { --subject: #0f766e; }
@@ -96,9 +98,11 @@
 .dark [data-subject="mathematics"] { --subject: #93a3ff; }
 .dark [data-subject="physics"] { --subject: #bda3ff; }
 .dark [data-subject="chemistry"] { --subject: #5fd6b0; }
+.dark [data-subject="biology"] { --subject: #86e08a; }
 .dark [data-subject="statistics"] { --subject: #6fc9ee; }
 .dark [data-subject="history"] { --subject: #ff9f86; }
 .dark [data-subject="english"] { --subject: #ff9ad2; }
+.dark [data-subject="social-science"] { --subject: #c4b5fd; }
 .dark [data-subject="engineering"] { --subject: #cbdc6a; }
 .dark [data-subject="economics"] { --subject: #f0c164; }
 .dark [data-subject="computer-science"] { --subject: #5eead4; }

@@ -10,15 +10,18 @@ tracking.
 
 ## What works today
 
-- **Course catalog and navigation** for 13 courses: AP Calculus BC, AP
-  Precalculus, AP Microeconomics, AP Macroeconomics, AP Computer Science A,
-  AP Physics C: Mechanics, AP Physics C: E&M, AP Chemistry, AP Statistics,
+- **Course catalog and navigation** for 17 courses: AP Calculus BC, AP
+  Calculus AB, AP Precalculus, AP Microeconomics, AP Macroeconomics, AP
+  Computer Science A, AP Physics C: Mechanics, AP Physics C: E&M, AP Chemistry,
+  AP Biology, AP Psychology, AP U.S. Government and Politics, AP Statistics,
   AP United States History, AP English Language and Composition, Aerospace
   Engineering, and PCIS / Independent Research.
 - **SEO foundation** — canonical URLs, Open Graph/Twitter cards, JSON-LD for
   courses and lessons, a generated `robots.txt`, and a keyword-rich sitemap.
 - **537 free lessons** covering every assessed CED topic in the supported
-  courses.
+  courses. Four newer course maps (AP Biology, AP Calculus AB, AP Psychology,
+  AP U.S. Government and Politics) list their full CED topic structure with
+  lessons still to come, so their topics show as planned.
 - **A personal course list** — visitors hide the courses they are not taking.
   The choice lives in that browser's localStorage only: no account, no server,
   and a separate list per browser profile.

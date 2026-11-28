@@ -1,0 +1,87 @@
+{
+  "id": "ap-psychology",
+  "title": "AP Psychology",
+  "subject": "social-science",
+  "tagline": "How the mind works — and how we know.",
+  "description": "AP Psychology is a college-level introduction to the scientific study of behaviour and mental processes. The course runs from neurons and sensation through memory, development, learning, social behaviour, personality, and mental health, with an emphasis on research methods and evidence. ScholarLab lessons pair each concept with the studies and designs the exam asks you to evaluate.",
+  "level": "Grade 10–12 · no prerequisite",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-psychology",
+  "units": [
+    {
+      "id": "1",
+      "title": "Biological Bases of Behavior",
+      "weighting": "15–25%",
+      "topics": [
+        { "id": "1.1", "title": "Interaction of Heredity and Environment" },
+        { "id": "1.2", "title": "Overview of the Nervous System" },
+        { "id": "1.3", "title": "The Neuron and Neural Firing" },
+        { "id": "1.4", "title": "The Brain" },
+        { "id": "1.5", "title": "Sleep" },
+        { "id": "1.6", "title": "Sensation" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Cognition",
+      "weighting": "15–25%",
+      "topics": [
+        { "id": "2.1", "title": "Perception" },
+        { "id": "2.2", "title": "Thinking, Problem Solving, Judgments, and Decision Making" },
+        { "id": "2.3", "title": "Introduction to Memory" },
+        { "id": "2.4", "title": "Encoding Memories" },
+        { "id": "2.5", "title": "Storing Memories" },
+        { "id": "2.6", "title": "Retrieving Memories" },
+        { "id": "2.7", "title": "Forgetting and Other Memory Challenges" },
+        { "id": "2.8", "title": "Intelligence and Achievement" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Development and Learning",
+      "weighting": "15–25%",
+      "topics": [
+        { "id": "3.1", "title": "Themes and Methods in Developmental Psychology" },
+        { "id": "3.2", "title": "Physical Development Across the Lifespan" },
+        { "id": "3.3", "title": "Gender and Sexual Orientation" },
+        { "id": "3.4", "title": "Cognitive Development Across the Lifespan" },
+        { "id": "3.5", "title": "Communication and Language Development" },
+        { "id": "3.6", "title": "Social-Emotional Development Across the Lifespan" },
+        { "id": "3.7", "title": "Classical Conditioning" },
+        { "id": "3.8", "title": "Operant Conditioning" },
+        { "id": "3.9", "title": "Social, Cognitive, and Neurological Factors in Learning" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Social Psychology and Personality",
+      "weighting": "15–25%",
+      "topics": [
+        { "id": "4.1", "title": "Attribution Theory and Person Perception" },
+        { "id": "4.2", "title": "Attitude Formation and Change" },
+        { "id": "4.3", "title": "Psychology of Social Situations" },
+        { "id": "4.4", "title": "Psychodynamic and Humanistic Theories of Personality" },
+        { "id": "4.5", "title": "Social-Cognitive and Trait Theories of Personality" },
+        { "id": "4.6", "title": "Motivation" },
+        { "id": "4.7", "title": "Emotion" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Mental and Physical Health",
+      "weighting": "15–25%",
+      "topics": [
+        { "id": "5.1", "title": "Introduction to Health Psychology" },
+        { "id": "5.2", "title": "Positive Psychology" },
+        { "id": "5.3", "title": "Explaining and Classifying Psychological Disorders" },
+        { "id": "5.4", "title": "Selection of Categories of Psychological Disorders" },
+        { "id": "5.5", "title": "Treatment of Psychological Disorders" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP Psychology Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-psychology", "type": "official course page" },
+    { "label": "Khan Academy — AP Psychology", "url": "https://www.khanacademy.org/test-prep/ap-psychology", "type": "lessons + practice" },
+    { "label": "OpenStax — Psychology 2e", "url": "https://openstax.org/details/books/psychology-2e", "type": "free textbook (CC BY)" },
+    { "label": "APA — Psychology Topics", "url": "https://www.apa.org/topics", "type": "reference" }
+  ]
+}

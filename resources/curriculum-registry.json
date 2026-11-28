@@ -441,6 +441,167 @@
       }
     },
     {
+      "id": "ap-biology",
+      "title": "AP Biology",
+      "subject": "biology",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2025",
+        "versions": [
+          {
+            "versionId": "ced-fall-2025",
+            "label": "AP Biology Course and Exam Description, Effective Fall 2025",
+            "effective": "2025-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-biology",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Eight units and 60 topics transcribed from the CED effective Fall 2025. Unit titles, topic numbers/titles, and MCQ weightings read directly from the Course at a Glance and AP Central."
+          }
+        ],
+        "units": [
+          { "id": "1", "title": "Chemistry of Life", "examWeighting": "8–11%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6","1.7"] },
+          { "id": "2", "title": "Cells", "examWeighting": "10–13%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8","2.9","2.10"] },
+          { "id": "3", "title": "Cellular Energetics", "examWeighting": "12–16%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5"] },
+          { "id": "4", "title": "Cell Communication and Cell Cycle", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6"] },
+          { "id": "5", "title": "Heredity", "examWeighting": "8–11%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4","5.5"] },
+          { "id": "6", "title": "Gene Expression and Regulation", "examWeighting": "12–16%", "verificationStatus": "verified", "topics": ["6.1","6.2","6.3","6.4","6.5","6.6","6.7","6.8"] },
+          { "id": "7", "title": "Natural Selection", "examWeighting": "13–20%", "verificationStatus": "verified", "topics": ["7.1","7.2","7.3","7.4","7.5","7.6","7.7","7.8","7.9","7.10","7.11","7.12"] },
+          { "id": "8", "title": "Ecology", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["8.1","8.2","8.3","8.4","8.5","8.6","8.7"] }
+        ],
+        "exam": {
+          "format": "hybrid-digital",
+          "asOf": "2026-11-28",
+          "notes": "3 hours. Section I: 60 MCQ/90 min, 50% of score. Section II: 6 FRQ/90 min, 50%: 2 long questions (8–10 points) and 4 short questions (4 points). Scientific calculator permitted in both sections."
+        }
+      }
+    },
+    {
+      "id": "ap-calculus-ab",
+      "title": "AP Calculus AB",
+      "subject": "mathematics",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2020",
+        "versions": [
+          {
+            "versionId": "ced-fall-2020",
+            "label": "AP Calculus AB and BC Course and Exam Description",
+            "effective": "2020-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-calculus-ab",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "AB is the first eight units of the shared AB/BC framework (82 topics), excluding topics marked BC only. Course content is unchanged by the Fall 2026 clarifications."
+          },
+          {
+            "versionId": "clarifications-fall-2026",
+            "label": "CED Clarifications and Corrections (exam update)",
+            "effective": "2026-07-01",
+            "appliesToExamsFrom": "2027-05-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Section I Part A: 29 MCQ/62 min (was 30/60); Part B: 13 MCQ/38 min (was 15/45). Total exam 3h10m. Hybrid digital (Bluebook MCQ; handwritten FRQ booklets)."
+          }
+        ],
+        "units": [
+          { "id": "1", "title": "Limits and Continuity", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6","1.7","1.8","1.9","1.10","1.11","1.12","1.13","1.14","1.15","1.16"] },
+          { "id": "2", "title": "Differentiation: Definition and Fundamental Properties", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8","2.9","2.10"] },
+          { "id": "3", "title": "Differentiation: Composite, Implicit, and Inverse Functions", "examWeighting": "5–10%", "verificationStatus": "verified", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6"] },
+          { "id": "4", "title": "Contextual Applications of Differentiation", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6","4.7"] },
+          { "id": "5", "title": "Analytical Applications of Differentiation", "examWeighting": "15–20%", "verificationStatus": "verified", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6","5.7","5.8","5.9","5.10","5.11","5.12"] },
+          { "id": "6", "title": "Integration and Accumulation of Change", "examWeighting": "15–20%", "verificationStatus": "verified", "topics": ["6.1","6.2","6.3","6.4","6.5","6.6","6.7","6.8","6.9","6.10","6.14"] },
+          { "id": "7", "title": "Differential Equations", "examWeighting": "5–10%", "verificationStatus": "verified", "topics": ["7.1","7.2","7.3","7.4","7.5","7.6","7.7","7.8"] },
+          { "id": "8", "title": "Applications of Integration", "examWeighting": "10–15%", "verificationStatus": "verified", "topics": ["8.1","8.2","8.3","8.4","8.5","8.6","8.7","8.8","8.9","8.10","8.11","8.12"] }
+        ],
+        "exam": {
+          "format": "hybrid-digital",
+          "asOf": "2026-11-28",
+          "notes": "Section I: 45 MCQ/105 min, 50% (Part A no calculator 30/60, Part B graphing calculator 15/45). Section II: 6 FRQ/90 min, 50% (Part A calculator 2/30, Part B no calculator 4/60). Starting May 2027: 42 MCQ/100 min (29/62 and 13/38)."
+        }
+      }
+    },
+    {
+      "id": "ap-psychology",
+      "title": "AP Psychology",
+      "subject": "social-science",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2024",
+        "versions": [
+          {
+            "versionId": "ced-fall-2024",
+            "label": "AP Psychology Course and Exam Description, Effective Fall 2024",
+            "effective": "2024-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-psychology",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "partial",
+            "notes": "Five-unit, 35-topic framework after the 2024 revision. Unit titles and MCQ weightings read from AP Central; topic sequence transcribed from the CED, pending a line-by-line check of unit-guide topic titles."
+          }
+        ],
+        "units": [
+          { "id": "1", "title": "Biological Bases of Behavior", "examWeighting": "15–25%", "verificationStatus": "secondary-source", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6"] },
+          { "id": "2", "title": "Cognition", "examWeighting": "15–25%", "verificationStatus": "secondary-source", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8"] },
+          { "id": "3", "title": "Development and Learning", "examWeighting": "15–25%", "verificationStatus": "secondary-source", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8","3.9"] },
+          { "id": "4", "title": "Social Psychology and Personality", "examWeighting": "15–25%", "verificationStatus": "secondary-source", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6","4.7"] },
+          { "id": "5", "title": "Mental and Physical Health", "examWeighting": "15–25%", "verificationStatus": "secondary-source", "topics": ["5.1","5.2","5.3","5.4","5.5"] }
+        ],
+        "exam": {
+          "format": "hybrid-digital",
+          "asOf": "2026-11-28",
+          "notes": "Section I: 100 MCQ/70 min, 66.7% of score. Section II: 2 FRQ/50 min, 33.3%: a research design question and a concept application question. No calculator."
+        }
+      }
+    },
+    {
+      "id": "ap-us-government-and-politics",
+      "title": "AP U.S. Government and Politics",
+      "subject": "social-science",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2019",
+        "versions": [
+          {
+            "versionId": "ced-fall-2019",
+            "label": "AP U.S. Government and Politics Course and Exam Description",
+            "effective": "2019-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-united-states-government-and-politics",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "partial",
+            "notes": "Five units and 58 topics. Unit titles and MCQ weightings read from AP Central; topic sequence transcribed from the CED, pending line-by-line verification."
+          },
+          {
+            "versionId": "foundational-documents-2026",
+            "label": "Additional required foundational documents for 2026-27",
+            "effective": "2026-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-united-states-government-and-politics",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Four additional required foundational documents added for 2026-27. Course content otherwise unchanged."
+          }
+        ],
+        "units": [
+          { "id": "1", "title": "Foundations of American Democracy", "examWeighting": "15–22%", "verificationStatus": "secondary-source", "topics": ["1.1","1.2","1.3","1.4","1.5","1.6","1.7","1.8","1.9"] },
+          { "id": "2", "title": "Interactions Among Branches of Government", "examWeighting": "25–36%", "verificationStatus": "secondary-source", "topics": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8","2.9","2.10","2.11","2.12","2.13","2.14","2.15"] },
+          { "id": "3", "title": "Civil Liberties and Civil Rights", "examWeighting": "13–18%", "verificationStatus": "secondary-source", "topics": ["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8","3.9","3.10","3.11"] },
+          { "id": "4", "title": "American Political Ideologies and Beliefs", "examWeighting": "10–15%", "verificationStatus": "secondary-source", "topics": ["4.1","4.2","4.3","4.4","4.5","4.6","4.7","4.8","4.9","4.10"] },
+          { "id": "5", "title": "Political Participation", "examWeighting": "20–27%", "verificationStatus": "secondary-source", "topics": ["5.1","5.2","5.3","5.4","5.5","5.6","5.7","5.8","5.9","5.10","5.11","5.12","5.13"] }
+        ],
+        "exam": {
+          "format": "fully-digital",
+          "asOf": "2026-11-28",
+          "notes": "3 hours. Section I: 55 MCQ/80 min, 50% of score. Section II: 4 FRQ/100 min, 50%: concept application (20 min), quantitative analysis (20), SCOTUS comparison (20), argument essay (40)."
+        }
+      }
+    },
+    {
       "id": "aerospace",
       "title": "Aerospace Engineering",
       "subject": "engineering",

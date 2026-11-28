@@ -1,0 +1,110 @@
+{
+  "id": "ap-us-government-and-politics",
+  "title": "AP U.S. Government and Politics",
+  "subject": "social-science",
+  "tagline": "Who has power, where it comes from, and how it is limited.",
+  "description": "AP U.S. Government and Politics is a college-level study of American democracy: constitutional foundations, the three branches, civil liberties and rights, political ideology, and participation. ScholarLab lessons pair each institution with the founding documents, Supreme Court cases, and data the exam expects you to cite.",
+  "level": "Grade 10–12 · no prerequisite",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-united-states-government-and-politics",
+  "units": [
+    {
+      "id": "1",
+      "title": "Foundations of American Democracy",
+      "weighting": "15–22%",
+      "topics": [
+        { "id": "1.1", "title": "Ideals of Democracy" },
+        { "id": "1.2", "title": "Types of Democracy" },
+        { "id": "1.3", "title": "Government Power and Individual Rights" },
+        { "id": "1.4", "title": "Challenges of the Articles of Confederation" },
+        { "id": "1.5", "title": "Ratification of the U.S. Constitution" },
+        { "id": "1.6", "title": "Principles of American Government" },
+        { "id": "1.7", "title": "Relationship Between the States and the Federal Government" },
+        { "id": "1.8", "title": "Constitutional Interpretations of Federalism" },
+        { "id": "1.9", "title": "Federalism in Action" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Interactions Among Branches of Government",
+      "weighting": "25–36%",
+      "topics": [
+        { "id": "2.1", "title": "Congress: The Senate and the House of Representatives" },
+        { "id": "2.2", "title": "Structures, Powers, and Functions of Congress" },
+        { "id": "2.3", "title": "Congressional Behavior" },
+        { "id": "2.4", "title": "Roles and Powers of the President" },
+        { "id": "2.5", "title": "Checks on the Presidency" },
+        { "id": "2.6", "title": "Expansion of Presidential Power" },
+        { "id": "2.7", "title": "Presidential Communication" },
+        { "id": "2.8", "title": "The Judicial Branch" },
+        { "id": "2.9", "title": "Legitimacy of the Judicial Branch" },
+        { "id": "2.10", "title": "The Court in Action" },
+        { "id": "2.11", "title": "Checks on the Judicial Branch" },
+        { "id": "2.12", "title": "The Bureaucracy" },
+        { "id": "2.13", "title": "Discretionary and Rule-Making Authority" },
+        { "id": "2.14", "title": "Holding the Bureaucracy Accountable" },
+        { "id": "2.15", "title": "Policy and the Branches of Government" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Civil Liberties and Civil Rights",
+      "weighting": "13–18%",
+      "topics": [
+        { "id": "3.1", "title": "The Bill of Rights" },
+        { "id": "3.2", "title": "First Amendment: Freedom of Religion" },
+        { "id": "3.3", "title": "First Amendment: Freedom of Speech" },
+        { "id": "3.4", "title": "First Amendment: Freedom of the Press" },
+        { "id": "3.5", "title": "Second Amendment: Right to Bear Arms" },
+        { "id": "3.6", "title": "Amendments: Due Process and the Rights of the Accused" },
+        { "id": "3.7", "title": "Amendments: Due Process and the Right to Privacy" },
+        { "id": "3.8", "title": "Amendments: Due Process and Equal Protection" },
+        { "id": "3.9", "title": "Government Responses to Social Movements" },
+        { "id": "3.10", "title": "Balancing Minority and Majority Rights" },
+        { "id": "3.11", "title": "Affirmative Action" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "American Political Ideologies and Beliefs",
+      "weighting": "10–15%",
+      "topics": [
+        { "id": "4.1", "title": "American Attitudes About Government and Politics" },
+        { "id": "4.2", "title": "Political Socialization" },
+        { "id": "4.3", "title": "Changes in Ideology" },
+        { "id": "4.4", "title": "Influence of Political Events on Ideology" },
+        { "id": "4.5", "title": "Measuring Public Opinion" },
+        { "id": "4.6", "title": "Evaluating Public Opinion Data" },
+        { "id": "4.7", "title": "Ideologies of Political Parties" },
+        { "id": "4.8", "title": "Ideology and Policy Making" },
+        { "id": "4.9", "title": "Ideology and Economic Policy" },
+        { "id": "4.10", "title": "Ideology and Social Policy" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Political Participation",
+      "weighting": "20–27%",
+      "topics": [
+        { "id": "5.1", "title": "Voting Rights and Models of Voting Behavior" },
+        { "id": "5.2", "title": "Voter Turnout" },
+        { "id": "5.3", "title": "Political Parties" },
+        { "id": "5.4", "title": "How and Why Political Parties Change and Adapt" },
+        { "id": "5.5", "title": "Third-Party Politics" },
+        { "id": "5.6", "title": "Interest Groups Influencing Policy Making" },
+        { "id": "5.7", "title": "Groups Influencing Policy Outcomes" },
+        { "id": "5.8", "title": "Electing a President" },
+        { "id": "5.9", "title": "Congressional Elections" },
+        { "id": "5.10", "title": "Modern Campaigns" },
+        { "id": "5.11", "title": "Campaign Finance" },
+        { "id": "5.12", "title": "The Media" },
+        { "id": "5.13", "title": "Changing Media" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP U.S. Government and Politics Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-united-states-government-and-politics", "type": "official course page" },
+    { "label": "Khan Academy — AP U.S. Government and Politics", "url": "https://www.khanacademy.org/humanities/ap-us-government-and-politics", "type": "lessons + practice" },
+    { "label": "Founders Online (National Archives)", "url": "https://founders.archives.gov/", "type": "primary sources" },
+    { "label": "Oyez — Supreme Court media archive", "url": "https://www.oyez.org/", "type": "case reference" }
+  ]
+}
