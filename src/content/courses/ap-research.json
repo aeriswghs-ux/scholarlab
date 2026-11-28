@@ -1,0 +1,64 @@
+{
+  "id": "ap-research",
+  "title": "AP Research",
+  "subject": "research",
+  "tagline": "One year, one question, one academic paper you actually own.",
+  "description": "AP Research is the second half of the AP Capstone program and the closest thing AP offers to a first-year research apprenticeship. Students work through the same five big ideas as AP Seminar — Question and Explore, Understand and Analyze, Evaluate Multiple Perspectives, Synthesize Ideas, and Team, Transform, and Transmit — but apply them to an independent inquiry of their own design. They read the literature in a field, choose a method, gather and interpret evidence, and write a 4,000–5,000 word academic paper. Assessment is a presentation and oral defense of that paper, plus the paper itself; there is no written exam. ScholarLab lessons will follow the method, ethics, and writing decisions that turn a topic into research.",
+  "level": "Grade 11–12 · AP Capstone",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-research",
+  "units": [
+    {
+      "id": "1",
+      "title": "Question and Explore",
+      "topics": [
+        { "id": "1.1", "title": "Identifying a Topic of Inquiry" },
+        { "id": "1.2", "title": "Contextualizing a Topic Within a Field" },
+        { "id": "1.3", "title": "Developing and Refining a Research Question" },
+        { "id": "1.4", "title": "Accessing and Managing Sources" },
+        { "id": "1.5", "title": "Designing a Method of Inquiry" },
+        { "id": "1.6", "title": "Ethical Research Practices" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Understand and Analyze",
+      "topics": [
+        { "id": "2.1", "title": "Reading and Evaluating Scholarly Sources" },
+        { "id": "2.2", "title": "Analyzing Arguments and Evidence" },
+        { "id": "2.3", "title": "Evaluating Validity, Reliability, and Credibility" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Evaluate Multiple Perspectives",
+      "topics": [
+        { "id": "3.1", "title": "Comparing Perspectives in the Literature" },
+        { "id": "3.2", "title": "Evaluating Alternate Explanations and Limitations" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Synthesize Ideas",
+      "topics": [
+        { "id": "4.1", "title": "Formulating a Well-Reasoned Argument" },
+        { "id": "4.2", "title": "Interpreting and Using Evidence" },
+        { "id": "4.3", "title": "Attributing Knowledge and Ideas" },
+        { "id": "4.4", "title": "Extending Ideas and Offering Resolutions" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Team, Transform, and Transmit",
+      "topics": [
+        { "id": "5.1", "title": "Writing the Academic Paper" },
+        { "id": "5.2", "title": "Presentation and Oral Defense" },
+        { "id": "5.3", "title": "Reflecting on the Research Process" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP Research Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-research", "type": "official course page" },
+    { "label": "AP Capstone — Digital Portfolio", "url": "https://apcentral.collegeboard.org/courses/ap-capstone", "type": "submission portal" },
+    { "label": "Purdue OWL — Conducting Research", "url": "https://owl.purdue.edu/owl/research_and_citation/conducting_research/", "type": "writing reference" }
+  ]
+}

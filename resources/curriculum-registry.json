@@ -3577,6 +3577,1561 @@
       }
     },
     {
+      "id": "ap-chinese-language-and-culture",
+      "title": "AP Chinese Language and Culture",
+      "subject": "world-languages",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2026",
+        "versions": [
+          {
+            "versionId": "ced-fall-2026",
+            "label": "AP Chinese Language and Culture Course and Exam Description",
+            "effective": "2026-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-chinese-language-and-culture",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Six units (the CED's themes) with the recommended instructional contexts read from the 2026 CED and Course at a Glance. Topics are the recommended contexts rather than numbered CED topics, and the CED publishes no per-unit exam weighting, so unit weights are blank."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "Families and Communities",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Language and Culture",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Art and Creativity",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Science and Technology",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Contemporary Life",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Global Contexts",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5"
+            ]
+          }
+        ],
+        "exam": {
+          "format": "digital",
+          "asOf": "2026-11-28",
+          "notes": "About 2 hours 25 minutes, fully digital in Bluebook. Section I: 65 multiple-choice questions in four parts (50%). Section II: 4 free-response tasks — email reply, argumentative essay based on sources, conversation, and cultural comparison (50%)."
+        }
+      }
+    },
+    {
+      "id": "ap-french-language-and-culture",
+      "title": "AP French Language and Culture",
+      "subject": "world-languages",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2026",
+        "versions": [
+          {
+            "versionId": "ced-fall-2026",
+            "label": "AP French Language and Culture Course and Exam Description",
+            "effective": "2026-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-french-language-and-culture",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Six units (the CED's themes) with the recommended instructional contexts read from the 2026 CED and Course at a Glance. Topics are the recommended contexts rather than numbered CED topics, and the CED publishes no per-unit exam weighting, so unit weights are blank."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "Families and Communities",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Language and Culture",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Art and Creativity",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Science and Technology",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Contemporary Life",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Global Contexts",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5"
+            ]
+          }
+        ],
+        "exam": {
+          "format": "digital",
+          "asOf": "2026-11-28",
+          "notes": "About 2 hours 25 minutes, fully digital in Bluebook. Section I: 65 multiple-choice questions in four parts (50%). Section II: 4 free-response tasks — email reply, argumentative essay based on sources, conversation, and cultural comparison (50%)."
+        }
+      }
+    },
+    {
+      "id": "ap-german-language-and-culture",
+      "title": "AP German Language and Culture",
+      "subject": "world-languages",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2026",
+        "versions": [
+          {
+            "versionId": "ced-fall-2026",
+            "label": "AP German Language and Culture Course and Exam Description",
+            "effective": "2026-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-german-language-and-culture",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Six units (the CED's themes) with the recommended instructional contexts read from the 2026 CED and Course at a Glance. Topics are the recommended contexts rather than numbered CED topics, and the CED publishes no per-unit exam weighting, so unit weights are blank."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "Families and Communities",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Language and Culture",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Art and Creativity",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Science and Technology",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Contemporary Life",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Global Contexts",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5"
+            ]
+          }
+        ],
+        "exam": {
+          "format": "digital",
+          "asOf": "2026-11-28",
+          "notes": "About 2 hours 25 minutes, fully digital in Bluebook. Section I: 65 multiple-choice questions in four parts (50%). Section II: 4 free-response tasks — email reply, argumentative essay based on sources, conversation, and cultural comparison (50%)."
+        }
+      }
+    },
+    {
+      "id": "ap-italian-language-and-culture",
+      "title": "AP Italian Language and Culture",
+      "subject": "world-languages",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2026",
+        "versions": [
+          {
+            "versionId": "ced-fall-2026",
+            "label": "AP Italian Language and Culture Course and Exam Description",
+            "effective": "2026-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-italian-language-and-culture",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Six units (the CED's themes) with the recommended instructional contexts read from the 2026 CED and Course at a Glance. Topics are the recommended contexts rather than numbered CED topics, and the CED publishes no per-unit exam weighting, so unit weights are blank."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "Families and Communities",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Language and Culture",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Art and Creativity",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Science and Technology",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Contemporary Life",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Global Contexts",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5"
+            ]
+          }
+        ],
+        "exam": {
+          "format": "digital",
+          "asOf": "2026-11-28",
+          "notes": "About 2 hours 25 minutes, fully digital in Bluebook. Section I: 65 multiple-choice questions in four parts (50%). Section II: 4 free-response tasks — email reply, argumentative essay based on sources, conversation, and cultural comparison (50%)."
+        }
+      }
+    },
+    {
+      "id": "ap-japanese-language-and-culture",
+      "title": "AP Japanese Language and Culture",
+      "subject": "world-languages",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2026",
+        "versions": [
+          {
+            "versionId": "ced-fall-2026",
+            "label": "AP Japanese Language and Culture Course and Exam Description",
+            "effective": "2026-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-japanese-language-and-culture",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Six units (the CED's themes) with the recommended instructional contexts read from the 2026 CED and Course at a Glance. Topics are the recommended contexts rather than numbered CED topics, and the CED publishes no per-unit exam weighting, so unit weights are blank."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "Families and Communities",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Language and Culture",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Art and Creativity",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Science and Technology",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Contemporary Life",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Global Contexts",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5"
+            ]
+          }
+        ],
+        "exam": {
+          "format": "digital",
+          "asOf": "2026-11-28",
+          "notes": "About 2 hours 25 minutes, fully digital in Bluebook. Section I: 65 multiple-choice questions in four parts (50%). Section II: 4 free-response tasks — email reply, argumentative essay based on sources, conversation, and cultural comparison (50%)."
+        }
+      }
+    },
+    {
+      "id": "ap-spanish-language-and-culture",
+      "title": "AP Spanish Language and Culture",
+      "subject": "world-languages",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2026",
+        "versions": [
+          {
+            "versionId": "ced-fall-2026",
+            "label": "AP Spanish Language and Culture Course and Exam Description",
+            "effective": "2026-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-spanish-language-and-culture",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Six units (the CED's themes) with the recommended instructional contexts read from the 2026 CED and Course at a Glance. Topics are the recommended contexts rather than numbered CED topics, and the CED publishes no per-unit exam weighting, so unit weights are blank."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "Families and Communities",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Language and Culture",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Art and Creativity",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Science and Technology",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Contemporary Life",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Global Contexts",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5"
+            ]
+          }
+        ],
+        "exam": {
+          "format": "digital",
+          "asOf": "2026-11-28",
+          "notes": "About 2 hours 25 minutes, fully digital in Bluebook. Section I: 65 multiple-choice questions in four parts (50%). Section II: 4 free-response tasks — email reply, argumentative essay based on sources, conversation, and cultural comparison (50%)."
+        }
+      }
+    },
+    {
+      "id": "ap-spanish-literature-and-culture",
+      "title": "AP Spanish Literature and Culture",
+      "subject": "world-languages",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2026",
+        "versions": [
+          {
+            "versionId": "ced-fall-2026",
+            "label": "AP Spanish Literature and Culture Course and Exam Description",
+            "effective": "2026-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-spanish-literature-and-culture",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Eight chronological units and the 38 required texts read from the 2026 CED and Course at a Glance. Each topic is one required work; Visión de los vencidos and ...y no se lo tragó la tierra each contribute two sections. The CED publishes no per-unit exam weighting."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "La época medieval",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "El siglo XVI",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "El siglo XVII",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "La literatura romántica, realista y naturalista",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "La Generación del 98 y el Modernismo",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Teatro y poesía del siglo XX",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.5",
+              "6.6",
+              "6.7",
+              "6.8"
+            ]
+          },
+          {
+            "id": "7",
+            "title": "El Boom latinoamericano",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "7.1",
+              "7.2",
+              "7.3",
+              "7.4",
+              "7.5",
+              "7.6",
+              "7.7"
+            ]
+          },
+          {
+            "id": "8",
+            "title": "Escritores contemporáneos de Estados Unidos y España",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "8.1",
+              "8.2",
+              "8.3",
+              "8.4",
+              "8.5"
+            ]
+          }
+        ],
+        "exam": {
+          "format": "digital",
+          "asOf": "2026-11-28",
+          "notes": "Fully digital in Bluebook. Section I: 65 multiple-choice questions (50%), including audio sets. Section II: 4 free-response questions (50%) — text explanation, text and art comparison, text comparison, and analysis of a single text."
+        }
+      }
+    },
+    {
+      "id": "ap-latin",
+      "title": "AP Latin",
+      "subject": "world-languages",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2025",
+        "versions": [
+          {
+            "versionId": "ced-fall-2025",
+            "label": "AP Latin Course and Exam Description",
+            "effective": "2025-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-latin",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Six units and the required readings read from the 2025 CED. Units 1 and 6 are teacher's choice — about 1,650 words of prose and 1,350 words of poetry across the course — so those units list skill-focused topics instead of fixed passages."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "Teacher's Choice — Latin Prose",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Pliny's Letters: Eruption of Mt. Vesuvius",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Pliny's Letters: Ghosts and Apparitions, Letters to Trajan and Calpurnia",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Teacher's Choice — Latin Poetry and Vergil's Aeneid, Books 1 and 2",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5",
+              "4.6"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Vergil's Aeneid, Excerpts from Books 4, 6, 7, 11, and 12",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6",
+              "5.7"
+            ]
+          },
+          {
+            "id": "6",
+            "title": "Course Project and Teacher's Choice — Latin Poetry",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "6.1",
+              "6.2"
+            ]
+          }
+        ],
+        "exam": {
+          "format": "paper",
+          "asOf": "2026-11-28",
+          "notes": "About 3 hours. Section I: 50 multiple-choice questions in five sets (three prose, two poetry) for 50%. Section II: 5 free-response questions — short answers, translation, and an analytical essay — for 50%."
+        }
+      }
+    },
+    {
+      "id": "ap-seminar",
+      "title": "AP Seminar",
+      "subject": "research",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2024",
+        "versions": [
+          {
+            "versionId": "ced-fall-2024",
+            "label": "AP Seminar Course and Exam Description",
+            "effective": "2024-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-seminar",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "The course has no content units in the CED; its five big ideas are mapped as units and the topics follow the learning objectives inside each big idea. Assessment is two through-course performance tasks plus an end-of-course exam."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "Question and Explore",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Understand and Analyze",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Evaluate Multiple Perspectives",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Synthesize Ideas",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Team, Transform, and Transmit",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3"
+            ]
+          }
+        ],
+        "exam": {
+          "format": "digital",
+          "asOf": "2026-11-28",
+          "notes": "Two through-course performance tasks — a team project and presentation (20%) and an individual research-based essay and presentation (35%) — plus a 2-hour end-of-course exam (45%): three short-answer questions and one argument essay, completed in Bluebook."
+        }
+      }
+    },
+    {
+      "id": "ap-research",
+      "title": "AP Research",
+      "subject": "research",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2024",
+        "versions": [
+          {
+            "versionId": "ced-fall-2024",
+            "label": "AP Research Course and Exam Description",
+            "effective": "2024-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-research",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "The course has no content units in the CED; its five big ideas are mapped as units and the topics follow the learning objectives inside each big idea. There is no written exam: students submit a 4,000–5,000 word academic paper and defend it orally."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "Question and Explore",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5",
+              "1.6"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Understand and Analyze",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Evaluate Multiple Perspectives",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Synthesize Ideas",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Team, Transform, and Transmit",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3"
+            ]
+          }
+        ],
+        "exam": null
+      }
+    },
+    {
+      "id": "ap-2-d-art-and-design",
+      "title": "AP 2-D Art and Design",
+      "subject": "arts",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2026",
+        "versions": [
+          {
+            "versionId": "ced-fall-2026",
+            "label": "AP Art and Design Course and Exam Description",
+            "effective": "2026-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-2-d-art-and-design",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "AP 2-D Art and Design, AP 3-D Art and Design, and AP Drawing share one CED, which has no numbered content units. The three big ideas and the two portfolio sections are modelled as five units; the portfolio is 60% Sustained Investigation and 40% Selected Works."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "Investigate Materials, Processes, and Ideas",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Make Art and Design",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Present Art and Design",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Sustained Investigation Portfolio",
+            "examWeighting": "60% of portfolio score",
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Selected Works Portfolio",
+            "examWeighting": "40% of portfolio score",
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3"
+            ]
+          }
+        ],
+        "exam": null
+      }
+    },
+    {
+      "id": "ap-3-d-art-and-design",
+      "title": "AP 3-D Art and Design",
+      "subject": "arts",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2026",
+        "versions": [
+          {
+            "versionId": "ced-fall-2026",
+            "label": "AP Art and Design Course and Exam Description",
+            "effective": "2026-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-3-d-art-and-design",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "AP 2-D Art and Design, AP 3-D Art and Design, and AP Drawing share one CED, which has no numbered content units. The three big ideas and the two portfolio sections are modelled as five units; the portfolio is 60% Sustained Investigation and 40% Selected Works."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "Investigate Materials, Processes, and Ideas",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Make Art and Design",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Present Art and Design",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Sustained Investigation Portfolio",
+            "examWeighting": "60% of portfolio score",
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Selected Works Portfolio",
+            "examWeighting": "40% of portfolio score",
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3"
+            ]
+          }
+        ],
+        "exam": null
+      }
+    },
+    {
+      "id": "ap-drawing",
+      "title": "AP Drawing",
+      "subject": "arts",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2026",
+        "versions": [
+          {
+            "versionId": "ced-fall-2026",
+            "label": "AP Art and Design Course and Exam Description",
+            "effective": "2026-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-drawing",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "AP 2-D Art and Design, AP 3-D Art and Design, and AP Drawing share one CED, which has no numbered content units. The three big ideas and the two portfolio sections are modelled as five units; the portfolio is 60% Sustained Investigation and 40% Selected Works."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "Investigate Materials, Processes, and Ideas",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Make Art and Design",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Present Art and Design",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Sustained Investigation Portfolio",
+            "examWeighting": "60% of portfolio score",
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Selected Works Portfolio",
+            "examWeighting": "40% of portfolio score",
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3"
+            ]
+          }
+        ],
+        "exam": null
+      }
+    },
+    {
+      "id": "ap-business-with-personal-finance",
+      "title": "AP Business with Personal Finance",
+      "subject": "economics",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2026",
+        "versions": [
+          {
+            "versionId": "ced-fall-2026",
+            "label": "AP Business with Personal Finance Course and Exam Description",
+            "effective": "2026-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-business-personal-finance",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Five units with the CED's exam weights — 20–30%, 20–30%, 25–35% (the weight applies to Unit 3 Parts 1 and 2, merged here because the CED numbers their topics continuously), and 15–20%. Unit 5 carries the Financial Advisor Project and no published exam weighting."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "Businesses, Competition, and New Ideas",
+            "examWeighting": "20–30%",
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5",
+              "1.6",
+              "1.7",
+              "1.8"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Marketing",
+            "examWeighting": "20–30%",
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6",
+              "2.7"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Personal Saving and Borrowing; Business Finance and Accounting",
+            "examWeighting": "25–35%",
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6",
+              "3.7",
+              "3.8",
+              "3.9"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Management and Strategy",
+            "examWeighting": "15–20%",
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Personal Goals, Budgeting, and Investing",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3"
+            ]
+          }
+        ],
+        "exam": {
+          "format": "digital",
+          "asOf": "2026-11-28",
+          "notes": "2 hours 40 minutes, fully digital in Bluebook. Section I: 60 multiple-choice questions in 70 minutes (60%). Section II: 4 free-response questions in 90 minutes (40%), the first an exam-day validation question about the student's Business Canvas Project."
+        }
+      }
+    },
+    {
+      "id": "ap-cybersecurity",
+      "title": "AP Cybersecurity",
+      "subject": "computer-science",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "ced-fall-2026",
+        "versions": [
+          {
+            "versionId": "ced-fall-2026",
+            "label": "AP Cybersecurity Course and Exam Description",
+            "effective": "2026-07-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-cybersecurity",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Five units and 24 topics read from the 2026 CED and its unit-at-a-glance tables. The CED publishes no per-unit exam weighting."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "Introduction to Security",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4",
+              "1.5"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Securing Spaces",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Securing Networks",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Securing Devices",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4"
+            ]
+          },
+          {
+            "id": "5",
+            "title": "Securing Applications and Data",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.6"
+            ]
+          }
+        ],
+        "exam": {
+          "format": "digital",
+          "asOf": "2026-11-28",
+          "notes": "2 hours 10 minutes, fully digital in Bluebook. Section I: 60 multiple-choice questions in 80 minutes (70%). Section II: 1 free-response question in 50 minutes (30%)."
+        }
+      }
+    },
+    {
+      "id": "ap-networking",
+      "title": "AP Networking",
+      "subject": "computer-science",
+      "provider": "college-board",
+      "status": "active",
+      "trademarkNotice": "AP and Advanced Placement are registered trademarks of the College Board, which was not involved in and does not endorse this material.",
+      "curriculum": {
+        "activeVersion": "framework-2025",
+        "versions": [
+          {
+            "versionId": "framework-2025",
+            "label": "AP Networking Course Framework",
+            "effective": "2027-07-01",
+            "firstExam": "2028-05-01",
+            "appliesToExamsFrom": "2028-05-01",
+            "sourceUrl": "https://apcentral.collegeboard.org/courses/ap-networking",
+            "retrieved": "2026-11-28",
+            "verificationStatus": "verified",
+            "notes": "Four units and 22 topics read from the 2025 course framework. The course is in its final pilot year in 2026-27, opens to all schools in 2027-28, and the first full exam is in May 2028. The framework publishes no per-unit weighting."
+          }
+        ],
+        "units": [
+          {
+            "id": "1",
+            "title": "Managing My Connections",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "1.1",
+              "1.2",
+              "1.3",
+              "1.4"
+            ]
+          },
+          {
+            "id": "2",
+            "title": "Managing My Shared Connections",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5",
+              "2.6"
+            ]
+          },
+          {
+            "id": "3",
+            "title": "Managing Many Connections",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5",
+              "3.6"
+            ]
+          },
+          {
+            "id": "4",
+            "title": "Managing Our Global Connections",
+            "examWeighting": null,
+            "verificationStatus": "verified",
+            "topics": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5",
+              "4.6"
+            ]
+          }
+        ],
+        "exam": {
+          "format": "digital",
+          "asOf": "2026-11-28",
+          "notes": "First full exam in May 2028, fully digital in Bluebook with two sections. The 2027 pilot exam contained multiple-choice questions only, so section weightings are not yet published."
+        }
+      }
+    },
+    {
       "id": "aerospace",
       "title": "Aerospace Engineering",
       "subject": "engineering",

@@ -1,0 +1,63 @@
+{
+  "id": "ap-drawing",
+  "title": "AP Drawing",
+  "subject": "arts",
+  "tagline": "Mark-making as inquiry: a drawing portfolio built on revision.",
+  "description": "AP Drawing is a college-level studio course assessed through a portfolio, focused on drawing as a medium for investigating materials, processes, and ideas. The framework's three big ideas — investigate; make; present — structure a year of practice, experimentation, and revision. The Sustained Investigation section asks for 15 works (or images of works) that pursue a single inquiry, and the Selected Works section asks for 5 works that demonstrate synthesis of materials, processes, and ideas through drawing. Students also write about their inquiry and process. ScholarLab lessons will follow the drawing-specific documentation and reflection the rubrics reward.",
+  "level": "Grade 10–12 · portfolio submission",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-drawing",
+  "units": [
+    {
+      "id": "1",
+      "title": "Investigate Materials, Processes, and Ideas",
+      "topics": [
+        { "id": "1.1", "title": "Generating Possibilities for Art and Design" },
+        { "id": "1.2", "title": "How Inquiry Guides Making" },
+        { "id": "1.3", "title": "Interpreting Works of Art and Design" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Make Art and Design",
+      "topics": [
+        { "id": "2.1", "title": "Formulating Questions or Areas of Inquiry" },
+        { "id": "2.2", "title": "Practice, Experimentation, and Revision" },
+        { "id": "2.3", "title": "Making Works That Communicate Ideas" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Present Art and Design",
+      "topics": [
+        { "id": "3.1", "title": "Identifying Questions in Writing" },
+        { "id": "3.2", "title": "Documenting Practice, Experimentation, and Revision" },
+        { "id": "3.3", "title": "Describing Materials, Processes, and Ideas" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Sustained Investigation Portfolio",
+      "weighting": "60% of portfolio score",
+      "topics": [
+        { "id": "4.1", "title": "Developing a Sustained Investigation" },
+        { "id": "4.2", "title": "Selecting and Sequencing 15 Works" },
+        { "id": "4.3", "title": "Writing the Sustained Investigation Statement" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Selected Works Portfolio",
+      "weighting": "40% of portfolio score",
+      "topics": [
+        { "id": "5.1", "title": "Selecting 5 Works for Assessment" },
+        { "id": "5.2", "title": "Demonstrating Synthesis and Skill" },
+        { "id": "5.3", "title": "Writing the Selected Works Commentary" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP Drawing Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-drawing", "type": "official course page" },
+    { "label": "AP Art and Design Digital Submission", "url": "https://apstudents.collegeboard.org/ap-art-design", "type": "portfolio submission" },
+    { "label": "The Met — Drawings and Prints", "url": "https://www.metmuseum.org/art/collection", "type": "image collections" }
+  ]
+}

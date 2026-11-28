@@ -1,0 +1,80 @@
+{
+  "id": "ap-french-language-and-culture",
+  "title": "AP French Language and Culture",
+  "subject": "world-languages",
+  "tagline": "Francophone cultures, six themes, and the three modes of communication.",
+  "description": "AP French Language and Culture is a college-level course built around six themes: Families and Communities, Language and Culture, Art and Creativity, Science and Technology, Contemporary Life, and Global Contexts. Each theme collects recommended instructional contexts — from community life and family relationships to architecture and policy — that supply authentic French-language material for reading and listening. Students practise the interpretive, interpersonal, and presentational modes throughout, comparing products, practices, and perspectives across Francophone communities. ScholarLab lessons will follow each context into the email, conversation, and cultural-comparison tasks the exam uses.",
+  "level": "Grade 9–12 · advanced study of French",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-french-language-and-culture",
+  "units": [
+    {
+      "id": "1",
+      "title": "Families and Communities",
+      "topics": [
+        { "id": "1.1", "title": "Community Activities" },
+        { "id": "1.2", "title": "Family Relationships" },
+        { "id": "1.3", "title": "Social Interactions and Relationships" },
+        { "id": "1.4", "title": "Urban and Rural Communities" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Language and Culture",
+      "topics": [
+        { "id": "2.1", "title": "Customs and Celebrations" },
+        { "id": "2.2", "title": "Linguistics" },
+        { "id": "2.3", "title": "French in the World" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Art and Creativity",
+      "topics": [
+        { "id": "3.1", "title": "Architecture" },
+        { "id": "3.2", "title": "Artistic Heritage" },
+        { "id": "3.3", "title": "Beauty and Aesthetics" },
+        { "id": "3.4", "title": "Fashion and Design" },
+        { "id": "3.5", "title": "Literature" },
+        { "id": "3.6", "title": "Visual and Performing Arts" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Science and Technology",
+      "topics": [
+        { "id": "4.1", "title": "Innovations and Emerging Technologies" },
+        { "id": "4.2", "title": "Personal Technology and Communication" },
+        { "id": "4.3", "title": "Science in Everyday Life" },
+        { "id": "4.4", "title": "Societal Impacts of Science and Technology" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Contemporary Life",
+      "topics": [
+        { "id": "5.1", "title": "Education and Career" },
+        { "id": "5.2", "title": "Entertainment and Media" },
+        { "id": "5.3", "title": "Food and Health" },
+        { "id": "5.4", "title": "Pop Culture" },
+        { "id": "5.5", "title": "Sports and Leisure" },
+        { "id": "5.6", "title": "Travel and Tourism" }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Global Contexts",
+      "topics": [
+        { "id": "6.1", "title": "Global Communication" },
+        { "id": "6.2", "title": "Natural World" },
+        { "id": "6.3", "title": "History" },
+        { "id": "6.4", "title": "Policy and Planning" },
+        { "id": "6.5", "title": "Transportation" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP French Language and Culture Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-french-language-and-culture", "type": "official course page" },
+    { "label": "AP Students — AP French Language and Culture", "url": "https://apstudents.collegeboard.org/courses/ap-french-language-and-culture", "type": "official student page" },
+    { "label": "TV5MONDE — Apprendre le français", "url": "https://apprendre.tv5monde.com/", "type": "listening practice" }
+  ]
+}

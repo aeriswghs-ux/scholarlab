@@ -1,0 +1,80 @@
+{
+  "id": "ap-italian-language-and-culture",
+  "title": "AP Italian Language and Culture",
+  "subject": "world-languages",
+  "tagline": "Italian language practice anchored in six themes and real cultural material.",
+  "description": "AP Italian Language and Culture is a college-level course structured around six themes: Families and Communities, Language and Culture, Art and Creativity, Science and Technology, Contemporary Life, and Global Contexts. The recommended instructional contexts inside each theme — from community life and festivals to architecture, fashion, and environmental policy — supply the authentic material students interpret in Italian. Coursework develops the interpretive, interpersonal, and presentational modes alongside cultural comparison. ScholarLab lessons will connect each context with the exam's reading, listening, email, and cultural-comparison tasks.",
+  "level": "Grade 9–12 · advanced study of Italian",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-italian-language-and-culture",
+  "units": [
+    {
+      "id": "1",
+      "title": "Families and Communities",
+      "topics": [
+        { "id": "1.1", "title": "Community Activities" },
+        { "id": "1.2", "title": "Family Relationships" },
+        { "id": "1.3", "title": "Social Interactions and Relationships" },
+        { "id": "1.4", "title": "Urban and Rural Communities" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Language and Culture",
+      "topics": [
+        { "id": "2.1", "title": "Customs and Celebrations" },
+        { "id": "2.2", "title": "Linguistics" },
+        { "id": "2.3", "title": "Italian in the World" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Art and Creativity",
+      "topics": [
+        { "id": "3.1", "title": "Architecture" },
+        { "id": "3.2", "title": "Artistic Heritage" },
+        { "id": "3.3", "title": "Beauty and Aesthetics" },
+        { "id": "3.4", "title": "Fashion and Design" },
+        { "id": "3.5", "title": "Literature" },
+        { "id": "3.6", "title": "Visual and Performing Arts" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Science and Technology",
+      "topics": [
+        { "id": "4.1", "title": "Innovations and Emerging Technologies" },
+        { "id": "4.2", "title": "Personal Technology and Communication" },
+        { "id": "4.3", "title": "Science in Everyday Life" },
+        { "id": "4.4", "title": "Societal Impacts of Science and Technology" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Contemporary Life",
+      "topics": [
+        { "id": "5.1", "title": "Education and Career" },
+        { "id": "5.2", "title": "Entertainment and Media" },
+        { "id": "5.3", "title": "Food and Health" },
+        { "id": "5.4", "title": "Pop Culture" },
+        { "id": "5.5", "title": "Sports and Leisure" },
+        { "id": "5.6", "title": "Travel and Tourism" }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Global Contexts",
+      "topics": [
+        { "id": "6.1", "title": "Global Communication" },
+        { "id": "6.2", "title": "Natural World" },
+        { "id": "6.3", "title": "History" },
+        { "id": "6.4", "title": "Policy and Planning" },
+        { "id": "6.5", "title": "Transportation" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP Italian Language and Culture Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-italian-language-and-culture", "type": "official course page" },
+    { "label": "AP Students — AP Italian Language and Culture", "url": "https://apstudents.collegeboard.org/courses/ap-italian-language-and-culture", "type": "official student page" },
+    { "label": "RAI Play — programmi in italiano", "url": "https://www.raiplay.it/", "type": "listening practice" }
+  ]
+}

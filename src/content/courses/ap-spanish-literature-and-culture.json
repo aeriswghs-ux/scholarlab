@@ -1,0 +1,104 @@
+{
+  "id": "ap-spanish-literature-and-culture",
+  "title": "AP Spanish Literature and Culture",
+  "subject": "world-languages",
+  "tagline": "Thirty-eight required texts, eight centuries, one literary conversation.",
+  "description": "AP Spanish Literature and Culture is a college-level survey of literature written in Spanish from the medieval period to the present. The course is organised into eight chronological units, each anchored in a set of the 38 required texts that College Board publishes, from el Conde Lucanor and Lazarillo de Tormes to Borges, García Márquez, and contemporary writers in the United States and Spain. Students analyse literary language, connect works to their cultural and historical contexts, compare texts with each other and with works of art, and write sustained literary arguments in Spanish. ScholarLab lessons will pair each required work with the analysis and comparison moves the free-response questions reward.",
+  "level": "Grade 10–12 · advanced study of Spanish",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-spanish-literature-and-culture",
+  "units": [
+    {
+      "id": "1",
+      "title": "La época medieval",
+      "topics": [
+        { "id": "1.1", "title": "Conde Lucanor, Exemplo XXXV (Don Juan Manuel)" },
+        { "id": "1.2", "title": "Romance de la pérdida de Alhama (anónimo)" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "El siglo XVI",
+      "topics": [
+        { "id": "2.1", "title": "Lazarillo de Tormes (anónimo)" },
+        { "id": "2.2", "title": "Visión de los vencidos: «Los presagios» (Miguel León-Portilla)" },
+        { "id": "2.3", "title": "Segunda carta de relación (Hernán Cortés)" },
+        { "id": "2.4", "title": "Visión de los vencidos: «Se ha perdido el pueblo mexica» (Miguel León-Portilla)" },
+        { "id": "2.5", "title": "Soneto XXIII (Garcilaso de la Vega)" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "El siglo XVII",
+      "topics": [
+        { "id": "3.1", "title": "Soneto CLXVI (Luis de Góngora)" },
+        { "id": "3.2", "title": "Salmo XVII (Francisco de Quevedo)" },
+        { "id": "3.3", "title": "«Hombres necios que acusáis» (Sor Juana Inés de la Cruz)" },
+        { "id": "3.4", "title": "Don Quijote (Miguel de Cervantes)" },
+        { "id": "3.5", "title": "El burlador de Sevilla y convidado de piedra (Tirso de Molina)" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "La literatura romántica, realista y naturalista",
+      "topics": [
+        { "id": "4.1", "title": "«En una tempestad» (José María Heredia)" },
+        { "id": "4.2", "title": "Rima LIII (Gustavo Adolfo Bécquer)" },
+        { "id": "4.3", "title": "«Las medias rojas» (Emilia Pardo Bazán)" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "La Generación del 98 y el Modernismo",
+      "topics": [
+        { "id": "5.1", "title": "San Manuel Bueno, mártir (Miguel de Unamuno)" },
+        { "id": "5.2", "title": "«He andado muchos caminos» (Antonio Machado)" },
+        { "id": "5.3", "title": "«Nuestra América» (José Martí)" },
+        { "id": "5.4", "title": "«A Roosevelt» (Rubén Darío)" },
+        { "id": "5.5", "title": "«El hijo» (Horacio Quiroga)" }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Teatro y poesía del siglo XX",
+      "topics": [
+        { "id": "6.1", "title": "La casa de Bernarda Alba (Federico García Lorca)" },
+        { "id": "6.2", "title": "El hombre que se convirtió en perro (Osvaldo Dragún)" },
+        { "id": "6.3", "title": "«Prendimiento de Antoñito el Camborio» (Federico García Lorca)" },
+        { "id": "6.4", "title": "«Walking around» (Pablo Neruda)" },
+        { "id": "6.5", "title": "«Balada de los dos abuelos» (Nicolás Guillén)" },
+        { "id": "6.6", "title": "«Mujer negra» (Nancy Morejón)" },
+        { "id": "6.7", "title": "«A Julia de Burgos» (Julia de Burgos)" },
+        { "id": "6.8", "title": "«Peso ancestral» (Alfonsina Storni)" }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "El Boom latinoamericano",
+      "topics": [
+        { "id": "7.1", "title": "«Borges y yo» (Jorge Luis Borges)" },
+        { "id": "7.2", "title": "«El Sur» (Jorge Luis Borges)" },
+        { "id": "7.3", "title": "«No oyes ladrar los perros» (Juan Rulfo)" },
+        { "id": "7.4", "title": "«Chac Mool» (Carlos Fuentes)" },
+        { "id": "7.5", "title": "«La noche boca arriba» (Julio Cortázar)" },
+        { "id": "7.6", "title": "«La siesta del martes» (Gabriel García Márquez)" },
+        { "id": "7.7", "title": "«El ahogado más hermoso del mundo» (Gabriel García Márquez)" }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Escritores contemporáneos de Estados Unidos y España",
+      "topics": [
+        { "id": "8.1", "title": "«Mi caballo mago» (Sabine Ulibarrí)" },
+        { "id": "8.2", "title": "...y no se lo tragó la tierra: «...y no se lo tragó la tierra» (Tomás Rivera)" },
+        { "id": "8.3", "title": "...y no se lo tragó la tierra: «La noche buena» (Tomás Rivera)" },
+        { "id": "8.4", "title": "«Como la vida misma» (Rosa Montero)" },
+        { "id": "8.5", "title": "«Dos palabras» (Isabel Allende)" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP Spanish Literature and Culture Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-spanish-literature-and-culture", "type": "official course page" },
+    { "label": "AP Students — AP Spanish Literature and Culture", "url": "https://apstudents.collegeboard.org/courses/ap-spanish-literature-and-culture", "type": "official student page" },
+    { "label": "Biblioteca Virtual Miguel de Cervantes", "url": "https://www.cervantesvirtual.com/", "type": "primary texts" }
+  ]
+}

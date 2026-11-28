@@ -1,0 +1,62 @@
+{
+  "id": "ap-networking",
+  "title": "AP Networking",
+  "subject": "computer-science",
+  "tagline": "From one slow device to the global internet, one connection at a time.",
+  "description": "AP Networking is an AP Career Kickstart course that teaches how devices, local networks, and the internet actually connect. Its four units widen the scope steadily: managing your own connections, managing shared small-office and home networks, managing many connections across a segmented and firewalled LAN, and managing global connections through protocols, routing, and monitoring. Alongside configuration and troubleshooting, students practise the collaboration and documentation habits of a network technician. The course completes its pilot year in 2026-27 and becomes available to all schools in 2027-28; the first full exam follows in May 2028. ScholarLab lessons will follow each unit's scenarios from diagnosis to documented fix.",
+  "level": "Grade 11–12 · AP Career Kickstart",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-networking",
+  "units": [
+    {
+      "id": "1",
+      "title": "Managing My Connections",
+      "topics": [
+        { "id": "1.1", "title": "Fixing What's Slowing Me Down: Troubleshooting Issues on My Device" },
+        { "id": "1.2", "title": "Getting the Most Out of My Network: Connecting and Optimizing My Device" },
+        { "id": "1.3", "title": "What Could Go Wrong: Identifying the Security Needs of My Device" },
+        { "id": "1.4", "title": "Locking It Down: Securing My Device" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Managing My Shared Connections",
+      "topics": [
+        { "id": "2.1", "title": "Missed Connection: Troubleshooting My SOHO Network" },
+        { "id": "2.2", "title": "Identification Needed: Documenting My Network" },
+        { "id": "2.3", "title": "Smart Moves: Upgrading My Network" },
+        { "id": "2.4", "title": "Leveling Up: Advanced Features on My Network" },
+        { "id": "2.5", "title": "Guarding My Network: Identifying Security Needs" },
+        { "id": "2.6", "title": "Applying Defense: Securing My Network" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Managing Many Connections",
+      "topics": [
+        { "id": "3.1", "title": "Planning a Network: Choosing the Right Devices and Connections" },
+        { "id": "3.2", "title": "Creating a Network: Switching and Topologies" },
+        { "id": "3.3", "title": "Making It Work: Connecting, Configuring, and Verifying Access" },
+        { "id": "3.4", "title": "Building the Boundaries: Identifying Segmentation Security" },
+        { "id": "3.5", "title": "Controlling the Traffic: Firewalls and Filtering" },
+        { "id": "3.6", "title": "Restored Connections: Documenting, Diagnosing, and Fixing a Segmented LAN" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Managing Our Global Connections",
+      "topics": [
+        { "id": "4.1", "title": "What Happens When Networks Break or Fail?" },
+        { "id": "4.2", "title": "The Language of the Network: Protocols and the OSI and TCP/IP Models" },
+        { "id": "4.3", "title": "Tools of Network Analysts: Using the CLI" },
+        { "id": "4.4", "title": "How Data Travel the Internet: Routing, Metrics, and Paths" },
+        { "id": "4.5", "title": "From the Inside Out: Monitoring and Defending a Large Network" },
+        { "id": "4.6", "title": "Moving Forward: Designing for Reliability and Growth" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP Networking Course Framework (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-networking", "type": "official course page" },
+    { "label": "AP Career Kickstart", "url": "https://apcentral.collegeboard.org/courses/ap-career-kickstart", "type": "program overview" },
+    { "label": "Cisco Networking Basics", "url": "https://www.netacad.com/courses/networking-basics", "type": "practice labs" }
+  ]
+}

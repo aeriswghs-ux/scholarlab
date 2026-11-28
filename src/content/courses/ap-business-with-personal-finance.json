@@ -1,0 +1,81 @@
+{
+  "id": "ap-business-with-personal-finance",
+  "title": "AP Business with Personal Finance",
+  "subject": "economics",
+  "tagline": "Build a business on paper, then run the numbers on your own life.",
+  "description": "AP Business with Personal Finance is a new AP Career Kickstart course that combines introductory business coursework with the National Standards for Personal Financial Education. The framework has five units: how businesses start and compete, marketing, personal saving and borrowing together with business finance and accounting, management and strategy, and personal goals, budgeting, and investing. Two yearlong projects drive the course — a Business Canvas Project in which students validate a market opportunity and build a business plan, and a Financial Advisor Project in which they advise clients on taxes, risk, saving, and investing. The exam is fully digital and includes an exam-day validation question on the Business Canvas Project. ScholarLab lessons will pair each unit's business concepts with the personal finance decisions they imply.",
+  "level": "Grade 11–12 · AP Career Kickstart",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-business-personal-finance",
+  "units": [
+    {
+      "id": "1",
+      "title": "Businesses, Competition, and New Ideas",
+      "weighting": "20–30%",
+      "topics": [
+        { "id": "1.1", "title": "What Is a Business?" },
+        { "id": "1.2", "title": "Markets and Competitive Advantage" },
+        { "id": "1.3", "title": "PESTEL Factors and the Business Environment" },
+        { "id": "1.4", "title": "How Do Business Ideas Originate?" },
+        { "id": "1.5", "title": "Vision" },
+        { "id": "1.6", "title": "Business Ethics" },
+        { "id": "1.7", "title": "Organization, Roles, and Responsibilities" },
+        { "id": "1.8", "title": "Supply Chains" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Marketing",
+      "weighting": "20–30%",
+      "topics": [
+        { "id": "2.1", "title": "Marketing to Customers" },
+        { "id": "2.2", "title": "Consumer Behavior" },
+        { "id": "2.3", "title": "Market Research" },
+        { "id": "2.4", "title": "Product" },
+        { "id": "2.5", "title": "Price" },
+        { "id": "2.6", "title": "Place and Channels" },
+        { "id": "2.7", "title": "Promotion and Marketing Communications" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Personal Saving and Borrowing; Business Finance and Accounting",
+      "weighting": "25–35%",
+      "topics": [
+        { "id": "3.1", "title": "Saving for Future Purchases" },
+        { "id": "3.2", "title": "Borrowing, Credit, and Debt" },
+        { "id": "3.3", "title": "Accounting and Financial Management" },
+        { "id": "3.4", "title": "Business Expenses" },
+        { "id": "3.5", "title": "Financial Capital" },
+        { "id": "3.6", "title": "The Income Statement" },
+        { "id": "3.7", "title": "The Balance Sheet and Net Worth" },
+        { "id": "3.8", "title": "The Cash Flow Statement" },
+        { "id": "3.9", "title": "Ethics and Financial Reporting" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Management and Strategy",
+      "weighting": "15–20%",
+      "topics": [
+        { "id": "4.1", "title": "Management and Leadership" },
+        { "id": "4.2", "title": "Evaluating Performance Using KPIs" },
+        { "id": "4.3", "title": "Strategy and Decision Making" },
+        { "id": "4.4", "title": "Strategic Frameworks: Porter's Five Forces and SWOT Analysis" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Personal Goals, Budgeting, and Investing",
+      "topics": [
+        { "id": "5.1", "title": "Taxes, Net Income, and Budgeting" },
+        { "id": "5.2", "title": "Managing Personal Risk" },
+        { "id": "5.3", "title": "Saving and Investing for Education, Housing, and Retirement Goals" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP Business with Personal Finance Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-business-personal-finance", "type": "official course page" },
+    { "label": "National Standards for Personal Financial Education", "url": "https://www.jumpstart.org/what-we-do/support-financial-education/standards/", "type": "standards reference" },
+    { "label": "AP Career Kickstart", "url": "https://apcentral.collegeboard.org/courses/ap-career-kickstart", "type": "program overview" }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "ap-seminar",
+  "title": "AP Seminar",
+  "subject": "research",
+  "tagline": "Ask a real question, weigh the evidence, and defend an answer.",
+  "description": "AP Seminar is the first half of the AP Capstone program and is built around five big ideas rather than a body of content: Question and Explore, Understand and Analyze, Evaluate Multiple Perspectives, Synthesize Ideas, and Team, Transform, and Transmit. Students investigate complex issues drawn from multiple disciplines, read across source types, and learn to judge the credibility and relevance of evidence. Assessment is through two through-course performance tasks — a team project and presentation, and an individual research-based essay and presentation — plus an end-of-course exam. ScholarLab lessons will walk through the inquiry, analysis, and argument skills each big idea names.",
+  "level": "Grade 10–12 · AP Capstone",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-seminar",
+  "units": [
+    {
+      "id": "1",
+      "title": "Question and Explore",
+      "topics": [
+        { "id": "1.1", "title": "Contextualizing Problems and Posing Questions" },
+        { "id": "1.2", "title": "Retrieving and Questioning Information" },
+        { "id": "1.3", "title": "Accessing and Managing Information" },
+        { "id": "1.4", "title": "Evaluating the Relevance and Credibility of Sources" },
+        { "id": "1.5", "title": "Choosing Methods of Inquiry" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Understand and Analyze",
+      "topics": [
+        { "id": "2.1", "title": "Employing Appropriate Reading Strategies" },
+        { "id": "2.2", "title": "Summarizing and Explaining Perspectives" },
+        { "id": "2.3", "title": "Analyzing Arguments and Evaluating Evidence" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Evaluate Multiple Perspectives",
+      "topics": [
+        { "id": "3.1", "title": "Identifying and Comparing Multiple Perspectives" },
+        { "id": "3.2", "title": "Evaluating Alternate Perspectives and Assumptions" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Synthesize Ideas",
+      "topics": [
+        { "id": "4.1", "title": "Formulating a Well-Reasoned Argument" },
+        { "id": "4.2", "title": "Interpreting and Using Evidence" },
+        { "id": "4.3", "title": "Attributing Knowledge and Ideas" },
+        { "id": "4.4", "title": "Extending Ideas and Offering Resolutions" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Team, Transform, and Transmit",
+      "topics": [
+        { "id": "5.1", "title": "Planning, Producing, and Presenting" },
+        { "id": "5.2", "title": "Collaborating and Giving Constructive Feedback" },
+        { "id": "5.3", "title": "Reflecting on and Revising Work" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP Seminar Course and Exam Description (College Board)", "url": "https://apcentral.collegeboard.org/courses/ap-seminar", "type": "official course page" },
+    { "label": "AP Capstone — Digital Portfolio", "url": "https://apcentral.collegeboard.org/courses/ap-capstone", "type": "submission portal" },
+    { "label": "Purdue OWL — Research and Citation", "url": "https://owl.purdue.edu/owl/research_and_citation/", "type": "writing reference" }
+  ]
+}

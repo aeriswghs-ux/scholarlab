@@ -78,12 +78,27 @@ Phases follow the project specification. Completed items are marked.
 - [x] AP African American Studies (registry and 74-topic course map; lessons next)
 - [x] AP Art History (registry and 37-topic course map; lessons next)
 - [x] AP Music Theory (registry and 54-topic course map; lessons next)
+- [x] AP 2-D Art and Design (registry and 15-topic course map; lessons next)
+- [x] AP 3-D Art and Design (registry and 15-topic course map; lessons next)
+- [x] AP Drawing (registry and 15-topic course map; lessons next)
+- [x] AP Seminar (registry and 17-topic course map; lessons next)
+- [x] AP Research (registry and 18-topic course map; lessons next)
+- [x] AP Chinese Language and Culture (registry and 28-topic course map; lessons next)
+- [x] AP French Language and Culture (registry and 28-topic course map; lessons next)
+- [x] AP German Language and Culture (registry and 28-topic course map; lessons next)
+- [x] AP Italian Language and Culture (registry and 28-topic course map; lessons next)
+- [x] AP Japanese Language and Culture (registry and 28-topic course map; lessons next)
+- [x] AP Latin (registry and 28-topic course map; lessons next)
+- [x] AP Spanish Language and Culture (registry and 28-topic course map; lessons next)
+- [x] AP Spanish Literature and Culture (registry and 40-topic course map; lessons next)
+- [x] AP Business with Personal Finance (registry and 31-topic course map; lessons next)
+- [x] AP Cybersecurity (registry and 24-topic course map; lessons next)
+- [x] AP Networking (registry and 22-topic course map; lessons next)
 - [x] SEO foundation: canonical URLs, Open Graph and Twitter metadata, JSON-LD
       (Organization, WebSite, Course, LearningResource, BreadcrumbList),
       generated robots.txt, sitemap priorities, and keyword-rich course/lesson pages
-- [ ] The AP world-language courses, AP Art and Design (2-D, 3-D, Drawing),
-      AP Capstone, AP Career Kickstart, and SAT prep
-- [ ] Lessons for the sixteen staged course maps above
+- [ ] SAT prep
+- [ ] Lessons for the thirty-two staged course maps above
       (registry already supports adding courses without core changes)
 
 ## Phase 7 — Research academy

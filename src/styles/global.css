@@ -89,6 +89,7 @@
 [data-subject="history"] { --subject: #a53c26; }
 [data-subject="english"] { --subject: #9c2368; }
 [data-subject="arts"] { --subject: #4c4290; }
+[data-subject="world-languages"] { --subject: #8a5a2b; }
 [data-subject="social-science"] { --subject: #5b21b6; }
 [data-subject="engineering"] { --subject: #5c6b00; }
 [data-subject="economics"] { --subject: #96610a; }
@@ -106,6 +107,7 @@
 .dark [data-subject="history"] { --subject: #ff9f86; }
 .dark [data-subject="english"] { --subject: #ff9ad2; }
 .dark [data-subject="arts"] { --subject: #b7b2ff; }
+.dark [data-subject="world-languages"] { --subject: #e8b489; }
 .dark [data-subject="social-science"] { --subject: #c4b5fd; }
 .dark [data-subject="engineering"] { --subject: #cbdc6a; }
 .dark [data-subject="economics"] { --subject: #f0c164; }

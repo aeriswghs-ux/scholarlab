@@ -10,25 +10,29 @@ tracking.
 
 ## What works today
 
-- **Course catalog and navigation** for 29 courses: AP Calculus BC, AP
+- **Course catalog and navigation** for 45 courses: AP Calculus BC, AP
   Calculus AB, AP Precalculus, AP Microeconomics, AP Macroeconomics, AP
   Computer Science A, AP Computer Science Principles, AP Physics C: Mechanics,
   AP Physics C: E&M, AP Physics 1, AP Physics 2, AP Chemistry, AP Biology, AP
   Environmental Science, AP Psychology, AP U.S. Government and Politics, AP
-  Comparative Government and Politics, AP Statistics, AP United States History,
-  AP World History: Modern, AP European History, AP Human Geography, AP
-  English Literature and Composition, AP African American Studies, AP Art
-  History, AP Music Theory, AP English Language and Composition, Aerospace
-  Engineering, and PCIS / Independent Research.
+  Comparative Government and Politics, AP Statistics, AP United States
+  History, AP World History: Modern, AP European History, AP Human Geography,
+  AP English Literature and Composition, AP African American Studies, AP Art
+  History, AP Music Theory, AP 2-D Art and Design, AP 3-D Art and Design, AP
+  Drawing, AP Seminar, AP Research, AP Chinese Language and Culture, AP French
+  Language and Culture, AP German Language and Culture, AP Italian Language
+  and Culture, AP Japanese Language and Culture, AP Latin, AP Spanish Language
+  and Culture, AP Spanish Literature and Culture, AP Business with Personal
+  Finance, AP Cybersecurity, AP Networking, AP English Language and
+  Composition, Aerospace Engineering, and PCIS / Independent Research.
 - **SEO foundation** — canonical URLs, Open Graph/Twitter cards, JSON-LD for
   courses and lessons, a generated `robots.txt`, and a keyword-rich sitemap.
 - **537 free lessons** covering every assessed CED topic in the supported
-  courses. Sixteen newer course maps (AP Biology, AP Calculus AB, AP Psychology,
-  AP U.S. Government and Politics, AP Environmental Science, AP Physics 1,
-  AP Physics 2, AP Computer Science Principles, AP World History, AP Human
-  Geography, AP European History, AP Comparative Government, AP English
-  Literature, AP African American Studies, AP Art History, AP Music Theory) list their full
-  CED topic structure with lessons still to come, so their topics show as planned.
+  courses. Thirty-two staged course maps list their full CED topic structure
+  with lessons still to come, so their topics show as planned: the sixteen
+  courses above (AP Biology through AP Music Theory) plus the world-language
+  courses, AP 2-D/3-D Art and Design, AP Drawing, AP Seminar, AP Research, and
+  the three AP Career Kickstart courses.
 - **A personal course list** — visitors hide the courses they are not taking.
   The choice lives in that browser's localStorage only: no account, no server,
   and a separate list per browser profile.
