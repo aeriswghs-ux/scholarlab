@@ -97,6 +97,7 @@
 [data-subject="research"] { --subject: #4b5568; }
 [data-subject="aerospace"] { --subject: #0c5f8a; }
 [data-subject="independent-research"] { --subject: #4b5568; }
+[data-subject="sat-prep"] { --subject: #be123c; }
 
 .dark [data-subject="mathematics"] { --subject: #93a3ff; }
 .dark [data-subject="physics"] { --subject: #bda3ff; }
@@ -115,6 +116,7 @@
 .dark [data-subject="research"] { --subject: #b3bdd1; }
 .dark [data-subject="aerospace"] { --subject: #6fc3e8; }
 .dark [data-subject="independent-research"] { --subject: #b3bdd1; }
+.dark [data-subject="sat-prep"] { --subject: #fda4af; }
 
 html {
   scroll-behavior: smooth;

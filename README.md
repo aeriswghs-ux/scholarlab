@@ -10,7 +10,7 @@ tracking.
 
 ## What works today
 
-- **Course catalog and navigation** for 45 courses: AP Calculus BC, AP
+- **Course catalog and navigation** for 47 courses: AP Calculus BC, AP
   Calculus AB, AP Precalculus, AP Microeconomics, AP Macroeconomics, AP
   Computer Science A, AP Computer Science Principles, AP Physics C: Mechanics,
   AP Physics C: E&M, AP Physics 1, AP Physics 2, AP Chemistry, AP Biology, AP
@@ -24,12 +24,14 @@ tracking.
   and Culture, AP Japanese Language and Culture, AP Latin, AP Spanish Language
   and Culture, AP Spanish Literature and Culture, AP Business with Personal
   Finance, AP Cybersecurity, AP Networking, AP English Language and
-  Composition, Aerospace Engineering, and PCIS / Independent Research.
+  Composition, Aerospace Engineering, PCIS / Independent Research, SAT Math,
+  and SAT Reading and Writing.
 - **SEO foundation** — canonical URLs, Open Graph/Twitter cards, JSON-LD for
   courses and lessons, a generated `robots.txt`, and a keyword-rich sitemap.
-- **1,858 lessons** covering every topic in all 45 course maps, including
+- **1,916 lessons** covering every topic in all 47 course maps, including
   the three AP Career Kickstart courses (Business with Personal Finance,
-  Cybersecurity, Networking). The newest batch (courses that previously
+  Cybersecurity, Networking) and the two SAT prep courses (SAT Math, SAT
+  Reading and Writing). The newest batch (courses that previously
   showed topics as planned) is a structured first pass awaiting human
   review per `CONTRIBUTING.md`.
 - **A personal course list** — visitors hide the courses they are not taking.

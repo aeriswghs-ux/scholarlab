@@ -97,8 +97,8 @@ Phases follow the project specification. Completed items are marked.
 - [x] SEO foundation: canonical URLs, Open Graph and Twitter metadata, JSON-LD
       (Organization, WebSite, Course, LearningResource, BreadcrumbList),
       generated robots.txt, sitemap priorities, and keyword-rich course/lesson pages
-- [ ] SAT prep
-- [x] First-pass lessons for all staged course maps above (all 1,858 curriculum
+- [x] SAT prep (new "SAT prep" site section: SAT Math, 33 lessons; SAT Reading and Writing, 25 lessons — first pass, human review ongoing)
+- [x] First-pass lessons for all staged course maps above (all 1,916 curriculum
       topics now have a linked lesson; generated lessons require human review
       before publication per CONTRIBUTING.md)
 

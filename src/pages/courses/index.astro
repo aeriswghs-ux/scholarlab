@@ -24,6 +24,7 @@ const subjectLabel: Record<string, string> = {
   research: 'Research methods',
   economics: 'Economics',
   'computer-science': 'Computer science',
+  'sat-prep': 'SAT prep',
 };
 
 const cards = courses.map((course) => ({
@@ -38,7 +39,7 @@ const cards = courses.map((course) => ({
 }));
 
 const seoDescription = clip(
-  'Free AP study guides and course notes: AP Calculus BC, AP Precalculus, AP Microeconomics, AP Macroeconomics, AP Chemistry, AP Physics C, AP Statistics, AP US History, AP English Language, AP Biology and more. Practice questions with hints, worked examples, and complete CED topic coverage.'
+  'Free AP study guides and course notes: AP Calculus BC, AP Precalculus, AP Microeconomics, AP Macroeconomics, AP Chemistry, AP Physics C, AP Statistics, AP US History, AP English Language, AP Biology and more — plus SAT Reading & Writing and SAT Math prep. Practice questions with hints, worked examples, and complete CED topic coverage.'
 );
 const catalogStructuredData = itemListJsonLd(
   cards.map((card) => ({
@@ -49,7 +50,7 @@ const catalogStructuredData = itemListJsonLd(
 ---
 
 <Base
-  title="AP course catalog: free lessons, notes & practice"
+  title="Course catalog: free AP & SAT lessons, notes & practice"
   description={seoDescription}
   path="/courses/"
   keywords={[
@@ -59,6 +60,9 @@ const catalogStructuredData = itemListJsonLd(
     'AP exam review',
     'AP practice questions',
     'AP course notes',
+    'SAT prep',
+    'free SAT lessons',
+    'digital SAT practice',
     SITE_TAGLINE,
   ]}
   jsonLd={catalogStructuredData}
