@@ -1,0 +1,226 @@
+---
+title: "Continuous Random Variables and the Normal Distribution"
+course: ap-statistics
+unit: "2"
+topics: ["2.6"]
+objectives:
+  - "Interpret a density curve and use area to compute probabilities for a continuous random variable."
+  - "Use the normal distribution, z-scores, and the empirical rule to compute probabilities and percentiles."
+  - "Find a value corresponding to a given percentile using inverse normal calculations."
+  - "Assess whether a normal model is appropriate for a data set."
+prerequisites:
+  - "Discrete random variables"
+  - "Summarizing quantitative distributions"
+  - "Standard deviation"
+essentialQuestion: "Why is the probability of any single exact value zero for a continuous random variable, and what does that imply about how we compute probabilities?"
+difficulty: core
+order: 13
+masteryCheck: "Given a normal distribution with stated mean and standard deviation, compute a probability, a percentile, and a z-score, and explain why the normal model may or may not be appropriate."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 4: Distributions of random variables"
+    url: "https://www.openintro.org/book/os/"
+  - label: "Seeing Theory — Probability Distributions"
+    url: "https://seeing-theory.brown.edu/probability-distributions/index.html"
+---
+
+## The idea in one sentence
+
+A continuous random variable assigns probability through area under a density curve, so intervals have probability but exact points do not.
+
+## Density curves
+
+<Def term="Probability density function">
+  A nonnegative function $f(x)$ whose total area is 1. The probability that $X$ lies in an interval is the area under $f$ over that interval:
+  $$
+  P(a \le X \le b) = \int_a^b f(x)\,dx
+  $$
+</Def>
+
+Because probability is area, $P(X = c) = 0$ for any single value $c$. This is not a paradox: the probability of landing exactly on a real number is zero, just as a continuous spinner has zero chance of stopping at an exact angle. Probabilities are only meaningful for intervals.
+
+<Callout type="insight">
+For a continuous variable, $P(a \le X \le b) = P(a < X < b)$ — the endpoints contribute no area. This is why the distinction between "less than" and "less than or equal to" disappears in normal calculations.
+</Callout>
+
+## The normal distribution
+
+<Def term="Normal distribution">
+  A symmetric, bell-shaped density with two parameters: mean $\mu$ and standard deviation $\sigma$. Notation: $X \sim N(\mu, \sigma)$. The mean is the center, and $\sigma$ controls the spread.
+</Def>
+
+Properties:
+
+- Symmetric about $\mu$.
+- The mean, median, and mode are equal.
+- The total area is 1.
+- About 68% of values lie within $\mu \pm \sigma$, about 95% within $\mu \pm 2\sigma$, and about 99.7% within $\mu \pm 3\sigma$ (the **empirical rule**).
+
+The empirical rule is a quick approximation, not an exact calculation. For precise probabilities, use z-scores or technology.
+
+## z-scores
+
+<Def term="z-score">
+  $$
+  z = \frac{x - \mu}{\sigma}
+  $$
+  The number of standard deviations a value lies from the mean. A z-score of 1.5 means the value is 1.5 standard deviations above the mean.
+</Def>
+
+Standardizing converts any normal variable to the **standard normal** $Z \sim N(0,1)$. Then
+
+$$
+P(X \le x) = P(Z \le z)
+$$
+
+and the probability is the area to the left of $z$ under the standard normal curve.
+
+z-scores also allow comparisons across different scales: a score 1.2 standard deviations above the mean on one test is comparable to a score 1.2 standard deviations above the mean on another, regardless of the raw scales.
+
+## Finding percentiles
+
+The inverse operation finds the value corresponding to a given area. If the 90th percentile is wanted, find the z-score with area 0.90 to its left (about 1.28) and convert:
+
+$$
+x = \mu + z\sigma
+$$
+
+For $N(100, 15)$, the 90th percentile is $100 + 1.28(15) \approx 119.2$.
+
+## Assessing normality
+
+A normal model is an assumption, and assumptions must be checked:
+
+- **Histogram or dotplot** — roughly symmetric and bell-shaped, no strong skew or outliers.
+- **Normal probability plot** — points close to a straight line indicate approximate normality; curvature or outliers indicate departures.
+- **Context** — some variables (heights, measurement errors) are often approximately normal; incomes and waiting times are usually skewed.
+
+With large samples, minor departures from normality matter less for many procedures, but strong skew or outliers can invalidate them.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** SAT scores are approximately normal with mean 1050 and standard deviation 200. (a) Find the probability a randomly selected student scores above 1300. (b) Find the 25th percentile. (c) Find the score that is 2 standard deviations above the mean.
+
+<Solution>
+
+**(a)** Standardize:
+
+$$
+z = \frac{1300 - 1050}{200} = 1.25
+$$
+
+The area to the left of 1.25 is about 0.894, so the area to the right is $1 - 0.894 = 0.106$. About 10.6% of students score above 1300.
+
+**(b)** The 25th percentile corresponds to $z \approx -0.674$. Convert:
+
+$$
+x = 1050 + (-0.674)(200) = 1050 - 134.8 \approx 915
+$$
+
+About 25% of students score below 915.
+
+**(c)** Two standard deviations above the mean:
+
+$$
+x = 1050 + 2(200) = 1450
+$$
+
+By the empirical rule, about 2.5% of scores lie above this value.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+For $X \sim N(50, 8)$, find $P(X < 58)$.
+
+<Hint>Standardize, then use the standard normal area.</Hint>
+
+<Answer>$z = (58 - 50)/8 = 1$. The area to the left of 1 is about 0.841, so the probability is about 84.1%.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is $P(X = 60)$ equal to zero for a continuous variable?
+
+<Hint>What is the area under a curve at a single point?</Hint>
+
+<Answer>A single point has no width, so the area under the density at that point is zero. Probability for a continuous variable comes from intervals, not points.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A data set of incomes is strongly right-skewed. Would you use a normal model? Why or why not?
+
+<Hint>What does the normal curve assume about symmetry and tails?</Hint>
+
+<Answer>No. The normal model is symmetric and has thin tails, while income distributions have a long right tail and many low values. A normal model would underestimate high incomes and misstate probabilities. A transformation or a different model may be appropriate.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="All distributions are normal.">
+Many are not. The normal model is a convenient approximation for some variables, and it must be checked. Skewed or multimodal data require different models.
+</Misconception>
+
+<Misconception claim="The empirical rule applies to any distribution.">
+It is specific to normal distributions. For other shapes, the percentages within one or two standard deviations can be very different.
+</Misconception>
+
+<Misconception claim="A z-score is a probability.">
+A z-score is a standardized value — a distance in standard deviations. The probability comes from the area associated with that z-score.
+</Misconception>
+
+<Misconception claim="A negative z-score means the value is invalid.">
+It means the value is below the mean. Negative z-scores are perfectly ordinary.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 1.4** — mean and standard deviation are the normal model's parameters.
+- **Topic 3.1** — the sampling distribution of a proportion is approximately normal under large-counts conditions.
+- **Unit 4** — t procedures relax the known-$\sigma$ assumption.
+- **Measurement** — many physical measurement errors are approximately normal by the central limit theorem.
+
+## Active recall
+
+<ol>
+<li>
+
+How is probability represented for a continuous random variable?
+
+</li>
+<li>
+
+State the empirical rule.
+
+</li>
+<li>
+
+Compute a z-score and explain its meaning.
+
+</li>
+<li>
+
+How do you find a percentile from a normal distribution?
+
+</li>
+<li>
+
+Name two ways to assess whether a normal model is appropriate.
+
+</li>
+</ol>
+
+## Mastery check
+
+Choose a real quantitative variable that is plausibly normal. State its mean and standard deviation, compute a probability and a percentile, and explain how you would check the normality assumption with data.

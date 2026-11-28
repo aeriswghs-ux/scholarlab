@@ -1,0 +1,194 @@
+---
+title: "Scatterplots and Correlation"
+course: ap-statistics
+unit: "5"
+topics: ["5.1"]
+objectives:
+  - "Construct and interpret a scatterplot for two quantitative variables."
+  - "Describe an association by form, direction, strength, and outliers."
+  - "Compute and interpret the correlation coefficient $r$."
+  - "Explain why correlation does not establish causation."
+prerequisites:
+  - "Displaying quantitative data"
+  - "Summarizing quantitative distributions"
+essentialQuestion: "What does a correlation coefficient measure, and what does it leave out?"
+difficulty: introductory
+order: 23
+masteryCheck: "Given two quantitative variables, describe the scatterplot completely, interpret $r$, and identify one plausible lurking variable that could explain the association."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 7: Linear regression"
+    url: "https://www.openintro.org/book/os/"
+  - label: "Seeing Theory — Regression"
+    url: "https://seeing-theory.brown.edu/regression/index.html"
+---
+
+## The idea in one sentence
+
+A scatterplot shows the relationship between two quantitative variables, and the correlation coefficient summarizes its linear direction and strength in a single number between −1 and 1.
+
+## Explanatory and response
+
+When two quantitative variables are measured on the same individuals, one is usually treated as the **explanatory variable** (plotted on the $x$-axis) and the other as the **response variable** (plotted on the $y$-axis).
+
+The assignment is a modeling choice, not a physical law. Height and weight are related, but which is explanatory depends on the question. Correlation is symmetric — $r$ does not care which variable is on which axis — but regression does.
+
+## Describing a scatterplot
+
+Describe four features:
+
+1. **Form** — linear, curved, or no pattern.
+2. **Direction** — positive (both variables increase together) or negative (one increases as the other decreases).
+3. **Strength** — how closely the points follow the form. Tight clustering is strong; a loose cloud is weak.
+4. **Outliers** — points that deviate from the overall pattern.
+
+Example: "There is a moderately strong, positive, linear association between hours studied and test score, with one outlier at a student who studied 12 hours but scored below 60."
+
+## Correlation
+
+<Def term="Correlation coefficient ($r$)">
+  A measure of the direction and strength of the linear association between two quantitative variables:
+  $$
+  r = \frac{1}{n-1}\sum\left(\frac{x_i - \bar{x}}{s_x}\right)\left(\frac{y_i - \bar{y}}{s_y}\right)
+  $$
+  It is the average product of the standardized values.
+</Def>
+
+Properties of $r$:
+
+- It is between −1 and 1.
+- The sign gives the direction; the magnitude gives the strength.
+- $r = 1$ or $r = -1$ means the points lie exactly on a line.
+- It is unitless, so it does not change if the units change.
+- It is symmetric: $r(x,y) = r(y,x)$.
+- It measures only **linear** association. A strong curved relationship can have $r$ near zero.
+- It is sensitive to outliers; a single point can change it substantially.
+
+<Callout type="warning">
+$r$ near zero does not mean there is no relationship. It means there is no *linear* relationship. A U-shaped or periodic pattern can have $r = 0$ while being strongly predictable.
+</Callout>
+
+## Correlation and causation
+
+A strong correlation is not evidence of causation. Two variables can be correlated because:
+
+- One causes the other.
+- Both are caused by a third variable (a **lurking variable**).
+- The relationship is coincidental.
+- The data are confounded by how they were collected.
+
+Example: ice cream sales and drowning deaths are positively correlated. Ice cream does not cause drowning; both increase in hot weather. Temperature is the lurking variable.
+
+Establishing causation requires a randomized experiment, or a strong body of observational evidence with the confounders addressed. The correlation coefficient, by itself, does neither.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A data set of 8 students records hours studied ($x$) and test score ($y$). The summary statistics are $\bar{x} = 5$, $s_x = 2$, $\bar{y} = 75$, $s_y = 10$. The sum of the products of standardized values is 6.3. Compute $r$ and interpret it. Then explain why a positive $r$ does not prove that studying causes higher scores.
+
+<Solution>
+
+$$
+r = \frac{1}{n-1}\sum z_x z_y = \frac{6.3}{7} = 0.90
+$$
+
+The correlation is 0.90 — a strong positive linear association. Students who studied more tended to score higher, and the points cluster tightly around a line.
+
+Causation is not established. Students who study more may also be more motivated, have better prior preparation, or attend a better-resourced school. These lurking variables could produce the association without studying being the cause. Only a randomized experiment — assigning study time and measuring scores — would support a causal claim.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A scatterplot shows a strong curved pattern that rises and then falls. What would $r$ likely be, and why?
+
+<Hint>What does $r$ measure?</Hint>
+
+<Answer>$r$ would likely be near zero, because the relationship is not linear. The curve has both positive and negative local trends that cancel in the correlation calculation. This is why a scatterplot must be examined before trusting $r$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What happens to $r$ if every $x$-value is multiplied by 10?
+
+<Hint>What does standardizing do?</Hint>
+
+<Answer>$r$ is unchanged. Multiplying by a constant rescales the variable, but the standardized values are invariant to linear transformations of scale, so the correlation stays the same.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A study finds a correlation of 0.6 between hours of television and body weight in children. Name two plausible lurking variables.
+
+<Hint>What else might affect both?</Hint>
+
+<Answer>Physical activity and diet quality, parental supervision, income, and sleep. Any of these could be associated with both television time and weight, so the correlation does not establish that television causes weight gain.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Correlation measures any relationship.">
+It measures the strength and direction of a *linear* relationship. Curved relationships can have $r$ near zero.
+</Misconception>
+
+<Misconception claim="A correlation of 0.5 means 50% of the variation is explained.">
+That interpretation belongs to $r^2$, not $r$. For $r = 0.5$, $r^2 = 0.25$, so 25% of the variation in one variable is associated with the linear relationship with the other.
+</Misconception>
+
+<Misconception claim="Correlation implies causation.">
+Correlation can arise from causation, confounding, coincidence, or selection. Causal claims require a design that rules out alternatives.
+</Misconception>
+
+<Misconception claim="A strong correlation means the slope is steep.">
+Correlation measures closeness to a line, not steepness. A steep line with scattered points can have a modest $r$; a shallow line with tight points can have a high $r$.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 5.2** — fitting a line uses the correlation's direction and strength.
+- **Topic 5.3** — residuals reveal what $r$ hides.
+- **Topic 1.7** — the experimental design is what separates association from causation.
+- **Data literacy** — news reports often present correlations as causes.
+
+## Active recall
+
+<ol>
+<li>
+
+Name the four features used to describe a scatterplot.
+
+</li>
+<li>
+
+State five properties of $r$.
+
+</li>
+<li>
+
+What does $r$ measure, and what does it not measure?
+
+</li>
+<li>
+
+Why can $r$ be near zero for a strong relationship?
+
+</li>
+<li>
+
+Name three explanations for a correlation.
+
+</li>
+</ol>
+
+## Mastery check
+
+Find a scatterplot in a news article or data set. Describe the association, estimate the correlation, identify a plausible lurking variable, and explain what design would be needed to support a causal claim.

@@ -1,0 +1,217 @@
+---
+title: "Paired Data"
+course: ap-statistics
+unit: "4"
+topics: ["4.5"]
+objectives:
+  - "Recognize a paired design and explain why pairing reduces variability."
+  - "Compute within-pair differences and conduct a paired t-test."
+  - "Construct a confidence interval for the mean difference."
+  - "Check the conditions for paired inference."
+prerequisites:
+  - "Significance tests for a mean"
+  - "Confidence intervals for a mean"
+essentialQuestion: "Why is a paired design often more powerful than comparing two independent groups?"
+difficulty: advanced
+order: 22
+masteryCheck: "Identify whether a study is paired, compute the differences, conduct a paired t-test and interval, and explain why the paired analysis is more appropriate than a two-sample analysis."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 5: Paired data"
+    url: "https://www.openintro.org/book/os/"
+  - label: "StatKey — paired data applets"
+    url: "https://www.lock5stat.com/StatKey/"
+---
+
+## The idea in one sentence
+
+In a paired design, each observation in one group is linked to a specific observation in the other, so the analysis works on the differences within pairs rather than on the two groups separately.
+
+## What makes data paired
+
+Data are paired when:
+
+- The same individual is measured twice (before and after), or
+- Individuals are matched on a variable related to the response, and one member of each pair receives each treatment.
+
+Examples: the same 20 students take a pre-test and a post-test; twins are split between two diets; each of 15 cars is driven with two fuel additives.
+
+The pairing is a design feature, not an analysis choice. If the data are paired, the correct procedure is a one-sample analysis of the differences.
+
+## The paired t-test
+
+For each pair, compute
+
+$$
+d_i = x_{i,1} - x_{i,2}
+$$
+
+Then treat the differences as a single sample from a population of differences with mean $\mu_d$.
+
+$$
+H_0: \mu_d = 0
+\qquad
+H_a: \mu_d > 0,\ \mu_d < 0,\ \text{or}\ \mu_d \ne 0
+$$
+
+$$
+t = \frac{\bar{d}}{s_d/\sqrt{n}}
+$$
+
+with $n - 1$ degrees of freedom, where $n$ is the number of pairs.
+
+The confidence interval is
+
+$$
+\bar{d} \pm t^*\,\frac{s_d}{\sqrt{n}}
+$$
+
+## Why pairing helps
+
+The variability between individuals is often large compared with the effect being studied. Pairing removes that between-individual variability by comparing each person to themselves (or to a matched partner). The remaining variability is the within-pair variability, which is usually smaller, so the standard error shrinks and the test gains power.
+
+Consider a diet study: weight varies enormously between people, but the *change* in weight for each person may be fairly consistent. Analyzing changes isolates the diet's effect from the baseline differences.
+
+<Callout type="insight">
+Pairing is a form of blocking at the individual level. Each pair is a block of size two, and the analysis compares within blocks. This is why a paired test can detect an effect that a two-sample test would miss.
+</Callout>
+
+## Conditions
+
+1. **Random** — random sample of pairs, or random assignment within pairs.
+2. **10% condition** — the number of pairs is at most 10% of the population of possible pairs, when sampling without replacement.
+3. **Normal/large sample** — the population of differences is approximately normal, or the number of pairs is large. Check a histogram or dotplot of the differences for strong skew and outliers.
+
+Note the condition is on the *differences*, not on the original measurements. Two skewed measurements can produce approximately normal differences.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Ten students take a pre-test and a post-test. The differences (post − pre) have mean 4.2 points and standard deviation 5.0 points. Test at $\alpha = 0.05$ whether the mean improvement is positive, and construct a 95% confidence interval.
+
+<Solution>
+
+**Hypotheses:**
+
+$$
+H_0: \mu_d = 0
+\qquad
+H_a: \mu_d > 0
+$$
+
+**Conditions:** the 10 students are a random sample — assume stated; 10 is less than 10% of the student population — reasonable; the differences are assumed approximately normal — check with a dotplot.
+
+**Statistic:**
+
+$$
+t = \frac{4.2}{5.0/\sqrt{10}} = \frac{4.2}{1.581} \approx 2.66
+$$
+
+with $df = 9$. The one-sided p-value is about 0.013.
+
+**Conclusion:** Because $0.013 < 0.05$, reject $H_0$. There is convincing evidence that the mean improvement is positive.
+
+**Interval:** $t^* = 2.262$ for 95% with 9 degrees of freedom:
+
+$$
+4.2 \pm 2.262(1.581) = 4.2 \pm 3.58 = (0.62,\ 7.78)
+$$
+
+We are 95% confident that the mean improvement is between about 0.6 and 7.8 points. The interval excludes zero, consistent with the test.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A study measures the same 25 runners' times on two courses. Is this paired or independent? What is $n$ for the test?
+
+<Hint>Are the measurements linked?</Hint>
+
+<Answer>Paired: each runner is measured on both courses. The test uses $n = 25$ differences, with 24 degrees of freedom.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is it wrong to use a two-sample t-test on paired data?
+
+<Hint>What assumption does the two-sample test make about the groups?</Hint>
+
+<Answer>The two-sample test assumes independent groups, but paired observations are dependent. Using it ignores the pairing, inflates the standard error, and loses power. It can also give a misleading conclusion because the independence condition is violated.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A paired test yields a p-value of 0.20. Does that mean the treatment has no effect?
+
+<Hint>What are the alternatives to a real zero effect?</Hint>
+
+<Answer>No. It means the data are consistent with no effect. The study may have been underpowered, the effect may be small, or the differences may be highly variable. Report the estimated mean difference and its interval to show what the data can and cannot rule out.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Paired data can be analyzed as two independent samples.">
+It can be, but the analysis is wrong: the independence condition fails and the test loses the precision that pairing provides. Use the differences.
+</Misconception>
+
+<Misconception claim="Pairing requires the same individuals.">
+Matched pairs — different individuals paired on a relevant variable — also produce paired data. The key is the link between the two observations in each pair.
+</Misconception>
+
+<Misconception claim="Pairing always increases power.">
+Pairing helps when the within-pair correlation is positive. If the pairing variable is unrelated to the response, pairing can waste degrees of freedom and reduce power.
+</Misconception>
+
+<Misconception claim="The normality condition applies to the original measurements.">
+It applies to the differences. The original measurements can be skewed while the differences are approximately normal.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 4.3** — the paired test is a one-sample t-test on differences.
+- **Topic 1.7** — pairing is a design choice related to blocking.
+- **Topic 5.4** — regression inference also uses the t distribution.
+- **Research methods** — repeated-measures designs are common in psychology and medicine.
+
+## Active recall
+
+<ol>
+<li>
+
+What makes data paired?
+
+</li>
+<li>
+
+How do you compute the differences, and what do they represent?
+
+</li>
+<li>
+
+State the hypotheses for a paired t-test.
+
+</li>
+<li>
+
+Why does pairing reduce the standard error?
+
+</li>
+<li>
+
+What is the normality condition applied to?
+
+</li>
+</ol>
+
+## Mastery check
+
+Find or design a paired study. State the hypotheses, compute the differences, conduct a paired t-test and confidence interval, and explain why the paired analysis is more appropriate than a two-sample analysis. Check the condition on the differences.

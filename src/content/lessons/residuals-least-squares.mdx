@@ -1,0 +1,209 @@
+---
+title: "Residuals and Least-Squares Regression"
+course: ap-statistics
+unit: "5"
+topics: ["5.3"]
+objectives:
+  - "Compute residuals and construct a residual plot."
+  - "Interpret patterns in a residual plot to assess the regression model."
+  - "Identify outliers and influential points."
+  - "Check the conditions for regression inference."
+prerequisites:
+  - "Fitting a line to data"
+  - "Scatterplots and correlation"
+essentialQuestion: "How does a residual plot reveal problems that the regression line and $r^2$ hide?"
+difficulty: advanced
+order: 25
+masteryCheck: "Compute residuals, construct and interpret a residual plot, and diagnose whether the linear model is appropriate or whether curvature, unequal variance, or outliers are present."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 7: Linear regression"
+    url: "https://www.openintro.org/book/os/"
+  - label: "Seeing Theory — Regression"
+    url: "https://seeing-theory.brown.edu/regression/index.html"
+---
+
+## The idea in one sentence
+
+A residual is the vertical distance between an observed value and the regression line's prediction, and a plot of residuals against the explanatory variable shows whether the line is an appropriate model.
+
+## Residuals
+
+<Def term="Residual">
+  $$
+  e_i = y_i - \hat{y}_i
+  $$
+  The observed response minus the predicted response. A positive residual means the observation is above the line; a negative residual means it is below.
+</Def>
+
+Residuals are the part of the response that the linear model did not explain. Their pattern — not their individual values — tells you whether the model is adequate.
+
+## Residual plots
+
+A **residual plot** graphs residuals on the vertical axis against the explanatory variable on the horizontal axis. If the regression line is appropriate:
+
+- The residuals should be scattered randomly around zero.
+- There should be no curve or systematic pattern.
+- The vertical spread should be roughly constant across the range of $x$.
+- There should be no points that stand far from the pattern.
+
+Patterns and what they mean:
+
+| Pattern | Diagnosis |
+|---|---|
+| Curved pattern | The relationship is nonlinear; a line is not appropriate |
+| Fan or funnel shape | The variance of the residuals changes with $x$ (heteroscedasticity) |
+| Clusters | The data may contain subgroups |
+| One point far from the rest | A possible outlier or influential point |
+
+<Callout type="warning">
+A high $r^2$ does not prove the model is appropriate. A curved relationship can have a high $r^2$ because the overall trend is strong, while the residual plot clearly shows the curve. Always plot the residuals.
+</Callout>
+
+## Outliers and influential points
+
+<Def term="Outlier (in regression)">
+  A point with a large residual — it is far from the regression line in the vertical direction.
+</Def>
+
+<Def term="Influential point">
+  A point whose removal would substantially change the regression line. Influential points often have extreme $x$-values, giving them leverage.
+</Def>
+
+A point can be an outlier without being influential (it has little leverage), or influential without being an outlier (it sits near the line but at an extreme $x$). Always investigate extreme points rather than deleting them automatically.
+
+## Conditions for regression inference
+
+The acronym **LINER** is a useful checklist:
+
+- **L**inear — the relationship is linear; the residual plot shows no curve.
+- **I**ndependent — observations are independent; random sampling or assignment, and the 10% condition.
+- **N**ormal — the residuals are approximately normally distributed.
+- **E**qual variance — the spread of residuals is roughly constant across $x$.
+- **R**andom — the data come from a random sample or randomized experiment.
+
+These conditions matter most for inference (topic 5.4). For description, the linearity and equal-variance conditions still matter because they determine whether a line is a sensible summary.
+
+## Standard deviation of the residuals
+
+$$
+s = \sqrt{\frac{\sum e_i^2}{n-2}}
+$$
+
+This is the typical size of a residual, in the units of the response. It measures the precision of predictions: a regression with $s = 10$ points typically misses by about 10 points.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A regression of $y$ on $x$ gives predictions $\hat{y}$: 12, 18, 24, 30, 36 for observed $y$: 14, 16, 29, 28, 41. Compute the residuals, describe the pattern, and assess the model.
+
+<Solution>
+
+Residuals $e = y - \hat{y}$:
+
+- $14 - 12 = 2$
+- $16 - 18 = -2$
+- $29 - 24 = 5$
+- $28 - 30 = -2$
+- $41 - 36 = 5$
+
+The residuals are 2, −2, 5, −2, 5. They do not show a simple increasing or decreasing pattern, but they alternate between negative and positive, which could indicate a mild curve or simply small-sample noise. The two large positive residuals at the upper end suggest that the line may be underpredicting there.
+
+With only five points, it is hard to judge. The residual plot would be more informative with more data. The key practice is to look for a systematic shape: a consistent curve, a widening fan, or a single extreme point. Here, there is a hint of curvature but not enough data to be confident.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A residual plot shows residuals fanning out as $x$ increases. What condition is violated, and what does it mean?
+
+<Hint>Think about equal variance.</Hint>
+
+<Answer>The equal-variance condition is violated. The spread of the response around the line grows with $x$, so a single standard error does not describe the uncertainty across the whole range. Predictions at high $x$ are less precise than at low $x$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A point has an extreme $x$-value and lies close to the line. Is it an outlier? Is it influential?
+
+<Hint>Distinguish vertical distance from leverage.</Hint>
+
+<Answer>It is not an outlier because its residual is small, but it may be highly influential because its extreme $x$-value gives it leverage. Removing it could change the slope substantially. Influence depends on both leverage and the point's position relative to the line.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why should you not delete an influential point just because it changes the regression?
+
+<Hint>What might the point represent?</Hint>
+
+<Answer>It may be a legitimate observation that reveals a real feature of the data, such as a subgroup or a threshold. Deleting it without justification hides evidence and can bias the analysis. Investigate the point, check for data errors, and report the analysis with and without it.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Residuals should all be small for a good model.">
+A good model has residuals that are randomly scattered with roughly constant spread. Systematic patterns, not the size of individual residuals, indicate a problem.
+</Misconception>
+
+<Misconception claim="A high $r^2$ means the linear model is appropriate.">
+$r^2$ measures the strength of the linear fit, but a curved relationship can still have a high $r^2$. The residual plot is the diagnostic for appropriateness.
+</Misconception>
+
+<Misconception claim="An outlier should always be removed.">
+Investigate first. It may be a data error or a real, important observation. Removal requires justification and should be reported.
+</Misconception>
+
+<Misconception claim="Influential points are always outliers.">
+Influence depends on leverage as well as residual size. A point far out on the $x$-axis can be influential while sitting close to the line.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 5.2** — the line's predictions generate the residuals.
+- **Topic 5.4** — inference for slope relies on the LINER conditions.
+- **Topic 2.6** — normality of residuals is checked like any normality assumption.
+- **Model building** — residual analysis is the standard diagnostic in regression.
+
+## Active recall
+
+<ol>
+<li>
+
+Define a residual and write the formula.
+
+</li>
+<li>
+
+What should a residual plot look like if the linear model is appropriate?
+
+</li>
+<li>
+
+What does a curved residual pattern indicate?
+
+</li>
+<li>
+
+Distinguish an outlier from an influential point.
+
+</li>
+<li>
+
+Name the LINER conditions.
+
+</li>
+</ol>
+
+## Mastery check
+
+Take a regression data set. Compute the residuals, construct a residual plot, and diagnose whether the linear model is appropriate. Identify any outliers or influential points, and state whether the conditions for inference are met.

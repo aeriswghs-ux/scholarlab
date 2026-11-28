@@ -1,0 +1,208 @@
+---
+title: "Confidence Intervals for a Mean"
+course: ap-statistics
+unit: "4"
+topics: ["4.2"]
+objectives:
+  - "Construct a one-sample t-interval for a population mean."
+  - "Use the t distribution and degrees of freedom correctly."
+  - "Check the random, 10%, and normal/large-sample conditions."
+  - "Interpret the interval and explain why t replaces z when $\\sigma$ is unknown."
+prerequisites:
+  - "The sampling distribution of a sample mean"
+  - "Confidence intervals for a proportion"
+essentialQuestion: "Why does using the sample standard deviation instead of the population standard deviation change the interval?"
+difficulty: core
+order: 19
+masteryCheck: "Construct and interpret a one-sample t-interval for a mean, state the conditions, and explain why the interval is wider than a z-interval would be."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 5: Inference for numerical data"
+    url: "https://www.openintro.org/book/os/"
+  - label: "StatKey — t-distribution applets"
+    url: "https://www.lock5stat.com/StatKey/"
+---
+
+## The idea in one sentence
+
+When the population standard deviation is unknown, replacing it with the sample standard deviation adds uncertainty, so the interval uses the heavier-tailed t distribution instead of the normal.
+
+## From z to t
+
+For a proportion, the standard error is computed from the sample proportion. For a mean, the natural standard error is
+
+$$
+SE_{\bar{x}} = \frac{s}{\sqrt{n}}
+$$
+
+But $s$ is itself an estimate, and it varies from sample to sample. This extra uncertainty means the standardized statistic
+
+$$
+t = \frac{\bar{x} - \mu}{s/\sqrt{n}}
+$$
+
+does not follow a normal distribution. It follows a **t distribution** with $n - 1$ degrees of freedom.
+
+<Def term="t distribution">
+  A symmetric, bell-shaped distribution with heavier tails than the normal. It is indexed by degrees of freedom; as the degrees of freedom increase, it approaches the standard normal.
+</Def>
+
+The heavier tails make the critical values larger, so t-intervals are wider than z-intervals. That width is the price of not knowing $\sigma$.
+
+<Callout type="insight">
+The t distribution is not a correction for a mistake; it is the exact distribution under the assumption of a normal population. With small samples, the extra width matters a lot. With large samples, $t$ and $z$ are nearly identical.
+</Callout>
+
+## The interval
+
+$$
+\bar{x} \pm t^*\,\frac{s}{\sqrt{n}}
+$$
+
+where $t^*$ is the critical value with $n - 1$ degrees of freedom for the desired confidence level. For a 95% interval with 20 degrees of freedom, $t^* \approx 2.086$; with 100 degrees of freedom, $t^* \approx 1.984$; with infinite degrees of freedom, $t^* = 1.96$.
+
+## Conditions
+
+1. **Random** — random sample or randomized experiment.
+2. **10% condition** — $n \le 0.10N$ when sampling without replacement.
+3. **Normal/large sample** — the population is approximately normal, or $n$ is large (often 30 or more). Check a histogram or normal probability plot for strong skew or outliers.
+
+The t procedures are fairly **robust** to mild departures from normality, especially with larger samples. They are not robust to strong skew or outliers in small samples.
+
+<Callout type="warning">
+With a small sample and a clearly skewed distribution, a t-interval may be misleading. The condition is not a formality; if the data show strong skew or outliers and $n$ is small, the interval's stated confidence level may not hold.
+</Callout>
+
+## Interpretation
+
+"We are 95% confident that the population mean is between $a$ and $b$." As with proportions, the confidence level describes the method's long-run capture rate, not the probability that this particular interval contains $\mu$.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A random sample of 25 batteries has mean lifetime 48 hours and standard deviation 5 hours. Construct and interpret a 95% confidence interval for the population mean. Assume the lifetimes are approximately normal.
+
+<Solution>
+
+**Conditions:** random sample — stated; 25 batteries are less than 10% of production — reasonable; the population is stated to be approximately normal — met.
+
+**Degrees of freedom:** $25 - 1 = 24$. The critical value for 95% confidence is $t^* \approx 2.064$.
+
+**Standard error:**
+
+$$
+SE = \frac{5}{\sqrt{25}} = 1
+$$
+
+**Margin of error:**
+
+$$
+ME = 2.064(1) = 2.064
+$$
+
+**Interval:**
+
+$$
+48 \pm 2.064 = (45.94,\ 50.06)
+$$
+
+**Interpretation:** We are 95% confident that the true mean battery lifetime is between about 45.9 and 50.1 hours. If we repeated this sampling procedure many times, about 95% of the intervals would contain the true mean.
+
+A z-interval with the same data would use 1.96 and give (46.04, 49.96) — slightly narrower. The difference is the cost of estimating $\sigma$ with $s$.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A sample of 16 has $\bar{x} = 30$ and $s = 8$. Compute the standard error and the 95% margin of error ($t^* = 2.131$).
+
+<Hint>$SE = s/\sqrt{n}$.</Hint>
+
+<Answer>$SE = 8/4 = 2$; $ME = 2.131(2) = 4.262$. The interval is about (25.74, 34.26).</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is a t-interval wider than a z-interval for the same data?
+
+<Hint>What extra uncertainty does $s$ introduce?</Hint>
+
+<Answer>$s$ is an estimate of $\sigma$ and varies from sample to sample. The t distribution's heavier tails account for this extra uncertainty, producing larger critical values and a wider interval.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A sample of 12 has a strong outlier. Should you use a t-interval? Explain.
+
+<Hint>How robust are t procedures to outliers in small samples?</Hint>
+
+<Answer>Be cautious. With a small sample and a strong outlier, the normality condition is violated and the t-interval's confidence level may not be accurate. Investigate the outlier, consider a transformation or a nonparametric method, or report the median with a different interval.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="You can use z whenever the sample is large.">
+When $\sigma$ is unknown, t is the correct procedure at any sample size; for large $n$, t and z are numerically close, so the distinction matters less but does not disappear.
+</Misconception>
+
+<Misconception claim="The t distribution has a fixed shape.">
+It depends on degrees of freedom. Smaller samples have heavier tails; as $n$ grows, t approaches the standard normal.
+</Misconception>
+
+<Misconception claim="A 95% interval contains 95% of the data.">
+It estimates the *mean*, not individual observations. A prediction interval for individuals would be much wider.
+</Misconception>
+
+<Misconception claim="The confidence level is the probability that this interval contains the mean.">
+The confidence level is the long-run capture rate of the method. Once computed, the interval either contains $\mu$ or does not.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 4.1** — the sampling distribution motivates the standard error.
+- **Topic 4.3** — the t-test is the hypothesis-test counterpart.
+- **Topic 4.5** — paired data uses a one-sample t-interval on differences.
+- **Quality control** — tolerance intervals use the same logic with different goals.
+
+## Active recall
+
+<ol>
+<li>
+
+Write the formula for a one-sample t-interval.
+
+</li>
+<li>
+
+What are the degrees of freedom?
+
+</li>
+<li>
+
+Why does t have heavier tails than z?
+
+</li>
+<li>
+
+State the three conditions.
+
+</li>
+<li>
+
+Interpret a 95% t-interval correctly.
+
+</li>
+</ol>
+
+## Mastery check
+
+Using a sample mean, sample standard deviation, and sample size, construct a 95% t-interval, state and check the conditions, and interpret it. Then explain how the interval would change if the sample size were quadrupled and the standard deviation stayed the same.

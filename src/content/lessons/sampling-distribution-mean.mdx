@@ -1,0 +1,203 @@
+---
+title: "The Sampling Distribution of a Sample Mean"
+course: ap-statistics
+unit: "4"
+topics: ["4.1"]
+objectives:
+  - "Describe the sampling distribution of a sample mean: shape, center, and spread."
+  - "Apply the central limit theorem and explain why it works."
+  - "Check the random, 10%, and normal/large-sample conditions."
+  - "Explain why the spread shrinks as $\\sigma/\\sqrt{n}$ and what that implies for sample size."
+prerequisites:
+  - "Continuous random variables and the normal distribution"
+  - "Sampling distributions of a proportion"
+essentialQuestion: "Why does the average of many measurements become more predictable than any single measurement?"
+difficulty: core
+order: 18
+masteryCheck: "Given a population mean and standard deviation, describe the sampling distribution of the sample mean for a stated sample size, check the conditions, and compute a probability for the sample mean."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 5: Inference for numerical data"
+    url: "https://www.openintro.org/book/os/"
+  - label: "Seeing Theory — Central Limit Theorem"
+    url: "https://seeing-theory.brown.edu/probability-distributions/index.html"
+---
+
+## The idea in one sentence
+
+The sample mean is itself a random variable, and its distribution has mean $\mu$, standard deviation $\sigma/\sqrt{n}$, and — for large samples — a shape that is approximately normal regardless of the population's shape.
+
+## From one sample to many
+
+If you take a random sample of size $n$ and compute $\bar{x}$, you get one number. Take a different sample, and you get a different number. The **sampling distribution of $\bar{x}$** is the distribution of all these possible sample means.
+
+Its properties:
+
+- **Center:** $\mu_{\bar{x}} = \mu$. The sample mean is unbiased.
+- **Spread:** $\sigma_{\bar{x}} = \sigma/\sqrt{n}$. Larger samples give less variable means.
+- **Shape:** approximately normal for large $n$, even if the population is not normal.
+
+<Def term="Standard error">
+  The estimated standard deviation of a statistic. For the sample mean, when $\sigma$ is unknown, $SE_{\bar{x}} = s/\sqrt{n}$.
+</Def>
+
+## The central limit theorem
+
+<Def term="Central limit theorem (CLT)">
+  For a random sample of size $n$ from a population with mean $\mu$ and finite standard deviation $\sigma$, the sampling distribution of $\bar{x}$ becomes approximately normal as $n$ grows, regardless of the population's shape.
+</Def>
+
+The CLT is why the normal model is everywhere in statistics. Individual incomes are skewed, but the average income of 100 randomly selected people is approximately normal. Individual wait times are right-skewed, but the average of 50 waits is approximately normal.
+
+How large is "large"? It depends on the population's skew:
+
+- Symmetric populations: $n$ around 10–15 is often enough.
+- Moderately skewed: $n$ around 30 is a common guideline.
+- Strongly skewed or heavy-tailed: larger $n$ may be needed.
+
+If the population itself is normal, the sampling distribution of $\bar{x}$ is exactly normal for any $n$.
+
+## Conditions
+
+1. **Random** — the sample is random or the data come from a randomized experiment.
+2. **10% condition** — $n \le 0.10N$ when sampling without replacement.
+3. **Normal/large sample** — the population is normal, or $n$ is large enough for the CLT.
+
+The third condition is about the *population*, not the sample. A histogram of the sample can suggest whether the population is plausibly normal, but it is not proof.
+
+## The square-root law
+
+The spread shrinks as $1/\sqrt{n}$:
+
+- Quadrupling the sample size halves the standard deviation of $\bar{x}$.
+- To reduce the spread by a factor of 10, you need 100 times the sample size.
+
+This is why precision becomes expensive. The first few hundred observations buy a lot; the next few thousand buy much less.
+
+<Callout type="insight">
+The $1/\sqrt{n}$ law applies to the *standard deviation* of the statistic, not to the data. Increasing the sample size does not make individual observations less variable; it makes their average more predictable.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A population of test scores has mean 500 and standard deviation 100. A random sample of 64 scores is taken. Describe the sampling distribution of $\bar{x}$ and find $P(\bar{x} > 520)$.
+
+<Solution>
+
+**Center:** $\mu_{\bar{x}} = 500$.
+
+**Spread:**
+
+$$
+\sigma_{\bar{x}} = \frac{100}{\sqrt{64}} = \frac{100}{8} = 12.5
+$$
+
+**Shape:** by the CLT, with $n = 64$, the distribution is approximately normal. The population may be somewhat skewed, but 64 is large enough for a good approximation.
+
+**Probability:**
+
+$$
+z = \frac{520 - 500}{12.5} = 1.6
+$$
+
+The area to the left of 1.6 is about 0.945, so the area to the right is about 0.055. There is about a 5.5% chance that a sample of 64 has a mean above 520.
+
+Note that a single score above 520 is common — about 42% of scores are above 520 — but a *sample mean* above 520 is unusual. Averaging suppresses variability.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A population has $\sigma = 20$. For $n = 25$, find $\sigma_{\bar{x}}$. For $n = 100$?
+
+<Hint>Divide by the square root of $n$.</Hint>
+
+<Answer>$n = 25$: $20/5 = 4$. $n = 100$: $20/10 = 2$. Quadrupling the sample size halved the standard deviation.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does the CLT not require the population to be normal?
+
+<Hint>What happens to the distribution of the average as the sample grows?</Hint>
+
+<Answer>The CLT says that the sampling distribution of the mean approaches normality as $n$ grows, regardless of the population's shape. Averaging many independent observations smooths out skew and outliers.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A sample of 10 is drawn from a strongly right-skewed population. Is the sampling distribution of $\bar{x}$ approximately normal? Explain.
+
+<Hint>Is 10 large enough for strong skew?</Hint>
+
+<Answer>Probably not. Strong skew requires a larger sample — often 30 or more — before the CLT provides a good approximation. With $n = 10$, the sampling distribution may still be noticeably skewed.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The sampling distribution of $\bar{x}$ has standard deviation $\sigma$.">
+It has standard deviation $\sigma/\sqrt{n}$. The average is less variable than a single observation, and the reduction grows with sample size.
+</Misconception>
+
+<Misconception claim="The CLT applies to the data.">
+It describes the sampling distribution of the mean, not the population or the sample. The data can remain skewed even when the sample mean is approximately normal.
+</Misconception>
+
+<Misconception claim="A larger sample makes the population normal.">
+The population's shape does not change. A larger sample makes the *sampling distribution* closer to normal.
+</Misconception>
+
+<Misconception claim="If the sample looks normal, the population is normal.">
+A sample can look roughly normal by chance even from a non-normal population, especially if it is small. The condition is about the population, and the CLT is what justifies the normal model for large samples.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 4.2** — the sampling distribution justifies the t-interval.
+- **Topic 3.1** — the proportion version uses the same logic with a different standard error.
+- **Topic 2.4** — the variance of a sum of independent observations gives $\sigma^2/n$.
+- **Quality control** — control charts use the sampling distribution of the mean.
+
+## Active recall
+
+<ol>
+<li>
+
+State the mean and standard deviation of the sampling distribution of $\bar{x}$.
+
+</li>
+<li>
+
+State the central limit theorem.
+
+</li>
+<li>
+
+Name the three conditions for the sampling distribution.
+
+</li>
+<li>
+
+What happens to the standard deviation when the sample size quadruples?
+
+</li>
+<li>
+
+When is the sampling distribution exactly normal?
+
+</li>
+</ol>
+
+## Mastery check
+
+For a population with a stated mean and standard deviation, describe the sampling distribution of $\bar{x}$ for two sample sizes and compute a probability for each. Explain how the answers illustrate the CLT and the $1/\sqrt{n}$ law.

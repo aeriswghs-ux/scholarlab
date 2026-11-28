@@ -1,0 +1,217 @@
+---
+title: "Summarizing Quantitative Distributions"
+course: ap-statistics
+unit: "1"
+topics: ["1.4"]
+objectives:
+  - "Compute and interpret measures of center: mean, median, and mode."
+  - "Compute and interpret measures of spread: range, IQR, and standard deviation."
+  - "Apply the 1.5 × IQR rule to identify outliers."
+  - "Choose resistant or non-resistant summaries based on distribution shape."
+prerequisites:
+  - "Displaying quantitative data"
+  - "Arithmetic with decimals and square roots"
+essentialQuestion: "Why do we need more than one measure of center and spread, and when does the choice change the story?"
+difficulty: core
+order: 4
+masteryCheck: "Compute the mean, median, IQR, and standard deviation of a data set, identify outliers by the 1.5 × IQR rule, and justify which summaries best describe the distribution."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 1"
+    url: "https://www.openintro.org/book/os/"
+  - label: "Seeing Theory — Distributions"
+    url: "https://seeing-theory.brown.edu/"
+---
+
+## The idea in one sentence
+
+Center and spread are two different questions, and each has a resistant and a non-resistant answer; the shape of the data tells you which pair to use.
+
+## Measures of center
+
+<Def term="Mean">
+  The arithmetic average:
+  $$
+  \bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i
+  $$
+  The balance point of the data. It uses every value, so it is pulled by extreme observations.
+</Def>
+
+<Def term="Median">
+  The middle value when the data are ordered. For an even number of values, it is the average of the two middle values. Half the observations lie below it.
+</Def>
+
+<Def term="Mode">
+  The most frequent value. Useful for categorical data and for identifying peaks, but unstable as a measure of center for continuous data.
+</Def>
+
+<Def term="Resistant">
+  A statistic is resistant if extreme values do not strongly affect it. The median and IQR are resistant; the mean, range, and standard deviation are not.
+</Def>
+
+## Measures of spread
+
+<Def term="Range">
+  The maximum minus the minimum. Simple and useful, but based on only two values and highly sensitive to outliers.
+</Def>
+
+<Def term="Interquartile range (IQR)">
+  The range of the middle half of the data:
+  $$
+  \text{IQR} = Q_3 - Q_1
+  $$
+  where $Q_1$ and $Q_3$ are the first and third quartiles. Resistant to outliers.
+</Def>
+
+<Def term="Standard deviation">
+  The typical distance of observations from the mean:
+  $$
+  s = \sqrt{\frac{1}{n-1}\sum_{i=1}^{n}(x_i - \bar{x})^2}
+  $$
+  It uses every value, so it is not resistant. The denominator $n-1$ is the degrees of freedom correction for a sample.
+</Def>
+
+Variance is $s^2$. Standard deviation is in the same units as the data, which is why it is easier to interpret.
+
+## The five-number summary and outliers
+
+The five-number summary is minimum, $Q_1$, median, $Q_3$, maximum. It pairs naturally with the boxplot and with the IQR.
+
+<Def term="1.5 × IQR rule">
+  A value is a potential outlier if it lies below $Q_1 - 1.5\,\text{IQR}$ or above $Q_3 + 1.5\,\text{IQR}$. The rule is a convention for flagging values worth investigating, not a proof that a value is an error.
+</Def>
+
+## Choosing summaries
+
+| Shape | Center | Spread |
+|---|---|---|
+| Roughly symmetric, no outliers | Mean | Standard deviation |
+| Skewed or has outliers | Median | IQR |
+
+The reason is resistance. A single billionaire in a town of 1,000 raises the mean income dramatically but barely moves the median. Reporting the mean income as "typical" would be misleading; the median is the honest summary.
+
+<Callout type="insight">
+The mean and standard deviation are the right summaries when the distribution is roughly symmetric, because they use all the information and connect directly to the normal model. The median and IQR are the right summaries when the shape is skewed or outliers are present, because they describe the bulk of the data without being dragged by extremes.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** For the data set 4, 6, 7, 7, 9, 10, 12, 15, 22, compute the mean, median, quartiles, IQR, standard deviation, and identify outliers by the 1.5 × IQR rule.
+
+<Solution>
+
+**Mean:**
+
+$$
+\bar{x} = \frac{4+6+7+7+9+10+12+15+22}{9} = \frac{92}{9} \approx 10.22
+$$
+
+**Median:** the 5th of 9 ordered values is 9.
+
+**Quartiles:** with 9 values, $Q_1$ is the median of the lower four (4, 6, 7, 7), which is 6.5; $Q_3$ is the median of the upper four (10, 12, 15, 22), which is 13.5.
+
+**IQR:** $13.5 - 6.5 = 7$.
+
+**Outlier fences:** lower $= 6.5 - 10.5 = -4$; upper $= 13.5 + 10.5 = 24$. No value lies outside, so 22 is not an outlier by this rule, though it is the largest value.
+
+**Standard deviation:** deviations from the mean are $-6.22, -4.22, -3.22, -3.22, -1.22, -0.22, 1.78, 4.78, 11.78$. Squared deviations sum to about 219.6. Dividing by $n-1 = 8$ gives 27.45, and the square root is $s \approx 5.24$.
+
+**Interpretation:** the typical score is about 10.2, and a typical observation is about 5.2 points from the mean. The median of 9 is lower than the mean, consistent with the right skew created by 22.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A data set has mean 50 and median 62. What does this tell you about its shape?
+
+<Hint>Which summary is pulled toward the tail?</Hint>
+
+<Answer>The mean is below the median, which suggests a left-skewed distribution: the long tail of low values pulls the mean down while the median stays near the bulk of the data.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Compute the IQR of 3, 5, 8, 10, 12, 15, 20.
+
+<Hint>Find the median, then the medians of the lower and upper halves.</Hint>
+
+<Answer>The median is 10. The lower half is 3, 5, 8 with median 5; the upper half is 12, 15, 20 with median 15. IQR = 15 − 5 = 10.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is the standard deviation not resistant?
+
+<Hint>What happens to the squared deviations when one value is extreme?</Hint>
+
+<Answer>Each deviation is squared before averaging, so a single value far from the mean contributes a very large squared deviation. That one value can dominate the sum and inflate $s$, which is why the IQR is preferred for skewed data.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The mean and median are both 'the average' and can be used interchangeably.">
+They answer different questions. The mean is the balance point; the median is the positional middle. In skewed data they can differ substantially, and the choice changes the interpretation.
+</Misconception>
+
+<Misconception claim="A large standard deviation means the data are wrong.">
+It means the data are spread out. Large variability may be the most important finding, not an error.
+</Misconception>
+
+<Misconception claim="The 1.5 × IQR rule identifies mistakes.">
+It flags values for investigation. An outlier may be a legitimate extreme observation. The rule is a screening convention, not a verdict.
+</Misconception>
+
+<Misconception claim="Quartiles always split the data into four equal groups of exactly the same size.">
+They split the *ordered* data as evenly as the sample size allows, but with small or odd-sized data sets the groups may differ by one observation. The definition of quartiles also varies slightly among textbooks; state the method you use.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 1.5** — comparing distributions uses these summaries side by side.
+- **Topic 2.4** — means and variances of random variables obey rules built on these definitions.
+- **Unit 4** — the t procedures use the sample mean and standard deviation.
+- **Research methods** — reporting median and IQR for skewed data is standard practice.
+
+## Active recall
+
+<ol>
+<li>
+
+Define mean, median, and mode.
+
+</li>
+<li>
+
+Define range, IQR, and standard deviation.
+
+</li>
+<li>
+
+What does it mean for a statistic to be resistant?
+
+</li>
+<li>
+
+State the 1.5 × IQR rule.
+
+</li>
+<li>
+
+When should you report the median instead of the mean?
+
+</li>
+</ol>
+
+## Mastery check
+
+Take a data set of at least 15 values. Compute the mean, median, quartiles, IQR, and standard deviation. Identify any outliers by the 1.5 × IQR rule, and write a paragraph describing the distribution using the summaries appropriate to its shape.

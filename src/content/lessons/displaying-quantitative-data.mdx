@@ -1,0 +1,206 @@
+---
+title: "Displaying Quantitative Data"
+course: ap-statistics
+unit: "1"
+topics: ["1.3"]
+objectives:
+  - "Construct dotplots, stemplots, histograms, and boxplots for quantitative data."
+  - "Describe a distribution by shape, center, spread, and outliers."
+  - "Explain how bin width and axis choices change a histogram's appearance."
+  - "Choose the display that best answers a given question."
+prerequisites:
+  - "Statistical questions and distributions"
+  - "Categorical data displays"
+essentialQuestion: "What can a graph tell you that a summary number cannot — and what can it hide?"
+difficulty: introductory
+order: 3
+masteryCheck: "Given a data set, construct two appropriate displays, describe the distribution completely, and explain one way the display could mislead if constructed carelessly."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 1"
+    url: "https://www.openintro.org/book/os/"
+  - label: "Seeing Theory — Distributions"
+    url: "https://seeing-theory.brown.edu/"
+---
+
+## The idea in one sentence
+
+A graph of quantitative data shows the shape of variation — where values cluster, how far they spread, and whether anything sits apart — which no single summary number can show.
+
+## The four displays
+
+<Def term="Dotplot">
+  One dot per observation above its value on a number line. Best for small data sets; shows every value and gaps clearly.
+</Def>
+
+<Def term="Stemplot">
+  Splits each value into a stem (leading digits) and a leaf (final digit). Preserves the individual values while showing shape. Best for small to moderate data sets.
+</Def>
+
+<Def term="Histogram">
+  Divides the number line into bins and counts observations per bin. Best for larger data sets; the bin width is a choice that changes the picture.
+</Def>
+
+<Def term="Boxplot">
+  Shows the five-number summary — minimum, first quartile, median, third quartile, maximum — with whiskers and flagged outliers. Best for comparing groups; hides multimodality.
+</Def>
+
+## Describing a distribution
+
+Every description answers four questions, in this order:
+
+1. **Shape** — symmetric, skewed left or right, unimodal or multimodal, uniform. Mention gaps and clusters.
+2. **Center** — a typical value: the mean or the median.
+3. **Spread** — the range, interquartile range, or standard deviation.
+4. **Outliers** — values that stand apart from the overall pattern.
+
+For skewed distributions, report the median and IQR, because the mean and standard deviation are pulled by extreme values. For roughly symmetric distributions, the mean and standard deviation are appropriate.
+
+<Callout type="insight">
+Always describe shape before choosing center and spread. The shape determines which summary is honest. Reporting a mean for a strongly right-skewed income distribution produces a "typical" value that few people earn.
+</Callout>
+
+## Shape vocabulary
+
+- **Symmetric** — the left and right sides are roughly mirror images.
+- **Skewed right** — a long tail toward higher values; the mean is typically greater than the median.
+- **Skewed left** — a long tail toward lower values; the mean is typically less than the median.
+- **Unimodal / bimodal** — one peak / two peaks. Bimodality often signals two subgroups mixed together.
+- **Uniform** — all values roughly equally common.
+
+## The bin-width problem
+
+A histogram is not a neutral picture. Change the bin width and the shape can appear to change:
+
+- Bins too wide smooth over gaps and make the distribution look unimodal.
+- Bins too narrow produce a spiky, noisy picture that hides the overall shape.
+- The choice of starting point also shifts which values fall into which bin.
+
+This is not a reason to distrust histograms; it is a reason to try more than one bin width before describing the shape. The data are fixed; the display is a choice.
+
+<Callout type="warning">
+Two histograms with different bin widths can suggest different conclusions about the same data. When a claim depends on a histogram, ask what happens at a different bin width. If the conclusion flips, the claim is about the bins, not the data.
+</Callout>
+
+## Comparing displays
+
+| Display | Best for | Weakness |
+|---|---|---|
+| Dotplot | Small data sets, exact values | Cluttered beyond a few dozen points |
+| Stemplot | Small/moderate data, exact values, shape | Awkward for large ranges or many digits |
+| Histogram | Large data sets, overall shape | Bin choice affects appearance |
+| Boxplot | Comparing several groups | Hides clusters, gaps, and multimodality |
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A data set of 20 test scores is: 55, 62, 64, 67, 68, 70, 71, 72, 73, 75, 76, 78, 79, 81, 83, 85, 88, 91, 94, 98. Describe the distribution. Then explain what a histogram with bins of width 10 would show that a boxplot would not.
+
+<Solution>
+
+**Shape:** Roughly symmetric, perhaps slightly skewed right because the top values (91, 94, 98) trail out farther than the bottom values (55, 62, 64). Unimodal, centered in the mid-70s. No obvious gaps.
+
+**Center:** The median is the average of the 10th and 11th values, (75 + 76)/2 = 75.5. The mean is about 77.1.
+
+**Spread:** The range is 98 − 55 = 43. The IQR is roughly 83 − 68 = 15.
+
+**Outliers:** Using the 1.5 × IQR rule, the lower fence is 68 − 22.5 = 45.5 and the upper fence is 83 + 22.5 = 105.5. No values fall outside, so there are no outliers by that rule, though 55 is somewhat separated.
+
+A histogram with width-10 bins would show the concentration of scores in the 70s and the thinning at both ends — the shape. A boxplot would show the median, quartiles, and range, and would make comparison with another class easy, but it would hide the gap between 55 and 62 and the cluster of high scores. Neither display is better in general; the question decides.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A distribution has a long tail to the right. Which is larger, the mean or the median? Explain.
+
+<Hint>Which summary is pulled by extreme values?</Hint>
+
+<Answer>The mean is larger. The long right tail contains large values that pull the mean upward, while the median depends only on position and is more resistant.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why can a boxplot hide a bimodal distribution?
+
+<Hint>What does a boxplot summarize?</Hint>
+
+<Answer>A boxplot shows only the five-number summary. Two clusters with a gap between them can produce the same median, quartiles, and whiskers as a unimodal distribution, so the boxplot cannot reveal the two peaks.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+You have 500 observations. Which display would you choose, and why?
+
+<Hint>Consider clutter and exact values.</Hint>
+
+<Answer>A histogram. A dotplot or stemplot would be unreadable at that size, and a boxplot would hide the shape. A histogram shows the overall distribution and is easy to scan.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A histogram shows the exact values.">
+It shows counts within bins. The individual values are lost, and the shape depends on the bin choice.
+</Misconception>
+
+<Misconception claim="The mean is always the best measure of center.">
+For skewed data or data with outliers, the median is more representative. The shape determines the appropriate summary.
+</Misconception>
+
+<Misconception claim="A boxplot shows the shape of a distribution.">
+It shows a five-number summary. It cannot show bimodality, gaps, or clusters.
+</Misconception>
+
+<Misconception claim="Outliers should always be removed.">
+An outlier may be a data-entry error or a real, important observation. Investigate before deciding; removing it changes the analysis and must be justified.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 1.4** — summary statistics quantify what the graph shows.
+- **Topic 1.5** — side-by-side displays compare distributions.
+- **Unit 4** — the shape of a sampling distribution determines whether the normal model applies.
+- **Research methods** — graphing before summarizing is how anomalies are caught.
+
+## Active recall
+
+<ol>
+<li>
+
+Name the four displays for quantitative data and one strength of each.
+
+</li>
+<li>
+
+What four features must a distribution description include?
+
+</li>
+<li>
+
+How does skewness affect the relationship between mean and median?
+
+</li>
+<li>
+
+Why does bin width matter?
+
+</li>
+<li>
+
+What can a boxplot hide that a histogram shows?
+
+</li>
+</ol>
+
+## Mastery check
+
+Take a quantitative data set of at least 20 values. Construct a dotplot or stemplot and a histogram with two different bin widths. Describe the distribution completely, and explain which display you would show to someone who needs to understand the shape and why.

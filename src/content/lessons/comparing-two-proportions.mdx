@@ -1,0 +1,233 @@
+---
+title: "Comparing Two Proportions"
+course: ap-statistics
+unit: "3"
+topics: ["3.4"]
+objectives:
+  - "Construct and interpret a confidence interval for the difference of two population proportions."
+  - "Conduct a two-proportion z-test with the pooled standard error."
+  - "Check the conditions for two independent samples."
+  - "Explain why the interval and the test use different standard errors."
+prerequisites:
+  - "Confidence intervals for a proportion"
+  - "Significance tests for a proportion"
+essentialQuestion: "When is the difference between two proportions real, and when is it just sampling variability?"
+difficulty: advanced
+order: 17
+masteryCheck: "Compare two proportions using both a confidence interval and a significance test, state the conditions, and write a conclusion that distinguishes evidence of a difference from the size of the difference."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 5: Inference for proportions"
+    url: "https://www.openintro.org/book/os/"
+  - label: "StatKey — two-proportion applets"
+    url: "https://www.lock5stat.com/StatKey/"
+---
+
+## The idea in one sentence
+
+Comparing two proportions means estimating or testing the difference $p_1 - p_2$, whose standard error combines the variability of both samples.
+
+## The parameter and estimate
+
+<Def term="Difference of proportions">
+  The parameter is $p_1 - p_2$; the estimate is $\hat{p}_1 - \hat{p}_2$. A positive difference means group 1 has the higher proportion.
+</Def>
+
+For the interval, the standard error is
+
+$$
+SE = \sqrt{\frac{\hat{p}_1(1-\hat{p}_1)}{n_1} + \frac{\hat{p}_2(1-\hat{p}_2)}{n_2}}
+$$
+
+A level-$C$ interval is
+
+$$
+(\hat{p}_1 - \hat{p}_2) \pm z^*\,SE
+$$
+
+## The test
+
+For $H_0: p_1 = p_2$, the two proportions are assumed equal, so the best estimate of the common proportion is the **pooled proportion**:
+
+$$
+\hat{p} = \frac{x_1 + x_2}{n_1 + n_2}
+$$
+
+The pooled standard error is
+
+$$
+SE_{\text{pooled}} = \sqrt{\hat{p}(1-\hat{p})\left(\frac{1}{n_1} + \frac{1}{n_2}\right)}
+$$
+
+and the test statistic is
+
+$$
+z = \frac{\hat{p}_1 - \hat{p}_2}{SE_{\text{pooled}}}
+$$
+
+<Callout type="insight">
+The interval uses the unpooled standard error; the test uses the pooled one. This is not inconsistency. The interval estimates a difference without assuming it is zero, so it uses each sample's own proportion. The test assumes the proportions are equal under $H_0$, so it combines the samples into one estimate.
+</Callout>
+
+## Conditions
+
+1. **Random** — two independent random samples or randomized groups.
+2. **10% condition** — each sample is at most 10% of its population.
+3. **Large counts** — at least 10 successes and 10 failures in each group (for the interval), or at least 10 pooled successes and failures (for the test).
+4. **Independent groups** — the two samples are not paired or matched.
+
+The independence-of-groups condition is what distinguishes this procedure from a paired analysis. If the same individuals appear in both groups, use paired methods (topic 4.5).
+
+## Interpretation
+
+For the interval: "We are 95% confident that the proportion in group 1 exceeds the proportion in group 2 by between $a$ and $b$ percentage points." If the interval contains zero, zero is a plausible value for the difference.
+
+For the test: "Because the p-value is less than $\alpha$, there is convincing evidence that the two population proportions differ."
+
+A significant difference is not necessarily a large one. Report the estimate and the interval so the reader can judge the size.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** In a random sample of 300 urban adults, 210 support a policy. In a random sample of 250 rural adults, 150 support it. Construct a 95% confidence interval for $p_{\text{urban}} - p_{\text{rural}}$ and test whether the support differs at $\alpha = 0.05$.
+
+<Solution>
+
+**Estimates:**
+
+$$
+\hat{p}_U = \frac{210}{300} = 0.70
+\qquad
+\hat{p}_R = \frac{150}{250} = 0.60
+\qquad
+\hat{p}_U - \hat{p}_R = 0.10
+$$
+
+**Conditions:** both samples random and independent — stated; each under 10% of its population — reasonable; successes and failures all at least 10 — met.
+
+**Interval standard error:**
+
+$$
+SE = \sqrt{\frac{0.70(0.30)}{300} + \frac{0.60(0.40)}{250}}
+= \sqrt{0.0007 + 0.00096} = \sqrt{0.00166} \approx 0.0407
+$$
+
+$$
+ME = 1.96(0.0407) \approx 0.0798
+$$
+
+Interval: $0.10 \pm 0.080 = (0.020,\ 0.180)$. We are 95% confident that urban support exceeds rural support by between 2 and 18 percentage points.
+
+**Test:** $H_0: p_U = p_R$, $H_a: p_U \ne p_R$.
+
+$$
+\hat{p} = \frac{210 + 150}{300 + 250} = \frac{360}{550} \approx 0.6545
+$$
+
+$$
+SE_{\text{pooled}} = \sqrt{0.6545(0.3455)\left(\frac{1}{300} + \frac{1}{250}\right)}
+= \sqrt{0.2261(0.007333)} \approx \sqrt{0.001658} \approx 0.0407
+$$
+
+$$
+z = \frac{0.10}{0.0407} \approx 2.46
+$$
+
+The two-sided p-value is about 0.014. Because $0.014 < 0.05$, reject $H_0$: there is convincing evidence that support differs between urban and rural adults. The interval shows the difference is plausibly between 2 and 18 points, so the evidence of a difference is strong but its size is uncertain.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Sample 1: 45 of 100. Sample 2: 30 of 100. Compute the difference and the pooled proportion.
+
+<Hint>Pool the successes and totals.</Hint>
+
+<Answer>$\hat{p}_1 = 0.45$, $\hat{p}_2 = 0.30$, difference $= 0.15$. Pooled $\hat{p} = 75/200 = 0.375$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A 95% interval for $p_1 - p_2$ is $(-0.02, 0.12)$. What does this suggest about the difference?
+
+<Hint>Does the interval include zero?</Hint>
+
+<Answer>Zero is inside the interval, so a difference of zero is plausible. At the 5% level, a two-sided test would fail to reject $H_0: p_1 = p_2$. The data are consistent with no difference, though the interval also includes modest positive differences.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is it wrong to use a two-proportion procedure when the same people are measured before and after a treatment?
+
+<Hint>Are the groups independent?</Hint>
+
+<Answer>The two measurements are paired on the same individuals, so they are dependent. The two-proportion procedure assumes independent groups. A paired method that analyzes the differences is appropriate.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="You can compare two proportions by checking whether their separate confidence intervals overlap.">
+Overlapping individual intervals do not imply the difference is non-significant, and non-overlapping intervals do not imply it is significant. The correct procedure is an interval or test for the difference itself.
+</Misconception>
+
+<Misconception claim="The interval and the test should use the same standard error.">
+They answer different questions. The interval estimates the difference without assuming equality; the test assumes equality under $H_0$ and pools.
+</Misconception>
+
+<Misconception claim="A significant difference means the groups are very different.">
+Significance depends on sample size. A one-percentage-point difference can be significant with large samples. Report the estimate and interval.
+</Misconception>
+
+<Misconception claim="Independent samples means the observations within each sample are independent of each other.">
+It means the two groups are independent of each other. Within-group independence is a separate condition, usually addressed by random sampling and the 10% condition.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 3.2** — the one-proportion interval is the building block.
+- **Topic 3.3** — the test logic carries over.
+- **Topic 4.4** — comparing two means uses the same structure with t.
+- **A/B testing** — comparing conversion rates is a two-proportion problem.
+
+## Active recall
+
+<ol>
+<li>
+
+Write the standard error for the difference of two proportions.
+
+</li>
+<li>
+
+Why is a pooled proportion used in the test but not the interval?
+
+</li>
+<li>
+
+State the conditions for comparing two proportions.
+
+</li>
+<li>
+
+Interpret a confidence interval for $p_1 - p_2$.
+
+</li>
+<li>
+
+Why can overlapping individual intervals mislead?
+
+</li>
+</ol>
+
+## Mastery check
+
+Using two samples, construct a 95% confidence interval and conduct a two-sided test for the difference of proportions. State the conditions, interpret the interval, and write a conclusion that reports both the evidence and the estimated size of the difference.

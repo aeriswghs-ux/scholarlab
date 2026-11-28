@@ -1,0 +1,207 @@
+---
+title: "Randomness and Probability"
+course: ap-statistics
+unit: "2"
+topics: ["2.1"]
+objectives:
+  - "Define sample space, event, and probability, and apply the basic probability rules."
+  - "Use the complement rule, addition rule, and multiplication rule appropriately."
+  - "Distinguish disjoint events from independent events."
+  - "Use simulation to estimate probabilities and explain what the estimate represents."
+prerequisites:
+  - "Statistical questions and distributions"
+  - "Categorical data and two-way tables"
+essentialQuestion: "What does it mean to say an event has probability 0.3, and why does that not tell you what will happen next?"
+difficulty: introductory
+order: 8
+masteryCheck: "Given a random process, list the sample space, compute probabilities using the complement, addition, and multiplication rules, and explain the difference between disjoint and independent events."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 2: Probability"
+    url: "https://www.openintro.org/book/os/"
+  - label: "Seeing Theory — Basic Probability"
+    url: "https://seeing-theory.brown.edu/basic-probability/index.html"
+---
+
+## The idea in one sentence
+
+Probability is a number between 0 and 1 assigned to an event that describes how often it would occur in a long run of identical trials — not a prediction of the next trial.
+
+## Sample space and events
+
+<Def term="Sample space (S)">
+  The set of all possible outcomes of a random process. For a die roll, $S$ is the six faces. For two coin flips, $S$ is HH, HT, TH, TT.
+</Def>
+
+<Def term="Event">
+  A subset of the sample space — one or more outcomes. "Roll an even number" is the event containing 2, 4, and 6.
+</Def>
+
+<Def term="Probability">
+  A function that assigns each event a number between 0 and 1, with $P(S) = 1$ and probabilities of disjoint events adding. It can be interpreted as the long-run relative frequency of the event.
+</Def>
+
+## The basic rules
+
+1. **Range:** $0 \le P(A) \le 1$ for every event $A$.
+2. **Total:** $P(S) = 1$.
+3. **Complement:** $P(A^c) = 1 - P(A)$.
+4. **Addition (disjoint):** if $A$ and $B$ cannot both occur, $P(A \text{ or } B) = P(A) + P(B)$.
+5. **Addition (general):** $P(A \text{ or } B) = P(A) + P(B) - P(A \text{ and } B)$.
+6. **Multiplication (independent):** if $A$ and $B$ are independent, $P(A \text{ and } B) = P(A)P(B)$.
+
+<Callout type="warning">
+The addition rule without the overlap term is only valid for disjoint events. "Draw a king or a heart" from a deck is not disjoint — the king of hearts is in both — so the probability is $4/52 + 13/52 - 1/52$, not $17/52$.
+</Callout>
+
+## Disjoint versus independent
+
+These two ideas are constantly confused, and they are almost opposites:
+
+<Def term="Disjoint (mutually exclusive)">
+  Two events cannot both occur. If $A$ happens, $B$ did not. $P(A \text{ and } B) = 0$.
+</Def>
+
+<Def term="Independent">
+  Knowing that one event occurred does not change the probability of the other: $P(B \mid A) = P(B)$, equivalently $P(A \text{ and } B) = P(A)P(B)$.
+</Def>
+
+If two events are disjoint and both have positive probability, they are **dependent**: if $A$ happens, $B$ cannot, so $P(B \mid A) = 0$, not $P(B)$. Disjointness is about exclusivity; independence is about information.
+
+## Simulation
+
+A **simulation** imitates a random process many times and estimates a probability from the relative frequency of the event. It is useful when the exact calculation is hard, and it teaches what probability means.
+
+The estimate is not exact. With $n$ trials, the simulation proportion has variability roughly proportional to $1/\sqrt{n}$, so more trials give a more stable estimate. A simulation estimates the probability; it does not prove it.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A bag contains 4 red and 6 blue marbles. Draw two without replacement. Find (a) $P(\text{both red})$, (b) $P(\text{at least one red})$, and (c) $P(\text{second red} \mid \text{first red})$.
+
+<Solution>
+
+**(a) Both red:**
+
+$$
+P(R_1) = \frac{4}{10}, \qquad P(R_2 \mid R_1) = \frac{3}{9}
+$$
+
+$$
+P(\text{both red}) = \frac{4}{10} \times \frac{3}{9} = \frac{12}{90} = \frac{2}{15} \approx 0.133
+$$
+
+**(b) At least one red:** use the complement.
+
+$$
+P(\text{none red}) = P(B_1)P(B_2 \mid B_1) = \frac{6}{10}\times\frac{5}{9} = \frac{30}{90} = \frac{1}{3}
+$$
+
+$$
+P(\text{at least one red}) = 1 - \frac{1}{3} = \frac{2}{3} \approx 0.667
+$$
+
+**(c) Conditional probability:**
+
+$$
+P(R_2 \mid R_1) = \frac{3}{9} = \frac{1}{3}
+$$
+
+The draws are **dependent** because sampling is without replacement: the first draw changes the composition of the bag. If the marble were replaced, the draws would be independent and $P(R_2 \mid R_1)$ would remain $4/10$.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A fair six-sided die is rolled once. Find $P(\text{even or greater than 4})$.
+
+<Hint>The events overlap at 6, so subtract the overlap.</Hint>
+
+<Answer>$P(\text{even}) = 3/6$, $P(\text{greater than 4}) = 2/6$, and the overlap is 6, with probability $1/6$. So $P = 3/6 + 2/6 - 1/6 = 4/6 = 2/3$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Are "draw a red card" and "draw a king" from a standard deck disjoint? Independent?
+
+<Hint>Can both happen? Does one change the other's probability?</Hint>
+
+<Answer>Not disjoint: the king of hearts and king of diamonds are red kings. Not independent either: $P(\text{king}) = 4/52$, but $P(\text{king} \mid \text{red}) = 2/26 = 1/13 = 4/52$ — actually equal, so these particular events are independent. In general, disjoint events with positive probability are dependent; independence and disjointness must be checked, not assumed.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A simulation of 100 trials estimates a probability as 0.34. What would you expect from 10,000 trials, and why?
+
+<Hint>Think about sampling variability.</Hint>
+
+<Answer>The estimate should be closer to the true probability, though not exactly equal. The variability of a proportion scales like $1/\sqrt{n}$, so 10,000 trials give an estimate about 10 times more precise than 100 trials.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="If an event has probability 0.3, it will happen 3 times in 10 trials.">
+Probability describes the long-run relative frequency, not a short-run count. Ten trials may produce any number of occurrences, including none or several.
+</Misconception>
+
+<Misconception claim="After several heads, tails is 'due'.">
+Coins have no memory. If flips are independent, the probability of tails remains 0.5 regardless of past flips. This is the gambler's fallacy.
+</Misconception>
+
+<Misconception claim="Disjoint events are independent.">
+They are usually dependent: if one occurs, the other cannot. Independence means one event gives no information about the other, which is the opposite of mutual exclusivity.
+</Misconception>
+
+<Misconception claim="Simulation proves a probability.">
+It estimates it. A simulation is evidence about the long-run frequency, subject to its own variability and to the correctness of the model used to generate it.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.2** — conditional probability and independence formalize the ideas here.
+- **Topic 2.3** — random variables assign numbers to outcomes.
+- **Topic 2.5** — binomial and geometric distributions are built from independent trials.
+- **Unit 3** — inference uses probability to describe how statistics vary.
+
+## Active recall
+
+<ol>
+<li>
+
+Define sample space, event, and probability.
+
+</li>
+<li>
+
+State the complement, addition, and multiplication rules.
+
+</li>
+<li>
+
+Distinguish disjoint from independent events.
+
+</li>
+<li>
+
+Why is the general addition rule needed when events overlap?
+
+</li>
+<li>
+
+What does a simulation estimate, and what limits its precision?
+
+</li>
+</ol>
+
+## Mastery check
+
+Describe a random process with at least three outcomes. List the sample space, define two events, and compute their probabilities using the rules. Then determine whether the events are disjoint, independent, both, or neither, and justify your answer.

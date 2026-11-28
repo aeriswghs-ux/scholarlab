@@ -1,0 +1,220 @@
+---
+title: "Inference for Slope"
+course: ap-statistics
+unit: "5"
+topics: ["5.4"]
+objectives:
+  - "State hypotheses for a test about the population slope of a regression line."
+  - "Compute the t statistic for the slope and interpret its p-value."
+  - "Construct a confidence interval for the slope."
+  - "Check the LINER conditions and interpret the results in context."
+prerequisites:
+  - "Residuals and least-squares regression"
+  - "Significance tests for a mean"
+essentialQuestion: "When does an observed regression slope provide evidence of a real linear relationship in the population?"
+difficulty: advanced
+order: 26
+masteryCheck: "Conduct a complete test and confidence interval for a regression slope, check the LINER conditions, and interpret the result in context without claiming causation."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 7: Linear regression"
+    url: "https://www.openintro.org/book/os/"
+  - label: "StatKey — regression applets"
+    url: "https://www.lock5stat.com/StatKey/"
+---
+
+## The idea in one sentence
+
+The sample slope $b$ is an estimate of the population slope $\beta$, and a t-test asks whether the observed slope is too far from zero to be explained by sampling variability.
+
+## The parameter
+
+The population regression line is
+
+$$
+\mu_y = \alpha + \beta x
+$$
+
+where $\beta$ is the population slope. The sample slope $b$ estimates $\beta$. The null hypothesis of no linear relationship is
+
+$$
+H_0: \beta = 0
+$$
+
+with alternatives $\beta > 0$, $\beta < 0$, or $\beta \ne 0$.
+
+## The test statistic
+
+$$
+t = \frac{b - 0}{SE_b}
+$$
+
+with $n - 2$ degrees of freedom, where $n$ is the number of observations and $SE_b$ is the standard error of the slope reported by regression software.
+
+The degrees of freedom are $n - 2$ because two parameters — intercept and slope — are estimated from the data.
+
+The p-value is the area in the tail(s) of the t distribution determined by the alternative. The conclusion follows the usual pattern: reject $H_0$ if the p-value is below $\alpha$.
+
+## The confidence interval
+
+$$
+b \pm t^*\,SE_b
+$$
+
+with $n - 2$ degrees of freedom. The interval estimates the population slope. If it contains zero, zero is a plausible slope, and a two-sided test at the corresponding level would fail to reject.
+
+## Conditions: LINER
+
+- **L**inear — the residual plot shows no curve.
+- **I**ndependent — random sampling or assignment, and the 10% condition.
+- **N**ormal — the residuals are approximately normal.
+- **E**qual variance — the residual spread is roughly constant.
+- **R**andom — the data are from a random sample or randomized experiment.
+
+Inference for slope is more sensitive to violations than inference for a mean, because the slope depends on the entire pattern of points. A curved relationship or an influential point can invalidate the test.
+
+<Callout type="warning">
+A significant slope does not establish causation. It establishes that the linear association is unlikely to be zero in the population, given the model. Causation still requires a randomized experiment or a strong causal design.
+</Callout>
+
+## Interpreting the results
+
+For the test: "Because the p-value is less than $\alpha$, there is convincing evidence of a linear relationship between $x$ and $y$ in the population."
+
+For the interval: "We are 95% confident that the true slope is between $a$ and $b$; for each additional unit of $x$, the mean response changes by between $a$ and $b$ units."
+
+Always name the variables and the direction. A slope of 4.5 points per hour is meaningful only when the units and context are stated.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A regression of test score on hours studied uses 30 students. The estimated slope is $b = 4.5$ with $SE_b = 1.2$. Test at $\alpha = 0.05$ whether the population slope is positive, and construct a 95% confidence interval.
+
+<Solution>
+
+**Hypotheses:**
+
+$$
+H_0: \beta = 0
+\qquad
+H_a: \beta > 0
+$$
+
+**Conditions:** assume a random sample of students; check the residual plot for linearity and equal variance, and a histogram of residuals for normality.
+
+**Statistic:**
+
+$$
+t = \frac{4.5}{1.2} = 3.75
+$$
+
+with $df = 30 - 2 = 28$. The one-sided p-value is about 0.0004.
+
+**Conclusion:** Because $0.0004 < 0.05$, reject $H_0$. There is convincing evidence of a positive linear relationship between hours studied and test score.
+
+**Interval:** $t^* \approx 2.048$ for 95% with 28 degrees of freedom:
+
+$$
+4.5 \pm 2.048(1.2) = 4.5 \pm 2.46 = (2.04,\ 6.96)
+$$
+
+We are 95% confident that the true slope is between about 2.0 and 7.0 points per hour. The interval excludes zero, consistent with the test.
+
+**Caveat:** the study is observational, so this is evidence of an association, not proof that studying causes higher scores.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A regression with $n = 20$ gives $b = -0.8$ and $SE_b = 0.4$. Compute t and the degrees of freedom.
+
+<Hint>$df = n - 2$.</Hint>
+
+<Answer>$t = -0.8/0.4 = -2.0$ with $df = 18$. The two-sided p-value is about 0.06, so at $\alpha = 0.05$ the result is not significant; at $\alpha = 0.10$ it would be.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A 95% confidence interval for a slope is (0.3, 1.1). What does it say about the relationship?
+
+<Hint>Does the interval contain zero? What are the units?</Hint>
+
+<Answer>The interval excludes zero, so there is evidence of a positive linear relationship. For each additional unit of the explanatory variable, the mean response increases by between 0.3 and 1.1 units. The interval does not establish causation.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a significant slope not prove that $x$ causes $y$?
+
+<Hint>What could produce a nonzero slope in an observational study?</Hint>
+
+<Answer>Confounding variables, reverse causation, or selection can produce an association. The test only says the sample slope is unlikely to be zero under the null; it does not identify the mechanism. A randomized experiment is needed for a causal claim.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A significant slope means the model predicts well.">
+Significance is about whether the slope differs from zero. A model can have a significant slope and large residuals, so predictions may still be imprecise. Report $r^2$ and the residual standard deviation too.
+</Misconception>
+
+<Misconception claim="A non-significant slope proves there is no relationship.">
+It means the data are consistent with zero slope. The relationship may be nonlinear, the sample may be small, or the effect may be weak. Examine the scatterplot and residual plot before concluding.
+</Misconception>
+
+<Misconception claim="The slope's p-value tests whether $x$ causes $y$.">
+It tests whether the population slope is zero, assuming the linear model and independence. Causation requires a design that rules out confounders.
+</Misconception>
+
+<Misconception claim="You can use the slope's standard error without checking conditions.">
+The standard error and p-value rely on the LINER conditions. Curvature, dependence, or unequal variance can make them misleading.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 5.2** — the estimated slope is the statistic being tested.
+- **Topic 5.3** — residual diagnostics check the conditions.
+- **Topic 1.7** — causal claims require design, not just a small p-value.
+- **Econometrics and data science** — regression inference is the foundation of many models.
+
+## Active recall
+
+<ol>
+<li>
+
+State the null and alternative hypotheses for a slope test.
+
+</li>
+<li>
+
+Write the t statistic and its degrees of freedom.
+
+</li>
+<li>
+
+Construct and interpret a confidence interval for the slope.
+
+</li>
+<li>
+
+Name the LINER conditions.
+
+</li>
+<li>
+
+Why does a significant slope not prove causation?
+
+</li>
+</ol>
+
+## Mastery check
+
+Using regression output with a slope, standard error, sample size, and $r^2$, conduct a complete test and confidence interval for the slope. Check the LINER conditions using a residual plot, and write a conclusion that reports the evidence, the estimated slope, and the limits on causal interpretation.

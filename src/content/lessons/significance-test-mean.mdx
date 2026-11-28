@@ -1,0 +1,200 @@
+---
+title: "Significance Tests for a Mean"
+course: ap-statistics
+unit: "4"
+topics: ["4.3"]
+objectives:
+  - "State hypotheses and conduct a one-sample t-test for a population mean."
+  - "Compute the test statistic and p-value and make a conclusion in context."
+  - "Check the conditions for a t-test and assess robustness."
+  - "Distinguish a one-sample test from a paired test."
+prerequisites:
+  - "Confidence intervals for a mean"
+  - "Significance tests for a proportion"
+essentialQuestion: "How do you test a claim about an average when you only know the sample's average and spread?"
+difficulty: advanced
+order: 20
+masteryCheck: "Conduct a complete one-sample t-test: hypotheses, conditions, statistic, p-value, and a conclusion that states the evidence and its practical meaning."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 5"
+    url: "https://www.openintro.org/book/os/"
+  - label: "StatKey — t-test applets"
+    url: "https://www.lock5stat.com/StatKey/"
+---
+
+## The idea in one sentence
+
+A one-sample t-test asks whether the observed sample mean is too far from a hypothesized value to be explained by sampling variability, using the sample standard deviation to estimate the spread.
+
+## Hypotheses
+
+$$
+H_0: \mu = \mu_0
+\qquad
+H_a: \mu > \mu_0,\ \mu < \mu_0,\ \text{or}\ \mu \ne \mu_0
+$$
+
+The hypotheses are about the population mean, not the sample mean. The direction of $H_a$ is chosen before looking at the data.
+
+## The test statistic
+
+$$
+t = \frac{\bar{x} - \mu_0}{s/\sqrt{n}}
+$$
+
+with $n - 1$ degrees of freedom. The null value $\mu_0$ appears in the numerator, and the sample standard deviation $s$ appears in the denominator. This is the same structure as the one-proportion z-test, with t replacing z because $\sigma$ is unknown.
+
+## The p-value
+
+The p-value is the probability, assuming $H_0$ is true, of a t statistic at least as extreme as the observed one:
+
+- $H_a: \mu > \mu_0$: area to the right.
+- $H_a: \mu < \mu_0$: area to the left.
+- $H_a: \mu \ne \mu_0$: twice the tail area beyond $|t|$.
+
+Conclusion: if the p-value is less than the chosen $\alpha$, reject $H_0$ and conclude there is convincing evidence for $H_a$. Otherwise, fail to reject — the data are consistent with $H_0$.
+
+<Callout type="warning">
+"Fail to reject $H_0$" is not "accept $H_0$." A non-significant result can mean the effect is absent, or it can mean the sample was too small to detect it. Report the estimate and the interval so the reader can see the size of the effect.
+</Callout>
+
+## Conditions
+
+1. **Random** — random sample or randomized experiment.
+2. **10% condition** — $n \le 0.10N$ when sampling without replacement.
+3. **Normal/large sample** — the population is approximately normal, or $n$ is large. Check for strong skew and outliers.
+
+The t-test is robust to mild non-normality, especially with larger samples. It is not robust to outliers in small samples, where a single extreme value can dominate both the mean and the standard deviation.
+
+## One-sample versus paired
+
+A one-sample t-test compares one mean to a hypothesized value. It is also the correct procedure for **paired data**, but only after computing the differences within each pair and testing whether the mean difference is zero (topic 4.5).
+
+Using a two-sample test on paired data is wrong because it ignores the pairing and loses the precision that pairing provides.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A manufacturer claims that its bags contain 500 g of coffee. A random sample of 20 bags has mean 496 g and standard deviation 6 g. Test at $\alpha = 0.05$ whether the mean is less than 500 g. Assume the fill amounts are approximately normal.
+
+<Solution>
+
+**Hypotheses:**
+
+$$
+H_0: \mu = 500
+\qquad
+H_a: \mu < 500
+$$
+
+**Conditions:** random sample — stated; 20 bags are less than 10% of production — reasonable; fills approximately normal — stated.
+
+**Statistic:**
+
+$$
+t = \frac{496 - 500}{6/\sqrt{20}} = \frac{-4}{1.342} \approx -2.98
+$$
+
+with $df = 19$.
+
+**p-value:** the area to the left of $-2.98$ with 19 degrees of freedom is about 0.0038.
+
+**Conclusion:** Because $0.0038 < 0.05$, reject $H_0$. There is convincing evidence that the mean fill is less than 500 g. The sample mean is 4 g below the claim, about 0.67 standard deviations — statistically significant, and potentially a real consumer-protection issue.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A sample of 16 has $\bar{x} = 52$, $s = 8$, testing $H_0: \mu = 50$ with $H_a: \mu > 50$. Compute t.
+
+<Hint>$SE = s/\sqrt{n}$.</Hint>
+
+<Answer>$SE = 8/4 = 2$; $t = (52 - 50)/2 = 1.0$ with $df = 15$. The one-sided p-value is about 0.167, so fail to reject at $\alpha = 0.05$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A 95% confidence interval for $\mu$ is (10.2, 14.8). Would a two-sided test of $H_0: \mu = 15$ reject at $\alpha = 0.05$? Explain.
+
+<Hint>Is 15 inside the interval?</Hint>
+
+<Answer>Yes. The interval excludes 15, so the two-sided test would reject at the 5% level. The interval and the two-sided test agree about the null value.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is a one-sample t-test appropriate for paired data after computing differences?
+
+<Hint>What does each difference represent?</Hint>
+
+<Answer>Each difference is a single observation from one population of differences. Testing whether the mean difference is zero is a one-sample test on that population. The pairing is handled by taking differences, which removes the between-pair variability.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A t-test can be used with strong outliers in a small sample.">
+Outliers can distort both the mean and the standard deviation, making the t statistic unreliable. Investigate the outlier and consider a robust or nonparametric method.
+</Misconception>
+
+<Misconception claim="A significant result proves the null is false.">
+It shows the data are unlikely under the null. The null could still be true and the result a Type I error, though the probability of that error is controlled by $\alpha$.
+</Misconception>
+
+<Misconception claim="The p-value is the probability that the mean equals the null value.">
+It is the probability of the observed statistic or something more extreme, assuming the null value is true. It is not a posterior probability for the null.
+</Misconception>
+
+<Misconception claim="You can use a two-sample test for before-and-after data.">
+Before-and-after measurements on the same individuals are paired, not independent. Use a paired t-test on the differences.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 4.2** — the interval and the test are two views of the same inference.
+- **Topic 4.5** — paired data is a one-sample test on differences.
+- **Topic 3.3** — the proportion test has the same logical structure.
+- **Quality control** — testing a process mean against a target is a one-sample t-test.
+
+## Active recall
+
+<ol>
+<li>
+
+State the hypotheses for a one-sample t-test.
+
+</li>
+<li>
+
+Write the t statistic and its degrees of freedom.
+
+</li>
+<li>
+
+State the three conditions.
+
+</li>
+<li>
+
+Why is the t-test robust to mild non-normality?
+
+</li>
+<li>
+
+When is a one-sample t-test appropriate for paired data?
+
+</li>
+</ol>
+
+## Mastery check
+
+Conduct a complete one-sample t-test for a claim about a mean: hypotheses, conditions, statistic, p-value, and conclusion. Then construct the corresponding confidence interval and explain how the two results agree.

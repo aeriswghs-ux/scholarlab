@@ -1,0 +1,224 @@
+---
+title: "Confidence Intervals for a Proportion"
+course: ap-statistics
+unit: "3"
+topics: ["3.2"]
+objectives:
+  - "Construct a one-proportion z-interval and interpret it in context."
+  - "Check the random, 10%, and large-counts conditions."
+  - "Explain the meaning of the confidence level and margin of error."
+  - "Determine the sample size needed for a desired margin of error."
+prerequisites:
+  - "Sampling distributions of a sample proportion"
+  - "The normal distribution and z-scores"
+essentialQuestion: "What exactly is the 95% in a 95% confidence interval confident about?"
+difficulty: core
+order: 15
+masteryCheck: "Construct and interpret a confidence interval for a population proportion, state the conditions, and explain what the confidence level means without saying the parameter has a 95% probability of lying in this interval."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 5: Inference for proportions"
+    url: "https://www.openintro.org/book/os/"
+  - label: "StatKey — confidence interval applets"
+    url: "https://www.lock5stat.com/StatKey/"
+---
+
+## The idea in one sentence
+
+A confidence interval is an estimate plus and minus a margin that reflects sampling variability, and the confidence level describes how often the *method* captures the parameter across repeated samples.
+
+## The interval
+
+For a sample proportion $\hat{p}$ from a sample of size $n$, the standard error is
+
+$$
+SE = \sqrt{\frac{\hat{p}(1-\hat{p})}{n}}
+$$
+
+A level-$C$ confidence interval is
+
+$$
+\hat{p} \pm z^*\,SE
+$$
+
+where $z^*$ is the critical value for the confidence level: 1.645 for 90%, 1.96 for 95%, and 2.576 for 99%.
+
+The **margin of error** is $z^*\,SE$. It covers sampling variability only; it does not cover bias.
+
+## Conditions
+
+Three conditions must be checked before the interval is valid:
+
+1. **Random** — the data come from a random sample or randomized experiment. Without random selection, the interval does not generalize to a population.
+2. **10% condition** — when sampling without replacement, $n \le 0.10N$, so trials are approximately independent.
+3. **Large counts** — at least 10 successes and 10 failures in the sample: $n\hat{p} \ge 10$ and $n(1-\hat{p}) \ge 10$. This makes the sampling distribution approximately normal.
+
+<Callout type="warning">
+The large-counts condition uses the *sample* proportion $\hat{p}$, not a hypothesized $p$. For a confidence interval there is no null hypothesis, so there is no $p_0$ to plug in.
+</Callout>
+
+## Interpretation
+
+A 95% confidence interval means:
+
+> If we repeated the sampling procedure many times and constructed a 95% interval each time, about 95% of those intervals would contain the true population proportion.
+
+It does **not** mean:
+
+- "There is a 95% probability that $p$ is in this interval." Once the interval is computed, $p$ is either in it or not; the probability statement is about the method, not this particular interval.
+- "95% of the data lie in the interval." The interval is about the parameter, not individual observations.
+- "95% of future samples will fall in the interval."
+
+<Callout type="insight">
+The confidence level is a property of the procedure, like the reliability of a fishing net. A net that catches the fish 95% of the time is a good net, but after one cast you do not know whether this cast succeeded. The interval is the cast; the confidence level is the net's track record.
+</Callout>
+
+## Margin of error and sample size
+
+The margin of error shrinks with $\sqrt{n}$, so quadrupling the sample halves the margin. To achieve a target margin $m$ with a planning estimate $p^*$:
+
+$$
+n = \left(\frac{z^*}{m}\right)^2 p^*(1-p^*)
+$$
+
+When no estimate is available, use $p^* = 0.5$, which maximizes the required sample size and is therefore conservative. Always round up.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** In a random sample of 500 adults, 320 support a policy. Construct and interpret a 95% confidence interval for the population proportion. Then find the sample size needed for a margin of error of 2 percentage points at 95% confidence, using $p^* = 0.5$.
+
+<Solution>
+
+**Estimate:**
+
+$$
+\hat{p} = \frac{320}{500} = 0.64
+$$
+
+**Conditions:** random sample — stated; $500 \le 10\%$ of the adult population — reasonable; successes $= 320 \ge 10$ and failures $= 180 \ge 10$ — met.
+
+**Standard error:**
+
+$$
+SE = \sqrt{\frac{0.64(0.36)}{500}} = \sqrt{\frac{0.2304}{500}} = \sqrt{0.0004608} \approx 0.02147
+$$
+
+**Margin of error:**
+
+$$
+ME = 1.96(0.02147) \approx 0.0421
+$$
+
+**Interval:**
+
+$$
+0.64 \pm 0.042 = (0.598,\ 0.682)
+$$
+
+**Interpretation:** We are 95% confident that the true proportion of adults who support the policy is between about 59.8% and 68.2%. The method would capture the true proportion in about 95% of repeated samples.
+
+**Sample size:**
+
+$$
+n = \left(\frac{1.96}{0.02}\right)^2 (0.5)(0.5) = (98)^2(0.25) = 9604 \times 0.25 = 2401
+$$
+
+So 2,401 adults are needed for a 2-point margin at 95% confidence. If a planning estimate of 0.64 were used, the required sample would be smaller, but 0.5 is the safe choice when no estimate exists.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A sample of 200 has 40 successes. Compute the standard error.
+
+<Hint>Use $\hat{p}(1-\hat{p})/n$.</Hint>
+
+<Answer>$\hat{p} = 0.20$, $SE = \sqrt{0.20(0.80)/200} = \sqrt{0.0008} \approx 0.0283$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A 90% interval is (0.41, 0.49). Interpret it and state the margin of error.
+
+<Hint>Center and half-width.</Hint>
+
+<Answer>The center is 0.45 and the margin of error is 0.04. We are 90% confident that the population proportion lies between 0.41 and 0.49, using a method that captures the parameter in 90% of repeated samples.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does the large-counts condition use $\hat{p}$ rather than $p$?
+
+<Hint>Is $p$ known when constructing an interval?</Hint>
+
+<Answer>For a confidence interval, the population proportion is unknown — that is the point of the interval. The best available estimate is $\hat{p}$, so the condition is checked with the sample proportion.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="There is a 95% probability that the true proportion is in this interval.">
+The interval is fixed once computed; the parameter is fixed too. The 95% refers to the long-run success rate of the method, not the probability for this interval.
+</Misconception>
+
+<Misconception claim="A wider interval is better because it is more confident.">
+A wider interval is more likely to capture the parameter but less informative. The goal is the narrowest interval that maintains the desired confidence, which requires a larger sample.
+</Misconception>
+
+<Misconception claim="The margin of error covers all sources of error.">
+It covers sampling variability only. Bias from nonresponse, undercoverage, or question wording is not included and can be larger than the margin of error.
+</Misconception>
+
+<Misconception claim="You can use the interval if the sample is not random.">
+The formula still produces numbers, but they do not have the stated confidence property for any meaningful population. Random selection is a condition, not a suggestion.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 3.1** — the sampling distribution justifies the formula.
+- **Topic 3.3** — significance tests answer a different question about the same parameter.
+- **Topic 3.4** — intervals for a difference use the same logic.
+- **Polling** — reported margins of error are these intervals, often at 95% confidence.
+
+## Active recall
+
+<ol>
+<li>
+
+Write the formula for a one-proportion confidence interval.
+
+</li>
+<li>
+
+State the three conditions.
+
+</li>
+<li>
+
+Interpret a 95% confidence interval correctly.
+
+</li>
+<li>
+
+How does sample size affect the margin of error?
+
+</li>
+<li>
+
+Why is $p^* = 0.5$ used when planning a sample size?
+
+</li>
+</ol>
+
+## Mastery check
+
+Using a real or simulated sample, construct a 95% confidence interval for a proportion, state and check the conditions, and write a complete interpretation. Then compute the sample size needed to halve the margin of error and explain the practical trade-offs.

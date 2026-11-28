@@ -1,0 +1,175 @@
+---
+title: "Comparing Distributions"
+course: ap-statistics
+unit: "1"
+topics: ["1.5"]
+objectives:
+  - "Construct side-by-side displays for comparing two or more groups."
+  - "Compare distributions on shape, center, spread, and outliers using comparative language."
+  - "Explain why comparing only means can mislead."
+  - "Distinguish a descriptive comparison from an inferential claim."
+prerequisites:
+  - "Displaying quantitative data"
+  - "Summarizing quantitative distributions"
+essentialQuestion: "What does it mean to say one group is 'higher' than another when their distributions overlap?"
+difficulty: core
+order: 5
+masteryCheck: "Given two data sets, construct an appropriate side-by-side display, write a complete comparison of shape, center, spread, and outliers, and explain why the comparison alone does not establish a significant difference."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 1"
+    url: "https://www.openintro.org/book/os/"
+  - label: "Seeing Theory — Distributions"
+    url: "https://seeing-theory.brown.edu/"
+---
+
+## The idea in one sentence
+
+Comparing distributions means comparing four features at once, and a difference in centers is only part of the story when the spreads overlap.
+
+## Why side-by-side displays
+
+A single histogram of two groups combined can hide the groups entirely. Two clusters may merge into one, or one group's larger sample size may dominate the shape. **Side-by-side displays** keep the groups separate:
+
+- **Side-by-side boxplots** — best for comparing several groups quickly.
+- **Parallel dotplots or stemplots** — best for small data sets where exact values matter.
+- **Back-to-back stemplots** — compact comparison of two groups with a shared stem.
+- **Overlaid histograms** — useful but risky; overlapping bars can be hard to read.
+- **Side-by-side histograms** — clear, but take more space.
+
+The choice follows the data size and the question. For a formal comparison, boxplots plus a table of summary statistics is usually the clearest.
+
+## The four-feature comparison
+
+Write the comparison in a fixed order so nothing is forgotten:
+
+1. **Shape** — compare shapes, and note whether they differ. "Both distributions are roughly symmetric" or "Group A is right-skewed while Group B is roughly symmetric."
+2. **Center** — compare medians or means, with numbers. "The median for A is 78, compared with 71 for B."
+3. **Spread** — compare IQRs or standard deviations. "A is more variable: IQR 18 versus 9."
+4. **Outliers** — note any flagged values and whether they affect the comparison.
+
+Use **comparative language**: "greater than," "more variable," "slightly higher." Avoid separate descriptions that never meet.
+
+<Callout type="insight">
+A comparison is not two descriptions placed next to each other. Every sentence should relate the groups: "Group A's median is 7 points higher, but its IQR is twice as large, so the groups differ in typical value and in consistency."
+</Callout>
+
+## Overlap is not the same as no difference
+
+Two distributions can overlap heavily and still have different centers, or barely overlap and still come from the same population by chance. A visual comparison describes the samples; it does not by itself establish a statistically significant difference.
+
+That question — is the observed difference larger than sampling variability would produce? — is answered by inference (Units 3–5), not by eyeballing the plots. In this unit, the goal is an accurate description, not a conclusion about populations.
+
+<Callout type="warning">
+Never write "the difference is significant" from a side-by-side plot. "Significant" has a technical meaning in statistics: unlikely under a stated null hypothesis. A large visual gap in a small sample can be noise; a small gap in a huge sample can be real.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Two classes take the same test. Class A (n = 20): median 78, IQR 18, range 45–99, one high outlier at 99. Class B (n = 20): median 71, IQR 9, range 55–88, no outliers. Write a complete comparison.
+
+<Solution>
+
+**Shape:** Both distributions are roughly symmetric, but Class A has a longer upper tail and one outlier at 99, while Class B is more compact.
+
+**Center:** Class A's median (78) is 7 points higher than Class B's (71), so a typical student in A scored higher.
+
+**Spread:** Class A is much more variable: its IQR is 18 versus 9 for B, and its range is 54 points versus 33. Class B's scores are more consistent.
+
+**Outliers:** Class A has a high outlier at 99; Class B has none. The outlier affects A's mean and range but not its median or IQR.
+
+**Summary:** Class A has a higher typical score but much greater variability, including a top outlier. Class B is lower on average but more consistent. Which class is "better" depends on the goal: a higher median or more uniform performance.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Group A has median 40, IQR 5; Group B has median 44, IQR 20. Write one comparative sentence for center and one for spread.
+
+<Hint>Use numbers and comparative words.</Hint>
+
+<Answer>Center: "Group B's median is 4 points higher than Group A's." Spread: "Group B is much more variable, with an IQR four times as large as Group A's."</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why can comparing only the means of two groups mislead?
+
+<Hint>What does a mean hide?</Hint>
+
+<Answer>The mean hides shape, spread, and outliers. Two groups can have the same mean with very different distributions: one tightly clustered, one widely spread or skewed. The mean alone does not describe either group adequately.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A plot shows two groups with almost no overlap. Does that prove the population means differ?
+
+<Hint>What else could produce a gap?</Hint>
+
+<Answer>No. The gap could be due to sampling variability, especially with small samples, or to bias in how the groups were formed. A formal inference procedure is needed to judge whether the difference is larger than chance would produce.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The group with the higher mean is the better group.">
+Higher mean is one feature. A group can have a higher mean but much greater spread, a skewed shape, or outliers that make the mean unrepresentative. The comparison must consider all four features and the context.
+</Misconception>
+
+<Misconception claim="Overlapping distributions are not different.">
+Overlap describes the samples, not the populations. Two samples can overlap substantially and still provide evidence of a population difference, or overlap little and still be consistent with no difference.
+</Misconception>
+
+<Misconception claim="A side-by-side boxplot shows everything.">
+Boxplots hide multimodality, gaps, and sample size. Always report the sample sizes and check the raw data for clusters when shape matters.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 1.4** — the summary statistics used in the comparison.
+- **Unit 3** — comparing two proportions is the inference version of this descriptive comparison.
+- **Unit 4** — comparing two means formalizes the same question with a test or interval.
+- **Research methods** — a results section always reports group sizes and variability, not just means.
+
+## Active recall
+
+<ol>
+<li>
+
+Name three side-by-side displays and one strength of each.
+
+</li>
+<li>
+
+What four features must a comparison address?
+
+</li>
+<li>
+
+Why is comparative language important?
+
+</li>
+<li>
+
+What does a visual comparison not establish?
+
+</li>
+<li>
+
+Why can comparing means alone mislead?
+
+</li>
+</ol>
+
+## Mastery check
+
+Find or generate two quantitative data sets in the same context. Construct a side-by-side display, report the sample sizes and summary statistics, and write a complete four-feature comparison. End by stating one question the comparison raises that would require inference to answer.

@@ -1,0 +1,215 @@
+---
+title: "Displaying and Describing Categorical Data"
+course: ap-statistics
+unit: "1"
+topics: ["1.2"]
+objectives:
+  - "Build and interpret frequency and relative frequency tables for one and two categorical variables."
+  - "Distinguish marginal from conditional distributions and compute both."
+  - "Choose an appropriate display — bar chart, segmented bar chart, or two-way table — for a given question."
+  - "Describe an association between two categorical variables in context."
+prerequisites:
+  - "Statistical questions and distributions"
+  - "Percentages and proportions"
+essentialQuestion: "When two categorical variables are associated, what exactly is different about the conditional distributions?"
+difficulty: introductory
+order: 2
+masteryCheck: "Given a two-way table, compute the marginal and conditional distributions, describe the association in context, and explain why a segmented bar chart makes the comparison visible."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 1"
+    url: "https://www.openintro.org/book/os/"
+  - label: "Seeing Theory — Probability and distributions"
+    url: "https://seeing-theory.brown.edu/"
+---
+
+## The idea in one sentence
+
+Categorical data are summarized by counts and proportions, and the interesting question is almost always conditional: among this group, what share has that property?
+
+## One variable: counts and proportions
+
+A **frequency table** lists each category and its count. A **relative frequency table** replaces counts with proportions or percentages.
+
+For 400 students surveyed about breakfast:
+
+| Eats breakfast | Count | Relative frequency |
+|---|---|---|
+| Yes | 260 | 0.65 |
+| No | 140 | 0.35 |
+| **Total** | **400** | **1.00** |
+
+Relative frequencies are easier to compare across groups of different sizes. A count of 260 means little until you know it is out of 400 rather than 4,000.
+
+## Displays for one categorical variable
+
+- **Bar chart** — one bar per category, height proportional to count or proportion. Bars are separated because the categories are not a continuum.
+- **Pie chart** — shows parts of a whole. Useful only when the categories partition a single total, and hard to read precisely. It cannot show change over time or compare two groups.
+- **Dot plot of counts** — rarely needed; bar charts are clearer.
+
+<Callout type="warning">
+Never use a pie chart when the categories overlap, when there are many small slices, or when the question is a comparison between groups. A bar chart answers comparison questions more accurately, because lengths are easier to compare than angles.
+</Callout>
+
+## Two variables: the two-way table
+
+When two categorical variables are measured on the same individuals, the data form a **two-way table**. Rows are one variable's categories, columns the other's.
+
+Example: 400 students, classified by grade level and whether they eat breakfast.
+
+| | Eats breakfast | Skips breakfast | Total |
+|---|---|---|---|
+| Underclassmen | 120 | 80 | 200 |
+| Upperclassmen | 140 | 60 | 200 |
+| **Total** | **260** | **140** | **400** |
+
+<Def term="Marginal distribution">
+  The distribution of one variable ignoring the other. It is obtained from the row totals or column totals. Here, the marginal distribution of breakfast is 65% yes, 35% no.
+</Def>
+
+<Def term="Conditional distribution">
+  The distribution of one variable *within a category of the other*. Here, the conditional distribution of breakfast among underclassmen is 120/200 = 60% yes, and among upperclassmen it is 140/200 = 70% yes.
+</Def>
+
+The conditional distributions are where associations live. The marginal tells you the overall rate; the conditional tells you whether the rate differs by group.
+
+## Describing an association
+
+Two categorical variables are **associated** if the conditional distributions of one variable differ across categories of the other. To describe an association:
+
+1. **Compare the conditional proportions**, not the counts.
+2. **State the direction** — which group has the higher rate, and by how much.
+3. **Use context** — name the variables and the population.
+4. **Check the size** — a difference of 1 percentage point may be real but unimportant; a difference of 20 points is worth explaining.
+
+For the table above: "Upperclassmen are more likely to eat breakfast: 70% versus 60% among underclassmen, a difference of 10 percentage points."
+
+<Callout type="insight">
+The same table can show different associations depending on which variable you condition on. Always ask: "percent of what?" A sentence like "60% of breakfast eaters are underclassmen" is a different claim from "60% of underclassmen eat breakfast."
+</Callout>
+
+## Segmented bar charts
+
+A **segmented bar chart** draws one bar per category of the explanatory variable, with segments showing the conditional distribution of the response. If the segment heights differ across bars, the variables are associated.
+
+It is the categorical analogue of a side-by-side boxplot: it makes the comparison visual rather than numerical. Keep the bars the same height (100%) so the segments represent proportions, not counts.
+
+## Simpson's paradox
+
+A association can reverse when groups are combined. This is **Simpson's paradox**, and it is a reason to examine conditional distributions rather than only marginal ones.
+
+Example: a treatment helps in both age groups but appears harmful overall, because the treatment group is older and older patients have worse outcomes. The aggregate comparison is confounded by age. The lesson: when a third variable is available, condition on it before drawing a conclusion.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Using the table above, compute the conditional distribution of grade level among breakfast eaters and among breakfast skippers. Does this conditioning tell the same story as conditioning on grade level?
+
+<Solution>
+
+Among breakfast eaters (260 total):
+
+- Underclassmen: 120/260 ≈ 0.462, or 46.2%.
+- Upperclassmen: 140/260 ≈ 0.538, or 53.8%.
+
+Among breakfast skippers (140 total):
+
+- Underclassmen: 80/140 ≈ 0.571, or 57.1%.
+- Upperclassmen: 60/140 ≈ 0.429, or 42.9%.
+
+This conditioning says: breakfast eaters are more likely to be upperclassmen (53.8% versus 46.2%), while skippers are more likely to be underclassmen (57.1% versus 42.9%). The other conditioning said upperclassmen are more likely to eat breakfast (70% versus 60%).
+
+Both statements are true and they describe the same association from opposite directions. The choice of conditioning variable should follow the question: if grade level is the explanatory variable, condition on grade level; if breakfast is explanatory, condition on breakfast. The *interpretation* must match the conditioning.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+In a survey, 30 of 50 sophomores and 20 of 50 juniors own a car. Compute the conditional proportions and describe the association.
+
+<Hint>Condition on grade level.</Hint>
+
+<Answer>Sophomores: 30/50 = 60%. Juniors: 20/50 = 40%. Sophomores are 20 percentage points more likely to own a car in this sample. The association is negative with grade level.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is a pie chart a poor choice for comparing breakfast rates between two grades?
+
+<Hint>What does a pie chart encode, and what is hard to compare?</Hint>
+
+<Answer>A pie chart encodes proportions as angles, which are harder to compare than lengths, and it shows only one group at a time. A segmented or side-by-side bar chart puts both groups on the same scale and makes the difference visible.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A table shows that 55% of patients receiving a treatment recover, versus 45% of controls. Stratified by age, the treatment is better in every age group. How is this possible?
+
+<Hint>Think about the age mix of the two groups.</Hint>
+
+<Answer>This is Simpson's paradox. The treatment group may be older or sicker overall, so its aggregate recovery rate is dragged down even though it outperforms within each age stratum. The age distributions differ between groups, confounding the aggregate comparison.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A higher count means a higher rate.">
+Counts depend on group size. Always convert to proportions before comparing groups of different sizes.
+</Misconception>
+
+<Misconception claim="Marginal and conditional distributions are interchangeable.">
+They answer different questions. The marginal describes the whole; the conditional describes a subgroup. An association can be invisible in the marginal and obvious in the conditional.
+</Misconception>
+
+<Misconception claim="Bar charts and histograms are the same.">
+Bar charts display categorical data with separated bars; histograms display quantitative data with touching bars over intervals. Using the wrong one misrepresents the variable type.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 1.3** — quantitative displays replace categories with intervals.
+- **Topic 1.6** — sampling determines whether these proportions generalize.
+- **Topic 2.2** — conditional probability formalizes the conditional distribution.
+- **Topic 5.1** — association extends to two quantitative variables.
+
+## Active recall
+
+<ol>
+<li>
+
+Distinguish a frequency table from a relative frequency table.
+
+</li>
+<li>
+
+Define marginal and conditional distribution.
+
+</li>
+<li>
+
+How do you describe an association between two categorical variables?
+
+</li>
+<li>
+
+What does a segmented bar chart show that a two-way table does not?
+
+</li>
+<li>
+
+State Simpson's paradox in one sentence.
+
+</li>
+</ol>
+
+## Mastery check
+
+Find or build a two-way table with at least two rows and two columns. Compute the marginal distributions, the conditional distributions in both directions, and describe the association in context. Explain which conditioning is appropriate for the question and why.

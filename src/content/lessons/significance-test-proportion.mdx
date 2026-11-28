@@ -1,0 +1,236 @@
+---
+title: "Significance Tests for a Proportion"
+course: ap-statistics
+unit: "3"
+topics: ["3.3"]
+objectives:
+  - "State null and alternative hypotheses for a population proportion."
+  - "Compute the test statistic and p-value for a one-proportion z-test."
+  - "Interpret a p-value and make a conclusion in context."
+  - "Distinguish Type I and Type II errors and explain statistical power."
+prerequisites:
+  - "Confidence intervals for a proportion"
+  - "The normal distribution"
+essentialQuestion: "What does a p-value actually measure, and why is it not the probability that the null hypothesis is true?"
+difficulty: advanced
+order: 16
+masteryCheck: "Conduct a complete one-proportion z-test: state hypotheses, check conditions, compute the statistic and p-value, and write a conclusion in context that distinguishes statistical significance from practical importance."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 5"
+    url: "https://www.openintro.org/book/os/"
+  - label: "StatKey — randomization and test applets"
+    url: "https://www.lock5stat.com/StatKey/"
+---
+
+## The idea in one sentence
+
+A significance test asks how unusual the observed result would be if the null hypothesis were true, and the p-value is the answer as a probability.
+
+## Hypotheses
+
+<Def term="Null hypothesis ($H_0$)">
+  The claim being tested, usually "no effect" or "no change": $H_0: p = p_0$. It is assumed true for the purpose of computing the p-value.
+</Def>
+
+<Def term="Alternative hypothesis ($H_a$)">
+  The claim the data are being used to support: $p > p_0$, $p < p_0$, or $p \ne p_0$. The direction must be chosen before seeing the data.
+</Def>
+
+The hypotheses are about the population parameter, not the sample statistic. "$\hat{p} = 0.58$" is never a hypothesis; it is a fact about the sample.
+
+## The test statistic
+
+Under $H_0$, the sampling distribution of $\hat{p}$ has mean $p_0$ and standard error
+
+$$
+SE_0 = \sqrt{\frac{p_0(1-p_0)}{n}}
+$$
+
+The standardized test statistic is
+
+$$
+z = \frac{\hat{p} - p_0}{SE_0}
+$$
+
+The subscript 0 signals that the null value is used. This is the key computational difference from a confidence interval, which uses $\hat{p}$ in the standard error.
+
+## The p-value
+
+<Def term="p-value">
+  The probability of observing a test statistic at least as extreme as the one computed, assuming the null hypothesis is true. "Extreme" is defined by the direction of the alternative.
+</Def>
+
+- For $H_a: p > p_0$, the p-value is the area to the right of $z$.
+- For $H_a: p < p_0$, the area to the left.
+- For $H_a: p \ne p_0$, twice the area in the tail beyond $|z|$.
+
+A small p-value means the observed result would be unusual under $H_0$. It does **not** mean:
+
+- $H_0$ is false with probability $1 - p$.
+- The effect is large or important.
+- The result is due to chance with probability $p$.
+
+<Callout type="warning">
+The p-value is computed assuming $H_0$ is true. It cannot tell you the probability that $H_0$ is true. That would require a prior probability and Bayes' theorem, which is not what this test does.
+</Callout>
+
+## Conclusion
+
+Compare the p-value with the significance level $\alpha$, chosen in advance (commonly 0.05).
+
+- If $p\text{-value} \le \alpha$, reject $H_0$. There is convincing evidence for $H_a$.
+- If $p\text{-value} > \alpha$, fail to reject $H_0$. There is not convincing evidence for $H_a$.
+
+Never say "accept $H_0$." Failing to reject means the data are consistent with $H_0$, not that $H_0$ is proven true.
+
+## Errors and power
+
+| | $H_0$ true | $H_0$ false |
+|---|---|---|
+| Reject $H_0$ | Type I error ($\alpha$) | Correct decision |
+| Fail to reject $H_0$ | Correct decision | Type II error ($\beta$) |
+
+<Def term="Power">
+  $1 - \beta$, the probability of correctly rejecting a false null hypothesis. Power increases with larger sample size, larger effect size, and larger $\alpha$.
+</Def>
+
+A test with low power may fail to detect a real effect, which is why "not significant" is not the same as "no effect."
+
+## Conditions
+
+1. **Random** — random sample or randomized experiment.
+2. **10% condition** — $n \le 0.10N$ when sampling without replacement.
+3. **Large counts** — $np_0 \ge 10$ and $n(1-p_0) \ge 10$ under the null hypothesis.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A company claims that 70% of customers are satisfied. In a random sample of 400 customers, 260 are satisfied. Test at $\alpha = 0.05$ whether the satisfaction rate is lower than claimed.
+
+<Solution>
+
+**Hypotheses:**
+
+$$
+H_0: p = 0.70
+\qquad
+H_a: p < 0.70
+$$
+
+**Conditions:** random sample — stated; 400 is less than 10% of all customers — reasonable; $400(0.70) = 280 \ge 10$ and $400(0.30) = 120 \ge 10$ — met.
+
+**Statistic:**
+
+$$
+\hat{p} = \frac{260}{400} = 0.65
+$$
+
+$$
+SE_0 = \sqrt{\frac{0.70(0.30)}{400}} = \sqrt{0.000525} \approx 0.0229
+$$
+
+$$
+z = \frac{0.65 - 0.70}{0.0229} \approx -2.18
+$$
+
+**p-value:** the area to the left of $-2.18$ is about 0.0146.
+
+**Conclusion:** Because $0.0146 < 0.05$, reject $H_0$. There is convincing evidence that the true satisfaction rate is lower than 70%. The sample estimate is 65%, about 5 percentage points below the claim — statistically significant, though whether it is practically important depends on the business context.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A test yields $z = 1.30$ with $H_a: p > p_0$. Find the p-value.
+
+<Hint>Area to the right of 1.30.</Hint>
+
+<Answer>The area to the left of 1.30 is about 0.903, so the p-value is about 0.097. At $\alpha = 0.05$, fail to reject $H_0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A 95% confidence interval for $p$ is (0.52, 0.60). Would a two-sided test of $H_0: p = 0.50$ reject at $\alpha = 0.05$? Explain.
+
+<Hint>Is 0.50 inside the interval?</Hint>
+
+<Answer>Yes. The interval excludes 0.50, so the two-sided test would reject at the 5% level. A confidence interval and a two-sided test at the same level always agree about the null value.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Explain the difference between statistical significance and practical importance.
+
+<Hint>What does a p-value measure?</Hint>
+
+<Answer>Statistical significance says the result is unlikely under $H_0$; it depends on sample size and effect size. Practical importance asks whether the effect is large enough to matter in context. A tiny effect can be significant with a huge sample, and a large effect can be non-significant with a small one.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The p-value is the probability that the null hypothesis is true.">
+It is the probability of the data (or more extreme) assuming the null is true — the reverse conditional. Confusing them is one of the most common statistical errors.
+</Misconception>
+
+<Misconception claim="A large p-value proves the null hypothesis.">
+It means the data are consistent with the null. The null may still be false; the test may simply lack power.
+</Misconception>
+
+<Misconception claim="Significance means the effect is large.">
+Significance means the result is unlikely under the null. With a large sample, trivial effects can be significant; with a small sample, large effects can fail to reach significance.
+</Misconception>
+
+<Misconception claim="You can change the alternative hypothesis after seeing the data.">
+The direction must be chosen before analysis. Choosing it afterward inflates the Type I error rate.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 3.2** — confidence intervals estimate the same parameter.
+- **Topic 3.4** — the two-proportion test extends the same logic.
+- **Unit 4** — t-tests replace z when $\sigma$ is unknown.
+- **Research methods** — preregistration of hypotheses protects against p-hacking.
+
+## Active recall
+
+<ol>
+<li>
+
+State the null and alternative hypotheses for a one-proportion test.
+
+</li>
+<li>
+
+Write the test statistic formula and explain the subscript 0.
+
+</li>
+<li>
+
+Define a p-value in one sentence.
+
+</li>
+<li>
+
+Distinguish Type I and Type II errors.
+
+</li>
+<li>
+
+What is power, and what increases it?
+
+</li>
+</ol>
+
+## Mastery check
+
+Conduct a complete one-proportion z-test for a claim of your choice: hypotheses, conditions, statistic, p-value, and conclusion in context. Then explain what a Type I error and a Type II error would mean in this setting, and state one way to increase power.

@@ -1,0 +1,217 @@
+---
+title: "Binomial and Geometric Distributions"
+course: ap-statistics
+unit: "2"
+topics: ["2.5"]
+objectives:
+  - "Check the conditions for a binomial setting and compute binomial probabilities."
+  - "Compute and interpret the mean and standard deviation of a binomial count."
+  - "Check the conditions for a geometric setting and compute geometric probabilities."
+  - "Choose between binomial and geometric models for a given question."
+prerequisites:
+  - "Randomness and probability"
+  - "Discrete random variables"
+  - "Combining random variables"
+essentialQuestion: "When does counting successes call for a binomial model, and when does waiting for the first success call for a geometric one?"
+difficulty: core
+order: 12
+masteryCheck: "For a described random process, decide whether a binomial or geometric model applies, verify the conditions, and compute the requested probability and mean."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 3: Distributions"
+    url: "https://www.openintro.org/book/os/"
+  - label: "Seeing Theory — Probability Distributions"
+    url: "https://seeing-theory.brown.edu/probability-distributions/index.html"
+---
+
+## The idea in one sentence
+
+A binomial variable counts successes in a fixed number of independent trials; a geometric variable counts trials until the first success — same ingredients, different question.
+
+## Binomial setting
+
+A random variable $X$ is binomial if:
+
+1. **Fixed number of trials** $n$.
+2. **Two outcomes** per trial — success or failure.
+3. **Independent trials** (or sampling with replacement, or a sample small relative to the population).
+4. **Constant probability of success** $p$ on every trial.
+
+The binomial count is $X =$ number of successes.
+
+<Def term="Binomial probability">
+  $$
+  P(X = k) = \binom{n}{k} p^k (1-p)^{n-k}
+  $$
+  where $\binom{n}{k} = \frac{n!}{k!(n-k)!}$ counts the arrangements of $k$ successes among $n$ trials.
+</Def>
+
+The binomial coefficient matters because the successes can occur in any order. The probability of one specific sequence is $p^k(1-p)^{n-k}$; there are $\binom{n}{k}$ such sequences.
+
+## Binomial mean and standard deviation
+
+$$
+\mu_X = np
+\qquad
+\sigma_X = \sqrt{np(1-p)}
+$$
+
+These follow from viewing $X$ as a sum of $n$ independent Bernoulli trials, each with mean $p$ and variance $p(1-p)$.
+
+## Geometric setting
+
+A geometric variable counts the number of trials **until the first success**. It requires:
+
+1. Two outcomes per trial.
+2. Independent trials.
+3. Constant success probability $p$.
+
+There is no fixed $n$; the process continues until a success occurs.
+
+<Def term="Geometric probability">
+  $$
+  P(X = k) = (1-p)^{k-1} p
+  $$
+  The first $k-1$ trials must fail, and the $k$-th must succeed.
+</Def>
+
+The geometric mean is $\mu_X = 1/p$ — the expected waiting time for a success. The standard deviation is $\sigma_X = \sqrt{1-p}/p$.
+
+<Callout type="insight">
+Binomial answers "how many successes in 20 trials?" Geometric answers "how many trials until the first success?" If the question mentions a fixed number of trials, it is binomial. If it mentions waiting or the first occurrence, it is geometric.
+</Callout>
+
+## Conditions in practice
+
+The independence condition is the one most often violated. Sampling without replacement from a small population makes trials dependent, because each draw changes the composition. The **10% condition** — the sample is no more than 10% of the population — is the standard approximation that lets you treat draws as independent.
+
+The constant-$p$ condition fails if the population is heterogeneous and the sample is large relative to it. In that case, the binomial model is an approximation, not an exact description.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A basketball player makes 70% of free throws, independently. (a) In 10 attempts, find the probability of exactly 7 makes and the mean and standard deviation of the number of makes. (b) Find the probability that the first make occurs on the third attempt.
+
+<Solution>
+
+**(a)** Binomial with $n = 10$, $p = 0.70$, $k = 7$:
+
+$$
+P(X = 7) = \binom{10}{7}(0.70)^7(0.30)^3
+= 120 \times 0.08235 \times 0.027 \approx 0.267
+$$
+
+Mean and standard deviation:
+
+$$
+\mu = 10(0.70) = 7
+\qquad
+\sigma = \sqrt{10(0.70)(0.30)} = \sqrt{2.1} \approx 1.45
+$$
+
+So the player averages 7 makes in 10 attempts, with a typical deviation of about 1.45 makes.
+
+**(b)** Geometric with $p = 0.70$, $k = 3$:
+
+$$
+P(X = 3) = (0.30)^2(0.70) = 0.09 \times 0.70 = 0.063
+$$
+
+There is about a 6.3% chance the first make comes on the third attempt. The expected waiting time is $1/0.70 \approx 1.43$ attempts.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A coin is flipped 8 times. Is the number of heads binomial? State the parameters.
+
+<Hint>Check the four conditions.</Hint>
+
+<Answer>Yes, if the coin is fair and flips are independent: $n = 8$, $p = 0.5$. The count of heads is binomial.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A die is rolled until a 6 appears. What is the probability the first 6 is on the fourth roll?
+
+<Hint>Use the geometric formula.</Hint>
+
+<Answer>$(5/6)^3(1/6) \approx 0.096$, or about 9.6%.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is a binomial model questionable when sampling 100 students without replacement from a school of 500?
+
+<Hint>What happens to the success probability after each draw?</Hint>
+
+<Answer>Each draw changes the remaining population, so the trials are not independent and $p$ is not constant. The sample is 20% of the population, above the 10% guideline, so the binomial approximation may be poor.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Binomial and geometric are interchangeable.">
+They answer different questions. Binomial counts successes in a fixed number of trials; geometric counts trials until the first success.
+</Misconception>
+
+<Misconception claim="The binomial formula applies whenever there are two outcomes.">
+It also requires a fixed number of trials, independence, and constant $p$. Two outcomes alone are not enough.
+</Misconception>
+
+<Misconception claim="The expected number of trials until success is 1/p, so you will succeed by then.">
+$1/p$ is a long-run average, not a deadline. The probability of waiting longer than $1/p$ can be substantial — for $p = 0.5$, it is 50%.
+</Misconception>
+
+<Misconception claim="A binomial count can be modeled as normal whenever $n$ is large.">
+The normal approximation requires enough expected successes and failures — typically $np \ge 10$ and $n(1-p) \ge 10$. If $p$ is extreme, a large $n$ alone is not enough.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.4** — the binomial variance comes from adding independent Bernoulli variances.
+- **Topic 3.1** — the sampling distribution of a proportion is binomial in structure, approximated by normal.
+- **Unit 4** — the normal approximation underlies inference for proportions.
+- **Quality control** — acceptance sampling uses binomial counts of defective items.
+
+## Active recall
+
+<ol>
+<li>
+
+List the four binomial conditions.
+
+</li>
+<li>
+
+Write the binomial probability formula and explain the binomial coefficient.
+
+</li>
+<li>
+
+Give the binomial mean and standard deviation.
+
+</li>
+<li>
+
+Write the geometric probability formula and mean.
+
+</li>
+<li>
+
+How do you decide between binomial and geometric models?
+
+</li>
+</ol>
+
+## Mastery check
+
+Describe two random processes: one that is binomial and one that is geometric. For each, verify the conditions, compute a probability, and interpret the mean in context. Then explain what would change if the trials were not independent.

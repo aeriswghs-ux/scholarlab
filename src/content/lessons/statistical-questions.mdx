@@ -1,0 +1,207 @@
+---
+title: "Investigating Statistical Questions and Distributions"
+course: ap-statistics
+unit: "1"
+topics: ["1.1"]
+objectives:
+  - "Distinguish a statistical question from a deterministic one and identify the role of variability."
+  - "Define population, sample, parameter, statistic, and variable in a stated context."
+  - "Classify variables as categorical or quantitative, and as explanatory or response."
+  - "Use the four-step statistical problem-solving process: formulate, collect, analyze, interpret."
+prerequisites:
+  - "Reading tables and graphs"
+  - "Arithmetic with percentages"
+essentialQuestion: "What makes a question statistical, and why does the answer always come with uncertainty?"
+difficulty: introductory
+order: 1
+masteryCheck: "Given a research scenario, identify the population, sample, parameter, statistic, variable types, and the source of variability, then state what a complete answer would require."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition (free)"
+    url: "https://www.openintro.org/book/os/"
+  - label: "Seeing Theory — Brown University"
+    url: "https://seeing-theory.brown.edu/"
+---
+
+## The idea in one sentence
+
+A question is statistical when its answer depends on data that vary, so the answer is a claim about a pattern plus an honest statement of how uncertain that claim is.
+
+## Statistical versus deterministic questions
+
+Some questions have exact answers: "How many students are in this room?" Count them, and the answer is a number, not an estimate. Other questions have answers that vary from sample to sample: "What proportion of students at this school support the later start time?" Ask a different group, and you get a different proportion.
+
+The second question is statistical. Its answer has three parts:
+
+1. **An estimate** — a number computed from data, such as $\hat{p} = 0.58$.
+2. **A measure of uncertainty** — how much that estimate would move if the sample were repeated.
+3. **A scope** — the population and conditions the estimate describes.
+
+A statistical answer without uncertainty is incomplete. "58% support it" invites the false impression that 58% is the exact truth about the school, when it is one sample's best guess.
+
+<Def term="Variability">
+  The tendency of repeated measurements or samples to differ. Variability is not error to be eliminated; it is the phenomenon statistics exists to describe. A statistical question is one whose answer depends on variability.
+</Def>
+
+## The vocabulary of a study
+
+<Def term="Population">
+  The entire group about which a question is asked: all students at the school, all adults in a city, all widgets produced in a day.
+</Def>
+
+<Def term="Sample">
+  The subset of the population from which data are actually collected. A sample is useful only if it is selected in a way that makes it representative.
+</Def>
+
+<Def term="Parameter">
+  A numerical summary of the population — the population proportion $p$, the population mean $\mu$, the population standard deviation $\sigma$. Parameters are usually unknown; that is why we sample.
+</Def>
+
+<Def term="Statistic">
+  A numerical summary computed from a sample — the sample proportion $\hat{p}$, the sample mean $\bar{x}$, the sample standard deviation $s$. Statistics are what we observe; parameters are what we want.
+</Def>
+
+The parameter/statistic distinction is the spine of the course. Every inference procedure is a bridge from a statistic to a parameter, and every conclusion must name which one it is about.
+
+<Callout type="insight">
+Use symbols as a check. Latin letters usually denote statistics ($\bar{x}$, $s$, $\hat{p}$, $r$); Greek letters usually denote parameters ($\mu$, $\sigma$, $p$, $\rho$). If a sentence mixes them without saying why, the reasoning is probably confused.
+</Callout>
+
+## Types of variables
+
+<Def term="Categorical variable">
+  Places each individual into a category: eye color, political affiliation, whether a student eats breakfast. Summaries are counts, proportions, and bar charts.
+</Def>
+
+<Def term="Quantitative variable">
+  Takes numerical values for which arithmetic makes sense: height, income, test score, time. Summaries are means, medians, standard deviations, and histograms.
+</Def>
+
+A variable can be numerical and still be categorical. A jersey number is a number, but averaging jersey numbers is meaningless. The test is whether arithmetic on the values answers a sensible question.
+
+Variables also play roles:
+
+- **Explanatory variable** — the variable thought to explain or predict a response.
+- **Response variable** — the outcome being studied.
+
+In "Does a later school start improve attendance?", the start time is explanatory and attendance is the response. Naming the roles prevents the classic error of implying causation from an observational study (topic 1.7).
+
+## The four-step process
+
+The AP Statistics framework organizes every investigation into four practices:
+
+1. **Formulate a statistical question.** State the population, the variable, and the comparison or relationship of interest.
+2. **Collect data.** Choose a design — sample survey, experiment, or observational study — that can answer the question without bias.
+3. **Analyze the data.** Graph, summarize, and apply an appropriate procedure, checking conditions.
+4. **Interpret the results.** Answer the question in context, with uncertainty and limitations stated.
+
+Most lost points come from skipping step 4 — producing a number or a p-value without saying what it means about the population.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A school wants to know whether a later start time would improve attendance. A researcher surveys 200 randomly selected students and finds that 62% say they would attend more often. Identify the population, sample, parameter, statistic, variable types, and one source of variability. Then explain why the survey cannot establish that a later start would cause better attendance.
+
+<Solution>
+
+- **Population:** all students at the school.
+- **Sample:** the 200 randomly selected students.
+- **Parameter:** the proportion $p$ of all students who would attend more often — unknown.
+- **Statistic:** $\hat{p} = 0.62$.
+- **Variables:** intended attendance change (categorical: more / same / less) is the response; the survey does not actually manipulate start time.
+- **Variability:** a different random sample of 200 would produce a different $\hat{p}$.
+
+The survey is an observational study based on self-report. It measures what students *say* they would do, not what they would do, and it does not randomly assign start times. Attendance could be confounded by schedule, transportation, work, or the students who choose to respond. To establish causation, the school would need a randomized experiment comparing start times, with attendance measured objectively.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Classify each question as statistical or deterministic: (a) "How tall is the tallest student in this class?" (b) "What is the average height of students in this class?" (c) "Will this coin land heads on the next flip?"
+
+<Hint>Which answers vary with the sample or the trial?</Hint>
+
+<Answer>(a) Deterministic once the class is fixed — a measurement, not an inference. (b) Statistical if the class is a sample from a larger population; the average varies by sample. (c) A random outcome; the probability is the statistical object, not a fixed yes/no.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A survey reports that 45% of respondents support a policy, with a margin of error of 4 percentage points. Write a complete interpretation.
+
+<Hint>Name the population, the estimate, and the uncertainty.</Hint>
+
+<Answer>Sample: "We estimate that between 41% and 49% of the population supports the policy." The interpretation must also state who the population is and acknowledge that the margin of error covers sampling variability, not bias from nonresponse or question wording.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is a jersey number categorical even though it is written as a number?
+
+<Hint>Does averaging the values mean anything?</Hint>
+
+<Answer>The numbers are labels, not quantities. Averaging jersey numbers produces a meaningless value, so the variable is categorical. A quantitative variable is one for which arithmetic answers a sensible question.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A statistic and a parameter are the same thing.">
+A statistic is computed from a sample; a parameter describes the population. The whole point of inference is that they differ, and the difference has a measurable distribution.
+</Misconception>
+
+<Misconception claim="More data always removes uncertainty.">
+A larger sample reduces sampling variability, but it does not remove bias from a bad design. A million self-selected responses can be more misleading than a well-drawn sample of a thousand.
+</Misconception>
+
+<Misconception claim="Numerical variables are always quantitative.">
+Numbers used as labels — zip codes, jersey numbers, ID numbers — are categorical. The test is whether arithmetic is meaningful.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 1.6** — sampling design determines whether a statistic can speak for the population.
+- **Topic 1.7** — the design determines whether a relationship can be called causal.
+- **Units 3–5** — every inference procedure formalizes the statistic-to-parameter bridge introduced here.
+- **Research methods** — the four-step process is the same structure used in independent research.
+
+## Active recall
+
+<ol>
+<li>
+
+What three parts must a statistical answer contain?
+
+</li>
+<li>
+
+Define population, sample, parameter, and statistic.
+
+</li>
+<li>
+
+How do you decide whether a variable is categorical or quantitative?
+
+</li>
+<li>
+
+Name the four steps of the statistical problem-solving process.
+
+</li>
+<li>
+
+Why can a survey not establish causation?
+
+</li>
+</ol>
+
+## Mastery check
+
+Find a statistical claim in a news article. Identify the population, sample, parameter, statistic, variable types, and the source of variability. Then write a complete interpretation of the claim that states its uncertainty and one reason it might be biased.

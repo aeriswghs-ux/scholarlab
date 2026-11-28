@@ -1,0 +1,202 @@
+---
+title: "Sampling and Surveys"
+course: ap-statistics
+unit: "1"
+topics: ["1.6"]
+objectives:
+  - "Distinguish a census from a sample and explain why samples are often necessary."
+  - "Describe simple random, stratified, cluster, systematic, and convenience sampling."
+  - "Identify undercoverage, nonresponse, response, and question-wording bias."
+  - "Explain why a large sample does not fix a biased design."
+prerequisites:
+  - "Statistical questions and distributions"
+  - "Categorical and quantitative summaries"
+essentialQuestion: "What makes a sample trustworthy, and why can a million responses be worse than a thousand?"
+difficulty: core
+order: 6
+masteryCheck: "Evaluate a proposed survey by naming its sampling method, identifying at least two sources of bias, and explaining how a better design would reduce them."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 1: Sampling"
+    url: "https://www.openintro.org/book/os/"
+  - label: "Pew Research Center — methods"
+    url: "https://www.pewresearch.org/methods/"
+---
+
+## The idea in one sentence
+
+A sample can speak for a population only if every member had a known, nonzero chance of selection, and only if the people selected actually respond.
+
+## Census versus sample
+
+A **census** measures every member of the population. It is exact for the population at that moment, but it is often impossible, expensive, or destructive (testing every light bulb destroys the product). A **sample** measures a subset and uses probability to reason about the whole.
+
+The goal of sampling is not to be big; it is to be **representative**. A small random sample can be far more informative than a large biased one.
+
+## Probability sampling methods
+
+<Def term="Simple random sample (SRS)">
+  Every individual has an equal chance of selection, and every group of size $n$ has an equal chance of being the sample. Typically drawn by numbering the population and using random digits or software.
+</Def>
+
+<Def term="Stratified random sample">
+  Divide the population into strata that are homogeneous within and different from each other (for example, grade level), then take an SRS from each stratum. Improves precision when strata differ.
+</Def>
+
+<Def term="Cluster sample">
+  Divide the population into clusters (for example, classrooms), randomly select clusters, and measure everyone in the selected clusters. Practical when a list of individuals is unavailable but a list of clusters exists.
+</Def>
+
+<Def term="Systematic sample">
+  Select every $k$-th individual from an ordered list after a random start. Convenient, but risky if the list has a periodic pattern that matches $k$.
+</Def>
+
+<Def term="Convenience sample">
+  Select whoever is easiest to reach. Not a probability sample; it cannot support inference to the population.
+</Def>
+
+## Bias
+
+<Def term="Bias">
+  A systematic tendency for the sample to differ from the population in a particular direction. Bias does not shrink with sample size; it is a design flaw.
+</Def>
+
+The common sources:
+
+1. **Undercoverage** — some groups are left out of the sampling frame. An online survey misses people without internet access; a phone survey of landlines misses younger adults.
+2. **Nonresponse** — selected individuals do not respond, and nonresponders differ systematically from responders. A 20% response rate can produce a biased sample even from a perfect SRS.
+3. **Response bias** — the respondent gives an inaccurate answer because of social pressure, recall error, or the interviewer's presence. Questions about sensitive behavior are especially vulnerable.
+4. **Question wording** — leading, loaded, or ambiguous questions shift answers. "Do you support the reckless policy?" is not a neutral measurement.
+5. **Voluntary response** — people choose themselves, and people with strong opinions are overrepresented.
+
+<Callout type="warning">
+A voluntary online poll with a million responses is not more reliable than a random sample of 1,000. The million is a census of the self-selected, not of the population. Size reduces random variability; it does not reduce bias.
+</Callout>
+
+## Sampling variability
+
+Even a perfect probability sample produces an estimate that differs from the parameter. That difference is **sampling error**, and it does shrink with sample size — roughly as $1/\sqrt{n}$ for a proportion. This is the quantity captured by a margin of error.
+
+Bias and sampling error are different:
+
+- **Bias** shifts the whole distribution of estimates away from the truth.
+- **Sampling error** is the spread around the estimate's own center.
+
+A larger sample makes the spread narrower around a possibly wrong center. That is why design comes before size.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A school surveys students about a later start time by posting a link in the school's social media group. Of 800 responses, 72% support the change. Evaluate the design.
+
+<Solution>
+
+**Sampling method:** voluntary response, not a probability sample. Students who follow the group and feel strongly are more likely to respond.
+
+**Sources of bias:**
+
+- **Undercoverage:** students who do not use the platform, or who are not in the group, cannot respond.
+- **Nonresponse:** even among members, most may ignore the link; their views are missing.
+- **Response bias:** the public nature of the group may discourage dissent.
+- **Question wording:** the link's framing may lead respondents.
+
+**Sampling variability:** with 800 responses, the random margin of error would be small if this were an SRS — roughly 3 percentage points. But the margin of error does not cover bias, so it is misleading here.
+
+**Better design:** draw an SRS from the school's enrollment list, contact students individually, allow anonymous responses, use neutral wording, and follow up with nonresponders. The sample may be smaller, but it can support inference.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A researcher selects 50 students from each grade using a random number generator. What sampling method is this?
+
+<Hint>Are the groups strata or clusters?</Hint>
+
+<Answer>Stratified random sampling, with grade level as the stratum. Each grade is sampled separately, which guarantees representation from every grade.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a 15% response rate threaten a survey's validity even if the sample was randomly selected?
+
+<Hint>Who tends to respond?</Hint>
+
+<Answer>Nonresponse bias: people who respond may differ systematically from those who do not — for example, they may be more interested, more available, or more opinionated. The responding 15% is no longer a random sample of the population.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A poll of 2,000 randomly selected adults has a margin of error of 2.5 points. Another poll of 20,000 self-selected website visitors has a margin of error of 0.7 points. Which is more trustworthy, and why?
+
+<Hint>What does margin of error cover?</Hint>
+
+<Answer>The random sample of 2,000. Its margin of error covers sampling variability for a probability sample. The 20,000 self-selected respondents are a voluntary response sample, and their bias is not captured by the margin of error; a smaller margin around a biased estimate is still biased.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A bigger sample is always better.">
+Size reduces sampling variability but not bias. A large convenience sample can be far worse than a small probability sample.
+</Misconception>
+
+<Misconception claim="Random means haphazard.">
+Random sampling is a defined procedure with known probabilities. Haphazard selection — asking whoever is nearby — is not random and cannot support inference.
+</Misconception>
+
+<Misconception claim="A census has no error.">
+A census avoids sampling error but can still suffer from nonresponse, measurement error, and processing error. It is exact only if everyone is measured correctly.
+</Misconception>
+
+<Misconception claim="Stratified and cluster sampling are the same.">
+Stratified sampling takes a sample from *every* stratum; cluster sampling selects *some* clusters and measures all their members. The goals and analysis differ.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 1.7** — sampling and assignment are different: one generalizes, the other supports causation.
+- **Topic 2.1** — probability is the language used to describe random selection.
+- **Unit 3** — inference assumes a probability sample; the conditions begin with "random."
+- **Research methods** — a methods section must describe the sampling frame and response rate.
+
+## Active recall
+
+<ol>
+<li>
+
+Distinguish a census from a sample.
+
+</li>
+<li>
+
+Define SRS, stratified, cluster, systematic, and convenience sampling.
+
+</li>
+<li>
+
+Name four sources of bias.
+
+</li>
+<li>
+
+Why does a larger sample not fix bias?
+
+</li>
+<li>
+
+Distinguish sampling error from bias.
+
+</li>
+</ol>
+
+## Mastery check
+
+Design a survey to estimate a proportion in your school or community. Specify the sampling frame, the sampling method, the wording of the question, and how you would handle nonresponse. Then identify the two largest remaining threats to validity and explain how you would reduce them.

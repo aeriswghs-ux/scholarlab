@@ -1,0 +1,220 @@
+---
+title: "Comparing Two Means"
+course: ap-statistics
+unit: "4"
+topics: ["4.4"]
+objectives:
+  - "Construct and interpret a two-sample t-interval for the difference of two means."
+  - "Conduct a two-sample t-test and compute the test statistic."
+  - "Check the conditions for independent samples and assess robustness."
+  - "Explain why the standard error combines the variability of both samples."
+prerequisites:
+  - "Confidence intervals for a mean"
+  - "Significance tests for a mean"
+essentialQuestion: "When two groups have different averages, how do you decide whether the difference is real or just noise?"
+difficulty: advanced
+order: 21
+masteryCheck: "Compare two means with a confidence interval and a significance test, state the conditions, and write a conclusion that reports both the evidence and the estimated difference."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 5"
+    url: "https://www.openintro.org/book/os/"
+  - label: "StatKey — two-sample t applets"
+    url: "https://www.lock5stat.com/StatKey/"
+---
+
+## The idea in one sentence
+
+Comparing two means means estimating or testing $\mu_1 - \mu_2$, using a standard error that combines each group's variability and sample size.
+
+## The estimate and standard error
+
+$$
+\bar{x}_1 - \bar{x}_2
+$$
+
+is the point estimate of $\mu_1 - \mu_2$. Its standard error is
+
+$$
+SE = \sqrt{\frac{s_1^2}{n_1} + \frac{s_2^2}{n_2}}
+$$
+
+The variances add because the two samples are independent. This is the same variance-addition rule as in topic 2.4, applied to sample means.
+
+## The interval
+
+$$
+(\bar{x}_1 - \bar{x}_2) \pm t^*\,SE
+$$
+
+The degrees of freedom are approximated by technology — the Welch–Satterthwaite formula — or conservatively by the smaller of $n_1 - 1$ and $n_2 - 1$. The conservative choice gives a wider interval and a smaller test statistic, so it is safe but less precise.
+
+## The test
+
+$$
+H_0: \mu_1 = \mu_2
+\qquad
+H_a: \mu_1 > \mu_2,\ \mu_1 < \mu_2,\ \text{or}\ \mu_1 \ne \mu_2
+$$
+
+$$
+t = \frac{\bar{x}_1 - \bar{x}_2}{SE}
+$$
+
+The p-value comes from the t distribution with the same degrees of freedom. The conclusion follows the usual pattern: reject $H_0$ if the p-value is below $\alpha$.
+
+<Callout type="insight">
+The null hypothesis $\mu_1 = \mu_2$ is equivalent to $\mu_1 - \mu_2 = 0$. The test statistic measures how many standard errors the observed difference is from zero. If the interval for the difference contains zero, the test will fail to reject at the corresponding level.
+</Callout>
+
+## Conditions
+
+1. **Random** — two independent random samples or randomized groups.
+2. **10% condition** — each sample is at most 10% of its population.
+3. **Normal/large sample** — each population is approximately normal, or each sample is large enough. Check both groups for strong skew and outliers.
+4. **Independent groups** — the samples are not paired or matched.
+
+The fourth condition is what separates this procedure from a paired analysis. If the same individuals are measured twice, use paired methods (topic 4.5).
+
+<Callout type="warning">
+Check the normality condition for *each* group. One group with a strong outlier can invalidate the procedure even if the other group is well behaved, especially when that group is small.
+</Callout>
+
+## Interpretation
+
+For the interval: "We are 95% confident that the mean for group 1 is between $a$ and $b$ units greater than the mean for group 2." If the interval contains zero, zero is plausible.
+
+For the test: "Because the p-value is less than $\alpha$, there is convincing evidence that the population means differ."
+
+Always report the estimated difference. A significant difference of 0.1 units may be real but trivial; a non-significant difference of 5 units may be important but underpowered.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Two teaching methods are compared. Method A: $n_1 = 30$, $\bar{x}_1 = 82$, $s_1 = 10$. Method B: $n_2 = 28$, $\bar{x}_2 = 76$, $s_2 = 12$. Construct a 95% confidence interval for $\mu_A - \mu_B$ and test at $\alpha = 0.05$.
+
+<Solution>
+
+**Difference:** $82 - 76 = 6$.
+
+**Standard error:**
+
+$$
+SE = \sqrt{\frac{10^2}{30} + \frac{12^2}{28}}
+= \sqrt{3.333 + 5.143} = \sqrt{8.476} \approx 2.91
+$$
+
+**Degrees of freedom:** using the conservative choice, $\min(29, 27) = 27$. The critical value is $t^* \approx 2.052$.
+
+**Interval:**
+
+$$
+6 \pm 2.052(2.91) = 6 \pm 5.97 = (0.03,\ 11.97)
+$$
+
+We are 95% confident that Method A's mean is between about 0.03 and 12 points higher than Method B's.
+
+**Test:**
+
+$$
+t = \frac{6}{2.91} \approx 2.06
+$$
+
+with $df = 27$. The two-sided p-value is about 0.049. Because $0.049 < 0.05$, reject $H_0$: there is convincing evidence that the means differ. The interval is consistent — it barely excludes zero — which shows the evidence is real but the size of the difference is uncertain.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Group 1: $\bar{x}_1 = 50$, $s_1 = 8$, $n_1 = 25$. Group 2: $\bar{x}_2 = 45$, $s_2 = 6$, $n_2 = 25$. Compute the standard error of the difference.
+
+<Hint>Add the two variances divided by their sample sizes.</Hint>
+
+<Answer>$SE = \sqrt{64/25 + 36/25} = \sqrt{2.56 + 1.44} = \sqrt{4} = 2$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A 95% interval for $\mu_1 - \mu_2$ is $(-3.2, 1.4)$. What does this suggest?
+
+<Hint>Does the interval contain zero?</Hint>
+
+<Answer>Zero is inside the interval, so a difference of zero is plausible. A two-sided test at the 5% level would fail to reject $H_0: \mu_1 = \mu_2$. The data are consistent with no difference, though the interval includes both modest negative and modest positive differences.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is it incorrect to use a two-sample t-test when the same subjects are measured before and after a treatment?
+
+<Hint>Are the two measurements independent?</Hint>
+
+<Answer>The measurements are paired on the same individuals, so they are dependent. The two-sample test assumes independent groups. A paired t-test on the differences is the correct procedure and is usually more powerful because it removes between-subject variability.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="You can compare two means by checking whether their separate confidence intervals overlap.">
+Overlapping individual intervals do not imply the difference is non-significant, and non-overlapping intervals do not imply it is significant. Use an interval or test for the difference.
+</Misconception>
+
+<Misconception claim="The standard error of the difference is the difference of the standard errors.">
+It is the square root of the sum of the variances divided by their sample sizes. Standard errors do not subtract.
+</Misconception>
+
+<Misconception claim="The conservative degrees of freedom are always best.">
+They are safe but reduce power. Technology's approximation is generally preferable when available; the conservative choice is a fallback.
+</Misconception>
+
+<Misconception claim="A significant difference proves the groups are practically different.">
+Significance depends on sample size and variability. Report the estimated difference and its interval so the reader can judge practical importance.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 4.2** — the one-sample interval is the building block.
+- **Topic 4.5** — paired data requires a different procedure.
+- **Topic 3.4** — the two-proportion comparison has the same structure.
+- **A/B testing** — comparing two group means is the core of experimental analysis.
+
+## Active recall
+
+<ol>
+<li>
+
+Write the standard error for the difference of two means.
+
+</li>
+<li>
+
+Write the two-sample t statistic.
+
+</li>
+<li>
+
+State the conditions, including the independent-groups condition.
+
+</li>
+<li>
+
+Interpret an interval for $\mu_1 - \mu_2$.
+
+</li>
+<li>
+
+Why does pairing change the procedure?
+
+</li>
+</ol>
+
+## Mastery check
+
+Using summary statistics from two independent samples, construct a 95% confidence interval and conduct a two-sided test for the difference of means. State the conditions, interpret the interval, and write a conclusion that reports the evidence and the estimated size of the difference.

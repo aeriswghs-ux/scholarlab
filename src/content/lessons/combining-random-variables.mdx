@@ -1,0 +1,208 @@
+---
+title: "Combining Random Variables"
+course: ap-statistics
+unit: "2"
+topics: ["2.4"]
+objectives:
+  - "Compute the mean and standard deviation of a sum or difference of random variables."
+  - "Explain why variances add for independent random variables while standard deviations do not."
+  - "Apply the rules to linear combinations and to normally distributed variables."
+  - "Recognize when variables are dependent and the addition rule does not apply."
+prerequisites:
+  - "Discrete random variables"
+  - "Variance and standard deviation"
+essentialQuestion: "Why do the variances of independent random variables add even when the variables are subtracted?"
+difficulty: advanced
+order: 11
+masteryCheck: "Given the means and standard deviations of two independent random variables, compute the mean and standard deviation of their sum and difference, and explain why the standard deviation of the difference is not the difference of the standard deviations."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 2"
+    url: "https://www.openintro.org/book/os/"
+  - label: "Seeing Theory — Probability Distributions"
+    url: "https://seeing-theory.brown.edu/probability-distributions/index.html"
+---
+
+## The idea in one sentence
+
+Means add and subtract linearly, but variances of independent variables always add — and standard deviations follow the square root of the sum of variances, not the sum of standard deviations.
+
+## Sums and differences
+
+For random variables $X$ and $Y$:
+
+$$
+\mu_{X+Y} = \mu_X + \mu_Y
+\qquad
+\mu_{X-Y} = \mu_X - \mu_Y
+$$
+
+For **independent** variables:
+
+$$
+\sigma_{X+Y}^2 = \sigma_X^2 + \sigma_Y^2
+\qquad
+\sigma_{X-Y}^2 = \sigma_X^2 + \sigma_Y^2
+$$
+
+Then take the square root:
+
+$$
+\sigma_{X+Y} = \sigma_{X-Y} = \sqrt{\sigma_X^2 + \sigma_Y^2}
+$$
+
+<Callout type="insight">
+The variance of a difference is the *sum* of the variances, not the difference. Subtracting a variable does not reduce variability; it adds the other variable's variability on top. This is the single most counterintuitive rule in the unit.
+</Callout>
+
+## Why variances add
+
+Variance measures squared deviations. When two independent variables are combined, their fluctuations can reinforce or cancel, and the average of the cross term is zero. What remains is the sum of the individual squared fluctuations:
+
+$$
+\text{Var}(X + Y) = \text{Var}(X) + \text{Var}(Y) + 2\,\text{Cov}(X,Y)
+$$
+
+For independent variables, the covariance is zero. For dependent variables, it is not, and the simple rule fails.
+
+The geometry is a right triangle: standard deviations combine like perpendicular lengths, not like ordinary distances along a line. If one variable has standard deviation 3 and another 4, the combined standard deviation is 5, not 7.
+
+## Linear combinations
+
+For $W = aX + bY$ with independent $X$ and $Y$:
+
+$$
+\mu_W = a\mu_X + b\mu_Y
+\qquad
+\sigma_W^2 = a^2\sigma_X^2 + b^2\sigma_Y^2
+$$
+
+The coefficients are squared, just as they are for a single variable's linear transformation. This rule covers sums, differences, averages, and weighted totals.
+
+## Normal variables
+
+If $X$ and $Y$ are independent and each is normally distributed, then any linear combination is also normally distributed. The mean and standard deviation come from the rules above, and normal probability calculations follow.
+
+This is why the total of many independent normal measurements is normal, and why the difference between two normal sample means is normal — a fact used throughout Unit 4.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A delivery company's route has two independent segments. Segment A takes a mean of 30 minutes with standard deviation 5 minutes; segment B takes a mean of 20 minutes with standard deviation 4 minutes. Find the mean and standard deviation of the total time, and of the difference A − B.
+
+<Solution>
+
+**Total:**
+
+$$
+\mu_{A+B} = 30 + 20 = 50\ \text{min}
+$$
+
+$$
+\sigma_{A+B} = \sqrt{5^2 + 4^2} = \sqrt{25 + 16} = \sqrt{41} \approx 6.40\ \text{min}
+$$
+
+**Difference:**
+
+$$
+\mu_{A-B} = 30 - 20 = 10\ \text{min}
+$$
+
+$$
+\sigma_{A-B} = \sqrt{5^2 + 4^2} = \sqrt{41} \approx 6.40\ \text{min}
+$$
+
+The difference has the same standard deviation as the sum. The mean difference is 10 minutes, but the variability is large enough that B could easily take longer than A on a given day. If A and B were positively correlated — say, both slowed by traffic — the covariance term would be positive and the variance of the total would be larger than 41.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+$X$ has mean 10 and standard deviation 2; $Y$ has mean 5 and standard deviation 3; they are independent. Find the mean and standard deviation of $X + Y$.
+
+<Hint>Variances add.</Hint>
+
+<Answer>Mean $= 15$. Variance $= 4 + 9 = 13$, so standard deviation $= \sqrt{13} \approx 3.61$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Same variables, find the mean and standard deviation of $X - Y$.
+
+<Hint>The mean subtracts; the variance still adds.</Hint>
+
+<Answer>Mean $= 5$. Standard deviation $= \sqrt{13} \approx 3.61$, the same as the sum. The difference is not $2 - 3 = -1$ in standard deviation terms.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does the independence assumption matter?
+
+<Hint>What happens to the covariance term when variables are dependent?</Hint>
+
+<Answer>If the variables are dependent, the covariance is not zero, so the variance of the sum includes $2\,\text{Cov}(X,Y)$. Positive correlation increases the variance of the sum; negative correlation decreases it. The simple sum-of-variances rule is only valid for independent variables.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The standard deviation of a sum is the sum of the standard deviations.">
+Standard deviations combine in quadrature for independent variables: $\sqrt{\sigma_X^2 + \sigma_Y^2}$, not $\sigma_X + \sigma_Y$. Only variances add.
+</Misconception>
+
+<Misconception claim="The standard deviation of a difference is the difference of the standard deviations.">
+It is the same as for a sum: the variances add. Subtracting cannot reduce variability below the combined variability of the two variables.
+</Misconception>
+
+<Misconception claim="The rules always apply.">
+They require independence. For dependent variables, the covariance term matters, and the simple formulas can be badly wrong.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.3** — means and variances of single variables.
+- **Topic 2.5** — binomial counts are sums of independent Bernoulli trials, which is why their variance is $np(1-p)$.
+- **Unit 4** — the standard error of a difference in means uses the sum of variances.
+- **Portfolio theory** — combining assets is a variance problem; correlation is the covariance term.
+
+## Active recall
+
+<ol>
+<li>
+
+Write the mean and variance rules for a sum of independent variables.
+
+</li>
+<li>
+
+Why does the variance of a difference add rather than subtract?
+
+</li>
+<li>
+
+Write the variance rule for $aX + bY$.
+
+</li>
+<li>
+
+When is a linear combination of normal variables normal?
+
+</li>
+<li>
+
+What happens to the rules when variables are dependent?
+
+</li>
+</ol>
+
+## Mastery check
+
+Take two independent random variables with stated means and standard deviations. Compute the mean and standard deviation of their sum, their difference, and a weighted combination. Then describe a scenario in which the variables would be dependent and explain how that would change the variance.

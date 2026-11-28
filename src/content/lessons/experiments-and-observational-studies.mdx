@@ -1,0 +1,206 @@
+---
+title: "Experiments and Observational Studies"
+course: ap-statistics
+unit: "1"
+topics: ["1.7"]
+objectives:
+  - "Distinguish an observational study from an experiment and state what each can establish."
+  - "Identify confounding variables and explain why randomization addresses them."
+  - "Describe the principles of experimental design: control, randomization, replication, blocking."
+  - "Evaluate the ethics and limitations of a proposed experiment."
+prerequisites:
+  - "Sampling and surveys"
+  - "Comparing distributions"
+essentialQuestion: "Why can an experiment support a causal claim that an observational study cannot?"
+difficulty: core
+order: 7
+masteryCheck: "Design a randomized experiment for a stated question, identifying treatments, response variable, control, randomization, blocking, and at least one ethical safeguard; explain why an observational version could not establish causation."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 1: Experiments"
+    url: "https://www.openintro.org/book/os/"
+  - label: "National Institutes of Health — clinical trial ethics"
+    url: "https://www.nih.gov/health-information/nih-clinical-research-trials-you"
+---
+
+## The idea in one sentence
+
+An experiment assigns the treatment; an observational study merely observes it — and only assignment, with randomization, gives a warrant for causation.
+
+## Two ways to get data
+
+<Def term="Observational study">
+  The researcher measures individuals without imposing a treatment. It can describe associations and generate hypotheses, but it cannot, by itself, establish causation.
+</Def>
+
+<Def term="Experiment">
+  The researcher deliberately imposes a treatment on individuals and observes the response. With random assignment, it can support causal conclusions.
+</Def>
+
+The difference is not whether the study is "scientific" or whether numbers are involved. It is who chooses the treatment: nature and the participants, or the researcher.
+
+## Confounding
+
+<Def term="Confounding variable">
+  A variable that is associated with both the explanatory variable and the response, so that the observed association cannot be attributed to the explanatory variable alone.
+</Def>
+
+Example: students who eat breakfast have higher grades. Does breakfast cause better grades? Possibly, but breakfast eaters may also have more stable homes, more sleep, or higher income — all associated with both breakfast and grades. The observed association is confounded.
+
+An experiment addresses confounding by **random assignment**: if treatment is assigned at random, confounders are, on average, balanced between groups, so differences in the response can be attributed to the treatment.
+
+<Callout type="insight">
+Random assignment handles confounders you did not measure. That is its power. Random sampling, by contrast, handles generalization to the population. They are different tools: sampling is about who is in the study; assignment is about who gets which treatment.
+</Callout>
+
+## Principles of experimental design
+
+1. **Control** — keep other variables constant, and include a comparison group. A control group may receive a placebo or the standard treatment.
+2. **Randomization** — assign treatments at random, so groups are comparable on average.
+3. **Replication** — use enough individuals and repeat the experiment, so the result is not a one-off.
+4. **Blocking** — group similar individuals together (for example, by sex or prior ability) and randomize within blocks. Blocking reduces variability and improves precision.
+
+<Def term="Placebo effect">
+  A real improvement caused by the expectation of treatment rather than by the treatment itself. A placebo control group isolates the treatment's effect from this expectation.
+</Def>
+
+<Def term="Blinding">
+  Keeping participants (single-blind) or both participants and evaluators (double-blind) unaware of treatment assignment, to prevent expectations from influencing responses or measurements.
+</Def>
+
+## Designs
+
+- **Completely randomized design** — all individuals are assigned at random to treatments.
+- **Randomized block design** — individuals are grouped into blocks, then randomized within each block.
+- **Matched pairs design** — each individual receives both treatments in random order, or pairs of similar individuals receive different treatments. Powerful for reducing variability.
+
+## Ethics
+
+Experiments on people require:
+
+- **Informed consent** — participants understand the procedure, risks, and right to withdraw.
+- **Review** — an institutional review board or ethics committee approves the design.
+- **Minimized harm** — the risk is justified by the potential benefit.
+- **Confidentiality** — data are protected.
+- **Honest reporting** — results are reported even when they disappoint.
+
+<Callout type="warning">
+An observational study is not unethical simply because it is observational; often it is the only ethical option. You cannot randomly assign people to smoke, to live in poverty, or to receive a harmful exposure. In those cases, causal claims require careful adjustment and must be stated with appropriate caution.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A school wants to know whether a new tutoring program improves test scores. Design an experiment. Then explain why comparing volunteers who chose tutoring with students who did not would be weaker.
+
+<Solution>
+
+**Experimental design:**
+
+- **Individuals:** students in the school who consent.
+- **Treatments:** the new tutoring program versus the school's usual support.
+- **Response:** the end-of-unit test score, measured by someone blind to group assignment.
+- **Randomization:** randomly assign consenting students to treatment or control, within blocks defined by prior test score, so each block has similar students in both groups.
+- **Control:** the control group receives the usual support, so the comparison isolates the tutoring program.
+- **Replication:** enough students per group, and repeat the study in another term if possible.
+
+**Why volunteers are weaker:** students who choose tutoring may be more motivated, more likely to seek help, or have more time. Motivation is associated with both tutoring and test scores, so it is a confounder. Random assignment breaks that link, in expectation.
+
+**Ethics:** obtain consent, allow withdrawal, keep scores confidential, and ensure the control group is not denied existing support. If the program proves effective, offer it to the control group afterward.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A study finds that people who drink coffee live longer. Name two plausible confounders.
+
+<Hint>What else might coffee drinkers differ on?</Hint>
+
+<Answer>Income and access to health care, smoking, physical activity, diet, and occupation. Any of these could be associated with both coffee drinking and longevity, so the association cannot be attributed to coffee alone.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What is the difference between random sampling and random assignment?
+
+<Hint>One is about who enters the study, the other about who gets the treatment.</Hint>
+
+<Answer>Random sampling selects individuals from the population, supporting generalization. Random assignment allocates the selected individuals to treatments, supporting causal inference. An experiment can use random assignment without random sampling, and a survey can use random sampling without any assignment.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is double-blinding important in a trial of a new painkiller?
+
+<Hint>What could expectations do to reported pain?</Hint>
+
+<Answer>Both participants and evaluators could be influenced by knowing who received the drug. Participants may report less pain because they expect relief, and evaluators may record responses more favorably. Double-blinding separates the drug's effect from these expectations.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A strong association proves causation.">
+Association can arise from confounding, reverse causation, or chance. Only a well-designed experiment, or a strong body of evidence with explicit causal assumptions, supports a causal claim.
+</Misconception>
+
+<Misconception claim="Random assignment means the groups are identical.">
+They are comparable *on average*, not identical. Randomization balances confounders in expectation; it does not guarantee balance in any single experiment.
+</Misconception>
+
+<Misconception claim="A placebo is unnecessary if the treatment is obviously effective.">
+The placebo controls for expectation and natural recovery. Without it, the treatment group's improvement may be due to hope or time rather than the treatment.
+</Misconception>
+
+<Misconception claim="Observational studies are useless.">
+They are essential when experiments are unethical or impossible, and they can provide strong evidence when many studies, designs, and confounders are considered together. They simply do not support causation on their own.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 1.6** — sampling and assignment are distinct; both matter.
+- **Unit 2** — probability models the randomization.
+- **Unit 3** — inference for experiments compares treatment groups.
+- **Research methods** — the design determines the strength of the claim, not the size of the data set.
+
+## Active recall
+
+<ol>
+<li>
+
+Distinguish an observational study from an experiment.
+
+</li>
+<li>
+
+Define a confounding variable and give an example.
+
+</li>
+<li>
+
+Name the four principles of experimental design.
+
+</li>
+<li>
+
+What is the difference between random sampling and random assignment?
+
+</li>
+<li>
+
+Name three ethical requirements for experiments on people.
+
+</li>
+</ol>
+
+## Mastery check
+
+Choose a claim you have seen in the news. Identify whether the underlying study was observational or experimental, name one plausible confounder, and explain what design would be needed to support the causal claim. Then state whether that design would be ethical.

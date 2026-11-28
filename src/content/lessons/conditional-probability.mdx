@@ -1,0 +1,208 @@
+---
+title: "Conditional Probability and Independence"
+course: ap-statistics
+unit: "2"
+topics: ["2.2"]
+objectives:
+  - "Compute and interpret conditional probabilities from two-way tables and tree diagrams."
+  - "Apply the general multiplication rule and test for independence."
+  - "Distinguish P(A given B) from P(B given A) and explain base-rate errors."
+  - "Use conditional probability to evaluate diagnostic tests and screening decisions."
+prerequisites:
+  - "Randomness and probability"
+  - "Two-way tables and conditional distributions"
+essentialQuestion: "Why can a test that is 99% accurate still be wrong most of the time it is positive?"
+difficulty: core
+order: 9
+masteryCheck: "Given a two-way table or a diagnostic-test scenario, compute the relevant conditional probabilities, determine whether events are independent, and explain the base-rate effect in context."
+references:
+  - label: "AP Statistics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "OpenIntro Statistics, 4th edition — Chapter 2"
+    url: "https://www.openintro.org/book/os/"
+  - label: "Seeing Theory — Conditional Probability"
+    url: "https://seeing-theory.brown.edu/basic-probability/index.html"
+---
+
+## The idea in one sentence
+
+A conditional probability changes the denominator: it asks how often A happens among the cases where B happened, not among all cases.
+
+## Definition
+
+<Def term="Conditional probability">
+  $$
+  P(A \mid B) = \frac{P(A \text{ and } B)}{P(B)}, \qquad P(B) > 0
+  $$
+  The probability of $A$ given that $B$ occurred. The condition restricts the sample space to $B$.
+</Def>
+
+Rearranging gives the **general multiplication rule**:
+
+$$
+P(A \text{ and } B) = P(B)\,P(A \mid B) = P(A)\,P(B \mid A)
+$$
+
+This rule works for dependent events. The independence version $P(A \text{ and } B) = P(A)P(B)$ is a special case.
+
+## Independence
+
+<Def term="Independence">
+  Events $A$ and $B$ are independent if knowing one occurred does not change the probability of the other:
+  $$
+  P(A \mid B) = P(A)
+  $$
+  equivalently $P(A \text{ and } B) = P(A)P(B)$.
+</Def>
+
+Independence is a property of the probability model, not a statement about causation. Two events can be independent because they are physically unrelated, or dependent because they share a cause.
+
+<Callout type="warning">
+Independence is not the same as disjointness. Disjoint events cannot occur together; independent events can. In fact, disjoint events with positive probability are strongly dependent, because one rules out the other.
+</Callout>
+
+## Tree diagrams
+
+A tree diagram is the clearest tool for multi-stage random processes. Each branch is a conditional probability; multiply along a path to get the probability of that sequence, and add across paths for an event that can happen in several ways.
+
+For a disease test:
+
+- First branch: disease prevalence $P(D)$ or no disease $P(D^c)$.
+- Second branch: test positive or negative, conditional on disease status.
+
+The tree makes the base rate visible, which is exactly what a bare "99% accurate" claim hides.
+
+## The base-rate effect
+
+Consider a disease affecting 1 in 1,000 people. The test detects 99% of cases (sensitivity) and has a 1% false-positive rate. A person tests positive. What is the probability they have the disease?
+
+Most people say 99%. The correct answer is about 9%.
+
+<WorkedExample>
+
+**Problem.** Prevalence 0.1%, sensitivity 99%, false-positive rate 1%. A randomly selected person tests positive. Find $P(\text{disease} \mid \text{positive})$.
+
+<Solution>
+
+Use a hypothetical population of 100,000 people:
+
+- With disease: 100 people. Test positive: $0.99 \times 100 = 99$.
+- Without disease: 99,900 people. Test positive: $0.01 \times 99{,}900 = 999$.
+- Total positive: $99 + 999 = 1{,}098$.
+
+$$
+P(D \mid +) = \frac{99}{1098} \approx 0.090 = 9.0\%
+$$
+
+Even though the test is 99% sensitive, most positive results come from the large healthy group. The base rate dominates. This is not a paradox; it is the consequence of a small prior probability multiplied by a large population.
+
+</Solution>
+
+</WorkedExample>
+
+## Two-way tables
+
+A two-way table is a conditional-probability machine. Decide which variable defines the condition, then restrict to that row or column.
+
+If 60 of 200 students are both athletes and honor-roll students, 80 are athletes, and 120 are on the honor roll:
+
+$$
+P(\text{honor roll} \mid \text{athlete}) = \frac{60}{80} = 0.75
+$$
+
+$$
+P(\text{athlete} \mid \text{honor roll}) = \frac{60}{120} = 0.50
+$$
+
+The two conditional probabilities answer different questions, and neither is the "correct" one without a question that specifies the condition.
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+In a class, 40% of students study Spanish, 25% study French, and 10% study both. Find $P(\text{Spanish} \mid \text{French})$.
+
+<Hint>Use the definition with the French denominator.</Hint>
+
+<Answer>$P(S \mid F) = P(S \text{ and } F)/P(F) = 0.10/0.25 = 0.40$. Interestingly, $P(S) = 0.40$ as well, so Spanish and French are independent in this class — even though 10% study both.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A test has sensitivity 95% and specificity 90%. Prevalence is 5%. Without computing, will a positive result more likely be a true positive or a false positive? Explain.
+
+<Hint>Compare the number of sick and healthy people, then apply the error rates.</Hint>
+
+<Answer>False positives will likely dominate. In 1,000 people, about 50 have the disease and 47 test positive; about 950 do not, and 10% of them — 95 — test positive. So roughly two-thirds of positives are false. The low prevalence and the imperfect specificity produce this result.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Are "the first coin is heads" and "the second coin is heads" independent? Are they disjoint?
+
+<Hint>Does one outcome rule out or inform the other?</Hint>
+
+<Answer>Independent: the first flip does not change the second's probability. Not disjoint: both can occur (HH). Disjointness would mean they cannot both happen, which is false here.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="P(A given B) equals P(B given A).">
+They are different denominators. The probability of a positive test given disease is not the probability of disease given a positive test. Confusing them is the base-rate fallacy.
+</Misconception>
+
+<Misconception claim="A 99% accurate test means a positive result is 99% likely to be correct.">
+Accuracy is conditional on disease status. The probability of disease given a positive result also depends on prevalence, which is often small.
+</Misconception>
+
+<Misconception claim="Independent events cannot happen together.">
+That describes disjoint events. Independent events can occur together; independence says one gives no information about the other.
+</Misconception>
+
+<Misconception claim="Conditional probability is just a fraction of the total.">
+It is a fraction of the *conditioning group*, not the total. Using the total denominator is the most common computational error.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.1** — the rules of probability underlie conditional probability.
+- **Topic 2.3** — conditional probabilities define distributions of random variables.
+- **Unit 3** — inference for proportions is built on sampling distributions, which are conditional on the parameter.
+- **Research methods** — screening, diagnosis, and risk communication all depend on base rates.
+
+## Active recall
+
+<ol>
+<li>
+
+Write the definition of conditional probability.
+
+</li>
+<li>
+
+State the general multiplication rule.
+
+</li>
+<li>
+
+Define independence in two equivalent ways.
+
+</li>
+<li>
+
+Explain the base-rate effect with a diagnostic-test example.
+
+</li>
+<li>
+
+Why is P(A given B) not the same as P(B given A)?
+
+</li>
+</ol>
+
+## Mastery check
+
+Find or construct a two-way table with two binary variables. Compute all four conditional probabilities, determine whether the variables are independent, and explain in context which conditional probability would matter to a decision-maker. Then describe a scenario in which the other conditional probability would mislead.
