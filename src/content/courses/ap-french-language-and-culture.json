@@ -11,64 +11,64 @@
       "id": "1",
       "title": "Families and Communities",
       "topics": [
-        { "id": "1.1", "title": "Community Activities" },
-        { "id": "1.2", "title": "Family Relationships" },
-        { "id": "1.3", "title": "Social Interactions and Relationships" },
-        { "id": "1.4", "title": "Urban and Rural Communities" }
+        { "id": "1.1", "title": "Community Activities", "lesson": "french-community-activities" },
+        { "id": "1.2", "title": "Family Relationships", "lesson": "french-family-relationships" },
+        { "id": "1.3", "title": "Social Interactions and Relationships", "lesson": "french-social-interactions-and-relationships" },
+        { "id": "1.4", "title": "Urban and Rural Communities", "lesson": "french-urban-and-rural-communities" }
       ]
     },
     {
       "id": "2",
       "title": "Language and Culture",
       "topics": [
-        { "id": "2.1", "title": "Customs and Celebrations" },
-        { "id": "2.2", "title": "Linguistics" },
-        { "id": "2.3", "title": "French in the World" }
+        { "id": "2.1", "title": "Customs and Celebrations", "lesson": "french-customs-and-celebrations" },
+        { "id": "2.2", "title": "Linguistics", "lesson": "french-linguistics" },
+        { "id": "2.3", "title": "French in the World", "lesson": "french-french-in-the-world" }
       ]
     },
     {
       "id": "3",
       "title": "Art and Creativity",
       "topics": [
-        { "id": "3.1", "title": "Architecture" },
-        { "id": "3.2", "title": "Artistic Heritage" },
-        { "id": "3.3", "title": "Beauty and Aesthetics" },
-        { "id": "3.4", "title": "Fashion and Design" },
-        { "id": "3.5", "title": "Literature" },
-        { "id": "3.6", "title": "Visual and Performing Arts" }
+        { "id": "3.1", "title": "Architecture", "lesson": "french-architecture" },
+        { "id": "3.2", "title": "Artistic Heritage", "lesson": "french-artistic-heritage" },
+        { "id": "3.3", "title": "Beauty and Aesthetics", "lesson": "french-beauty-and-aesthetics" },
+        { "id": "3.4", "title": "Fashion and Design", "lesson": "french-fashion-and-design" },
+        { "id": "3.5", "title": "Literature", "lesson": "french-literature" },
+        { "id": "3.6", "title": "Visual and Performing Arts", "lesson": "french-visual-and-performing-arts" }
       ]
     },
     {
       "id": "4",
       "title": "Science and Technology",
       "topics": [
-        { "id": "4.1", "title": "Innovations and Emerging Technologies" },
-        { "id": "4.2", "title": "Personal Technology and Communication" },
-        { "id": "4.3", "title": "Science in Everyday Life" },
-        { "id": "4.4", "title": "Societal Impacts of Science and Technology" }
+        { "id": "4.1", "title": "Innovations and Emerging Technologies", "lesson": "french-innovations-and-emerging-technologies" },
+        { "id": "4.2", "title": "Personal Technology and Communication", "lesson": "french-personal-technology-and-communication" },
+        { "id": "4.3", "title": "Science in Everyday Life", "lesson": "french-science-in-everyday-life" },
+        { "id": "4.4", "title": "Societal Impacts of Science and Technology", "lesson": "french-societal-impacts-of-science-and-technology" }
       ]
     },
     {
       "id": "5",
       "title": "Contemporary Life",
       "topics": [
-        { "id": "5.1", "title": "Education and Career" },
-        { "id": "5.2", "title": "Entertainment and Media" },
-        { "id": "5.3", "title": "Food and Health" },
-        { "id": "5.4", "title": "Pop Culture" },
-        { "id": "5.5", "title": "Sports and Leisure" },
-        { "id": "5.6", "title": "Travel and Tourism" }
+        { "id": "5.1", "title": "Education and Career", "lesson": "french-education-and-career" },
+        { "id": "5.2", "title": "Entertainment and Media", "lesson": "french-entertainment-and-media" },
+        { "id": "5.3", "title": "Food and Health", "lesson": "french-food-and-health" },
+        { "id": "5.4", "title": "Pop Culture", "lesson": "french-pop-culture" },
+        { "id": "5.5", "title": "Sports and Leisure", "lesson": "french-sports-and-leisure" },
+        { "id": "5.6", "title": "Travel and Tourism", "lesson": "french-travel-and-tourism" }
       ]
     },
     {
       "id": "6",
       "title": "Global Contexts",
       "topics": [
-        { "id": "6.1", "title": "Global Communication" },
-        { "id": "6.2", "title": "Natural World" },
-        { "id": "6.3", "title": "History" },
-        { "id": "6.4", "title": "Policy and Planning" },
-        { "id": "6.5", "title": "Transportation" }
+        { "id": "6.1", "title": "Global Communication", "lesson": "french-global-communication" },
+        { "id": "6.2", "title": "Natural World", "lesson": "french-natural-world" },
+        { "id": "6.3", "title": "History", "lesson": "french-history" },
+        { "id": "6.4", "title": "Policy and Planning", "lesson": "french-policy-and-planning" },
+        { "id": "6.5", "title": "Transportation", "lesson": "french-transportation" }
       ]
     }
   ],

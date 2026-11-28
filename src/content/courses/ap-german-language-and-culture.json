@@ -11,64 +11,64 @@
       "id": "1",
       "title": "Families and Communities",
       "topics": [
-        { "id": "1.1", "title": "Community Activities" },
-        { "id": "1.2", "title": "Family Relationships" },
-        { "id": "1.3", "title": "Social Interactions and Relationships" },
-        { "id": "1.4", "title": "Urban and Rural Communities" }
+        { "id": "1.1", "title": "Community Activities", "lesson": "german-community-activities" },
+        { "id": "1.2", "title": "Family Relationships", "lesson": "german-family-relationships" },
+        { "id": "1.3", "title": "Social Interactions and Relationships", "lesson": "german-social-interactions-and-relationships" },
+        { "id": "1.4", "title": "Urban and Rural Communities", "lesson": "german-urban-and-rural-communities" }
       ]
     },
     {
       "id": "2",
       "title": "Language and Culture",
       "topics": [
-        { "id": "2.1", "title": "Customs and Celebrations" },
-        { "id": "2.2", "title": "Linguistics" },
-        { "id": "2.3", "title": "German in the World" }
+        { "id": "2.1", "title": "Customs and Celebrations", "lesson": "german-customs-and-celebrations" },
+        { "id": "2.2", "title": "Linguistics", "lesson": "german-linguistics" },
+        { "id": "2.3", "title": "German in the World", "lesson": "german-german-in-the-world" }
       ]
     },
     {
       "id": "3",
       "title": "Art and Creativity",
       "topics": [
-        { "id": "3.1", "title": "Architecture" },
-        { "id": "3.2", "title": "Artistic Heritage" },
-        { "id": "3.3", "title": "Beauty and Aesthetics" },
-        { "id": "3.4", "title": "Fashion and Design" },
-        { "id": "3.5", "title": "Literature" },
-        { "id": "3.6", "title": "Visual and Performing Arts" }
+        { "id": "3.1", "title": "Architecture", "lesson": "german-architecture" },
+        { "id": "3.2", "title": "Artistic Heritage", "lesson": "german-artistic-heritage" },
+        { "id": "3.3", "title": "Beauty and Aesthetics", "lesson": "german-beauty-and-aesthetics" },
+        { "id": "3.4", "title": "Fashion and Design", "lesson": "german-fashion-and-design" },
+        { "id": "3.5", "title": "Literature", "lesson": "german-literature" },
+        { "id": "3.6", "title": "Visual and Performing Arts", "lesson": "german-visual-and-performing-arts" }
       ]
     },
     {
       "id": "4",
       "title": "Science and Technology",
       "topics": [
-        { "id": "4.1", "title": "Innovations and Emerging Technologies" },
-        { "id": "4.2", "title": "Personal Technology and Communication" },
-        { "id": "4.3", "title": "Science in Everyday Life" },
-        { "id": "4.4", "title": "Societal Impacts of Science and Technology" }
+        { "id": "4.1", "title": "Innovations and Emerging Technologies", "lesson": "german-innovations-and-emerging-technologies" },
+        { "id": "4.2", "title": "Personal Technology and Communication", "lesson": "german-personal-technology-and-communication" },
+        { "id": "4.3", "title": "Science in Everyday Life", "lesson": "german-science-in-everyday-life" },
+        { "id": "4.4", "title": "Societal Impacts of Science and Technology", "lesson": "german-societal-impacts-of-science-and-technology" }
       ]
     },
     {
       "id": "5",
       "title": "Contemporary Life",
       "topics": [
-        { "id": "5.1", "title": "Education and Career" },
-        { "id": "5.2", "title": "Entertainment and Media" },
-        { "id": "5.3", "title": "Food and Health" },
-        { "id": "5.4", "title": "Pop Culture" },
-        { "id": "5.5", "title": "Sports and Leisure" },
-        { "id": "5.6", "title": "Travel and Tourism" }
+        { "id": "5.1", "title": "Education and Career", "lesson": "german-education-and-career" },
+        { "id": "5.2", "title": "Entertainment and Media", "lesson": "german-entertainment-and-media" },
+        { "id": "5.3", "title": "Food and Health", "lesson": "german-food-and-health" },
+        { "id": "5.4", "title": "Pop Culture", "lesson": "german-pop-culture" },
+        { "id": "5.5", "title": "Sports and Leisure", "lesson": "german-sports-and-leisure" },
+        { "id": "5.6", "title": "Travel and Tourism", "lesson": "german-travel-and-tourism" }
       ]
     },
     {
       "id": "6",
       "title": "Global Contexts",
       "topics": [
-        { "id": "6.1", "title": "Global Communication" },
-        { "id": "6.2", "title": "Natural World" },
-        { "id": "6.3", "title": "History" },
-        { "id": "6.4", "title": "Policy and Planning" },
-        { "id": "6.5", "title": "Transportation" }
+        { "id": "6.1", "title": "Global Communication", "lesson": "german-global-communication" },
+        { "id": "6.2", "title": "Natural World", "lesson": "german-natural-world" },
+        { "id": "6.3", "title": "History", "lesson": "german-history" },
+        { "id": "6.4", "title": "Policy and Planning", "lesson": "german-policy-and-planning" },
+        { "id": "6.5", "title": "Transportation", "lesson": "german-transportation" }
       ]
     }
   ],

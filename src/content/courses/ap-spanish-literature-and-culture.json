@@ -11,88 +11,88 @@
       "id": "1",
       "title": "La época medieval",
       "topics": [
-        { "id": "1.1", "title": "Conde Lucanor, Exemplo XXXV (Don Juan Manuel)" },
-        { "id": "1.2", "title": "Romance de la pérdida de Alhama (anónimo)" }
+        { "id": "1.1", "title": "Conde Lucanor, Exemplo XXXV (Don Juan Manuel)", "lesson": "spanish-lit-conde-lucanor-exemplo-xxxv-don-juan-manuel" },
+        { "id": "1.2", "title": "Romance de la pérdida de Alhama (anónimo)", "lesson": "spanish-lit-romance-de-la-p-rdida-de-alhama-an-nimo" }
       ]
     },
     {
       "id": "2",
       "title": "El siglo XVI",
       "topics": [
-        { "id": "2.1", "title": "Lazarillo de Tormes (anónimo)" },
-        { "id": "2.2", "title": "Visión de los vencidos: «Los presagios» (Miguel León-Portilla)" },
-        { "id": "2.3", "title": "Segunda carta de relación (Hernán Cortés)" },
-        { "id": "2.4", "title": "Visión de los vencidos: «Se ha perdido el pueblo mexica» (Miguel León-Portilla)" },
-        { "id": "2.5", "title": "Soneto XXIII (Garcilaso de la Vega)" }
+        { "id": "2.1", "title": "Lazarillo de Tormes (anónimo)", "lesson": "spanish-lit-lazarillo-de-tormes-an-nimo" },
+        { "id": "2.2", "title": "Visión de los vencidos: «Los presagios» (Miguel León-Portilla)", "lesson": "spanish-lit-visi-n-de-los-vencidos-los-presagios-miguel-le-n-portilla" },
+        { "id": "2.3", "title": "Segunda carta de relación (Hernán Cortés)", "lesson": "spanish-lit-segunda-carta-de-relaci-n-hern-n-cort-s" },
+        { "id": "2.4", "title": "Visión de los vencidos: «Se ha perdido el pueblo mexica» (Miguel León-Portilla)", "lesson": "spanish-lit-visi-n-de-los-vencidos-se-ha-perdido-el-pueblo-mexica-miguel-le-n-portilla" },
+        { "id": "2.5", "title": "Soneto XXIII (Garcilaso de la Vega)", "lesson": "spanish-lit-soneto-xxiii-garcilaso-de-la-vega" }
       ]
     },
     {
       "id": "3",
       "title": "El siglo XVII",
       "topics": [
-        { "id": "3.1", "title": "Soneto CLXVI (Luis de Góngora)" },
-        { "id": "3.2", "title": "Salmo XVII (Francisco de Quevedo)" },
-        { "id": "3.3", "title": "«Hombres necios que acusáis» (Sor Juana Inés de la Cruz)" },
-        { "id": "3.4", "title": "Don Quijote (Miguel de Cervantes)" },
-        { "id": "3.5", "title": "El burlador de Sevilla y convidado de piedra (Tirso de Molina)" }
+        { "id": "3.1", "title": "Soneto CLXVI (Luis de Góngora)", "lesson": "spanish-lit-soneto-clxvi-luis-de-g-ngora" },
+        { "id": "3.2", "title": "Salmo XVII (Francisco de Quevedo)", "lesson": "spanish-lit-salmo-xvii-francisco-de-quevedo" },
+        { "id": "3.3", "title": "«Hombres necios que acusáis» (Sor Juana Inés de la Cruz)", "lesson": "spanish-lit-hombres-necios-que-acus-is-sor-juana-in-s-de-la-cruz" },
+        { "id": "3.4", "title": "Don Quijote (Miguel de Cervantes)", "lesson": "spanish-lit-don-quijote-miguel-de-cervantes" },
+        { "id": "3.5", "title": "El burlador de Sevilla y convidado de piedra (Tirso de Molina)", "lesson": "spanish-lit-el-burlador-de-sevilla-y-convidado-de-piedra-tirso-de-molina" }
       ]
     },
     {
       "id": "4",
       "title": "La literatura romántica, realista y naturalista",
       "topics": [
-        { "id": "4.1", "title": "«En una tempestad» (José María Heredia)" },
-        { "id": "4.2", "title": "Rima LIII (Gustavo Adolfo Bécquer)" },
-        { "id": "4.3", "title": "«Las medias rojas» (Emilia Pardo Bazán)" }
+        { "id": "4.1", "title": "«En una tempestad» (José María Heredia)", "lesson": "spanish-lit-en-una-tempestad-jos-mar-a-heredia" },
+        { "id": "4.2", "title": "Rima LIII (Gustavo Adolfo Bécquer)", "lesson": "spanish-lit-rima-liii-gustavo-adolfo-b-cquer" },
+        { "id": "4.3", "title": "«Las medias rojas» (Emilia Pardo Bazán)", "lesson": "spanish-lit-las-medias-rojas-emilia-pardo-baz-n" }
       ]
     },
     {
       "id": "5",
       "title": "La Generación del 98 y el Modernismo",
       "topics": [
-        { "id": "5.1", "title": "San Manuel Bueno, mártir (Miguel de Unamuno)" },
-        { "id": "5.2", "title": "«He andado muchos caminos» (Antonio Machado)" },
-        { "id": "5.3", "title": "«Nuestra América» (José Martí)" },
-        { "id": "5.4", "title": "«A Roosevelt» (Rubén Darío)" },
-        { "id": "5.5", "title": "«El hijo» (Horacio Quiroga)" }
+        { "id": "5.1", "title": "San Manuel Bueno, mártir (Miguel de Unamuno)", "lesson": "spanish-lit-san-manuel-bueno-m-rtir-miguel-de-unamuno" },
+        { "id": "5.2", "title": "«He andado muchos caminos» (Antonio Machado)", "lesson": "spanish-lit-he-andado-muchos-caminos-antonio-machado" },
+        { "id": "5.3", "title": "«Nuestra América» (José Martí)", "lesson": "spanish-lit-nuestra-am-rica-jos-mart" },
+        { "id": "5.4", "title": "«A Roosevelt» (Rubén Darío)", "lesson": "spanish-lit-a-roosevelt-rub-n-dar-o" },
+        { "id": "5.5", "title": "«El hijo» (Horacio Quiroga)", "lesson": "spanish-lit-el-hijo-horacio-quiroga" }
       ]
     },
     {
       "id": "6",
       "title": "Teatro y poesía del siglo XX",
       "topics": [
-        { "id": "6.1", "title": "La casa de Bernarda Alba (Federico García Lorca)" },
-        { "id": "6.2", "title": "El hombre que se convirtió en perro (Osvaldo Dragún)" },
-        { "id": "6.3", "title": "«Prendimiento de Antoñito el Camborio» (Federico García Lorca)" },
-        { "id": "6.4", "title": "«Walking around» (Pablo Neruda)" },
-        { "id": "6.5", "title": "«Balada de los dos abuelos» (Nicolás Guillén)" },
-        { "id": "6.6", "title": "«Mujer negra» (Nancy Morejón)" },
-        { "id": "6.7", "title": "«A Julia de Burgos» (Julia de Burgos)" },
-        { "id": "6.8", "title": "«Peso ancestral» (Alfonsina Storni)" }
+        { "id": "6.1", "title": "La casa de Bernarda Alba (Federico García Lorca)", "lesson": "spanish-lit-la-casa-de-bernarda-alba-federico-garc-a-lorca" },
+        { "id": "6.2", "title": "El hombre que se convirtió en perro (Osvaldo Dragún)", "lesson": "spanish-lit-el-hombre-que-se-convirti-en-perro-osvaldo-drag-n" },
+        { "id": "6.3", "title": "«Prendimiento de Antoñito el Camborio» (Federico García Lorca)", "lesson": "spanish-lit-prendimiento-de-anto-ito-el-camborio-federico-garc-a-lorca" },
+        { "id": "6.4", "title": "«Walking around» (Pablo Neruda)", "lesson": "spanish-lit-walking-around-pablo-neruda" },
+        { "id": "6.5", "title": "«Balada de los dos abuelos» (Nicolás Guillén)", "lesson": "spanish-lit-balada-de-los-dos-abuelos-nicol-s-guill-n" },
+        { "id": "6.6", "title": "«Mujer negra» (Nancy Morejón)", "lesson": "spanish-lit-mujer-negra-nancy-morej-n" },
+        { "id": "6.7", "title": "«A Julia de Burgos» (Julia de Burgos)", "lesson": "spanish-lit-a-julia-de-burgos-julia-de-burgos" },
+        { "id": "6.8", "title": "«Peso ancestral» (Alfonsina Storni)", "lesson": "spanish-lit-peso-ancestral-alfonsina-storni" }
       ]
     },
     {
       "id": "7",
       "title": "El Boom latinoamericano",
       "topics": [
-        { "id": "7.1", "title": "«Borges y yo» (Jorge Luis Borges)" },
-        { "id": "7.2", "title": "«El Sur» (Jorge Luis Borges)" },
-        { "id": "7.3", "title": "«No oyes ladrar los perros» (Juan Rulfo)" },
-        { "id": "7.4", "title": "«Chac Mool» (Carlos Fuentes)" },
-        { "id": "7.5", "title": "«La noche boca arriba» (Julio Cortázar)" },
-        { "id": "7.6", "title": "«La siesta del martes» (Gabriel García Márquez)" },
-        { "id": "7.7", "title": "«El ahogado más hermoso del mundo» (Gabriel García Márquez)" }
+        { "id": "7.1", "title": "«Borges y yo» (Jorge Luis Borges)", "lesson": "spanish-lit-borges-y-yo-jorge-luis-borges" },
+        { "id": "7.2", "title": "«El Sur» (Jorge Luis Borges)", "lesson": "spanish-lit-el-sur-jorge-luis-borges" },
+        { "id": "7.3", "title": "«No oyes ladrar los perros» (Juan Rulfo)", "lesson": "spanish-lit-no-oyes-ladrar-los-perros-juan-rulfo" },
+        { "id": "7.4", "title": "«Chac Mool» (Carlos Fuentes)", "lesson": "spanish-lit-chac-mool-carlos-fuentes" },
+        { "id": "7.5", "title": "«La noche boca arriba» (Julio Cortázar)", "lesson": "spanish-lit-la-noche-boca-arriba-julio-cort-zar" },
+        { "id": "7.6", "title": "«La siesta del martes» (Gabriel García Márquez)", "lesson": "spanish-lit-la-siesta-del-martes-gabriel-garc-a-m-rquez" },
+        { "id": "7.7", "title": "«El ahogado más hermoso del mundo» (Gabriel García Márquez)", "lesson": "spanish-lit-el-ahogado-m-s-hermoso-del-mundo-gabriel-garc-a-m-rquez" }
       ]
     },
     {
       "id": "8",
       "title": "Escritores contemporáneos de Estados Unidos y España",
       "topics": [
-        { "id": "8.1", "title": "«Mi caballo mago» (Sabine Ulibarrí)" },
-        { "id": "8.2", "title": "...y no se lo tragó la tierra: «...y no se lo tragó la tierra» (Tomás Rivera)" },
-        { "id": "8.3", "title": "...y no se lo tragó la tierra: «La noche buena» (Tomás Rivera)" },
-        { "id": "8.4", "title": "«Como la vida misma» (Rosa Montero)" },
-        { "id": "8.5", "title": "«Dos palabras» (Isabel Allende)" }
+        { "id": "8.1", "title": "«Mi caballo mago» (Sabine Ulibarrí)", "lesson": "spanish-lit-mi-caballo-mago-sabine-ulibarr" },
+        { "id": "8.2", "title": "...y no se lo tragó la tierra: «...y no se lo tragó la tierra» (Tomás Rivera)", "lesson": "spanish-lit-y-no-se-lo-trag-la-tierra-y-no-se-lo-trag-la-tierra-tom-s-rivera" },
+        { "id": "8.3", "title": "...y no se lo tragó la tierra: «La noche buena» (Tomás Rivera)", "lesson": "spanish-lit-y-no-se-lo-trag-la-tierra-la-noche-buena-tom-s-rivera" },
+        { "id": "8.4", "title": "«Como la vida misma» (Rosa Montero)", "lesson": "spanish-lit-como-la-vida-misma-rosa-montero" },
+        { "id": "8.5", "title": "«Dos palabras» (Isabel Allende)", "lesson": "spanish-lit-dos-palabras-isabel-allende" }
       ]
     }
   ],
