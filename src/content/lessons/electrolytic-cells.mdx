@@ -1,0 +1,133 @@
+---
+title: "Electrolytic Cells"
+course: ap-chemistry
+unit: "9"
+topics: ["9.10"]
+objectives:
+  - "Describe electrolysis and the role of an external power source."
+  - "Compare electrolytic and galvanic cells."
+  - "Use Faraday's relationship to calculate amounts deposited."
+prerequisites:
+  - "Galvanic cells"
+  - "Stoichiometry"
+essentialQuestion: "How can electrical energy drive a nonspontaneous chemical reaction?"
+difficulty: advanced
+order: 83
+masteryCheck: "I can analyze an unfamiliar electrolytic cell, identify the half-reactions, and calculate the mass or moles produced."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §17.7 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## Electrolysis
+
+An electrolytic cell uses an external power source to drive a nonspontaneous redox reaction. The applied voltage must exceed the cell's thermodynamic requirement, and often extra voltage (overpotential) is needed to overcome kinetic barriers.
+
+Examples include electroplating, electrolysis of water, and the production of aluminum from molten ore.
+
+## Comparing the cells
+
+| Feature | Galvanic | Electrolytic |
+|---|---|---|
+| Energy | chemical to electrical | electrical to chemical |
+| Spontaneity | spontaneous | nonspontaneous, driven |
+| Anode sign | negative | positive |
+| Cathode sign | positive | negative |
+
+In both, oxidation occurs at the anode and reduction at the cathode.
+
+## Faraday calculations
+
+The charge passed is
+
+$$
+q=It,
+$$
+
+where $I$ is current in amperes and $t$ is time in seconds. The moles of electrons are
+
+$$
+n_{e^-}=\frac{q}{F}.
+$$
+
+The moles of metal deposited follow the half-reaction stoichiometry: for $\mathrm{Ag^++e^-\rightarrow Ag}$, one mole of electrons deposits one mole of silver.
+
+<Callout type="insight">
+The electrode signs flip between cell types because the external source forces electrons in the opposite direction. The anode is still where oxidation occurs, regardless of sign.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A current of 2.00 A passes through a silver-plating cell for 30.0 min. Find the mass of silver deposited. $M(\mathrm{Ag})=107.9$ g/mol.
+
+<Solution>
+
+$$
+t=30.0\times60=1800\ \text{s},
+\qquad
+q=(2.00)(1800)=3600\ \text{C}.
+$$
+
+$$
+n_{e^-}=\frac{3600}{96{,}485}=0.0373\ \text{mol}.
+$$
+
+Since $\mathrm{Ag^++e^-\rightarrow Ag}$, the moles of Ag equal the moles of electrons:
+
+$$
+m=(0.0373)(107.9)=4.03\ \text{g}.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+What provides the energy in an electrolytic cell?
+
+<Hint>External device.</Hint>
+
+<Answer>An external power source, which drives the nonspontaneous reaction.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Where does oxidation occur in an electrolytic cell?
+
+<Hint>Same as in any electrochemical cell.</Hint>
+
+<Answer>At the anode.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+How many moles of electrons are needed to deposit 1 mol of $\mathrm{Al}$ from $\mathrm{Al^{3+}}$?
+
+<Hint>Look at the half-reaction.</Hint>
+
+<Answer>3 mol, because $\mathrm{Al^{3+}+3e^-\rightarrow Al}$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The cathode is always positive.">
+In an electrolytic cell the cathode is negative; the external source reverses the polarity.
+</Misconception>
+
+<Misconception claim="Any applied voltage drives electrolysis.">
+The applied voltage must exceed the thermodynamic requirement, and overpotential may require more.
+</Misconception>
+
+## Mastery check
+
+Identify half-reactions in an unfamiliar electrolytic cell, compare it with a galvanic cell, and calculate deposited mass from current and time.

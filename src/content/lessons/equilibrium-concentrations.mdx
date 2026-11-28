@@ -1,0 +1,131 @@
+---
+title: "Calculating Equilibrium Concentrations"
+course: ap-chemistry
+unit: "7"
+topics: ["7.7"]
+objectives:
+  - "Use an ICE table with an unknown change x."
+  - "Solve for equilibrium concentrations from K and initial amounts."
+  - "Decide when the small-x approximation is valid."
+prerequisites:
+  - "ICE tables"
+  - "Quadratic equations"
+essentialQuestion: "How do we find all equilibrium concentrations when only the constant and initial amounts are known?"
+difficulty: advanced
+order: 62
+masteryCheck: "I can solve an unfamiliar equilibrium problem using an ICE table and check the result against K."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 7 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §13.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## Setting up the ICE table
+
+Let $x$ be the amount of reaction that occurs, in mol/L. Express each equilibrium concentration in terms of $x$, substitute into the $K$ expression, and solve.
+
+For $\mathrm{A\rightleftharpoons 2B}$ with initial $[\mathrm{A}]=0.10$ M and $K=4.0\times10^{-4}$:
+
+$$
+[\mathrm{A}]=0.10-x,\qquad [\mathrm{B}]=2x.
+$$
+
+$$
+K=\frac{(2x)^2}{0.10-x}=4.0\times10^{-4}.
+$$
+
+## Small-x approximation
+
+If $K$ is small and the initial concentration is relatively large, $x$ is small compared with the initial amount, so $0.10-x\approx0.10$. Then
+
+$$
+\frac{4x^2}{0.10}=4.0\times10^{-4}
+\quad\Longrightarrow\quad
+x^2=1.0\times10^{-5},
+\quad x\approx3.2\times10^{-3}.
+$$
+
+Check the assumption: $3.2\times10^{-3}$ is about 3% of 0.10, so the approximation is acceptable. If $x$ exceeds roughly 5% of the initial value, solve the quadratic exactly.
+
+<Callout type="insight">
+Always substitute the solved concentrations back into the K expression. A result that does not reproduce K signals an algebra or approximation error, not a chemistry problem.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** For $\mathrm{H_2+I_2\rightleftharpoons 2HI}$, $K=64$. Starting with 1.0 M $\mathrm{H_2}$ and 1.0 M $\mathrm{I_2}$, find the equilibrium concentrations.
+
+<Solution>
+
+Let $x$ be the amount of $\mathrm{H_2}$ consumed:
+
+$$
+[\mathrm{H_2}]=[\mathrm{I_2}]=1.0-x,\qquad [\mathrm{HI}]=2x.
+$$
+
+$$
+64=\frac{(2x)^2}{(1.0-x)^2}
+\quad\Longrightarrow\quad
+8=\frac{2x}{1.0-x}.
+$$
+
+Solving: $8(1.0-x)=2x$, so $8=10x$ and $x=0.80$ M.
+
+$$
+[\mathrm{H_2}]=[\mathrm{I_2}]=0.20\ \text{M},\qquad [\mathrm{HI}]=1.6\ \text{M}.
+$$
+
+Check: $(1.6)^2/(0.20)^2=64$, as required.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+When is the small-x approximation justified?
+
+<Hint>Compare x with the initial concentration.</Hint>
+
+<Answer>When K is small and x is less than about 5% of the initial concentration.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why can taking the square root simplify some ICE calculations?
+
+<Hint>Look at the exponents.</Hint>
+
+<Answer>If both numerator and denominator are perfect squares, taking the square root reduces the equation to a linear one.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What should you do after solving for x?
+
+<Hint>Verification step.</Hint>
+
+<Answer>Substitute the concentrations into the K expression to confirm the value.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The small-x approximation always works.">
+It fails when K is not small or the initial concentration is low. Always check the 5% condition.
+</Misconception>
+
+<Misconception claim="x equals the equilibrium concentration of every species.">
+x is the extent of reaction; each concentration changes by a stoichiometric multiple of x.
+</Misconception>
+
+## Mastery check
+
+Set up and solve an unfamiliar ICE problem, apply or reject the small-x approximation appropriately, and verify the answer.

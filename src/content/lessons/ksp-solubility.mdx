@@ -1,0 +1,146 @@
+---
+title: "Solubility Equilibria and Ksp"
+course: ap-chemistry
+unit: "7"
+topics: ["7.12"]
+objectives:
+  - "Write Ksp expressions for sparingly soluble salts."
+  - "Calculate molar solubility from Ksp."
+  - "Predict the effect of a common ion."
+prerequisites:
+  - "Equilibrium expressions"
+  - "Solubility rules"
+essentialQuestion: "How can a tiny solubility be described quantitatively?"
+difficulty: advanced
+order: 67
+masteryCheck: "I can calculate molar solubility from Ksp and predict precipitation or common-ion effects."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 7 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §15.1 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## The solubility product
+
+For a sparingly soluble salt,
+
+$$
+\mathrm{AgCl(s)\rightleftharpoons Ag^+(aq)+Cl^-(aq)},
+$$
+
+the equilibrium expression omits the solid:
+
+$$
+K_{sp}=[\mathrm{Ag^+}][\mathrm{Cl^-}].
+$$
+
+For a salt with formula $\mathrm{M}_m\mathrm{X}_x$:
+
+$$
+K_{sp}=[\mathrm{M}^{n+}]^m[\mathrm{X}^{p-}]^x.
+$$
+
+$K_{sp}$ depends only on temperature.
+
+## Molar solubility
+
+If $s$ is the molar solubility, then for AgCl, $[\mathrm{Ag^+}]=[\mathrm{Cl^-}]=s$, so
+
+$$
+K_{sp}=s^2.
+$$
+
+For $\mathrm{CaF_2}$, $s$ gives $[\mathrm{Ca^{2+}}]=s$ and $[\mathrm{F^-}]=2s$, so
+
+$$
+K_{sp}=s(2s)^2=4s^3.
+$$
+
+## Common ion effect
+
+Adding a soluble salt with an ion in common increases that ion's concentration and shifts the dissolution equilibrium left, lowering solubility. For AgCl in 0.10 M NaCl, $[\mathrm{Cl^-}]\approx0.10$ and
+
+$$
+s=[\mathrm{Ag^+}]=\frac{K_{sp}}{0.10},
+$$
+
+which is much smaller than in pure water.
+
+<Callout type="insight">
+The common ion effect is Le Châtelier's principle applied to dissolution. It also explains why precipitates form when two solutions share a slightly insoluble combination.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** For $\mathrm{CaF_2}$, $K_{sp}=4.0\times10^{-11}$. Find the molar solubility in pure water.
+
+<Solution>
+
+Let $s$ be the molar solubility:
+
+$$
+[\mathrm{Ca^{2+}}]=s,\qquad [\mathrm{F^-}]=2s.
+$$
+
+$$
+K_{sp}=s(2s)^2=4s^3=4.0\times10^{-11}.
+$$
+
+$$
+s^3=1.0\times10^{-11},\qquad s\approx2.2\times10^{-4}\ \text{M}.
+$$
+
+The salt is sparingly soluble, consistent with the small $K_{sp}$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Write $K_{sp}$ for $\mathrm{PbI_2}$.
+
+<Hint>Use the formula stoichiometry.</Hint>
+
+<Answer>$K_{sp}=[\mathrm{Pb^{2+}}][\mathrm{I^-}]^2$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What happens to the solubility of AgCl when NaCl is added?
+
+<Hint>Common ion.</Hint>
+
+<Answer>It decreases; the added chloride shifts dissolution left.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does $K_{sp}$ depend on the amount of solid present?
+
+<Hint>What is omitted from the expression?</Hint>
+
+<Answer>No; the solid is omitted because its activity is constant. $K_{sp}$ depends on temperature.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A small Ksp always means a small molar solubility.">
+Molar solubility depends on the formula stoichiometry. Different salt types cannot be compared by $K_{sp}$ alone.
+</Misconception>
+
+<Misconception claim="Adding more solid increases dissolved concentration at equilibrium.">
+The excess solid does not change the saturated concentration; the solution is already saturated.
+</Misconception>
+
+## Mastery check
+
+Write $K_{sp}$ for an unfamiliar salt, calculate molar solubility, and predict a common-ion effect.

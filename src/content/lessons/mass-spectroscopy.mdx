@@ -1,0 +1,110 @@
+---
+title: "Mass Spectroscopy of Elements"
+course: ap-chemistry
+unit: "1"
+topics: ["1.2"]
+objectives:
+  - "Interpret a mass spectrum of an element."
+  - "Compute average atomic mass from isotopic abundances."
+  - "Explain why isotopic peaks have different intensities."
+prerequisites:
+  - "Atomic structure and isotopes"
+  - "Weighted averages"
+essentialQuestion: "How does a mass spectrum reveal the isotopes that make up an element?"
+difficulty: core
+order: 2
+masteryCheck: "I can read isotopic masses and relative abundances from a spectrum and calculate the average atomic mass."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §2.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## The idea
+
+A mass spectrometer ionizes atoms, accelerates them through electric and magnetic fields, and measures how much each ion mass is present. The result is a **mass spectrum**: peaks at particular mass-to-charge ratios with heights proportional to abundance.
+
+For a pure element, each peak corresponds to an isotope. The tallest peak is the most abundant isotope, not necessarily the one closest to the average atomic mass.
+
+## Average atomic mass
+
+The periodic table reports a weighted average:
+
+$$
+\text{average mass}=\sum_i(\text{fractional abundance}_i)(\text{isotopic mass}_i).
+$$
+
+Abundances must sum to 1. If percentages are given, divide by 100 before multiplying.
+
+<Callout type="insight">
+The average atomic mass is always between the lightest and heaviest isotope masses, and closer to the most abundant one. A calculated value outside that range signals an abundance or arithmetic error.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Magnesium has isotopes at 23.985 u (78.99%), 24.986 u (10.00%), and 25.983 u (11.01%). Calculate its average atomic mass.
+
+<Solution>
+
+$$
+\begin{aligned}
+0.7899(23.985)&=18.946\\
+0.1000(24.986)&=2.499\\
+0.1101(25.983)&=2.861
+\end{aligned}
+$$
+
+Sum: $18.946+2.499+2.861=24.306$ u, which rounds to 24.31 u. The result lies between the lightest and heaviest isotopes and near the dominant peak, as expected.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+An element has two isotopes: 10.01 u (20.0%) and 11.01 u (80.0%). Find the average mass.
+
+<Hint>Use fractions, not percentages.</Hint>
+
+<Answer>$0.200(10.01)+0.800(11.01)=10.81$ u.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does the most abundant isotope usually produce the tallest peak?
+
+<Hint>What does peak height measure?</Hint>
+
+<Answer>The detector counts ions. More abundant isotopes produce more ions at that mass, so their peaks are taller.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Can two different elements have a peak at the same mass-to-charge ratio?
+
+<Hint>Consider isobars and different charge states.</Hint>
+
+<Answer>Yes. Different combinations of neutrons and charge can produce the same mass-to-charge ratio, so spectra must be interpreted with context.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The average atomic mass equals the mass of the most common isotope.">
+It is a weighted average and usually differs slightly from every isotopic mass.
+</Misconception>
+
+<Misconception claim="Peak height is proportional to isotopic mass.">
+Height reflects abundance. Position reflects mass-to-charge ratio.
+</Misconception>
+
+## Mastery check
+
+From an unfamiliar mass spectrum, identify the isotopes, estimate abundances, and compute the average atomic mass with correct significant figures.

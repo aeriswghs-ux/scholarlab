@@ -1,0 +1,114 @@
+---
+title: "Concentration Changes Over Time"
+course: ap-chemistry
+unit: "5"
+topics: ["5.3"]
+objectives:
+  - "Apply integrated rate laws for zero-, first-, and second-order reactions."
+  - "Determine reaction order from graphical data."
+  - "Use half-life for first-order reactions."
+prerequisites:
+  - "Rate laws"
+  - "Logarithms and linear graphs"
+essentialQuestion: "How does concentration decay over time for different reaction orders?"
+difficulty: advanced
+order: 37
+masteryCheck: "I can identify reaction order from a linearized plot and calculate concentration or time using the appropriate integrated rate law."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §12.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## Integrated rate laws
+
+| Order | Rate law | Integrated form | Linear plot |
+|---|---|---|---|
+| 0 | rate $=k$ | $[A]=[A]_0-kt$ | $[A]$ vs. $t$ |
+| 1 | rate $=k[A]$ | $\ln[A]=\ln[A]_0-kt$ | $\ln[A]$ vs. $t$ |
+| 2 | rate $=k[A]^2$ | $\frac{1}{[A]}=\frac{1}{[A]_0}+kt$ | $\frac{1}{[A]}$ vs. $t$ |
+
+The integrated form comes from separating variables and integrating the rate law. The graph that is linear identifies the order.
+
+## Half-life
+
+For a first-order reaction, the half-life is constant:
+
+$$
+t_{1/2}=\frac{\ln2}{k}\approx\frac{0.693}{k}.
+$$
+
+For zero order, $t_{1/2}=[A]_0/(2k)$ and decreases as concentration falls. For second order, $t_{1/2}=1/(k[A]_0)$ and increases as concentration falls.
+
+<Callout type="insight">
+A constant half-life is the fingerprint of first-order kinetics. If successive half-lives grow longer, the reaction is second order; if they shorten, it is zero order.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A first-order reaction has $k=0.020\ \text{s}^{-1}$. Starting from 0.80 M, find the concentration after 50. s.
+
+<Solution>
+
+$$
+\ln[A]=\ln(0.80)-(0.020)(50)
+=-0.223-1.00=-1.223.
+$$
+
+$$
+[A]=e^{-1.223}=0.294\ \text{M}.
+$$
+
+The half-life is $\ln2/0.020\approx34.7$ s, so after 50 s the concentration has fallen by more than one half but less than two, consistent with the result.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Which plot is linear for a second-order reaction?
+
+<Hint>Look at the integrated form.</Hint>
+
+<Answer>$1/[A]$ versus time.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A first-order reaction has a half-life of 20. min. What fraction remains after 60. min?
+
+<Hint>Three half-lives.</Hint>
+
+<Answer>$(1/2)^3=1/8$, or 12.5%.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is the half-life of a zero-order reaction not constant?
+
+<Hint>Look at the integrated form.</Hint>
+
+<Answer>The concentration decreases linearly, so the time to halve depends on the current concentration and gets shorter as the reaction proceeds.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="All half-lives are constant.">
+Only first-order half-lives are constant. Zero- and second-order half-lives depend on concentration.
+</Misconception>
+
+<Misconception claim="A linear concentration–time graph means first order.">
+A linear $[A]$ vs. $t$ graph indicates zero order. First order is linear in $\ln[A]$.
+</Misconception>
+
+## Mastery check
+
+Identify reaction order from a linearized plot, apply the corresponding integrated rate law, and compute a concentration or time.

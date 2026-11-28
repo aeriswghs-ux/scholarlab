@@ -1,0 +1,116 @@
+---
+title: "Enthalpy of Formation"
+course: ap-chemistry
+unit: "6"
+topics: ["6.8"]
+objectives:
+  - "Define standard enthalpy of formation."
+  - "Calculate reaction enthalpy from formation enthalpies."
+  - "Identify elements in their standard states."
+prerequisites:
+  - "Enthalpy of reaction"
+  - "Stoichiometry"
+essentialQuestion: "How can tabulated formation enthalpies predict the heat of any reaction?"
+difficulty: core
+order: 52
+masteryCheck: "I can compute an unfamiliar reaction's standard enthalpy from formation enthalpies, using zero for elements in standard states."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §5.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## Standard enthalpy of formation
+
+The standard enthalpy of formation $\Delta H_f^\circ$ is the enthalpy change when one mole of a compound forms from its elements in their standard states at 1 bar and a specified temperature (usually 298 K).
+
+By definition, $\Delta H_f^\circ=0$ for an element in its standard state: $\mathrm{O_2(g)}$, $\mathrm{N_2(g)}$, $\mathrm{C(graphite)}$, and so on. Allotropes not in the standard state have nonzero formation enthalpies.
+
+## Calculating reaction enthalpy
+
+$$
+\Delta H_{\text{rxn}}^\circ=\sum n\Delta H_f^\circ(\text{products})-\sum m\Delta H_f^\circ(\text{reactants}).
+$$
+
+The coefficients must match the balanced equation. Formation enthalpies are per mole of compound, so multiply by the stoichiometric coefficient.
+
+<Callout type="insight">
+The formula is products minus reactants, not the reverse. Reversing the subtraction flips the sign of the answer, which is the most common error in these calculations.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Calculate $\Delta H^\circ$ for $\mathrm{CH_4+2O_2\rightarrow CO_2+2H_2O(l)}$ using $\Delta H_f^\circ$: $\mathrm{CH_4}=-74.8$, $\mathrm{CO_2}=-393.5$, $\mathrm{H_2O(l)}=-285.8$ kJ/mol.
+
+<Solution>
+
+Products:
+
+$$
+(-393.5)+2(-285.8)=-965.1\ \text{kJ}.
+$$
+
+Reactants:
+
+$$
+(-74.8)+2(0)=-74.8\ \text{kJ}.
+$$
+
+$$
+\Delta H^\circ=-965.1-(-74.8)=-890.3\ \text{kJ}.
+$$
+
+The combustion is strongly exothermic.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+What is $\Delta H_f^\circ$ for $\mathrm{O_2(g)}$?
+
+<Hint>Standard state of an element.</Hint>
+
+<Answer>Zero by definition.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is $\Delta H_f^\circ$ of $\mathrm{O_3(g)}$ not zero?
+
+<Hint>Is ozone the standard state of oxygen?</Hint>
+
+<Answer>Ozone is not the standard-state allotrope; the standard state is $\mathrm{O_2(g)}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does a formation enthalpy depend on how the compound is made?
+
+<Hint>What does "formation from elements" fix?</Hint>
+
+<Answer>No; it is defined for formation from elements in their standard states, so the pathway is fixed.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="All elemental formation enthalpies are zero.">
+Only elements in their standard states are zero. Diamond, ozone, and other allotropes are nonzero.
+</Misconception>
+
+<Misconception claim="Formation enthalpies can be added without multiplying by coefficients.">
+Each value is per mole of compound, so the balanced coefficients must multiply them.
+</Misconception>
+
+## Mastery check
+
+Compute a reaction enthalpy from formation data, correctly handling coefficients and elements in standard states.

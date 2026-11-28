@@ -1,0 +1,120 @@
+---
+title: "Absolute Entropy and Standard Entropy"
+course: ap-chemistry
+unit: "9"
+topics: ["9.2"]
+objectives:
+  - "State the third law of thermodynamics."
+  - "Use standard molar entropies to calculate ΔS°rxn."
+  - "Explain why absolute entropies can be tabulated."
+prerequisites:
+  - "Entropy"
+  - "Stoichiometry"
+essentialQuestion: "Why can entropy have an absolute zero while enthalpy cannot?"
+difficulty: core
+order: 75
+masteryCheck: "I can calculate ΔS° for an unfamiliar reaction from standard molar entropies."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §16.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## The third law
+
+The third law of thermodynamics states that the entropy of a perfect crystal at absolute zero is zero. There is only one microstate, so
+
+$$
+S=0\quad\text{at }T=0\ \text{K}.
+$$
+
+Because entropy has a true zero, absolute molar entropies $S^\circ$ can be measured and tabulated. Enthalpy has no known absolute zero, so only enthalpy changes are tabulated.
+
+## Standard entropy of reaction
+
+$$
+\Delta S_{\text{rxn}}^\circ=\sum nS^\circ(\text{products})-\sum mS^\circ(\text{reactants}).
+$$
+
+Standard molar entropies are always positive for substances above 0 K. Values generally increase from solid to liquid to gas and with molecular complexity.
+
+<Callout type="insight">
+Unlike formation enthalpies, standard entropies of elements are not zero at 298 K. Only at 0 K is the entropy of a perfect crystal zero.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Calculate $\Delta S^\circ$ for $\mathrm{N_2(g)+3H_2(g)\rightarrow 2NH_3(g)}$ using $S^\circ$: $\mathrm{N_2}=191.6$, $\mathrm{H_2}=130.7$, $\mathrm{NH_3}=192.8$ J/(mol·K).
+
+<Solution>
+
+Products:
+
+$$
+2(192.8)=385.6\ \text{J/K}.
+$$
+
+Reactants:
+
+$$
+191.6+3(130.7)=191.6+392.1=583.7\ \text{J/K}.
+$$
+
+$$
+\Delta S^\circ=385.6-583.7=-198.1\ \text{J/K}.
+$$
+
+The entropy decreases because four moles of gas become two.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+What is the entropy of a perfect crystal at 0 K?
+
+<Hint>Third law.</Hint>
+
+<Answer>Zero.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why are standard molar entropies always positive at 298 K?
+
+<Hint>What does any accessible microstate imply?</Hint>
+
+<Answer>Above absolute zero, particles have multiple accessible arrangements, so entropy is greater than zero.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Predict the sign of $\Delta S^\circ$ for a reaction that converts 2 mol gas into 1 mol gas.
+
+<Hint>Count gas moles.</Hint>
+
+<Answer>Negative; fewer gas moles means fewer microstates.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Standard entropies of elements are zero.">
+They are nonzero at 298 K. Only at 0 K is a perfect crystal's entropy zero.
+</Misconception>
+
+<Misconception claim="ΔS° can be negative only if the reaction is nonspontaneous.">
+$\Delta S^\circ$ describes the system; spontaneity depends on the universe, including the surroundings.
+</Misconception>
+
+## Mastery check
+
+Calculate $\Delta S^\circ$ for an unfamiliar reaction and explain the third-law basis for absolute entropies.

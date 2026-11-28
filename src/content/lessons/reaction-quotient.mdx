@@ -1,0 +1,140 @@
+---
+title: "Reaction Quotient and Equilibrium Constant"
+course: ap-chemistry
+unit: "7"
+topics: ["7.3"]
+objectives:
+  - "Write equilibrium constant expressions for homogeneous and heterogeneous reactions."
+  - "Omit pure solids and liquids correctly."
+  - "Use Kc and Kp appropriately."
+prerequisites:
+  - "Equilibrium"
+  - "Concentration and partial pressure"
+essentialQuestion: "Which species belong in an equilibrium expression?"
+difficulty: core
+order: 58
+masteryCheck: "I can write a correct K expression for an unfamiliar reaction, including heterogeneous systems."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 7 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §13.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## The equilibrium expression
+
+For
+
+$$
+aA+bB\rightleftharpoons cC+dD,
+$$
+
+the equilibrium constant in concentration units is
+
+$$
+K_c=\frac{[C]^c[D]^d}{[A]^a[B]^b}.
+$$
+
+Products appear in the numerator, reactants in the denominator, each raised to its stoichiometric coefficient.
+
+## Heterogeneous equilibria
+
+Pure solids and pure liquids are omitted because their concentrations are constant (their activity is 1). For
+
+$$
+\mathrm{CaCO_3(s)\rightleftharpoons CaO(s)+CO_2(g)},
+$$
+
+the equilibrium expression is simply
+
+$$
+K_c=[\mathrm{CO_2}].
+$$
+
+Gases and dissolved species are included; solids and liquids are not.
+
+## Kp
+
+For gas-phase reactions, partial pressures can be used:
+
+$$
+K_p=\frac{(P_C)^c(P_D)^d}{(P_A)^a(P_B)^b}.
+$$
+
+The two constants are related by
+
+$$
+K_p=K_c(RT)^{\Delta n},
+$$
+
+where $\Delta n$ is the change in moles of gas.
+
+<Callout type="insight">
+The most common equilibrium-expression error is including a solid or liquid. If a species is pure and condensed, its concentration cannot change, so it cannot appear in the ratio.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Write $K_c$ for $\mathrm{Fe_3O_4(s)+4H_2(g)\rightleftharpoons 3Fe(s)+4H_2O(g)}$.
+
+<Solution>
+
+Solids $\mathrm{Fe_3O_4}$ and Fe are omitted. Only gases remain:
+
+$$
+K_c=\frac{[\mathrm{H_2O}]^4}{[\mathrm{H_2}]^4}.
+$$
+
+The exponents are the stoichiometric coefficients, and the solid phases do not appear.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Write $K_c$ for $\mathrm{N_2(g)+3H_2(g)\rightleftharpoons 2NH_3(g)}$.
+
+<Hint>Products over reactants, coefficients as exponents.</Hint>
+
+<Answer>$K_c=\dfrac{[\mathrm{NH_3}]^2}{[\mathrm{N_2}][\mathrm{H_2}]^3}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is pure water omitted from an equilibrium expression in aqueous solution?
+
+<Hint>What is its concentration?</Hint>
+
+<Answer>Its concentration is essentially constant and incorporated into $K$; it is the solvent and its activity is 1 by convention.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What is $\Delta n$ for the ammonia synthesis?
+
+<Hint>Moles of gaseous products minus gaseous reactants.</Hint>
+
+<Answer>$2-4=-2$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Solids are included because they have a concentration.">
+Their concentration is constant, so it is absorbed into the constant and omitted.
+</Misconception>
+
+<Misconception claim="K depends on the initial concentrations.">
+At a given temperature, $K$ is fixed. Initial concentrations affect the equilibrium position but not the constant.
+</Misconception>
+
+## Mastery check
+
+Write equilibrium expressions for unfamiliar homogeneous and heterogeneous reactions, omitting pure condensed phases and using correct exponents.

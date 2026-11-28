@@ -1,0 +1,118 @@
+---
+title: "Gibbs Free Energy"
+course: ap-chemistry
+unit: "6"
+topics: ["6.11"]
+objectives:
+  - "Calculate Gibbs free energy change from enthalpy and entropy."
+  - "Determine spontaneity from the sign of ΔG."
+  - "Predict how temperature affects favorability."
+prerequisites:
+  - "Enthalpy"
+  - "Entropy"
+essentialQuestion: "How do enthalpy and entropy combine to decide whether a reaction is spontaneous?"
+difficulty: core
+order: 55
+masteryCheck: "I can compute ΔG, classify a reaction as spontaneous or nonspontaneous, and find the temperature at which the sign changes."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §16.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## The definition
+
+$$
+\Delta G=\Delta H-T\Delta S
+$$
+
+where $T$ is in kelvin. $\Delta G$ combines the enthalpy change (heat) and the entropy change (dispersal) into a single criterion for spontaneity at constant temperature and pressure.
+
+- $\Delta G<0$: spontaneous in the forward direction.
+- $\Delta G=0$: at equilibrium.
+- $\Delta G>0$: nonspontaneous in the forward direction; the reverse is spontaneous.
+
+## Temperature dependence
+
+| $\Delta H$ | $\Delta S$ | Favorability |
+|---|---|---|
+| negative | positive | spontaneous at all temperatures |
+| positive | negative | nonspontaneous at all temperatures |
+| negative | negative | spontaneous at low temperature |
+| positive | positive | spontaneous at high temperature |
+
+The crossover temperature is found by setting $\Delta G=0$:
+
+$$
+T=\frac{\Delta H}{\Delta S}.
+$$
+
+<Callout type="insight">
+Spontaneity does not mean fast. A spontaneous reaction can be kinetically hindered by a large activation energy. Thermodynamics says whether a process can proceed, not how quickly.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** For a reaction with $\Delta H=+50.0$ kJ and $\Delta S=+100$ J/K, find the temperature above which it becomes spontaneous.
+
+<Solution>
+
+Convert entropy to kJ/K: $0.100$ kJ/K. Set $\Delta G=0$:
+
+$$
+T=\frac{50.0}{0.100}=500\ \text{K}.
+$$
+
+Above 500 K, $T\Delta S$ exceeds $\Delta H$, so $\Delta G<0$ and the reaction is spontaneous. Below 500 K, it is nonspontaneous.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+If $\Delta H<0$ and $\Delta S>0$, is the reaction spontaneous at all temperatures?
+
+<Hint>Evaluate both terms in $\Delta G$.</Hint>
+
+<Answer>Yes; both contributions favor spontaneity.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What does $\Delta G=0$ signify?
+
+<Hint>Think about equilibrium.</Hint>
+
+<Answer>The system is at equilibrium; the forward and reverse processes are balanced.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why must temperature be in kelvin in $\Delta G=\Delta H-T\Delta S$?
+
+<Hint>What happens at negative Celsius temperatures?</Hint>
+
+<Answer>Kelvin is absolute; using Celsius could make the $T\Delta S$ term negative or zero incorrectly.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A spontaneous reaction is fast.">
+Spontaneity is thermodynamic. Kinetics determines speed, and a spontaneous reaction may be very slow.
+</Misconception>
+
+<Misconception claim="ΔG is constant at all temperatures.">
+$\Delta G$ depends on temperature through the $T\Delta S$ term, even when $\Delta H$ and $\Delta S$ are approximately constant.
+</Misconception>
+
+## Mastery check
+
+Calculate $\Delta G$ for an unfamiliar reaction, determine spontaneity, and find the crossover temperature when the signs of $\Delta H$ and $\Delta S$ oppose.

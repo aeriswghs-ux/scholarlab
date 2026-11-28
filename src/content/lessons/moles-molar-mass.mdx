@@ -1,0 +1,116 @@
+---
+title: "Moles and Molar Mass"
+course: ap-chemistry
+unit: "1"
+topics: ["1.1"]
+objectives:
+  - "Convert among mass, moles, and number of particles."
+  - "Compute molar mass from a chemical formula."
+  - "Use Avogadro's number in multi-step calculations."
+prerequisites:
+  - "Chemical formulas and subscripts"
+  - "Dimensional analysis"
+essentialQuestion: "Why do chemists count particles in moles rather than individually?"
+difficulty: core
+order: 1
+masteryCheck: "I can convert a given mass of an unfamiliar compound to moles and to formula units, showing unit cancellation."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §3.1 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## The idea
+
+A **mole** is a counting unit: $6.022\times10^{23}$ particles. The number is chosen so that one mole of a substance has a mass in grams numerically equal to its formula mass in atomic mass units. That bridge is what makes laboratory masses usable in chemistry.
+
+<Def term="Molar mass">
+  The mass of one mole of a substance, in grams per mole. For a compound, sum the atomic masses of every atom in the formula.
+</Def>
+
+## The three-way conversion
+
+$$
+n=\frac{m}{M}, \qquad N=nN_A
+$$
+
+where $m$ is mass in grams, $M$ is molar mass in g/mol, $N$ is the number of particles, and $N_A=6.022\times10^{23}\ \text{mol}^{-1}$.
+
+Molar mass of a compound comes from its formula. For $\mathrm{CaCO_3}$:
+
+$$
+M=40.08+12.01+3(16.00)=100.09\ \text{g/mol}.
+$$
+
+<Callout type="insight">
+Always cancel units explicitly. A conversion that ends with grams where moles were requested is wrong before any arithmetic is checked.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** How many moles and how many formula units are in 25.0 g of $\mathrm{CaCO_3}$?
+
+<Solution>
+
+$$
+n=\frac{25.0\ \text{g}}{100.09\ \text{g/mol}}=0.250\ \text{mol}.
+$$
+
+$$
+N=(0.250\ \text{mol})(6.022\times10^{23}\ \text{mol}^{-1})=1.51\times10^{23}.
+$$
+
+The answer has three significant figures, matching the given mass.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Find the molar mass of $\mathrm{H_2SO_4}$.
+
+<Hint>Two H, one S, four O.</Hint>
+
+<Answer>$2(1.008)+32.06+4(16.00)=98.08\ \text{g/mol}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+How many moles are in 4.00 g of $\mathrm{NaOH}$?
+
+<Hint>$M=40.00$ g/mol.</Hint>
+
+<Answer>$0.100$ mol.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+How many oxygen atoms are in 0.50 mol of $\mathrm{O_2}$?
+
+<Hint>Each molecule has two oxygen atoms.</Hint>
+
+<Answer>$0.50\times6.022\times10^{23}\times2=6.02\times10^{23}$ atoms.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A mole is a unit of mass.">
+It is a count. Molar mass connects the count to mass.
+</Misconception>
+
+<Misconception claim="The molar mass of O_2 is 16 g/mol.">
+It is 32 g/mol because the molecule has two oxygen atoms.
+</Misconception>
+
+## Mastery check
+
+Given an unfamiliar formula and mass, compute molar mass, moles, and formula units, and justify each conversion with units.

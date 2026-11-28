@@ -1,0 +1,115 @@
+---
+title: "Buffers"
+course: ap-chemistry
+unit: "8"
+topics: ["8.4"]
+objectives:
+  - "Explain how a buffer resists pH change."
+  - "Use the Henderson–Hasselbalch equation."
+  - "Describe buffer capacity and range."
+prerequisites:
+  - "Weak acids and bases"
+  - "Le Châtelier's principle"
+essentialQuestion: "How can a solution absorb added acid or base with little pH change?"
+difficulty: advanced
+order: 71
+masteryCheck: "I can calculate the pH of an unfamiliar buffer and explain its capacity and effective range."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 8 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §14.6 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## What a buffer is
+
+A buffer is a solution containing a weak acid and its conjugate base in appreciable amounts, or a weak base and its conjugate acid. Added $\mathrm{H_3O^+}$ is neutralized by the conjugate base; added $\mathrm{OH^-}$ is neutralized by the weak acid. The pH changes only slightly.
+
+## Henderson–Hasselbalch
+
+For a weak acid buffer:
+
+$$
+\mathrm{pH}=\mathrm{p}K_a+\log\frac{[\mathrm{A^-}]}{[\mathrm{HA}]}.
+$$
+
+The buffer is most effective when $[\mathrm{A^-}]\approx[\mathrm{HA}]$, giving $\mathrm{pH}\approx\mathrm{p}K_a$. A useful buffer range is roughly $\mathrm{p}K_a\pm1$.
+
+## Capacity
+
+Buffer capacity is the amount of acid or base a buffer can neutralize before the pH changes significantly. It depends on the absolute concentrations of the buffer components, not just their ratio. A buffer with 1.0 M of each component has more capacity than one with 0.10 M of each at the same pH.
+
+<Callout type="insight">
+Diluting a buffer changes the concentrations of both components proportionally, so the ratio and therefore the pH stay nearly the same, while the capacity decreases.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A buffer contains 0.20 M acetic acid and 0.30 M sodium acetate. For acetic acid, $\mathrm{p}K_a=4.74$. Find the pH.
+
+<Solution>
+
+$$
+\mathrm{pH}=4.74+\log\frac{0.30}{0.20}
+=4.74+\log(1.5).
+$$
+
+$$
+\log(1.5)=0.176,
+\qquad
+\mathrm{pH}=4.74+0.18=4.92.
+$$
+
+The pH is slightly above $\mathrm{p}K_a$ because the conjugate base is in excess.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+What two components make an acidic buffer?
+
+<Hint>One is a weak acid.</Hint>
+
+<Answer>A weak acid and its conjugate base, often supplied as a salt.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+At what ratio is a buffer most effective?
+
+<Hint>Look at the log term.</Hint>
+
+<Answer>When $[\mathrm{A^-}]=[\mathrm{HA}]$, so $\mathrm{pH}=\mathrm{p}K_a$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does diluting a buffer change its pH substantially?
+
+<Hint>What happens to the ratio?</Hint>
+
+<Answer>No; both concentrations fall proportionally, so the ratio and pH remain nearly unchanged, though capacity decreases.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Any mixture of a weak acid and a strong base is a buffer.">
+A buffer requires appreciable amounts of both members of the conjugate pair. Adding strong base until one is consumed destroys buffering.
+</Misconception>
+
+<Misconception claim="A buffer keeps pH exactly constant.">
+It resists change; the pH still shifts slightly, and the buffer can be overwhelmed.
+</Misconception>
+
+## Mastery check
+
+Calculate an unfamiliar buffer's pH, identify its effective range, and explain capacity and dilution effects.

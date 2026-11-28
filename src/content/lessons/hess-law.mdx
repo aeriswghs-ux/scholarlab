@@ -1,0 +1,130 @@
+---
+title: "Hess's Law"
+course: ap-chemistry
+unit: "6"
+topics: ["6.9"]
+objectives:
+  - "State Hess's law and explain why enthalpy is a state function."
+  - "Combine reactions to find an unknown enthalpy change."
+  - "Reverse and scale reactions correctly."
+prerequisites:
+  - "Enthalpy of reaction"
+  - "Balancing equations"
+essentialQuestion: "Why does the route between reactants and products not matter for enthalpy?"
+difficulty: core
+order: 53
+masteryCheck: "I can combine unfamiliar reactions using Hess's law, adjusting signs and coefficients correctly."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §5.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## The law
+
+Enthalpy is a **state function**: its change depends only on the initial and final states, not on the pathway. Hess's law states that if a reaction can be written as the sum of several steps, its enthalpy change is the sum of the steps' enthalpy changes.
+
+$$
+\Delta H_{\text{overall}}=\Delta H_1+\Delta H_2+\cdots
+$$
+
+This lets us calculate enthalpies that are difficult to measure directly, such as the formation of carbon monoxide from graphite and oxygen.
+
+## Rules for combining
+
+- **Reverse** a reaction: change the sign of $\Delta H$.
+- **Multiply** a reaction: multiply $\Delta H$ by the same factor.
+- **Add** reactions: cancel species that appear on both sides and add the enthalpies.
+
+<Callout type="insight">
+Hess's law works because enthalpy is a state function. If the pathway mattered, the sum of steps would depend on which steps were chosen, and the law would fail.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find $\Delta H$ for $\mathrm{C(s)+\tfrac12O_2(g)\rightarrow CO(g)}$ given:
+
+$$
+\mathrm{C(s)+O_2(g)\rightarrow CO_2(g)},\quad \Delta H_1=-393.5\ \text{kJ},
+$$
+
+$$
+\mathrm{CO(g)+\tfrac12O_2(g)\rightarrow CO_2(g)},\quad \Delta H_2=-283.0\ \text{kJ}.
+$$
+
+<Solution>
+
+Reverse the second reaction so CO appears as a product:
+
+$$
+\mathrm{CO_2(g)\rightarrow CO(g)+\tfrac12O_2(g)},\quad \Delta H=-(-283.0)=+283.0\ \text{kJ}.
+$$
+
+Add to the first:
+
+$$
+\mathrm{C(s)+O_2(g)+CO_2(g)\rightarrow CO_2(g)+CO(g)+\tfrac12O_2(g)}.
+$$
+
+Cancel $\mathrm{CO_2}$ and $\tfrac12\mathrm{O_2}$:
+
+$$
+\mathrm{C(s)+\tfrac12O_2(g)\rightarrow CO(g)}.
+$$
+
+$$
+\Delta H=-393.5+283.0=-110.5\ \text{kJ}.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+If a reaction is doubled, what happens to $\Delta H$?
+
+<Hint>Enthalpy is extensive.</Hint>
+
+<Answer>It doubles.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why can intermediate species cancel in Hess's law?
+
+<Hint>They appear on both sides.</Hint>
+
+<Answer>They are produced and consumed along the pathway, so they do not appear in the net reaction.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What property of enthalpy makes Hess's law valid?
+
+<Hint>Path independence.</Hint>
+
+<Answer>Enthalpy is a state function; its change depends only on initial and final states.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Hess's law requires the steps to be physically realized.">
+The steps are a bookkeeping device. Any combination that sums to the target reaction is valid.
+</Misconception>
+
+<Misconception claim="Reversing a reaction leaves ΔH unchanged.">
+Reversing changes the sign of $\Delta H$.
+</Misconception>
+
+## Mastery check
+
+Combine unfamiliar reactions to obtain a target equation, adjusting signs and coefficients, and verify the cancellation of intermediates.

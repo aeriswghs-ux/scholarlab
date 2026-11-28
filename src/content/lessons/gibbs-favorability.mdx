@@ -1,0 +1,113 @@
+---
+title: "Gibbs Free Energy and Favorability"
+course: ap-chemistry
+unit: "9"
+topics: ["9.3"]
+objectives:
+  - "Calculate ΔG° from standard enthalpy and entropy data."
+  - "Predict favorability from the signs of ΔH and ΔS."
+  - "Explain the temperature threshold for a sign change."
+prerequisites:
+  - "Gibbs free energy"
+  - "Standard entropy"
+essentialQuestion: "How do enthalpy and entropy trade off as temperature changes?"
+difficulty: advanced
+order: 76
+masteryCheck: "I can compute ΔG° for an unfamiliar reaction and predict how favorability changes with temperature."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §16.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## Standard free energy change
+
+$$
+\Delta G^\circ=\Delta H^\circ-T\Delta S^\circ.
+$$
+
+A negative $\Delta G^\circ$ means the reaction is thermodynamically favorable under standard conditions. Standard conditions mean 1 bar for gases, 1 M for solutes, and pure solids and liquids, usually at 298 K.
+
+## The four cases
+
+- $\Delta H^\circ<0$, $\Delta S^\circ>0$: favorable at all temperatures.
+- $\Delta H^\circ>0$, $\Delta S^\circ<0$: unfavorable at all temperatures.
+- $\Delta H^\circ<0$, $\Delta S^\circ<0$: favorable at low $T$, unfavorable at high $T$.
+- $\Delta H^\circ>0$, $\Delta S^\circ>0$: favorable at high $T$, unfavorable at low $T$.
+
+The threshold is $T=\Delta H^\circ/\Delta S^\circ$. The sign of $\Delta G^\circ$ flips there.
+
+<Callout type="insight">
+$\Delta G^\circ$ applies to standard conditions. Actual favorability depends on the reaction quotient:
+$$
+\Delta G=\Delta G^\circ+RT\ln Q.
+$$
+A reaction with positive $\Delta G^\circ$ can still proceed if $Q$ is small enough.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** For a reaction, $\Delta H^\circ=+120$ kJ and $\Delta S^\circ=+300$ J/K. Find the temperature above which it is favorable.
+
+<Solution>
+
+Convert: $\Delta S^\circ=0.300$ kJ/K.
+
+$$
+T=\frac{120}{0.300}=400\ \text{K}.
+$$
+
+Above 400 K, $T\Delta S^\circ$ exceeds $\Delta H^\circ$, so $\Delta G^\circ<0$ and the reaction is favorable. Below 400 K, it is unfavorable.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+If both $\Delta H^\circ$ and $\Delta S^\circ$ are negative, when is the reaction favorable?
+
+<Hint>Which temperature makes the entropy term small?</Hint>
+
+<Answer>At low temperature, where the negative enthalpy term dominates.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What is the sign of $\Delta G^\circ$ at the threshold temperature?
+
+<Hint>Set the equation to zero.</Hint>
+
+<Answer>Zero; the two contributions balance.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does a positive $\Delta G^\circ$ mean the reaction can never occur?
+
+<Hint>Consider nonstandard conditions.</Hint>
+
+<Answer>No; changing concentrations or coupling with another reaction can make the actual $\Delta G$ negative.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="ΔG° tells us the rate.">
+It tells favorability, not speed. Kinetics can prevent a favorable reaction from occurring quickly.
+</Misconception>
+
+<Misconception claim="A reaction with ΔG°>0 cannot proceed at all.">
+Nonstandard conditions or coupling can drive it; $\Delta G$, not $\Delta G^\circ$, governs the actual direction.
+</Misconception>
+
+## Mastery check
+
+Calculate $\Delta G^\circ$ from thermochemical data, determine the favorable temperature range, and distinguish standard from actual conditions.

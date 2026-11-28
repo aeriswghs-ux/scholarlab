@@ -1,0 +1,123 @@
+---
+title: "The Nernst Equation"
+course: ap-chemistry
+unit: "9"
+topics: ["9.9"]
+objectives:
+  - "Use the Nernst equation for nonstandard cell potentials."
+  - "Calculate cell potential from concentrations."
+  - "Explain concentration cells."
+prerequisites:
+  - "Cell potential and free energy"
+  - "Reaction quotient"
+essentialQuestion: "How does changing concentration change a cell's voltage?"
+difficulty: advanced
+order: 82
+masteryCheck: "I can calculate a nonstandard cell potential and explain the operation of an unfamiliar concentration cell."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §17.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## The equation
+
+Cell potential depends on concentrations through the reaction quotient:
+
+$$
+E_{\text{cell}}=E^\circ_{\text{cell}}-\frac{RT}{nF}\ln Q.
+$$
+
+At 25 °C, this simplifies to
+
+$$
+E_{\text{cell}}=E^\circ_{\text{cell}}-\frac{0.0592}{n}\log Q.
+$$
+
+As the reaction proceeds, $Q$ increases toward $K$, and $E_{\text{cell}}$ falls toward zero. At equilibrium, $E_{\text{cell}}=0$.
+
+## Concentration cells
+
+A concentration cell has identical electrodes and solutions differing only in concentration. Then $E^\circ_{\text{cell}}=0$, and the entire potential comes from the concentration difference:
+
+$$
+E_{\text{cell}}=-\frac{0.0592}{n}\log Q.
+$$
+
+The cell runs in the direction that equalizes the concentrations.
+
+<Callout type="insight">
+A battery is "dead" when $E_{\text{cell}}=0$, which occurs at equilibrium ($Q=K$), not necessarily when all reactants are consumed. Some voltage remains until the concentrations reach the equilibrium ratio.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** For a cell with $E^\circ_{\text{cell}}=1.10$ V, $n=2$, and $Q=0.010$, find $E_{\text{cell}}$ at 25 °C.
+
+<Solution>
+
+$$
+E=1.10-\frac{0.0592}{2}\log(0.010).
+$$
+
+$$
+\log(0.010)=-2,
+\qquad
+E=1.10-\frac{0.0592}{2}(-2)
+=1.10+0.0592=1.16\ \text{V}.
+$$
+
+Because $Q<K$, the cell potential is slightly above the standard value, reflecting the driving force toward products.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+What is $E_{\text{cell}}$ at equilibrium?
+
+<Hint>What happens to the driving force?</Hint>
+
+<Answer>Zero.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+In a concentration cell, what is $E^\circ_{\text{cell}}$?
+
+<Hint>The electrodes are identical.</Hint>
+
+<Answer>Zero; the potential arises only from the concentration difference.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+As products accumulate, does $E_{\text{cell}}$ rise or fall?
+
+<Hint>Track Q.</Hint>
+
+<Answer>It falls, because $Q$ increases and the logarithmic term becomes more positive.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Cell potential is constant until the reactants run out.">
+It changes continuously with concentration and reaches zero at equilibrium.
+</Misconception>
+
+<Misconception claim="The Nernst equation applies only at standard conditions.">
+It corrects for nonstandard conditions; standard conditions are the special case $Q=1$.
+</Misconception>
+
+## Mastery check
+
+Apply the Nernst equation to an unfamiliar cell, compute a nonstandard potential, and explain concentration-cell behavior.

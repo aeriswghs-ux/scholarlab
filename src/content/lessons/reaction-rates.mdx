@@ -1,0 +1,115 @@
+---
+title: "Reaction Rates"
+course: ap-chemistry
+unit: "5"
+topics: ["5.1"]
+objectives:
+  - "Express reaction rate in terms of concentration changes."
+  - "Relate rates of consumption and formation using coefficients."
+  - "Distinguish average from instantaneous rate."
+prerequisites:
+  - "Stoichiometry"
+  - "Molarity"
+essentialQuestion: "How fast does a reaction proceed, and how is that speed measured?"
+difficulty: core
+order: 35
+masteryCheck: "I can compute a rate from concentration data and convert between rates of different species using coefficients."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §12.1 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## Defining rate
+
+For a reaction $aA+bB\rightarrow cC+dD$, the rate is
+
+$$
+\text{rate}=-\frac{1}{a}\frac{\Delta[A]}{\Delta t}
+=-\frac{1}{b}\frac{\Delta[B]}{\Delta t}
+=\frac{1}{c}\frac{\Delta[C]}{\Delta t}
+=\frac{1}{d}\frac{\Delta[D]}{\Delta t}.
+$$
+
+Reactants have negative concentration changes, so a minus sign makes the rate positive. Dividing by the coefficient puts every species on the same molar basis.
+
+## Average and instantaneous rate
+
+- **Average rate** over an interval uses $\Delta[\ ]/\Delta t$.
+- **Instantaneous rate** is the slope of the tangent to a concentration–time curve at one moment.
+
+Instantaneous rates are usually obtained from a graph or from a rate law, not from a single pair of data points.
+
+<Callout type="insight">
+Rates depend on the species chosen unless you divide by the stoichiometric coefficient. Quoting "the rate of the reaction" requires the normalized definition.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** For $\mathrm{2N_2O_5\rightarrow 4NO_2+O_2}$, the concentration of $\mathrm{N_2O_5}$ falls from 0.100 M to 0.070 M in 50.0 s. Find the average rate of reaction.
+
+<Solution>
+
+$$
+\Delta[\mathrm{N_2O_5}]=0.070-0.100=-0.030\ \text{M}.
+$$
+
+$$
+\text{rate}=-\frac{1}{2}\frac{-0.030}{50.0}
+=\frac{0.030}{100}=3.0\times10^{-4}\ \text{M/s}.
+$$
+
+The rate of $\mathrm{O_2}$ formation is the same value; the rate of $\mathrm{NO_2}$ formation is twice as large because of its coefficient.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+For $\mathrm{A\rightarrow 2B}$, if A disappears at 0.10 M/s, how fast does B appear?
+
+<Hint>Use the coefficient ratio.</Hint>
+
+<Answer>0.20 M/s.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is a negative sign used for reactants?
+
+<Hint>What is the sign of $\Delta[A]$?</Hint>
+
+<Answer>Reactant concentration decreases, so $\Delta[A]$ is negative. The minus sign makes the rate positive.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+How is instantaneous rate found from a graph?
+
+<Hint>Think tangent.</Hint>
+
+<Answer>As the slope of the tangent to the concentration–time curve at that time.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The rate of a reaction is the same as the rate of disappearance of any reactant.">
+Only after dividing by the stoichiometric coefficient are the rates equal.
+</Misconception>
+
+<Misconception claim="Average and instantaneous rates are always equal.">
+They differ whenever the rate changes over time, which is typical as reactants are consumed.
+</Misconception>
+
+## Mastery check
+
+Compute reaction rates from concentration data, normalize by coefficients, and distinguish average from instantaneous rates.

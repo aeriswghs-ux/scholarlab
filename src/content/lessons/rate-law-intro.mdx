@@ -1,0 +1,127 @@
+---
+title: "Introduction to Rate Law"
+course: ap-chemistry
+unit: "5"
+topics: ["5.2"]
+objectives:
+  - "Write a rate law from experimental data."
+  - "Determine reaction orders using the method of initial rates."
+  - "Determine the units of the rate constant."
+prerequisites:
+  - "Reaction rates"
+  - "Ratio and proportion"
+essentialQuestion: "How does the rate depend on the concentrations of reactants?"
+difficulty: core
+order: 36
+masteryCheck: "I can determine reaction orders from initial-rate data and write the complete rate law with units for k."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §12.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## The rate law
+
+For a reaction involving reactants A and B,
+
+$$
+\text{rate}=k[A]^m[B]^n.
+$$
+
+The exponents $m$ and $n$ are the **reaction orders** with respect to each reactant. They are determined experimentally and are not generally the stoichiometric coefficients. The overall order is $m+n$.
+
+The rate constant $k$ depends on temperature and the presence of a catalyst, not on concentrations.
+
+## Method of initial rates
+
+Compare experiments in which only one concentration changes:
+
+$$
+\frac{\text{rate}_2}{\text{rate}_1}
+=\left(\frac{[A]_2}{[A]_1}\right)^m.
+$$
+
+Solve for $m$ by logarithms or by inspection. If doubling $[A]$ doubles the rate, $m=1$. If it quadruples the rate, $m=2$. If the rate is unchanged, $m=0$.
+
+## Units of k
+
+The units depend on the overall order:
+
+- zero order: M/s;
+- first order: s$^{-1}$;
+- second order: M$^{-1}$s$^{-1}$.
+
+<Callout type="insight">
+Rate laws are empirical. A balanced equation such as $2A+B\rightarrow C$ does not imply rate $=k[A]^2[B]$; only experiment decides the orders.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Doubling $[A]$ doubles the rate; doubling $[B]$ quadruples the rate. Write the rate law and find the units of $k$.
+
+<Solution>
+
+Doubling A doubles the rate, so the order in A is 1. Doubling B quadruples the rate, so the order in B is 2. The overall order is 3.
+
+$$
+\text{rate}=k[A][B]^2.
+$$
+
+For a third-order reaction, the rate has units M/s and $[A][B]^2$ has units M³, so $k$ has units
+
+$$
+\frac{\text{M/s}}{\text{M}^3}=\text{M}^{-2}\text{s}^{-1}.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+If doubling $[A]$ leaves the rate unchanged, what is the order in A?
+
+<Hint>Compare the rate ratio.</Hint>
+
+<Answer>Zero order.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+For rate $=k[A]^2$, what are the units of $k$?
+
+<Hint>Solve M/s = k·M².</Hint>
+
+<Answer>$\text{M}^{-1}\text{s}^{-1}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why can reaction orders be fractional?
+
+<Hint>Consider multistep mechanisms.</Hint>
+
+<Answer>Overall rate laws can arise from complex mechanisms, producing non-integer orders that reflect the rate-determining steps.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Reaction orders equal the coefficients in the balanced equation.">
+They are experimental quantities and often differ from the coefficients.
+</Misconception>
+
+<Misconception claim="k changes when concentration changes.">
+At fixed temperature, $k$ is constant. It changes with temperature or catalysts.
+</Misconception>
+
+## Mastery check
+
+Determine reaction orders from initial-rate data, write the rate law, and calculate the units of $k$.

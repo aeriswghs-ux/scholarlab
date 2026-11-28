@@ -1,0 +1,120 @@
+---
+title: "Free Energy and Equilibrium"
+course: ap-chemistry
+unit: "9"
+topics: ["9.5"]
+objectives:
+  - "Relate ΔG° to the equilibrium constant."
+  - "Calculate K from ΔG° and vice versa."
+  - "Interpret the direction of reaction from ΔG and Q."
+prerequisites:
+  - "Gibbs free energy"
+  - "Equilibrium constant"
+essentialQuestion: "How does thermodynamics connect to the position of equilibrium?"
+difficulty: advanced
+order: 78
+masteryCheck: "I can convert between ΔG° and K for an unfamiliar reaction and predict the direction from ΔG and Q."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §16.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## The bridge equation
+
+$$
+\Delta G^\circ=-RT\ln K.
+$$
+
+This connects thermodynamics to equilibrium. For a reaction at any composition,
+
+$$
+\Delta G=\Delta G^\circ+RT\ln Q.
+$$
+
+At equilibrium, $\Delta G=0$ and $Q=K$, which gives the bridge equation.
+
+## Interpreting the signs
+
+- $\Delta G^\circ<0$ implies $K>1$: products favored at equilibrium.
+- $\Delta G^\circ=0$ implies $K=1$.
+- $\Delta G^\circ>0$ implies $K<1$: reactants favored.
+
+$\Delta G$ determines the direction at the current composition: negative means forward, positive means reverse.
+
+<Callout type="insight">
+$R=8.314$ J/(mol·K) and $T$ must be in kelvin. Since $\Delta G^\circ$ is often in kJ/mol, convert to joules before dividing by $RT$.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** For a reaction with $\Delta G^\circ=-5.40$ kJ at 298 K, find K.
+
+<Solution>
+
+Convert: $-5400$ J.
+
+$$
+\ln K=-\frac{\Delta G^\circ}{RT}
+=-\frac{-5400}{(8.314)(298)}
+=\frac{5400}{2478}\approx2.18.
+$$
+
+$$
+K=e^{2.18}\approx8.8.
+$$
+
+Since $K>1$, products are favored at equilibrium, consistent with the negative $\Delta G^\circ$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+If $K=1$, what is $\Delta G^\circ$?
+
+<Hint>Use the bridge equation.</Hint>
+
+<Answer>Zero; $\ln1=0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If $\Delta G^\circ=+10$ kJ, is $K$ greater or less than 1?
+
+<Hint>Sign relationship.</Hint>
+
+<Answer>Less than 1; reactants are favored.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What does a negative $\Delta G$ at the current composition mean?
+
+<Hint>Direction of net reaction.</Hint>
+
+<Answer>The forward reaction is spontaneous under those conditions.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="ΔG° and K are unrelated.">
+They are directly related through $\Delta G^\circ=-RT\ln K$.
+</Misconception>
+
+<Misconception claim="K depends on the current concentrations.">
+$K$ depends on temperature. Current concentrations determine $Q$ and therefore $\Delta G$.
+</Misconception>
+
+## Mastery check
+
+Convert between $\Delta G^\circ$ and $K$ for an unfamiliar reaction and use $\Delta G$ and $Q$ to predict direction.

@@ -1,0 +1,130 @@
+---
+title: "Heat Capacity and Calorimetry"
+course: ap-chemistry
+unit: "6"
+topics: ["6.4"]
+objectives:
+  - "Distinguish specific heat, molar heat capacity, and heat capacity."
+  - "Analyze coffee-cup and bomb calorimetry data."
+  - "Calculate reaction enthalpy from calorimetric measurements."
+prerequisites:
+  - "Heat transfer"
+  - "Stoichiometry"
+essentialQuestion: "How can a temperature change in a calorimeter measure the energy of a reaction?"
+difficulty: core
+order: 48
+masteryCheck: "I can calculate a reaction enthalpy from calorimetry data and explain the sign convention."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §5.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## Heat capacities
+
+- **Specific heat** $c$: energy per gram per degree, J/(g·°C).
+- **Molar heat capacity** $C_m$: energy per mole per degree, J/(mol·°C).
+- **Heat capacity** $C$: energy per degree for the whole object, J/°C.
+
+$$
+q=mc\Delta T=nC_m\Delta T=C\Delta T.
+$$
+
+## Calorimetry
+
+A calorimeter measures heat exchanged with the surroundings. In an insulated coffee-cup calorimeter, the solution absorbs or releases the reaction heat:
+
+$$
+q_{\text{reaction}}=-q_{\text{solution}}.
+$$
+
+A bomb calorimeter measures constant-volume heat, which corresponds to $\Delta U$ rather than $\Delta H$; for many reactions the difference is small.
+
+The enthalpy per mole is
+
+$$
+\Delta H=\frac{q_{\text{reaction}}}{n_{\text{limiting}}}.
+$$
+
+<Callout type="insight">
+The sign convention is the most common error. If the solution warms, the reaction released heat, so $q_{\text{reaction}}$ is negative and $\Delta H<0$.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Dissolving 0.050 mol of a salt in 100. g of water raises the temperature from 22.0 °C to 27.0 °C. Find $\Delta H$ per mole of salt. Use $c=4.18$ J/(g·°C).
+
+<Solution>
+
+Heat absorbed by the solution:
+
+$$
+q_{\text{sol}}=(100)(4.18)(5.0)=2090\ \text{J}.
+$$
+
+The reaction released this heat:
+
+$$
+q_{\text{rxn}}=-2090\ \text{J}.
+$$
+
+Per mole:
+
+$$
+\Delta H=\frac{-2090}{0.050}=-4.18\times10^4\ \text{J/mol}=-41.8\ \text{kJ/mol}.
+$$
+
+The dissolution is exothermic.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A reaction absorbs 500 J. What is the sign of $q_{\text{reaction}}$?
+
+<Hint>Absorbing heat is endothermic.</Hint>
+
+<Answer>Positive; the system gains energy.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is a bomb calorimeter used for combustion reactions?
+
+<Hint>Consider volume and pressure.</Hint>
+
+<Answer>It contains the reaction at constant volume, allowing precise measurement of heat released, especially for rapid gas-producing reactions.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+How do you convert heat in joules to enthalpy per mole?
+
+<Hint>Divide by moles.</Hint>
+
+<Answer>Divide $q_{\text{reaction}}$ by the moles of limiting reactant and convert to kJ if desired.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The heat measured is the heat of the reaction with the same sign.">
+$q_{\text{reaction}}=-q_{\text{surroundings}}$. The sign flips depending on which side is being described.
+</Misconception>
+
+<Misconception claim="Specific heat and heat capacity are interchangeable.">
+Specific heat is per gram; heat capacity is per object. They differ by mass.
+</Misconception>
+
+## Mastery check
+
+Calculate a reaction enthalpy from calorimetry data, assign the correct sign, and express the result per mole.

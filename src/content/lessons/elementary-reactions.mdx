@@ -1,0 +1,126 @@
+---
+title: "Elementary Reactions"
+course: ap-chemistry
+unit: "5"
+topics: ["5.4"]
+objectives:
+  - "Identify elementary steps in a reaction mechanism."
+  - "Determine molecularity and write the rate law for an elementary step."
+  - "Explain why only elementary steps have predictable rate laws."
+prerequisites:
+  - "Rate laws"
+  - "Balancing equations"
+essentialQuestion: "When can the coefficients of a reaction be used directly in the rate law?"
+difficulty: core
+order: 38
+masteryCheck: "I can classify the molecularity of an unfamiliar elementary step and write its rate law."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §12.6 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## Elementary steps
+
+An **elementary reaction** occurs in a single step, with no intermediates. Its rate law follows directly from its stoichiometry:
+
+$$
+aA+bB\rightarrow\text{products}
+\quad\Longrightarrow\quad
+\text{rate}=k[A]^a[B]^b.
+$$
+
+This direct correspondence holds only for elementary steps, not for overall reactions, which are sums of steps.
+
+## Molecularity
+
+<Def term="Molecularity">
+  The number of reactant particles that collide in an elementary step: unimolecular (1), bimolecular (2), or termolecular (3).
+</Def>
+
+- Unimolecular: rate $=k[A]$.
+- Bimolecular: rate $=k[A][B]$ or $k[A]^2$.
+- Termolecular: rare, rate $=k[A][B][C]$ or similar.
+
+Termolecular steps are uncommon because three particles must collide simultaneously with the right orientation and energy.
+
+<Callout type="insight">
+An overall equation that looks bimolecular may proceed through a unimolecular rate-determining step. The overall coefficients do not determine the rate law; the mechanism does.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A mechanism has the elementary steps:
+
+$$
+\mathrm{NO_2+NO_2\rightarrow NO_3+NO} \quad (\text{slow}),
+$$
+
+$$
+\mathrm{NO_3+CO\rightarrow NO_2+CO_2} \quad (\text{fast}).
+$$
+
+Write the rate law predicted by the slow step.
+
+<Solution>
+
+The slow step is bimolecular in $\mathrm{NO_2}$:
+
+$$
+\text{rate}=k[\mathrm{NO_2}]^2.
+$$
+
+CO does not appear in the rate law because it participates only after the rate-determining step. This is consistent with the experimental observation that the reaction is second order in $\mathrm{NO_2}$ and zero order in CO.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+What is the molecularity of $\mathrm{O_3\rightarrow O_2+O}$?
+
+<Hint>Count reactant particles.</Hint>
+
+<Answer>Unimolecular.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Write the rate law for the elementary step $\mathrm{NO+O_3\rightarrow NO_2+O_2}$.
+
+<Hint>Use the coefficients directly.</Hint>
+
+<Answer>$\text{rate}=k[\mathrm{NO}][\mathrm{O_3}]$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why are termolecular steps rare?
+
+<Hint>Think about collision probability.</Hint>
+
+<Answer>Three particles must collide simultaneously with sufficient energy and proper orientation, which is statistically unlikely.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Every reaction's rate law matches its balanced coefficients.">
+Only elementary steps have that property. Overall reactions usually do not.
+</Misconception>
+
+<Misconception claim="A slow step is always the first step.">
+The rate-determining step can occur anywhere in the mechanism, though it is often early.
+</Misconception>
+
+## Mastery check
+
+Classify the molecularity of an unfamiliar elementary step, write its rate law, and explain why an overall reaction's coefficients may not appear.

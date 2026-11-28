@@ -1,0 +1,119 @@
+---
+title: "Ideal Gas Law"
+course: ap-chemistry
+unit: "3"
+topics: ["3.6"]
+objectives:
+  - "Apply PV = nRT to gas calculations."
+  - "Use the gas law to find molar mass and density."
+  - "Combine the gas law with stoichiometry."
+prerequisites:
+  - "Moles and molar mass"
+  - "Pressure, volume, and temperature units"
+essentialQuestion: "How do pressure, volume, temperature, and amount of gas constrain one another?"
+difficulty: core
+order: 21
+masteryCheck: "I can solve an unfamiliar gas problem for pressure, volume, moles, molar mass, or density with consistent units."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §9.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## The law
+
+$$
+PV=nRT
+$$
+
+where $P$ is pressure, $V$ is volume, $n$ is moles, $T$ is absolute temperature in kelvin, and $R$ is the gas constant:
+
+$$
+R=0.08206\ \frac{\text{L·atm}}{\text{mol·K}}=8.314\ \frac{\text{J}}{\text{mol·K}}.
+$$
+
+Use the value of $R$ that matches the units. Temperature must be in kelvin: $T(\mathrm{K})=T(^\circ\mathrm{C})+273.15$.
+
+## Derived quantities
+
+Density and molar mass:
+
+$$
+PV=\frac{m}{M}RT
+\quad\Longrightarrow\quad
+M=\frac{mRT}{PV}, \qquad
+d=\frac{m}{V}=\frac{PM}{RT}.
+$$
+
+At STP ($0^\circ$C, 1 atm), one mole of ideal gas occupies 22.4 L.
+
+<Callout type="insight">
+The ideal gas law assumes particles have negligible volume and no intermolecular attractions. Real gases deviate most at high pressure and low temperature, where particles are close together.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 2.00 L flask contains 0.500 mol of gas at 300 K. Find the pressure.
+
+<Solution>
+
+$$
+P=\frac{nRT}{V}
+=\frac{(0.500)(0.08206)(300)}{2.00}
+=6.15\ \text{atm}.
+$$
+
+The units cancel to atmospheres because $R$ is in L·atm/(mol·K).
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+What volume does 1.00 mol of ideal gas occupy at 273 K and 1.00 atm?
+
+<Hint>Use $R=0.08206$.</Hint>
+
+<Answer>$V=nRT/P=(1)(0.08206)(273)/1=22.4$ L.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A gas has density 1.96 g/L at 273 K and 1.00 atm. Find its molar mass.
+
+<Hint>Use $M=dRT/P$.</Hint>
+
+<Answer>$M=(1.96)(0.08206)(273)/1.00=43.9$ g/mol, consistent with $\mathrm{CO_2}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why must temperature be in kelvin?
+
+<Hint>What happens at 0 in Celsius?</Hint>
+
+<Answer>Kelvin is an absolute scale. Using Celsius would make $PV=nRT$ fail and could give zero or negative temperature ratios.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Any R value works with any units.">
+$R$ must match the pressure and volume units. Mixing atm with 8.314 J/(mol·K) gives a wrong answer.
+</Misconception>
+
+<Misconception claim="The ideal gas law applies equally well at all conditions.">
+Real gases deviate at high pressure and low temperature.
+</Misconception>
+
+## Mastery check
+
+Solve an unfamiliar gas problem, choose the correct $R$, convert temperature to kelvin, and check units at every step.

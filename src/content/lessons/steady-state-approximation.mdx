@@ -1,0 +1,145 @@
+---
+title: "Steady-State Approximation"
+course: ap-chemistry
+unit: "5"
+topics: ["5.9"]
+objectives:
+  - "Explain the steady-state approximation for reactive intermediates."
+  - "Use it to derive a rate law qualitatively."
+  - "Compare it with the pre-equilibrium approximation."
+prerequisites:
+  - "Mechanism and rate law"
+  - "Rates of change"
+essentialQuestion: "What can we assume about the concentration of a short-lived intermediate?"
+difficulty: advanced
+order: 43
+masteryCheck: "I can apply the steady-state approximation to an unfamiliar mechanism and interpret the resulting rate law."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §12.6 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## The approximation
+
+A reactive intermediate is consumed almost as quickly as it forms, so its concentration stays small and roughly constant after an initial induction period. The **steady-state approximation** sets
+
+$$
+\frac{d[\text{intermediate}]}{dt}\approx0.
+$$
+
+This does not mean the concentration is zero; it means its rate of change is negligible compared with the rates of formation and consumption.
+
+## Applying it
+
+For a mechanism such as
+
+$$
+\mathrm{A\rightarrow I}\ (k_1), \qquad
+\mathrm{I\rightarrow P}\ (k_2),
+$$
+
+the intermediate I has
+
+$$
+\frac{d[\mathrm{I}]}{dt}=k_1[\mathrm{A}]-k_2[\mathrm{I}]\approx0
+\quad\Longrightarrow\quad
+[\mathrm{I}]=\frac{k_1}{k_2}[\mathrm{A}].
+$$
+
+Then the product rate is
+
+$$
+\frac{d[\mathrm{P}]}{dt}=k_2[\mathrm{I}]=k_1[\mathrm{A}].
+$$
+
+The intermediate cancels, leaving a rate law in terms of the reactant.
+
+<Callout type="insight">
+The steady-state approximation is more general than the pre-equilibrium approximation. When the second step is much faster than the reverse of the first, the two methods often give the same result.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A mechanism is
+
+$$
+\mathrm{A\rightleftharpoons I}\ (k_1,k_{-1}), \qquad
+\mathrm{I+B\rightarrow P}\ (k_2).
+$$
+
+Use the steady-state approximation on I.
+
+<Solution>
+
+$$
+\frac{d[\mathrm{I}]}{dt}=k_1[\mathrm{A}]-k_{-1}[\mathrm{I}]-k_2[\mathrm{I}][\mathrm{B}]\approx0.
+$$
+
+Solve:
+
+$$
+[\mathrm{I}]=\frac{k_1[\mathrm{A}]}{k_{-1}+k_2[\mathrm{B}]}.
+$$
+
+The product rate is
+
+$$
+\frac{d[\mathrm{P}]}{dt}=k_2[\mathrm{I}][\mathrm{B}]
+=\frac{k_1k_2[\mathrm{A}][\mathrm{B}]}{k_{-1}+k_2[\mathrm{B}]}.
+$$
+
+At low $[\mathrm{B}]$, the rate is approximately first order in B; at high $[\mathrm{B}]$, it becomes independent of B. The mechanism predicts a change in order as concentration changes.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+What does steady state assume about an intermediate?
+
+<Hint>Look at the derivative.</Hint>
+
+<Answer>Its concentration changes negligibly: $d[\text{I}]/dt\approx0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why can the intermediate's concentration be small but nonzero?
+
+<Hint>It is consumed continuously.</Hint>
+
+<Answer>It is produced and consumed at nearly equal rates, so it reaches a low, roughly constant level.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+When does the pre-equilibrium approximation apply?
+
+<Hint>Which step is fast and reversible?</Hint>
+
+<Answer>When an early step reaches equilibrium rapidly before the slow step consumes the intermediate.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Steady state means the intermediate concentration is zero.">
+It means the concentration is approximately constant, not zero.
+</Misconception>
+
+<Misconception claim="The approximation applies at the very start of the reaction.">
+It applies after a short induction period when formation and consumption balance.
+</Misconception>
+
+## Mastery check
+
+Apply the steady-state approximation to an unfamiliar mechanism, solve for the intermediate, and express the rate law in terms of reactants.

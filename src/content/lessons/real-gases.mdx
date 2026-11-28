@@ -1,0 +1,112 @@
+---
+title: "Real Gases"
+course: ap-chemistry
+unit: "3"
+topics: ["3.8"]
+objectives:
+  - "Explain why real gases deviate from ideal behavior."
+  - "Identify conditions that maximize deviation."
+  - "Interpret the van der Waals correction qualitatively."
+prerequisites:
+  - "Ideal gas law"
+  - "Kinetic molecular theory"
+essentialQuestion: "When does the ideal gas model break down, and why?"
+difficulty: core
+order: 23
+masteryCheck: "I can predict whether a real gas will deviate above or below ideal pressure and justify it with particle interactions."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §9.6 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## Two failures of the ideal model
+
+Ideal gases assume particles have no volume and no attractions. Real particles have both.
+
+- At **high pressure**, particles are forced close together, so their own volume becomes a significant fraction of the container volume. The measured volume available for motion is smaller than the container volume.
+- At **low temperature**, particles move slowly and intermolecular attractions have time to matter. Attractions pull particles together, reducing the force of wall collisions.
+
+Both effects are strongest near condensation, where the gas is close to becoming a liquid.
+
+## Direction of deviation
+
+- Attractions dominate at moderate pressure: measured pressure is **lower** than ideal.
+- Volume exclusion dominates at very high pressure: measured pressure is **higher** than ideal.
+
+The competition explains why the compressibility factor $Z=PV/(nRT)$ can dip below 1 and then rise above it as pressure increases.
+
+<Callout type="insight">
+A gas behaves most ideally at high temperature and low pressure: particles are far apart and moving fast, so both volume and attractions are negligible.
+</Callout>
+
+## The van der Waals equation
+
+$$
+\left(P+\frac{an^2}{V^2}\right)(V-nb)=nRT.
+$$
+
+The $a$ term corrects for attractions, and $b$ corrects for the excluded volume of the particles. Larger $a$ means stronger attractions; larger $b$ means larger particles.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** At 300 K and 1 atm, is $\mathrm{NH_3}$ likely to behave more or less ideally than He?
+
+<Solution>
+
+Ammonia has strong dipole–dipole and hydrogen-bonding interactions, so its attractions are significant. Helium is nonpolar and very small, with negligible attractions and volume.
+
+At the same conditions, $\mathrm{NH_3}$ deviates more from ideal behavior, and its measured pressure is lower than the ideal prediction because attractions reduce wall collisions.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Under what conditions does a gas behave most ideally?
+
+<Hint>Think high or low for both temperature and pressure.</Hint>
+
+<Answer>High temperature and low pressure.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why do attractions lower the measured pressure?
+
+<Hint>What happens to particles approaching the wall?</Hint>
+
+<Answer>Attractions pull particles back toward the bulk, reducing the force and frequency of wall collisions.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What does the van der Waals constant $b$ represent?
+
+<Hint>It is subtracted from volume.</Hint>
+
+<Answer>The excluded volume occupied by the gas particles themselves.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Real gases always have higher pressure than ideal.">
+At moderate pressure, attractions usually lower the pressure; volume exclusion raises it at very high pressure.
+</Misconception>
+
+<Misconception claim="The ideal gas law is wrong and should not be used.">
+It is an excellent approximation under ordinary conditions and a useful limiting model.
+</Misconception>
+
+## Mastery check
+
+Predict the direction of deviation for an unfamiliar gas at specified conditions and justify it with attractions and excluded volume.

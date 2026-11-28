@@ -1,0 +1,124 @@
+---
+title: "Introduction to Reaction Mechanisms"
+course: ap-chemistry
+unit: "5"
+topics: ["5.7"]
+objectives:
+  - "Describe a reaction mechanism as a sequence of elementary steps."
+  - "Identify intermediates and catalysts in a mechanism."
+  - "Explain the role of the rate-determining step."
+prerequisites:
+  - "Elementary reactions"
+  - "Rate laws"
+essentialQuestion: "What happens between reactants and products at the molecular level?"
+difficulty: core
+order: 41
+masteryCheck: "I can analyze an unfamiliar mechanism, identify intermediates, and determine the rate-determining step."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §12.6 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## Mechanisms
+
+A **reaction mechanism** is a proposed sequence of elementary steps that sum to the overall reaction. Each step has its own rate law, and the slowest step usually controls the overall rate.
+
+<Def term="Intermediate">
+  A species produced in one step and consumed in a later step. It does not appear in the overall balanced equation.
+</Def>
+
+<Def term="Catalyst">
+  A species consumed in one step and regenerated in a later step. It also does not appear in the overall equation, but it is present before and after.
+</Def>
+
+## The rate-determining step
+
+The **rate-determining step** is the slowest elementary step. It acts like a bottleneck: the overall reaction cannot proceed faster than this step allows.
+
+If the slow step is first in the mechanism, its rate law is the overall rate law. If a fast equilibrium precedes the slow step, substitute the equilibrium expression to express the rate law in terms of reactants.
+
+<Callout type="insight">
+Intermediates are produced then consumed; catalysts are consumed then regenerated. Both cancel from the overall equation, but their roles are opposite. Tracking which appears first distinguishes them.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A mechanism is
+
+$$
+\mathrm{A+B\rightleftharpoons C}\ (\text{fast equilibrium}),
+$$
+
+$$
+\mathrm{C\rightarrow D}\ (\text{slow}).
+$$
+
+Identify the intermediate and write the rate law.
+
+<Solution>
+
+C is produced in the first step and consumed in the second, so it is an intermediate.
+
+The slow step gives rate $=k_2[\mathrm{C}]$. From the fast equilibrium, $K=[\mathrm{C}]/([\mathrm{A}][\mathrm{B}])$, so $[\mathrm{C}]=K[\mathrm{A}][\mathrm{B}]$.
+
+Substituting:
+
+$$
+\text{rate}=k_2K[\mathrm{A}][\mathrm{B}]=k[\mathrm{A}][\mathrm{B}].
+$$
+
+The overall rate law is first order in each reactant.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+In a mechanism, species X appears as a product in step 1 and a reactant in step 2. What is X?
+
+<Hint>Produced then consumed.</Hint>
+
+<Answer>An intermediate.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does the slow step determine the overall rate?
+
+<Hint>Think of a bottleneck.</Hint>
+
+<Answer>The reaction cannot proceed faster than its slowest step, just as traffic cannot flow faster than a bottleneck.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+How can a catalyst appear in a mechanism?
+
+<Hint>Consumed first, regenerated later.</Hint>
+
+<Answer>It is a reactant in an early step and a product in a later step, canceling from the overall equation.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The overall balanced equation reveals the mechanism.">
+Many mechanisms can produce the same overall equation. The mechanism must be inferred from kinetics and other evidence.
+</Misconception>
+
+<Misconception claim="Intermediates and catalysts are the same.">
+Intermediates are made then used up; catalysts are used then remade.
+</Misconception>
+
+## Mastery check
+
+Analyze an unfamiliar mechanism, identify intermediates and catalysts, and write the rate law from the slow step.

@@ -1,0 +1,119 @@
+---
+title: "Entropy Changes in Reactions and Surroundings"
+course: ap-chemistry
+unit: "9"
+topics: ["9.1"]
+objectives:
+  - "Predict the sign of ΔS for reactions from stoichiometry and phase."
+  - "Calculate entropy change of the surroundings from enthalpy and temperature."
+  - "Apply the second law to decide spontaneity."
+prerequisites:
+  - "Entropy"
+  - "Enthalpy"
+essentialQuestion: "Why can a system become more ordered if the surroundings become more disordered?"
+difficulty: core
+order: 74
+masteryCheck: "I can predict ΔS_system and ΔS_surroundings for an unfamiliar process and combine them to judge spontaneity."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §16.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## System and surroundings
+
+The second law applies to the universe:
+
+$$
+\Delta S_{\text{univ}}=\Delta S_{\text{sys}}+\Delta S_{\text{surr}}>0
+$$
+
+for a spontaneous process. Either the system or the surroundings may lose entropy, as long as the total increases.
+
+## Entropy of the surroundings
+
+At constant temperature and pressure, heat exchanged with the surroundings changes their entropy by
+
+$$
+\Delta S_{\text{surr}}=-\frac{\Delta H_{\text{sys}}}{T}.
+$$
+
+An exothermic reaction ($\Delta H<0$) releases heat, increasing the surroundings' entropy. An endothermic reaction absorbs heat, decreasing it.
+
+## Predicting ΔS_system
+
+Count moles of gas, phase changes, and dissolution:
+
+- More gas moles: positive $\Delta S$.
+- Solid to liquid or liquid to gas: positive.
+- Fewer gas moles or gas to liquid: negative.
+
+<Callout type="insight">
+A reaction that decreases the system's entropy can still be spontaneous if it releases enough heat to raise the surroundings' entropy more. This is why combustion, which produces fewer gas moles in some cases, is still favorable.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** For a reaction with $\Delta H=-50.0$ kJ at 298 K, find $\Delta S_{\text{surr}}$.
+
+<Solution>
+
+$$
+\Delta S_{\text{surr}}=-\frac{-50{,}000\ \text{J}}{298\ \text{K}}
+=+168\ \text{J/K}.
+$$
+
+The surroundings gain entropy because the reaction releases heat. If the system's entropy change is small, the process is spontaneous because the total is positive.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+What is the sign of $\Delta S_{\text{surr}}$ for an endothermic reaction?
+
+<Hint>Heat flows into the system.</Hint>
+
+<Answer>Negative; the surroundings lose heat and entropy.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does producing more gas increase $\Delta S_{\text{sys}}$?
+
+<Hint>Compare microstates.</Hint>
+
+<Answer>Gas molecules have many more accessible translational microstates than condensed phases.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Can a reaction with negative $\Delta S_{\text{sys}}$ be spontaneous?
+
+<Hint>Consider the total.</Hint>
+
+<Answer>Yes, if $\Delta S_{\text{surr}}$ is sufficiently positive, for example in a strongly exothermic reaction at low temperature.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Spontaneous reactions always increase the system's entropy.">
+The system's entropy can decrease; the universe's entropy must increase.
+</Misconception>
+
+<Misconception claim="ΔS_surr depends only on temperature.">
+It depends on both the enthalpy change and the temperature.
+</Misconception>
+
+## Mastery check
+
+Predict and calculate entropy changes for an unfamiliar reaction and use the second law to assess spontaneity.

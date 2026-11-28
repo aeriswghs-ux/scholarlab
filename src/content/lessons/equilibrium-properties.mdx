@@ -1,0 +1,125 @@
+---
+title: "Properties of the Equilibrium Constant"
+course: ap-chemistry
+unit: "7"
+topics: ["7.6"]
+objectives:
+  - "Relate K for a reversed reaction to the original K."
+  - "Relate K for a scaled reaction to the original K."
+  - "Combine K values for added reactions."
+prerequisites:
+  - "Equilibrium constant expressions"
+  - "Hess's law reasoning"
+essentialQuestion: "How does rewriting a reaction change its equilibrium constant?"
+difficulty: core
+order: 61
+masteryCheck: "I can derive the equilibrium constant for a reversed, scaled, or combined reaction from known K values."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 7 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §13.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## Manipulating K
+
+The equilibrium constant depends on how the reaction is written. Three rules follow directly from the expression:
+
+1. **Reversing** the reaction inverts the constant:
+$$
+K_{\text{reverse}}=\frac{1}{K_{\text{forward}}}.
+$$
+
+2. **Multiplying** the coefficients by $n$ raises the constant to the $n$th power:
+$$
+K_{n\times}=K^n.
+$$
+
+3. **Adding** reactions multiplies their constants:
+$$
+K_{\text{sum}}=K_1K_2.
+$$
+
+These rules mirror Hess's law for enthalpy, but the operations are multiplicative rather than additive.
+
+## Why the rules work
+
+Reversing swaps numerator and denominator. Scaling by $n$ raises every concentration to $n$ times its original exponent, which is equivalent to raising the whole expression to the $n$th power. Adding reactions multiplies the concentration ratios because the product of two ratios combines all species.
+
+<Callout type="insight">
+A common error is adding K values for combined reactions. Equilibrium constants multiply when reactions add; only enthalpy changes add.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** For $\mathrm{A\rightleftharpoons B}$, $K_1=4.0$. For $\mathrm{B\rightleftharpoons C}$, $K_2=0.25$. Find K for $\mathrm{A\rightleftharpoons C}$.
+
+<Solution>
+
+Add the reactions:
+
+$$
+\mathrm{A\rightleftharpoons B},\qquad \mathrm{B\rightleftharpoons C}
+\quad\Longrightarrow\quad
+\mathrm{A\rightleftharpoons C}.
+$$
+
+B cancels. Multiply the constants:
+
+$$
+K=K_1K_2=(4.0)(0.25)=1.0.
+$$
+
+At equilibrium, A and C are present in comparable amounts.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+If $K=9$ for a reaction, what is K for the reverse?
+
+<Hint>Invert.</Hint>
+
+<Answer>$1/9$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If $K=2$ and the equation is doubled, what is the new K?
+
+<Hint>Raise to the power.</Hint>
+
+<Answer>$2^2=4$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If two reactions are added, how do their K values combine?
+
+<Hint>Multiplicative or additive?</Hint>
+
+<Answer>They multiply.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Reversing a reaction leaves K unchanged.">
+Reversing inverts K.
+</Misconception>
+
+<Misconception claim="Combining reactions adds their K values.">
+They multiply. Only enthalpy changes add.
+</Misconception>
+
+## Mastery check
+
+Derive the equilibrium constant for an unfamiliar reversed, scaled, or summed reaction from given K values.

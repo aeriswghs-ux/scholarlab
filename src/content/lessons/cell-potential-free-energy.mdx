@@ -1,0 +1,114 @@
+---
+title: "Cell Potential and Free Energy"
+course: ap-chemistry
+unit: "9"
+topics: ["9.8"]
+objectives:
+  - "Calculate standard cell potential from reduction potentials."
+  - "Relate E°cell to ΔG° and K."
+  - "Predict spontaneity from the sign of E°cell."
+prerequisites:
+  - "Galvanic cells"
+  - "Gibbs free energy"
+essentialQuestion: "How does a voltage measurement reveal thermodynamic favorability?"
+difficulty: advanced
+order: 81
+masteryCheck: "I can compute E°cell, ΔG°, and K for an unfamiliar redox reaction and judge spontaneity."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §17.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## Standard cell potential
+
+$$
+E^\circ_{\text{cell}}=E^\circ_{\text{cathode}}-E^\circ_{\text{anode}},
+$$
+
+using standard reduction potentials for both half-reactions. A positive $E^\circ_{\text{cell}}$ means the reaction is spontaneous under standard conditions. Reduction potentials are intensive: multiplying a half-reaction by a coefficient does not change $E^\circ$.
+
+## Linking to free energy
+
+$$
+\Delta G^\circ=-nFE^\circ_{\text{cell}},
+$$
+
+where $n$ is the number of moles of electrons transferred and $F=96{,}485$ C/mol. A positive cell potential gives a negative $\Delta G^\circ$, as expected for a spontaneous reaction.
+
+Combining with $\Delta G^\circ=-RT\ln K$:
+
+$$
+\ln K=\frac{nFE^\circ_{\text{cell}}}{RT}.
+$$
+
+<Callout type="insight">
+Do not multiply the reduction potential when balancing a half-reaction. Only $n$ changes. Doubling a half-reaction doubles the charge but not the voltage, just as doubling a battery's size does not double its voltage.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** For a cell with $E^\circ_{\text{cell}}=+1.10$ V and $n=2$, find $\Delta G^\circ$.
+
+<Solution>
+
+$$
+\Delta G^\circ=-nFE^\circ=-(2)(96{,}485)(1.10)
+=-2.12\times10^5\ \text{J/mol}
+=-212\ \text{kJ/mol}.
+$$
+
+The negative value confirms that the cell reaction is spontaneous under standard conditions.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+What sign of $E^\circ_{\text{cell}}$ indicates a spontaneous reaction?
+
+<Hint>Relate to $\Delta G^\circ$.</Hint>
+
+<Answer>Positive.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does doubling a half-reaction double its reduction potential?
+
+<Hint>Intensive or extensive?</Hint>
+
+<Answer>No; reduction potential is intensive and stays the same.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If $E^\circ_{\text{cell}}=0$, what is $\Delta G^\circ$?
+
+<Hint>Use the equation.</Hint>
+
+<Answer>Zero; the cell is at equilibrium under standard conditions.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="E°cell scales with the amount of substance.">
+It is an intensive property; only $\Delta G^\circ$ scales with $n$.
+</Misconception>
+
+<Misconception claim="A positive E°cell means the reaction is fast.">
+It means the reaction is favorable. Kinetics still determines speed.
+</Misconception>
+
+## Mastery check
+
+Calculate $E^\circ_{\text{cell}}$ from tabulated potentials, convert to $\Delta G^\circ$ and $K$, and interpret the signs.

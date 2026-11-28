@@ -1,0 +1,130 @@
+---
+title: "Reaction Mechanism and Rate Law"
+course: ap-chemistry
+unit: "5"
+topics: ["5.8"]
+objectives:
+  - "Derive a rate law from a proposed mechanism."
+  - "Use a fast equilibrium to eliminate an intermediate."
+  - "Check whether a mechanism is consistent with experimental kinetics."
+prerequisites:
+  - "Mechanisms"
+  - "Equilibrium expressions"
+essentialQuestion: "How does a proposed mechanism predict the rate law that experiments can test?"
+difficulty: advanced
+order: 42
+masteryCheck: "I can derive the rate law for a mechanism with a fast pre-equilibrium and verify consistency with data."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §12.6 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## The strategy
+
+A mechanism's rate law must contain only reactants from the overall equation. Intermediates must be eliminated using equilibrium or steady-state relationships.
+
+For a fast pre-equilibrium followed by a slow step:
+
+1. Write the rate law of the slow step.
+2. If it contains an intermediate, solve the equilibrium expression for that intermediate.
+3. Substitute to express the rate in terms of reactants.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** For
+
+$$
+\mathrm{2NO\rightleftharpoons N_2O_2}\ (\text{fast}),
+$$
+
+$$
+\mathrm{N_2O_2+H_2\rightarrow N_2O+H_2O}\ (\text{slow}),
+$$
+
+derive the rate law.
+
+<Solution>
+
+The slow step gives
+
+$$
+\text{rate}=k_2[\mathrm{N_2O_2}][\mathrm{H_2}].
+$$
+
+The fast equilibrium has
+
+$$
+K=\frac{[\mathrm{N_2O_2}]}{[\mathrm{NO}]^2}
+\quad\Longrightarrow\quad
+[\mathrm{N_2O_2}]=K[\mathrm{NO}]^2.
+$$
+
+Substitute:
+
+$$
+\text{rate}=k_2K[\mathrm{NO}]^2[\mathrm{H_2}]=k[\mathrm{NO}]^2[\mathrm{H_2}].
+$$
+
+The mechanism predicts second order in NO and first order in $\mathrm{H_2}$, which can be compared with experiment.
+
+</Solution>
+
+</WorkedExample>
+
+## Consistency, not proof
+
+Several mechanisms can give the same rate law, so agreement supports a mechanism but does not prove it. Additional evidence such as detected intermediates, isotope effects, or spectroscopy is needed.
+
+<Callout type="insight">
+If a proposed mechanism predicts a rate law that disagrees with experiment, the mechanism is wrong or incomplete — not the data. Kinetics is a filter for mechanisms.
+</Callout>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+In a mechanism with a slow first step, how is the rate law obtained?
+
+<Hint>Use the slow step directly.</Hint>
+
+<Answer>Directly from the stoichiometry of that elementary step.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why must an intermediate be eliminated from a rate law?
+
+<Hint>What species can be measured in the overall reaction?</Hint>
+
+<Answer>An intermediate is not a reactant in the overall equation, so its concentration is not an independent experimental variable.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does agreement with experiment prove a mechanism?
+
+<Hint>How many mechanisms can fit one rate law?</Hint>
+
+<Answer>No. It supports the mechanism, but other mechanisms may predict the same rate law.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A rate law that matches is proof of the mechanism.">
+Agreement is necessary but not sufficient. Multiple mechanisms can produce the same rate law.
+</Misconception>
+
+<Misconception claim="Equilibrium constants cannot be used in a rate derivation.">
+Fast pre-equilibria are precisely where equilibrium expressions eliminate intermediates.
+</Misconception>
+
+## Mastery check
+
+Derive a rate law from an unfamiliar mechanism with a fast equilibrium, eliminate intermediates, and assess consistency with given data.

@@ -1,0 +1,119 @@
+---
+title: "Calculating the Equilibrium Constant"
+course: ap-chemistry
+unit: "7"
+topics: ["7.4"]
+objectives:
+  - "Calculate K from equilibrium concentrations."
+  - "Use an ICE table for reactions with known initial conditions."
+  - "Interpret the units and magnitude of K."
+prerequisites:
+  - "Equilibrium expressions"
+  - "Stoichiometry"
+essentialQuestion: "How do measured equilibrium concentrations determine the equilibrium constant?"
+difficulty: core
+order: 59
+masteryCheck: "I can build an ICE table and calculate K for an unfamiliar reaction."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 7 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §13.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## From concentrations to K
+
+If equilibrium concentrations are known, substitute them directly into the equilibrium expression. $K$ is dimensionless in the thermodynamic convention used on the AP exam, though $K_c$ values are often computed from molarities.
+
+## ICE tables
+
+When only initial amounts and one equilibrium amount are known, use an ICE table:
+
+- **I**nitial concentrations,
+- **C**hange in concentrations, using stoichiometric coefficients,
+- **E**quilibrium concentrations.
+
+For $\mathrm{A\rightleftharpoons 2B}$ with initial $[\mathrm{A}]=1.0$ M and equilibrium $[\mathrm{B}]=0.40$ M:
+
+$$
+[\mathrm{A}]_{\text{eq}}=1.0-\frac{0.40}{2}=0.80\ \text{M}.
+$$
+
+Then substitute into $K=[\mathrm{B}]^2/[\mathrm{A}]$.
+
+<Callout type="insight">
+The change row must respect the stoichiometry. If B increases by $2x$, A decreases by $x$. Forgetting the coefficient ratio is the most common ICE-table mistake.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** For $\mathrm{H_2+I_2\rightleftharpoons 2HI}$, initial concentrations are 0.50 M each of $\mathrm{H_2}$ and $\mathrm{I_2}$. At equilibrium, $[\mathrm{HI}]=0.80$ M. Find $K$.
+
+<Solution>
+
+ICE:
+
+$$
+\begin{aligned}
+&\mathrm{H_2} && \mathrm{I_2} && 2\mathrm{HI}\\
+\text{I: }&0.50 && 0.50 && 0\\
+\text{C: }&-0.40 && -0.40 && +0.80\\
+\text{E: }&0.10 && 0.10 && 0.80
+\end{aligned}
+$$
+
+$$
+K=\frac{(0.80)^2}{(0.10)(0.10)}=\frac{0.64}{0.010}=64.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+If $[\mathrm{A}]=0.20$ M and $[\mathrm{B}]=0.40$ M for $\mathrm{A\rightleftharpoons B}$, find $K$.
+
+<Hint>Products over reactants.</Hint>
+
+<Answer>$K=0.40/0.20=2.0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is the change in concentration proportional to the coefficient?
+
+<Hint>What does the balanced equation fix?</Hint>
+
+<Answer>The stoichiometry fixes how many moles of each species are consumed or produced per mole of reaction.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does K change if the initial concentrations change?
+
+<Hint>What determines the equilibrium position?</Hint>
+
+<Answer>No, at fixed temperature. Changing initial amounts changes the equilibrium concentrations but not the ratio defined by $K$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="You can calculate K from initial concentrations alone.">
+Initial concentrations determine the direction and final position, but K must be evaluated at equilibrium.
+</Misconception>
+
+<Misconception claim="ICE changes ignore coefficients.">
+The changes are in the ratio of the stoichiometric coefficients.
+</Misconception>
+
+## Mastery check
+
+Build an ICE table for an unfamiliar reaction, determine equilibrium concentrations, and compute K.

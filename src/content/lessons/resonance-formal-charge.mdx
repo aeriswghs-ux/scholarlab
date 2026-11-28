@@ -1,0 +1,112 @@
+---
+title: "Resonance and Formal Charge"
+course: ap-chemistry
+unit: "2"
+topics: ["2.6"]
+objectives:
+  - "Calculate formal charge for atoms in a Lewis structure."
+  - "Choose the preferred resonance structure using formal charge."
+  - "Explain delocalization in resonance."
+prerequisites:
+  - "Lewis diagrams"
+  - "Valence electron counting"
+essentialQuestion: "When several Lewis structures seem valid, which one best represents the molecule?"
+difficulty: core
+order: 14
+masteryCheck: "I can compute formal charges, rank resonance structures, and explain why the real molecule is a hybrid."
+references:
+  - label: "AP Chemistry Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §7.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e"
+---
+
+## Formal charge
+
+Formal charge tracks how electron ownership is assigned in a Lewis structure:
+
+$$
+\text{FC}=(\text{valence electrons})-\left(\text{nonbonding electrons}+\frac{\text{bonding electrons}}{2}\right).
+$$
+
+The sum of formal charges equals the overall charge of the species. Formal charge is a bookkeeping device, not a measurement of real partial charge.
+
+## Choosing among structures
+
+A preferred structure generally has:
+
+1. formal charges as close to zero as possible;
+2. any negative formal charge on the more electronegative atom;
+3. no like charges on adjacent atoms.
+
+When several valid structures differ only by the placement of multiple bonds, they are **resonance structures**. The actual molecule is a resonance hybrid, with electrons delocalized over the equivalent positions. Resonance is not a rapid oscillation between structures.
+
+<Callout type="insight">
+Bond order in a resonance hybrid is the average over the contributing structures. In carbonate, one C–O bond is double and two are single in each structure, so all three C–O bonds have an average bond order of $4/3$.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Calculate the formal charges in the sulfate ion drawn with two S=O double bonds and two S–O single bonds.
+
+<Solution>
+
+Sulfur: valence 6, nonbonding 0, bonding 12 (four bonds): $\text{FC}=6-(0+6)=0$.
+
+Each double-bonded oxygen: valence 6, nonbonding 4, bonding 4: $\text{FC}=6-(4+2)=0$.
+
+Each single-bonded oxygen: valence 6, nonbonding 6, bonding 2: $\text{FC}=6-(6+1)=-1$.
+
+The two $-1$ charges give the ion its $2-$ charge, and the negative charge sits on the more electronegative oxygen atoms.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Calculate the formal charge on nitrogen in $\mathrm{NH_4^+}$.
+
+<Hint>Four bonds, no lone pairs.</Hint>
+
+<Answer>$5-(0+4)=+1$, matching the ion's charge.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is a structure with a $-1$ formal charge on oxygen preferred over one with $-1$ on nitrogen?
+
+<Hint>Compare electronegativities.</Hint>
+
+<Answer>Oxygen is more electronegative and better able to stabilize negative charge.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+How many resonance structures does carbonate have?
+
+<Hint>Three equivalent C–O positions.</Hint>
+
+<Answer>Three, differing in which oxygen carries the double bond.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Resonance structures rapidly interconvert.">
+They are representations of one delocalized electronic structure, not physical states flickering between forms.
+</Misconception>
+
+<Misconception claim="Formal charge equals actual partial charge.">
+Formal charge is assigned by an electron-counting convention; real charge distribution is more nuanced.
+</Misconception>
+
+## Mastery check
+
+Compute formal charges for an unfamiliar structure, rank alternative resonance forms, and explain the hybrid's delocalization.
