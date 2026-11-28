@@ -1,0 +1,93 @@
+---
+title: "Distinguishing Evidence from Noise"
+course: independent-research
+unit: "4"
+topics: ["4.2"]
+objectives:
+  - "Explain variability, uncertainty, and statistical noise."
+  - "Interpret confidence intervals and p-values correctly."
+  - "Recognize multiple comparisons and overfitting."
+prerequisites:
+  - "Choosing statistical procedures"
+essentialQuestion: "When does a pattern in data deserve to be called a finding?"
+difficulty: advanced
+order: 12
+masteryCheck: "I can interpret an unfamiliar result with uncertainty, identify a multiple-comparisons risk, and explain why replication matters."
+references:
+  - label: "OpenStax — Introductory Statistics"
+    url: "https://openstax.org/details/books/introductory-statistics"
+  - label: "Open Science Framework — reproducibility"
+    url: "https://osf.io/"
+  - label: "Nature — reproducibility and statistics"
+    url: "https://www.nature.com/"
+---
+
+## Noise is normal
+
+Every measurement contains variability from sampling, instruments, and biological or social differences. A finding is a pattern that stands out against that background variability. Statistics helps estimate how much of an observed pattern could plausibly be noise.
+
+## Uncertainty
+
+A **confidence interval** gives a range of plausible values for a parameter, along with a confidence level. A 95% interval means that if the study were repeated many times, about 95% of such intervals would contain the true value. It does not mean there is a 95% chance the true value lies in this particular interval.
+
+A **p-value** is the probability of observing a result at least as extreme as the one obtained, assuming the null hypothesis is true. It is not the probability that the result is due to chance, nor the probability that the null is true.
+
+## Multiple comparisons and overfitting
+
+If you test many hypotheses, some will appear significant by chance. Correction methods (such as Bonferroni) adjust thresholds, but the best protection is a focused, preregistered analysis plan. **Overfitting** occurs when a model captures noise in the sample and fails to generalize.
+
+<Callout type="insight">
+A result that disappears when the analysis is slightly changed is fragile. Robustness checks — alternative specifications, outlier sensitivity, split samples — are part of evidence, not an afterthought.
+</Callout>
+
+<WorkedExample>
+
+**Problem.** A study reports a correlation of r = 0.12 with p = 0.04 and concludes that the effect is important. Evaluate.
+
+<Solution>
+
+The p-value suggests the correlation is unlikely under the null, but r = 0.12 is a very weak association, explaining little variance. With a large sample, small correlations can reach significance. The conclusion that the effect is important is not supported by the effect size. A better report would give the confidence interval, note the small magnitude, and avoid causal language. Replication and practical context would determine whether the association matters.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+What does a 95% confidence interval mean?
+
+<Hint>Repeated sampling.</Hint>
+<Answer>If the study were repeated many times, about 95% of similarly constructed intervals would contain the true parameter.</Answer>
+</PracticeItem>
+<PracticeItem>
+
+Why can testing many outcomes produce false positives?
+
+<Hint>Chance and thresholds.</Hint>
+<Answer>With many tests, some will fall below the significance threshold by chance even if no real effect exists.</Answer>
+</PracticeItem>
+<PracticeItem>
+
+What is overfitting?
+
+<Hint>Model and noise.</Hint>
+<Answer>Building a model that fits sample-specific noise and therefore generalizes poorly to new data.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A p-value is the probability the result is due to chance.">
+It is the probability of the data (or more extreme) under the null, not the probability of a chance explanation.
+</Misconception>
+
+<Misconception claim="Statistical significance means the finding is robust.">
+Robustness depends on effect size, replication, assumptions, and sensitivity to analysis choices.
+</Misconception>
+
+## Mastery check
+
+Interpret an unfamiliar result with uncertainty, identify a multiple-comparisons or overfitting risk, and explain what replication would add.

@@ -42,7 +42,9 @@ Phases follow the project specification. Completed items are marked.
 - [x] Complete AP Physics C: Mechanics (41 of 41 topics)
 - [x] Complete AP Calculus BC (105 of 105 topics)
 - [x] Complete AP Chemistry (83 of 83 topics)
-- [ ] Systematic coverage of the remaining 48 topics across two courses
+- [x] Complete AP United States History (34 of 34 topics)
+- [x] Complete PCIS and Independent Research (16 of 16 topics, provisional curriculum)
+- [x] Systematic coverage of all curriculum topics
 
 ## Phase 5 — Interactive learning
 

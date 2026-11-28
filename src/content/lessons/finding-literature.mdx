@@ -1,0 +1,99 @@
+---
+title: "Finding Literature (Scholar, OpenAlex, Crossref)"
+course: independent-research
+unit: "2"
+topics: ["2.1"]
+objectives:
+  - "Use scholarly search tools effectively."
+  - "Build precise keyword and Boolean searches."
+  - "Use citations and metadata to expand a search."
+prerequisites:
+  - "Background knowledge and preliminary reading"
+essentialQuestion: "How do you find the most relevant research without drowning in results?"
+difficulty: introductory
+order: 4
+masteryCheck: "I can run a documented search strategy in at least two databases and explain how I selected sources."
+references:
+  - label: "Google Scholar"
+    url: "https://scholar.google.com/"
+  - label: "OpenAlex — open scholarly metadata (CC0)"
+    url: "https://openalex.org/"
+  - label: "Crossref — DOI metadata"
+    url: "https://www.crossref.org/"
+---
+
+## Three tools, three jobs
+
+- **Google Scholar** is broad and good for discovery, citation counts, and "cited by" chains. It includes grey literature and is less transparent about coverage.
+- **OpenAlex** is an open catalog of works, authors, institutions, and citations. It is excellent for systematic searching and metadata export.
+- **Crossref** resolves DOIs and provides publication metadata. Use it to verify citations and find official records.
+
+No single database is complete. A documented search in two tools is stronger than an undocumented search in one.
+
+## Building a search
+
+1. **Break the question into concepts.** For "Does school start time affect adolescent sleep?" concepts are school start time, adolescents, and sleep.
+2. **List synonyms and related terms** for each concept: "bell time," "delayed start," "teenagers," "sleep duration," "sleep onset."
+3. **Combine with Boolean operators:** AND narrows (all concepts must appear), OR broadens (synonyms), NOT excludes (use cautiously).
+4. **Use filters:** date range, peer review, document type, language.
+5. **Record the strategy:** database, query string, date, filters, and number of results.
+
+Example query:
+
+`("school start time" OR "bell time" OR "delayed start") AND (adolescent* OR teen*) AND (sleep OR "sleep duration")`
+
+<Callout type="insight">
+Search is iterative. Your first query is a guess; the results teach you the field's vocabulary. Revise the query after reading titles and abstracts.
+</Callout>
+
+<WorkedExample>
+
+**Problem.** Your first search returns 4,000 results and most are irrelevant. What do you do?
+
+<Solution>
+
+Inspect the first 20 titles to see which terms are pulling in irrelevant work. If "sleep" is matching sleep apnea studies, add a term such as "sleep duration" or "school start." If the population is too broad, add "high school" or an age range. Use quotation marks for exact phrases and truncation for variants. Then apply a date filter if you need recent work, and record the revised query. If results remain unwieldy, narrow by method or review type. The goal is a transparent, reproducible strategy, not a single perfect query.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+What does AND do in a search?
+
+<Hint>Narrow or broaden?</Hint>
+<Answer>It narrows results by requiring all connected terms to appear.</Answer>
+</PracticeItem>
+<PracticeItem>
+
+Why search more than one database?
+
+<Hint>Coverage.</Hint>
+<Answer>No database covers everything; different tools index different journals, languages, and document types.</Answer>
+</PracticeItem>
+<PracticeItem>
+
+What should you record about a search?
+
+<Hint>Reproducibility.</Hint>
+<Answer>The database, exact query, date, filters, and result count, so the search can be reproduced and reported.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="More results means a better search.">
+Precision matters. A focused set of relevant results is more useful than thousands of loosely related ones.
+</Misconception>
+
+<Misconception claim="Google Scholar covers all scholarship.">
+It is broad but incomplete and opaque; use multiple databases and verify citations.
+</Misconception>
+
+## Mastery check
+
+Run and document a two-database search, justify your keywords and filters, and explain your inclusion decisions.

@@ -1,0 +1,98 @@
+---
+title: "Choosing Statistical Procedures"
+course: independent-research
+unit: "4"
+topics: ["4.1"]
+objectives:
+  - "Match a research question to an appropriate statistical procedure."
+  - "Check assumptions before applying a test."
+  - "Distinguish statistical significance from practical importance."
+prerequisites:
+  - "Variables, controls, and sampling"
+essentialQuestion: "Which statistical test actually answers your question?"
+difficulty: advanced
+order: 11
+masteryCheck: "I can select and justify a statistical procedure for an unfamiliar question and state its assumptions and limitations."
+references:
+  - label: "OpenStax — Introductory Statistics"
+    url: "https://openstax.org/details/books/introductory-statistics"
+  - label: "Open Science Framework — analysis plans"
+    url: "https://osf.io/"
+  - label: "Statology — procedure selection guides"
+    url: "https://www.statology.org/"
+---
+
+## Start with the question
+
+The question determines the procedure, not the other way around.
+
+- **Describe one variable:** mean, median, standard deviation, proportion, distribution.
+- **Compare means across groups:** t-test for two groups; ANOVA for three or more.
+- **Compare proportions:** chi-square test or a two-proportion test.
+- **Assess association between two quantitative variables:** correlation and regression.
+- **Predict an outcome from multiple predictors:** multiple regression.
+- **Compare paired measurements:** paired t-test or a nonparametric alternative.
+
+## Assumptions matter
+
+Most tests assume something about the data: independence, approximate normality, equal variances, or adequate expected counts. Violations can make p-values misleading. Check distributions, sample sizes, and study design before running a test.
+
+## Significance and effect size
+
+A **p-value** estimates how often results at least this extreme would occur if the null hypothesis were true. It is not the probability that the null is true. **Effect size** describes how large the difference is in practical terms. A tiny difference can be statistically significant with a large sample and still be unimportant.
+
+<Callout type="insight">
+Report confidence intervals and effect sizes alongside p-values. They show the size and precision of an estimate, which a significance test alone cannot.
+</Callout>
+
+<WorkedExample>
+
+**Problem.** A study compares test scores of three teaching methods. Which procedure fits, and what assumptions should be checked?
+
+<Solution>
+
+With one categorical independent variable (teaching method, three levels) and one quantitative dependent variable (test score), a one-way ANOVA is appropriate for comparing group means. Assumptions: independent observations, approximately normal distributions within groups, and roughly equal variances. If assumptions are badly violated, a nonparametric alternative such as Kruskal-Wallis may be preferable. If the ANOVA is significant, post hoc comparisons can identify which methods differ, with correction for multiple comparisons. Report group means, confidence intervals, and effect size.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Which test compares means across three groups?
+
+<Hint>More than two groups.</Hint>
+<Answer>ANOVA, or a nonparametric alternative if assumptions fail.</Answer>
+</PracticeItem>
+<PracticeItem>
+
+What does a p-value not tell you?
+
+<Hint>It is not the probability of the null.</Hint>
+<Answer>It does not give the probability that the null hypothesis is true, nor the size or importance of the effect.</Answer>
+</PracticeItem>
+<PracticeItem>
+
+Why report effect size?
+
+<Hint>Practical significance.</Hint>
+<Answer>It shows how large the difference is, which significance testing alone does not convey.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The most complicated test is the best.">
+The appropriate test follows from the question, design, and data structure, not from sophistication.
+</Misconception>
+
+<Misconception claim="p < 0.05 proves the effect is real and important.">
+It indicates compatibility with the null under assumptions; it does not prove causation or practical importance.
+</Misconception>
+
+## Mastery check
+
+Select a procedure for an unfamiliar question, justify it, state assumptions, and interpret significance alongside effect size.

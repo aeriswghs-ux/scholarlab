@@ -11,88 +11,88 @@
       "id": "1",
       "title": "Period 1: 1491–1607",
       "topics": [
-        { "id": "1.1", "title": "Native American Societies Before European Contact" },
-        { "id": "1.2", "title": "European Exploration and Early Settlement" },
-        { "id": "1.3", "title": "The Columbian Exchange and Early Labor Systems" }
+        { "id": "1.1", "title": "Native American Societies Before European Contact", "lesson": "native-societies-precontact" },
+        { "id": "1.2", "title": "European Exploration and Early Settlement", "lesson": "european-exploration-settlement" },
+        { "id": "1.3", "title": "The Columbian Exchange and Early Labor Systems", "lesson": "columbian-exchange-labor" }
       ]
     },
     {
       "id": "2",
       "title": "Period 2: 1607–1754",
       "topics": [
-        { "id": "2.1", "title": "Colonial Settlement and Regional Economies" },
-        { "id": "2.2", "title": "Slavery and the Atlantic World" },
-        { "id": "2.3", "title": "Colonial Society and Culture" },
-        { "id": "2.4", "title": "Imperial Conflict and the Road to Revolution" }
+        { "id": "2.1", "title": "Colonial Settlement and Regional Economies", "lesson": "colonial-regions-economies" },
+        { "id": "2.2", "title": "Slavery and the Atlantic World", "lesson": "slavery-atlantic-world" },
+        { "id": "2.3", "title": "Colonial Society and Culture", "lesson": "colonial-society-culture" },
+        { "id": "2.4", "title": "Imperial Conflict and the Road to Revolution", "lesson": "imperial-conflict-revolution-road" }
       ]
     },
     {
       "id": "3",
       "title": "Period 3: 1754–1800",
       "topics": [
-        { "id": "3.1", "title": "The Seven Years' War and Imperial Crisis" },
+        { "id": "3.1", "title": "The Seven Years' War and Imperial Crisis", "lesson": "seven-years-imperial-crisis" },
         { "id": "3.2", "title": "The American Revolution", "lesson": "revolution-causation" },
-        { "id": "3.3", "title": "The Constitution and the New Republic" },
-        { "id": "3.4", "title": "The Early Republic's Political Developments" }
+        { "id": "3.3", "title": "The Constitution and the New Republic", "lesson": "constitution-new-republic" },
+        { "id": "3.4", "title": "The Early Republic's Political Developments", "lesson": "early-republic-politics" }
       ]
     },
     {
       "id": "4",
       "title": "Period 4: 1800–1848",
       "topics": [
-        { "id": "4.1", "title": "Market Revolution and Economic Change" },
-        { "id": "4.2", "title": "Slavery, Abolition, and Reform" },
-        { "id": "4.3", "title": "Expansion, Migration, and Manifest Destiny" },
-        { "id": "4.4", "title": "The Mexican–American War and Sectional Crisis" }
+        { "id": "4.1", "title": "Market Revolution and Economic Change", "lesson": "market-revolution" },
+        { "id": "4.2", "title": "Slavery, Abolition, and Reform", "lesson": "slavery-abolition-reform" },
+        { "id": "4.3", "title": "Expansion, Migration, and Manifest Destiny", "lesson": "expansion-manifest-destiny" },
+        { "id": "4.4", "title": "The Mexican–American War and Sectional Crisis", "lesson": "mexican-war-sectional-crisis" }
       ]
     },
     {
       "id": "5",
       "title": "Period 5: 1844–1877",
       "topics": [
-        { "id": "5.1", "title": "The Civil War: Causes and Course" },
-        { "id": "5.2", "title": "Reconstruction" },
-        { "id": "5.3", "title": "The Failure of Reconstruction and the Rise of Jim Crow" }
+        { "id": "5.1", "title": "The Civil War: Causes and Course", "lesson": "civil-war-causes-course" },
+        { "id": "5.2", "title": "Reconstruction", "lesson": "reconstruction" },
+        { "id": "5.3", "title": "The Failure of Reconstruction and the Rise of Jim Crow", "lesson": "reconstruction-failure-jim-crow" }
       ]
     },
     {
       "id": "6",
       "title": "Period 6: 1865–1898",
       "topics": [
-        { "id": "6.1", "title": "Industrialization and the Gilded Age" },
-        { "id": "6.2", "title": "Labor, Immigration, and Urbanization" },
-        { "id": "6.3", "title": "The West and American Indians" },
-        { "id": "6.4", "title": "Populism and Agrarian Protest" }
+        { "id": "6.1", "title": "Industrialization and the Gilded Age", "lesson": "industrialization-gilded-age" },
+        { "id": "6.2", "title": "Labor, Immigration, and Urbanization", "lesson": "labor-immigration-urbanization" },
+        { "id": "6.3", "title": "The West and American Indians", "lesson": "west-american-indians" },
+        { "id": "6.4", "title": "Populism and Agrarian Protest", "lesson": "populism-agrarian-protest" }
       ]
     },
     {
       "id": "7",
       "title": "Period 7: 1890–1945",
       "topics": [
-        { "id": "7.1", "title": "Progressivism and the Progressive Era" },
-        { "id": "7.2", "title": "American Imperialism and World War I" },
-        { "id": "7.3", "title": "The 1920s and the Great Depression" },
-        { "id": "7.4", "title": "The New Deal" },
-        { "id": "7.5", "title": "World War II and the Home Front" }
+        { "id": "7.1", "title": "Progressivism and the Progressive Era", "lesson": "progressivism" },
+        { "id": "7.2", "title": "American Imperialism and World War I", "lesson": "imperialism-world-war-i" },
+        { "id": "7.3", "title": "The 1920s and the Great Depression", "lesson": "1920s-great-depression" },
+        { "id": "7.4", "title": "The New Deal", "lesson": "new-deal" },
+        { "id": "7.5", "title": "World War II and the Home Front", "lesson": "world-war-ii-home-front" }
       ]
     },
     {
       "id": "8",
       "title": "Period 8: 1945–1980",
       "topics": [
-        { "id": "8.1", "title": "The Cold War and Containment" },
-        { "id": "8.2", "title": "Postwar Society and the Civil Rights Movement" },
-        { "id": "8.3", "title": "The Vietnam Era and Great Society" },
-        { "id": "8.4", "title": "Conservative Resurgence and the 1970s" }
+        { "id": "8.1", "title": "The Cold War and Containment", "lesson": "cold-war-containment" },
+        { "id": "8.2", "title": "Postwar Society and the Civil Rights Movement", "lesson": "postwar-civil-rights" },
+        { "id": "8.3", "title": "The Vietnam Era and Great Society", "lesson": "vietnam-great-society" },
+        { "id": "8.4", "title": "Conservative Resurgence and the 1970s", "lesson": "conservative-resurgence-1970s" }
       ]
     },
     {
       "id": "9",
       "title": "Period 9: 1980–Present",
       "topics": [
-        { "id": "9.1", "title": "Reagan and the End of the Cold War" },
-        { "id": "9.2", "title": "Globalization and the Post-Cold War World" },
-        { "id": "9.3", "title": "21st-Century Challenges" }
+        { "id": "9.1", "title": "Reagan and the End of the Cold War", "lesson": "reagan-end-cold-war" },
+        { "id": "9.2", "title": "Globalization and the Post-Cold War World", "lesson": "globalization-post-cold-war" },
+        { "id": "9.3", "title": "21st-Century Challenges", "lesson": "21st-century-challenges" }
       ]
     }
   ],

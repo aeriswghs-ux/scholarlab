@@ -1,0 +1,99 @@
+---
+title: "Reproducibility Checklists and Preregistration"
+course: independent-research
+unit: "5"
+topics: ["5.2"]
+objectives:
+  - "Explain reproducibility and replicability."
+  - "Write a preregistration for a study."
+  - "Use checklists and open materials to strengthen a project."
+prerequisites:
+  - "Lab notebooks and versioned analysis"
+essentialQuestion: "How can you commit to your analysis before you see the results?"
+difficulty: advanced
+order: 15
+masteryCheck: "I can distinguish reproducibility from replicability and draft a preregistration with hypotheses, design, and analysis plan."
+references:
+  - label: "Open Science Framework — preregistration"
+    url: "https://osf.io/"
+  - label: "The Turing Way — reproducible research"
+    url: "https://the-turing-way.netlify.app/"
+  - label: "Center for Open Science — registered reports"
+    url: "https://www.cos.io/"
+---
+
+## Two related ideas
+
+**Reproducibility** means another researcher can obtain the same results using your data, code, and documentation. **Replicability** means a new study with new data reaches a consistent conclusion. A study can be reproducible but not replicable if the original result was a false positive; it can be replicable but not reproducible if the analysis cannot be reconstructed.
+
+## Preregistration
+
+A **preregistration** is a time-stamped plan, posted before data analysis, that specifies:
+
+- Research question and hypotheses.
+- Design, sample, and measures.
+- Primary and secondary outcomes.
+- Analysis plan, including exclusions and covariates.
+- Stopping rules and sample-size justification.
+
+Preregistration separates confirmatory tests from exploratory analyses. Exploratory work is legitimate, but it should be labeled as such rather than presented as a confirmed hypothesis.
+
+## Checklists and open materials
+
+Reporting checklists prompt you to include essential details: sample size, exclusions, all outcomes, and limitations. Sharing code, de-identified data, and materials (when ethical) allows others to check and build on your work. Not every project can share everything, but stating what is available and why is part of good practice.
+
+<Callout type="insight">
+Preregistration is not a guarantee of quality; it is a commitment device. It prevents you from quietly changing the hypothesis after seeing the data — a practice that inflates false positives.
+</Callout>
+
+<WorkedExample>
+
+**Problem.** Draft the core of a preregistration for a study comparing two study strategies.
+
+<Solution>
+
+Question: Does spaced retrieval practice improve later test performance compared with rereading? Hypothesis: spaced retrieval will produce higher delayed-test scores. Design: randomized within-subject or between-subject experiment with two conditions, equal study time, and a one-week delay. Primary outcome: delayed test score. Secondary: confidence ratings. Sample: 60 volunteers; power analysis based on a moderate effect. Exclusions: prior exposure to the materials, incomplete sessions. Analysis: independent-samples t-test or mixed model, with effect size and confidence interval. Exploratory: relationship between confidence and accuracy. Materials and scripts will be posted with de-identified data.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Distinguish reproducibility from replicability.
+
+<Hint>Same data versus new data.</Hint>
+<Answer>Reproducibility uses the original data and code to recreate results; replicability uses new data to test whether the conclusion holds.</Answer>
+</PracticeItem>
+<PracticeItem>
+
+Why preregister an analysis plan?
+
+<Hint>Flexibility and bias.</Hint>
+<Answer>It constrains researcher flexibility and prevents post hoc hypothesis changes that inflate false positives.</Answer>
+</PracticeItem>
+<PracticeItem>
+
+What should be labeled exploratory?
+
+<Hint>Timing of the hypothesis.</Hint>
+<Answer>Analyses or hypotheses generated after seeing the data, rather than specified in advance.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Preregistration prevents exploration.">
+It separates confirmatory from exploratory analysis; exploration remains valid when labeled.
+</Misconception>
+
+<Misconception claim="Reproducible means correct.">
+Reproducibility shows the analysis can be recreated, not that the original conclusion is true.
+</Misconception>
+
+## Mastery check
+
+Draft a preregistration with hypotheses, design, outcomes, analysis plan, and exclusions, and explain what reproducibility and replication each add.

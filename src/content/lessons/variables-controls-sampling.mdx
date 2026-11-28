@@ -1,0 +1,104 @@
+---
+title: "Variables, Controls, and Sampling"
+course: independent-research
+unit: "3"
+topics: ["3.2"]
+objectives:
+  - "Operationalize independent and dependent variables."
+  - "Identify confounds and design appropriate controls."
+  - "Compare sampling methods and their biases."
+prerequisites:
+  - "Hypotheses and predictions"
+essentialQuestion: "How do you design a study so that the effect you observe is the effect you claim?"
+difficulty: core
+order: 9
+masteryCheck: "I can operationalize variables, identify confounds, and justify a sampling strategy for an unfamiliar study."
+references:
+  - label: "Open Science Framework — study design and preregistration"
+    url: "https://osf.io/"
+  - label: "OpenStax — Introduction to sampling and study design"
+    url: "https://openstax.org/"
+  - label: "OpenAlex — methods in prior studies (CC0)"
+    url: "https://openalex.org/"
+---
+
+## Operationalization
+
+A variable must be defined by a measurement procedure:
+
+- **Independent variable (IV):** what you manipulate or compare.
+- **Dependent variable (DV):** what you measure.
+- **Controlled variables:** what you hold constant or measure to prevent confounding.
+
+"Stress" is not operationalized; "score on the Perceived Stress Scale" is. "Better sleep" is not; "sleep onset latency in minutes measured by actigraphy" is.
+
+## Confounds and controls
+
+A **confound** is a variable that varies with the IV and affects the DV, creating a spurious association. If a study compares students who chose to meditate with those who did not, motivation or prior mental health may confound the result.
+
+Controls can include randomization, matching, holding conditions constant, or statistically adjusting for measured confounders. No design eliminates every confound; be explicit about what remains.
+
+## Sampling
+
+- **Random sampling:** every member of the population has a known chance of selection; strongest for generalization.
+- **Convenience sampling:** whoever is available; fast but biased.
+- **Stratified sampling:** divide the population into groups and sample within each; useful for comparisons.
+- **Snowball sampling:** participants recruit others; useful for hidden populations but not representative.
+
+Sample size affects precision and power. A small convenience sample can suggest a hypothesis but rarely supports broad claims.
+
+<Callout type="insight">
+The key question is not "Is this sample perfect?" but "What population can this sample speak for, and what claims are therefore warranted?"
+</Callout>
+
+<WorkedExample>
+
+**Problem.** A student compares exam scores between a study group that met voluntarily and a control group that did not. Identify two confounds and a better design.
+
+<Solution>
+
+Confounds: motivation and prior achievement. Students who voluntarily join a study group may be more motivated and may already have stronger preparation, so any score difference could reflect those factors rather than the group itself. A better design would randomly assign volunteers to study-group or independent-study conditions, use the same materials and time, and measure prior achievement as a covariate. If randomization is impossible, match participants on prior grades and motivation and interpret the result cautiously.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Operationalize "reaction time" for a simple experiment.
+
+<Hint>What exactly is measured?</Hint>
+<Answer>Time in milliseconds between a stimulus appearing and the participant's response, measured by the experiment software.</Answer>
+</PracticeItem>
+<PracticeItem>
+
+What is a confound?
+
+<Hint>Third variable.</Hint>
+<Answer>A variable related to both the independent and dependent variables that can distort the apparent effect.</Answer>
+</PracticeItem>
+<PracticeItem>
+
+Why is random sampling valuable?
+
+<Hint>Generalization.</Hint>
+<Answer>It reduces selection bias and supports generalization to the population from which the sample was drawn.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A control group is any group that does not get the treatment.">
+A control must be comparable to the treatment group; without comparability, differences cannot be attributed to the treatment.
+</Misconception>
+
+<Misconception claim="A large convenience sample is as good as a random sample.">
+Size does not remove selection bias; a large biased sample can be precisely wrong.
+</Misconception>
+
+## Mastery check
+
+Operationalize IV and DV, identify at least two confounds, and justify a sampling strategy and its limits.

@@ -12,45 +12,45 @@
       "title": "Research Question Development",
       "topics": [
         { "id": "1.1", "title": "From Curiosity to Testable Question", "lesson": "research-question" },
-        { "id": "1.2", "title": "Background Knowledge and Preliminary Reading" },
-        { "id": "1.3", "title": "Scoping: Feasibility, Ethics, and Resources" }
+        { "id": "1.2", "title": "Background Knowledge and Preliminary Reading", "lesson": "background-preliminary-reading" },
+        { "id": "1.3", "title": "Scoping: Feasibility, Ethics, and Resources", "lesson": "scoping-feasibility-ethics" }
       ]
     },
     {
       "id": "2",
       "title": "Literature Review and Source Evaluation",
       "topics": [
-        { "id": "2.1", "title": "Finding Literature (Scholar, OpenAlex, Crossref)" },
-        { "id": "2.2", "title": "Reading Abstracts and Judging Relevance" },
-        { "id": "2.3", "title": "Citation Chains and Research Groups" },
-        { "id": "2.4", "title": "Annotated Bibliographies" }
+        { "id": "2.1", "title": "Finding Literature (Scholar, OpenAlex, Crossref)", "lesson": "finding-literature" },
+        { "id": "2.2", "title": "Reading Abstracts and Judging Relevance", "lesson": "reading-abstracts-relevance" },
+        { "id": "2.3", "title": "Citation Chains and Research Groups", "lesson": "citation-chains-research-groups" },
+        { "id": "2.4", "title": "Annotated Bibliographies", "lesson": "annotated-bibliographies" }
       ]
     },
     {
       "id": "3",
       "title": "Methodology and Experimental Design",
       "topics": [
-        { "id": "3.1", "title": "Hypotheses and Predictions" },
-        { "id": "3.2", "title": "Variables, Controls, and Sampling" },
-        { "id": "3.3", "title": "Data Management Plans" }
+        { "id": "3.1", "title": "Hypotheses and Predictions", "lesson": "hypotheses-predictions" },
+        { "id": "3.2", "title": "Variables, Controls, and Sampling", "lesson": "variables-controls-sampling" },
+        { "id": "3.3", "title": "Data Management Plans", "lesson": "data-management-plans" }
       ]
     },
     {
       "id": "4",
       "title": "Analysis, Interpretation, and Limitations",
       "topics": [
-        { "id": "4.1", "title": "Choosing Statistical Procedures" },
-        { "id": "4.2", "title": "Distinguishing Evidence from Noise" },
-        { "id": "4.3", "title": "Limitations and Alternative Explanations" }
+        { "id": "4.1", "title": "Choosing Statistical Procedures", "lesson": "choosing-statistical-procedures" },
+        { "id": "4.2", "title": "Distinguishing Evidence from Noise", "lesson": "evidence-versus-noise" },
+        { "id": "4.3", "title": "Limitations and Alternative Explanations", "lesson": "limitations-alternative-explanations" }
       ]
     },
     {
       "id": "5",
       "title": "Documentation, Reproducibility, and Presentation",
       "topics": [
-        { "id": "5.1", "title": "Lab Notebooks and Versioned Analysis" },
-        { "id": "5.2", "title": "Reproducibility Checklists and Preregistration" },
-        { "id": "5.3", "title": "Writing and Presenting Research" }
+        { "id": "5.1", "title": "Lab Notebooks and Versioned Analysis", "lesson": "lab-notebooks-versioned-analysis" },
+        { "id": "5.2", "title": "Reproducibility Checklists and Preregistration", "lesson": "reproducibility-preregistration" },
+        { "id": "5.3", "title": "Writing and Presenting Research", "lesson": "writing-presenting-research" }
       ]
     }
   ],

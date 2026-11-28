@@ -1,0 +1,96 @@
+---
+title: "Data Management Plans"
+course: independent-research
+unit: "3"
+topics: ["3.3"]
+objectives:
+  - "Create a plan for organizing, storing, and backing up data."
+  - "Document metadata so data remain usable."
+  - "Protect participant privacy and handle sensitive data responsibly."
+prerequisites:
+  - "Variables, controls, and sampling"
+essentialQuestion: "How do you make data usable, secure, and understandable months after collection?"
+difficulty: core
+order: 10
+masteryCheck: "I can write a data management plan covering file organization, backup, metadata, privacy, and retention."
+references:
+  - label: "Open Science Framework — data storage and sharing"
+    url: "https://osf.io/"
+  - label: "DataONE — data management best practices"
+    url: "https://www.dataone.org/"
+  - label: "Office for Human Research Protections — privacy guidance"
+    url: "https://www.hhs.gov/ohrp/"
+---
+
+## Why plan before collecting
+
+Data problems are cheapest to fix before collection. A data management plan (DMP) specifies how data will be named, stored, documented, protected, and eventually shared or destroyed.
+
+## Core components
+
+1. **Organization:** a consistent folder structure and file-naming convention, such as `2026-03-14_siteA_participant012_raw.csv`.
+2. **Documentation:** a codebook defining every variable, unit, allowed value, and missing-data code.
+3. **Backup:** the 3-2-1 rule — three copies, two media, one off-site.
+4. **Access control:** who can read or edit which files.
+5. **Privacy:** de-identification, secure storage, and separation of consent forms from data.
+6. **Retention:** how long data will be kept and when destroyed, according to school and ethics requirements.
+
+## Metadata
+
+Metadata is data about data: who collected it, when, where, with what instrument, and under what conditions. Without metadata, a spreadsheet of numbers becomes uninterpretable. Record instrument settings, units, and any changes to the protocol.
+
+<Callout type="insight">
+The most common data disaster is not theft or hardware failure; it is a file named `final_final_v3.xlsx` whose columns no one can explain six weeks later.
+</Callout>
+
+<WorkedExample>
+
+**Problem.** Design a data plan for a survey of 60 classmates about sleep and phone use.
+
+<Solution>
+
+Store raw responses in a password-protected folder with access limited to the researcher and mentor. Assign each participant an ID; keep the ID-key in a separate encrypted file. Name files by date and version. Create a codebook listing each question, response scale, and missing-value code. Back up to a school drive and an encrypted external drive weekly. Document the survey platform, date range, and any excluded responses with reasons. Retain data until the project is graded, then destroy identifiable information according to school policy. Share only de-identified summary data if required.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+What is the 3-2-1 backup rule?
+
+<Hint>Copies and locations.</Hint>
+<Answer>Three copies of data, on two different media, with one copy off-site.</Answer>
+</PracticeItem>
+<PracticeItem>
+
+Why keep consent forms separate from data?
+
+<Hint>Identifiability.</Hint>
+<Answer>Separating them prevents a data file from being linked directly to a participant's identity if it is accessed or shared.</Answer>
+</PracticeItem>
+<PracticeItem>
+
+What should a codebook contain?
+
+<Hint>Variable definitions.</Hint>
+<Answer>Variable names, descriptions, units, allowed values, and missing-data codes.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Data management is just file organization.">
+It also covers documentation, security, privacy, backup, and retention.
+</Misconception>
+
+<Misconception claim="De-identified data cannot be sensitive.">
+Combinations of variables can re-identify people, and sensitive content may remain; access control still matters.
+</Misconception>
+
+## Mastery check
+
+Write a data management plan covering naming, documentation, backup, access, privacy, and retention for a specific study.

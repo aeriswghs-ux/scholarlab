@@ -1,0 +1,104 @@
+---
+title: "Lab Notebooks and Versioned Analysis"
+course: independent-research
+unit: "5"
+topics: ["5.1"]
+objectives:
+  - "Keep a research record that supports reproducibility."
+  - "Use version control for data and analysis code."
+  - "Distinguish raw data from processed data."
+prerequisites:
+  - "Data management plans"
+essentialQuestion: "How do you make your research reconstructable by someone else — or by future you?"
+difficulty: core
+order: 14
+masteryCheck: "I can design a notebook and version-control workflow that lets another person reconstruct my analysis."
+references:
+  - label: "Open Science Framework — project documentation"
+    url: "https://osf.io/"
+  - label: "The Turing Way — reproducible research guide"
+    url: "https://the-turing-way.netlify.app/"
+  - label: "Git — version control documentation"
+    url: "https://git-scm.com/doc"
+---
+
+## The research record
+
+A lab notebook is a contemporaneous record of what you did, why, and what happened. Good entries include:
+
+- Date and time.
+- Purpose or question.
+- Materials, instruments, and settings.
+- Procedure actually followed, including deviations.
+- Observations and raw data references.
+- Analysis decisions and results.
+- Next steps and open questions.
+
+Write entries so that someone with similar training could repeat the work. Do not erase errors; strike through and explain corrections. The notebook is evidence of process, not a polished narrative.
+
+## Version control
+
+For code and text, version control tracks changes and allows you to return to earlier states. **Git** records commits with messages explaining why a change was made; platforms such as GitHub or GitLab host repositories. Even a solo researcher benefits: you can compare analyses, recover deleted work, and share a reproducible history.
+
+Rules that prevent chaos:
+
+- Keep raw data read-only; never edit it in place.
+- Separate raw, processed, and analysis-ready data.
+- Write scripts that transform raw data into outputs.
+- Commit code, documentation, and small derived files; store large data separately with a manifest.
+
+<Callout type="insight">
+A notebook records your reasoning; version control records your changes. Together they answer the question every reviewer eventually asks: "How exactly did you get this number?"
+</Callout>
+
+<WorkedExample>
+
+**Problem.** Your analysis produces a different result after you clean the data. How should you document the change?
+
+<Solution>
+
+Record the original result and the cleaning decision in the notebook, with the date and rationale. In version control, commit the cleaning script separately from the analysis script, with a message explaining the rule applied (for example, excluding responses completed in under two minutes). Keep the raw file unchanged and generate a new processed file. Report both results if the decision was consequential, and explain which one you consider primary and why. This makes the change transparent rather than hidden.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Why should raw data be read-only?
+
+<Hint>Traceability.</Hint>
+<Answer>It preserves the original record so every transformation can be traced and reproduced.</Answer>
+</PracticeItem>
+<PracticeItem>
+
+What should a commit message explain?
+
+<Hint>Why, not just what.</Hint>
+<Answer>The reason for the change, so the history is understandable later.</Answer>
+</PracticeItem>
+<PracticeItem>
+
+What belongs in a notebook entry?
+
+<Hint>Process and decisions.</Hint>
+<Answer>Date, purpose, materials, procedure, observations, analysis decisions, results, and next steps.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A notebook is only for failed experiments.">
+It records all work, including successes, decisions, and deviations.
+</Misconception>
+
+<Misconception claim="Version control is only for programmers.">
+Anyone working with changing files benefits from a documented history of edits.
+</Misconception>
+
+## Mastery check
+
+Design a notebook entry and version-control workflow that another researcher could use to reconstruct an analysis.
