@@ -12,13 +12,13 @@
       "title": "Chemistry of Life",
       "weighting": "8–11%",
       "topics": [
-        { "id": "1.1", "title": "Structure of Water and Hydrogen Bonding" },
-        { "id": "1.2", "title": "Elements of Life" },
-        { "id": "1.3", "title": "Introduction to Macromolecules" },
-        { "id": "1.4", "title": "Carbohydrates" },
-        { "id": "1.5", "title": "Lipids" },
-        { "id": "1.6", "title": "Nucleic Acids" },
-        { "id": "1.7", "title": "Proteins" }
+        { "id": "1.1", "title": "Structure of Water and Hydrogen Bonding", "lesson": "bio-structure-of-water-and-hydrogen-bonding" },
+        { "id": "1.2", "title": "Elements of Life", "lesson": "bio-elements-of-life" },
+        { "id": "1.3", "title": "Introduction to Macromolecules", "lesson": "bio-introduction-to-macromolecules" },
+        { "id": "1.4", "title": "Carbohydrates", "lesson": "bio-carbohydrates" },
+        { "id": "1.5", "title": "Lipids", "lesson": "bio-lipids" },
+        { "id": "1.6", "title": "Nucleic Acids", "lesson": "bio-nucleic-acids" },
+        { "id": "1.7", "title": "Proteins", "lesson": "bio-proteins" }
       ]
     },
     {
@@ -26,16 +26,16 @@
       "title": "Cells",
       "weighting": "10–13%",
       "topics": [
-        { "id": "2.1", "title": "Cell Structure and Function" },
-        { "id": "2.2", "title": "Cell Size" },
-        { "id": "2.3", "title": "Plasma Membrane" },
-        { "id": "2.4", "title": "Membrane Permeability" },
-        { "id": "2.5", "title": "Membrane Transport" },
-        { "id": "2.6", "title": "Facilitated Diffusion" },
-        { "id": "2.7", "title": "Tonicity and Osmoregulation" },
-        { "id": "2.8", "title": "Mechanisms of Transport" },
-        { "id": "2.9", "title": "Cell Compartmentalization" },
-        { "id": "2.10", "title": "Origins of Cell Compartmentalization" }
+        { "id": "2.1", "title": "Cell Structure and Function", "lesson": "bio-cell-structure-and-function" },
+        { "id": "2.2", "title": "Cell Size", "lesson": "bio-cell-size" },
+        { "id": "2.3", "title": "Plasma Membrane", "lesson": "bio-plasma-membrane" },
+        { "id": "2.4", "title": "Membrane Permeability", "lesson": "bio-membrane-permeability" },
+        { "id": "2.5", "title": "Membrane Transport", "lesson": "bio-membrane-transport" },
+        { "id": "2.6", "title": "Facilitated Diffusion", "lesson": "bio-facilitated-diffusion" },
+        { "id": "2.7", "title": "Tonicity and Osmoregulation", "lesson": "bio-tonicity-and-osmoregulation" },
+        { "id": "2.8", "title": "Mechanisms of Transport", "lesson": "bio-mechanisms-of-transport" },
+        { "id": "2.9", "title": "Cell Compartmentalization", "lesson": "bio-cell-compartmentalization" },
+        { "id": "2.10", "title": "Origins of Cell Compartmentalization", "lesson": "bio-origins-of-cell-compartmentalization" }
       ]
     },
     {
@@ -43,11 +43,11 @@
       "title": "Cellular Energetics",
       "weighting": "12–16%",
       "topics": [
-        { "id": "3.1", "title": "Enzymes" },
-        { "id": "3.2", "title": "Environmental Impacts on Enzyme Function" },
-        { "id": "3.3", "title": "Cellular Energy" },
-        { "id": "3.4", "title": "Photosynthesis" },
-        { "id": "3.5", "title": "Cellular Respiration" }
+        { "id": "3.1", "title": "Enzymes", "lesson": "bio-enzymes" },
+        { "id": "3.2", "title": "Environmental Impacts on Enzyme Function", "lesson": "bio-environmental-impacts-on-enzyme-function" },
+        { "id": "3.3", "title": "Cellular Energy", "lesson": "bio-cellular-energy" },
+        { "id": "3.4", "title": "Photosynthesis", "lesson": "bio-photosynthesis" },
+        { "id": "3.5", "title": "Cellular Respiration", "lesson": "bio-cellular-respiration" }
       ]
     },
     {
@@ -55,12 +55,12 @@
       "title": "Cell Communication and Cell Cycle",
       "weighting": "10–15%",
       "topics": [
-        { "id": "4.1", "title": "Cell Communication" },
-        { "id": "4.2", "title": "Introduction to Signal Transduction" },
-        { "id": "4.3", "title": "Signal Transduction Pathways" },
-        { "id": "4.4", "title": "Feedback" },
-        { "id": "4.5", "title": "Cell Cycle" },
-        { "id": "4.6", "title": "Regulation of Cell Cycle" }
+        { "id": "4.1", "title": "Cell Communication", "lesson": "bio-cell-communication" },
+        { "id": "4.2", "title": "Introduction to Signal Transduction", "lesson": "bio-introduction-to-signal-transduction" },
+        { "id": "4.3", "title": "Signal Transduction Pathways", "lesson": "bio-signal-transduction-pathways" },
+        { "id": "4.4", "title": "Feedback", "lesson": "bio-feedback" },
+        { "id": "4.5", "title": "Cell Cycle", "lesson": "bio-cell-cycle" },
+        { "id": "4.6", "title": "Regulation of Cell Cycle", "lesson": "bio-regulation-of-cell-cycle" }
       ]
     },
     {
@@ -68,11 +68,11 @@
       "title": "Heredity",
       "weighting": "8–11%",
       "topics": [
-        { "id": "5.1", "title": "Meiosis" },
-        { "id": "5.2", "title": "Meiosis and Genetic Diversity" },
-        { "id": "5.3", "title": "Mendelian Genetics" },
-        { "id": "5.4", "title": "Non-Mendelian Genetics" },
-        { "id": "5.5", "title": "Environmental Effects on Phenotype" }
+        { "id": "5.1", "title": "Meiosis", "lesson": "bio-meiosis" },
+        { "id": "5.2", "title": "Meiosis and Genetic Diversity", "lesson": "bio-meiosis-and-genetic-diversity" },
+        { "id": "5.3", "title": "Mendelian Genetics", "lesson": "bio-mendelian-genetics" },
+        { "id": "5.4", "title": "Non-Mendelian Genetics", "lesson": "bio-non-mendelian-genetics" },
+        { "id": "5.5", "title": "Environmental Effects on Phenotype", "lesson": "bio-environmental-effects-on-phenotype" }
       ]
     },
     {
@@ -80,14 +80,14 @@
       "title": "Gene Expression and Regulation",
       "weighting": "12–16%",
       "topics": [
-        { "id": "6.1", "title": "DNA and RNA Structure" },
-        { "id": "6.2", "title": "DNA Replication" },
-        { "id": "6.3", "title": "Transcription and RNA Processing" },
-        { "id": "6.4", "title": "Translation" },
-        { "id": "6.5", "title": "Regulation of Gene Expression" },
-        { "id": "6.6", "title": "Gene Expression and Cell Specialization" },
-        { "id": "6.7", "title": "Mutations" },
-        { "id": "6.8", "title": "Biotechnology" }
+        { "id": "6.1", "title": "DNA and RNA Structure", "lesson": "bio-dna-and-rna-structure" },
+        { "id": "6.2", "title": "DNA Replication", "lesson": "bio-dna-replication" },
+        { "id": "6.3", "title": "Transcription and RNA Processing", "lesson": "bio-transcription-and-rna-processing" },
+        { "id": "6.4", "title": "Translation", "lesson": "bio-translation" },
+        { "id": "6.5", "title": "Regulation of Gene Expression", "lesson": "bio-regulation-of-gene-expression" },
+        { "id": "6.6", "title": "Gene Expression and Cell Specialization", "lesson": "bio-gene-expression-and-cell-specialization" },
+        { "id": "6.7", "title": "Mutations", "lesson": "bio-mutations" },
+        { "id": "6.8", "title": "Biotechnology", "lesson": "bio-biotechnology" }
       ]
     },
     {
@@ -95,18 +95,18 @@
       "title": "Natural Selection",
       "weighting": "13–20%",
       "topics": [
-        { "id": "7.1", "title": "Introduction to Natural Selection" },
-        { "id": "7.2", "title": "Natural Selection" },
-        { "id": "7.3", "title": "Artificial Selection" },
-        { "id": "7.4", "title": "Population Genetics" },
-        { "id": "7.5", "title": "Hardy-Weinberg Equilibrium" },
-        { "id": "7.6", "title": "Evidence of Evolution" },
-        { "id": "7.7", "title": "Common Ancestry" },
-        { "id": "7.8", "title": "Continuing Evolution" },
-        { "id": "7.9", "title": "Phylogeny" },
-        { "id": "7.10", "title": "Speciation" },
-        { "id": "7.11", "title": "Variations in Populations" },
-        { "id": "7.12", "title": "Origins of Life on Earth" }
+        { "id": "7.1", "title": "Introduction to Natural Selection", "lesson": "bio-introduction-to-natural-selection" },
+        { "id": "7.2", "title": "Natural Selection", "lesson": "bio-natural-selection" },
+        { "id": "7.3", "title": "Artificial Selection", "lesson": "bio-artificial-selection" },
+        { "id": "7.4", "title": "Population Genetics", "lesson": "bio-population-genetics" },
+        { "id": "7.5", "title": "Hardy-Weinberg Equilibrium", "lesson": "bio-hardy-weinberg-equilibrium" },
+        { "id": "7.6", "title": "Evidence of Evolution", "lesson": "bio-evidence-of-evolution" },
+        { "id": "7.7", "title": "Common Ancestry", "lesson": "bio-common-ancestry" },
+        { "id": "7.8", "title": "Continuing Evolution", "lesson": "bio-continuing-evolution" },
+        { "id": "7.9", "title": "Phylogeny", "lesson": "bio-phylogeny" },
+        { "id": "7.10", "title": "Speciation", "lesson": "bio-speciation" },
+        { "id": "7.11", "title": "Variations in Populations", "lesson": "bio-variations-in-populations" },
+        { "id": "7.12", "title": "Origins of Life on Earth", "lesson": "bio-origins-of-life-on-earth" }
       ]
     },
     {
@@ -114,13 +114,13 @@
       "title": "Ecology",
       "weighting": "10–15%",
       "topics": [
-        { "id": "8.1", "title": "Responses to the Environment" },
-        { "id": "8.2", "title": "Energy Flow Through Ecosystems" },
-        { "id": "8.3", "title": "Population Ecology" },
-        { "id": "8.4", "title": "Effect of Density on Populations" },
-        { "id": "8.5", "title": "Community Ecology" },
-        { "id": "8.6", "title": "Biodiversity" },
-        { "id": "8.7", "title": "Disruptions to Ecosystems" }
+        { "id": "8.1", "title": "Responses to the Environment", "lesson": "bio-responses-to-the-environment" },
+        { "id": "8.2", "title": "Energy Flow Through Ecosystems", "lesson": "bio-energy-flow-through-ecosystems" },
+        { "id": "8.3", "title": "Population Ecology", "lesson": "bio-population-ecology" },
+        { "id": "8.4", "title": "Effect of Density on Populations", "lesson": "bio-effect-of-density-on-populations" },
+        { "id": "8.5", "title": "Community Ecology", "lesson": "bio-community-ecology" },
+        { "id": "8.6", "title": "Biodiversity", "lesson": "bio-biodiversity" },
+        { "id": "8.7", "title": "Disruptions to Ecosystems", "lesson": "bio-disruptions-to-ecosystems" }
       ]
     }
   ],

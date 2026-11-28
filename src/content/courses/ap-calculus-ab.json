@@ -14,67 +14,67 @@
       "topics": [
         {
           "id": "1.1",
-          "title": "Introducing Calculus: Can Change Occur at an Instant?"
+          "title": "Introducing Calculus: Can Change Occur at an Instant?", "lesson": "calc-ab-introducing-calculus-can-change-occur-at-an-instant-1-1"
         },
         {
           "id": "1.2",
-          "title": "Defining Limits and Using Limit Notation"
+          "title": "Defining Limits and Using Limit Notation", "lesson": "calc-ab-defining-limits-and-using-limit-notation-1-2"
         },
         {
           "id": "1.3",
-          "title": "Estimating Limit Values from Graphs"
+          "title": "Estimating Limit Values from Graphs", "lesson": "calc-ab-estimating-limit-values-from-graphs-1-3"
         },
         {
           "id": "1.4",
-          "title": "Estimating Limit Values from Tables"
+          "title": "Estimating Limit Values from Tables", "lesson": "calc-ab-estimating-limit-values-from-tables-1-4"
         },
         {
           "id": "1.5",
-          "title": "Determining Limits Using Algebraic Properties"
+          "title": "Determining Limits Using Algebraic Properties", "lesson": "calc-ab-determining-limits-using-algebraic-properties-1-5"
         },
         {
           "id": "1.6",
-          "title": "Determining Limits Using Algebraic Manipulation"
+          "title": "Determining Limits Using Algebraic Manipulation", "lesson": "calc-ab-determining-limits-using-algebraic-manipulation-1-6"
         },
         {
           "id": "1.7",
-          "title": "Selecting Procedures for Determining Limits"
+          "title": "Selecting Procedures for Determining Limits", "lesson": "calc-ab-selecting-procedures-for-determining-limits-1-7"
         },
         {
           "id": "1.8",
-          "title": "Determining Limits Using the Squeeze Theorem"
+          "title": "Determining Limits Using the Squeeze Theorem", "lesson": "calc-ab-determining-limits-using-the-squeeze-theorem-1-8"
         },
         {
           "id": "1.9",
-          "title": "Connecting Multiple Representations of Limits"
+          "title": "Connecting Multiple Representations of Limits", "lesson": "calc-ab-connecting-multiple-representations-of-limits-1-9"
         },
         {
           "id": "1.10",
-          "title": "Exploring Continuity"
+          "title": "Exploring Continuity", "lesson": "calc-ab-exploring-continuity-1-10"
         },
         {
           "id": "1.11",
-          "title": "Defining Continuity at a Point"
+          "title": "Defining Continuity at a Point", "lesson": "calc-ab-defining-continuity-at-a-point-1-11"
         },
         {
           "id": "1.12",
-          "title": "Confirming Continuity over an Interval"
+          "title": "Confirming Continuity over an Interval", "lesson": "calc-ab-confirming-continuity-over-an-interval-1-12"
         },
         {
           "id": "1.13",
-          "title": "Removing Discontinuities"
+          "title": "Removing Discontinuities", "lesson": "calc-ab-removing-discontinuities-1-13"
         },
         {
           "id": "1.14",
-          "title": "Infinite Limits and Vertical Asymptotes"
+          "title": "Infinite Limits and Vertical Asymptotes", "lesson": "calc-ab-infinite-limits-and-vertical-asymptotes-1-14"
         },
         {
           "id": "1.15",
-          "title": "Limits at Infinity and Horizontal Asymptotes"
+          "title": "Limits at Infinity and Horizontal Asymptotes", "lesson": "calc-ab-limits-at-infinity-and-horizontal-asymptotes-1-15"
         },
         {
           "id": "1.16",
-          "title": "The Intermediate Value Theorem"
+          "title": "The Intermediate Value Theorem", "lesson": "calc-ab-the-intermediate-value-theorem-1-16"
         }
       ]
     },
@@ -85,43 +85,43 @@
       "topics": [
         {
           "id": "2.1",
-          "title": "Defining Average and Instantaneous Rates of Change at a Point"
+          "title": "Defining Average and Instantaneous Rates of Change at a Point", "lesson": "calc-ab-defining-average-and-instantaneous-rates-of-change-at-a-point-2-1"
         },
         {
           "id": "2.2",
-          "title": "Defining the Derivative of a Function and Using Derivative Notation"
+          "title": "Defining the Derivative of a Function and Using Derivative Notation", "lesson": "calc-ab-defining-the-derivative-of-a-function-and-using-derivative-notation-2-2"
         },
         {
           "id": "2.3",
-          "title": "Estimating Derivatives of a Function at a Point"
+          "title": "Estimating Derivatives of a Function at a Point", "lesson": "calc-ab-estimating-derivatives-of-a-function-at-a-point-2-3"
         },
         {
           "id": "2.4",
-          "title": "Connecting Differentiability and Continuity"
+          "title": "Connecting Differentiability and Continuity", "lesson": "calc-ab-connecting-differentiability-and-continuity-2-4"
         },
         {
           "id": "2.5",
-          "title": "Applying the Power Rule"
+          "title": "Applying the Power Rule", "lesson": "calc-ab-applying-the-power-rule-2-5"
         },
         {
           "id": "2.6",
-          "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple"
+          "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple", "lesson": "calc-ab-derivative-rules-constant-sum-difference-and-constant-multiple-2-6"
         },
         {
           "id": "2.7",
-          "title": "Derivatives of cos x, sin x, e^x, and ln x"
+          "title": "Derivatives of cos x, sin x, e^x, and ln x", "lesson": "calc-ab-derivatives-of-cos-x-sin-x-e-x-and-ln-x-2-7"
         },
         {
           "id": "2.8",
-          "title": "The Product Rule"
+          "title": "The Product Rule", "lesson": "calc-ab-the-product-rule-2-8"
         },
         {
           "id": "2.9",
-          "title": "The Quotient Rule"
+          "title": "The Quotient Rule", "lesson": "calc-ab-the-quotient-rule-2-9"
         },
         {
           "id": "2.10",
-          "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and Cosecant"
+          "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and Cosecant", "lesson": "calc-ab-finding-the-derivatives-of-tangent-cotangent-secant-and-cosecant-2-10"
         }
       ]
     },
@@ -132,27 +132,27 @@
       "topics": [
         {
           "id": "3.1",
-          "title": "The Chain Rule"
+          "title": "The Chain Rule", "lesson": "calc-ab-the-chain-rule-3-1"
         },
         {
           "id": "3.2",
-          "title": "Implicit Differentiation"
+          "title": "Implicit Differentiation", "lesson": "calc-ab-implicit-differentiation-3-2"
         },
         {
           "id": "3.3",
-          "title": "Differentiating Inverse Functions"
+          "title": "Differentiating Inverse Functions", "lesson": "calc-ab-differentiating-inverse-functions-3-3"
         },
         {
           "id": "3.4",
-          "title": "Differentiating Inverse Trigonometric Functions"
+          "title": "Differentiating Inverse Trigonometric Functions", "lesson": "calc-ab-differentiating-inverse-trigonometric-functions-3-4"
         },
         {
           "id": "3.5",
-          "title": "Selecting Procedures for Calculating Derivatives"
+          "title": "Selecting Procedures for Calculating Derivatives", "lesson": "calc-ab-selecting-procedures-for-calculating-derivatives-3-5"
         },
         {
           "id": "3.6",
-          "title": "Calculating Higher-Order Derivatives"
+          "title": "Calculating Higher-Order Derivatives", "lesson": "calc-ab-calculating-higher-order-derivatives-3-6"
         }
       ]
     },
@@ -163,31 +163,31 @@
       "topics": [
         {
           "id": "4.1",
-          "title": "Interpreting the Meaning of the Derivative in Context"
+          "title": "Interpreting the Meaning of the Derivative in Context", "lesson": "calc-ab-interpreting-the-meaning-of-the-derivative-in-context-4-1"
         },
         {
           "id": "4.2",
-          "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration"
+          "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration", "lesson": "calc-ab-straight-line-motion-connecting-position-velocity-and-acceleration-4-2"
         },
         {
           "id": "4.3",
-          "title": "Rates of Change in Applied Contexts Other Than Motion"
+          "title": "Rates of Change in Applied Contexts Other Than Motion", "lesson": "calc-ab-rates-of-change-in-applied-contexts-other-than-motion-4-3"
         },
         {
           "id": "4.4",
-          "title": "Introduction to Related Rates"
+          "title": "Introduction to Related Rates", "lesson": "calc-ab-introduction-to-related-rates-4-4"
         },
         {
           "id": "4.5",
-          "title": "Solving Related Rates Problems"
+          "title": "Solving Related Rates Problems", "lesson": "calc-ab-solving-related-rates-problems-4-5"
         },
         {
           "id": "4.6",
-          "title": "Approximating Values of a Function Using Local Linearity"
+          "title": "Approximating Values of a Function Using Local Linearity", "lesson": "calc-ab-approximating-values-of-a-function-using-local-linearity-4-6"
         },
         {
           "id": "4.7",
-          "title": "L'Hospital's Rule"
+          "title": "L'Hospital's Rule", "lesson": "calc-ab-l-hospital-s-rule-4-7"
         }
       ]
     },
@@ -198,51 +198,51 @@
       "topics": [
         {
           "id": "5.1",
-          "title": "Using the Mean Value Theorem"
+          "title": "Using the Mean Value Theorem", "lesson": "calc-ab-using-the-mean-value-theorem-5-1"
         },
         {
           "id": "5.2",
-          "title": "Extreme Value Theorem, Global vs. Local Extrema, and Critical Points"
+          "title": "Extreme Value Theorem, Global vs. Local Extrema, and Critical Points", "lesson": "calc-ab-extreme-value-theorem-global-vs-local-extrema-and-critical-points-5-2"
         },
         {
           "id": "5.3",
-          "title": "Determining Intervals on Which a Function Is Increasing or Decreasing"
+          "title": "Determining Intervals on Which a Function Is Increasing or Decreasing", "lesson": "calc-ab-determining-intervals-on-which-a-function-is-increasing-or-decreasing-5-3"
         },
         {
           "id": "5.4",
-          "title": "Using the First Derivative Test to Determine Relative Local Extrema"
+          "title": "Using the First Derivative Test to Determine Relative Local Extrema", "lesson": "calc-ab-using-the-first-derivative-test-to-determine-relative-local-extrema-5-4"
         },
         {
           "id": "5.5",
-          "title": "Using the Candidates Test to Determine Absolute (Global) Extrema"
+          "title": "Using the Candidates Test to Determine Absolute (Global) Extrema", "lesson": "calc-ab-using-the-candidates-test-to-determine-absolute-global-extrema-5-5"
         },
         {
           "id": "5.6",
-          "title": "Determining Concavity of Functions over Their Domains"
+          "title": "Determining Concavity of Functions over Their Domains", "lesson": "calc-ab-determining-concavity-of-functions-over-their-domains-5-6"
         },
         {
           "id": "5.7",
-          "title": "Using the Second Derivative Test to Determine Extrema"
+          "title": "Using the Second Derivative Test to Determine Extrema", "lesson": "calc-ab-using-the-second-derivative-test-to-determine-extrema-5-7"
         },
         {
           "id": "5.8",
-          "title": "Sketching Graphs of Functions and Their Derivatives"
+          "title": "Sketching Graphs of Functions and Their Derivatives", "lesson": "calc-ab-sketching-graphs-of-functions-and-their-derivatives-5-8"
         },
         {
           "id": "5.9",
-          "title": "Connecting a Function, Its First Derivative, and Its Second Derivative"
+          "title": "Connecting a Function, Its First Derivative, and Its Second Derivative", "lesson": "calc-ab-connecting-a-function-its-first-derivative-and-its-second-derivative-5-9"
         },
         {
           "id": "5.10",
-          "title": "Introduction to Optimization Problems"
+          "title": "Introduction to Optimization Problems", "lesson": "calc-ab-introduction-to-optimization-problems-5-10"
         },
         {
           "id": "5.11",
-          "title": "Solving Optimization Problems"
+          "title": "Solving Optimization Problems", "lesson": "calc-ab-solving-optimization-problems-5-11"
         },
         {
           "id": "5.12",
-          "title": "Exploring Behaviors of Implicit Relations"
+          "title": "Exploring Behaviors of Implicit Relations", "lesson": "calc-ab-exploring-behaviors-of-implicit-relations-5-12"
         }
       ]
     },
@@ -253,47 +253,47 @@
       "topics": [
         {
           "id": "6.1",
-          "title": "Exploring Accumulations of Change"
+          "title": "Exploring Accumulations of Change", "lesson": "calc-ab-exploring-accumulations-of-change-6-1"
         },
         {
           "id": "6.2",
-          "title": "Approximating Areas with Riemann Sums"
+          "title": "Approximating Areas with Riemann Sums", "lesson": "calc-ab-approximating-areas-with-riemann-sums-6-2"
         },
         {
           "id": "6.3",
-          "title": "Riemann Sums, Summation Notation, and the Definite Integral"
+          "title": "Riemann Sums, Summation Notation, and the Definite Integral", "lesson": "calc-ab-riemann-sums-summation-notation-and-the-definite-integral-6-3"
         },
         {
           "id": "6.4",
-          "title": "The Fundamental Theorem of Calculus and Accumulation Functions"
+          "title": "The Fundamental Theorem of Calculus and Accumulation Functions", "lesson": "calc-ab-the-fundamental-theorem-of-calculus-and-accumulation-functions-6-4"
         },
         {
           "id": "6.5",
-          "title": "Interpreting the Behavior of Accumulation Functions"
+          "title": "Interpreting the Behavior of Accumulation Functions", "lesson": "calc-ab-interpreting-the-behavior-of-accumulation-functions-6-5"
         },
         {
           "id": "6.6",
-          "title": "Applying Properties of Definite Integrals"
+          "title": "Applying Properties of Definite Integrals", "lesson": "calc-ab-applying-properties-of-definite-integrals-6-6"
         },
         {
           "id": "6.7",
-          "title": "The Fundamental Theorem of Calculus and Definite Integrals"
+          "title": "The Fundamental Theorem of Calculus and Definite Integrals", "lesson": "calc-ab-the-fundamental-theorem-of-calculus-and-definite-integrals-6-7"
         },
         {
           "id": "6.8",
-          "title": "Finding Antiderivatives and Indefinite Integrals"
+          "title": "Finding Antiderivatives and Indefinite Integrals", "lesson": "calc-ab-finding-antiderivatives-and-indefinite-integrals-6-8"
         },
         {
           "id": "6.9",
-          "title": "Integrating Using Substitution"
+          "title": "Integrating Using Substitution", "lesson": "calc-ab-integrating-using-substitution-6-9"
         },
         {
           "id": "6.10",
-          "title": "Integrating Functions Using Long Division"
+          "title": "Integrating Functions Using Long Division", "lesson": "calc-ab-integrating-functions-using-long-division-6-10"
         },
         {
           "id": "6.14",
-          "title": "Selecting Techniques for Antidifferentiation"
+          "title": "Selecting Techniques for Antidifferentiation", "lesson": "calc-ab-selecting-techniques-for-antidifferentiation-6-14"
         }
       ]
     },
@@ -304,35 +304,35 @@
       "topics": [
         {
           "id": "7.1",
-          "title": "Modeling Situations with Differential Equations"
+          "title": "Modeling Situations with Differential Equations", "lesson": "calc-ab-modeling-situations-with-differential-equations-7-1"
         },
         {
           "id": "7.2",
-          "title": "Verifying Solutions for Differential Equations"
+          "title": "Verifying Solutions for Differential Equations", "lesson": "calc-ab-verifying-solutions-for-differential-equations-7-2"
         },
         {
           "id": "7.3",
-          "title": "Sketching Slope Fields"
+          "title": "Sketching Slope Fields", "lesson": "calc-ab-sketching-slope-fields-7-3"
         },
         {
           "id": "7.4",
-          "title": "Reasoning Using Slope Fields"
+          "title": "Reasoning Using Slope Fields", "lesson": "calc-ab-reasoning-using-slope-fields-7-4"
         },
         {
           "id": "7.5",
-          "title": "Euler's Method"
+          "title": "Euler's Method", "lesson": "calc-ab-euler-s-method-7-5"
         },
         {
           "id": "7.6",
-          "title": "General Solutions Using Separation of Variables"
+          "title": "General Solutions Using Separation of Variables", "lesson": "calc-ab-general-solutions-using-separation-of-variables-7-6"
         },
         {
           "id": "7.7",
-          "title": "Particular Solutions Using Separation of Variables"
+          "title": "Particular Solutions Using Separation of Variables", "lesson": "calc-ab-particular-solutions-using-separation-of-variables-7-7"
         },
         {
           "id": "7.8",
-          "title": "Exponential Models with Differential Equations"
+          "title": "Exponential Models with Differential Equations", "lesson": "calc-ab-exponential-models-with-differential-equations-7-8"
         }
       ]
     },
@@ -343,51 +343,51 @@
       "topics": [
         {
           "id": "8.1",
-          "title": "Finding the Average Value of a Function on an Interval"
+          "title": "Finding the Average Value of a Function on an Interval", "lesson": "calc-ab-finding-the-average-value-of-a-function-on-an-interval-8-1"
         },
         {
           "id": "8.2",
-          "title": "Connecting Position, Velocity, and Acceleration Using Integrals"
+          "title": "Connecting Position, Velocity, and Acceleration Using Integrals", "lesson": "calc-ab-connecting-position-velocity-and-acceleration-using-integrals-8-2"
         },
         {
           "id": "8.3",
-          "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts"
+          "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts", "lesson": "calc-ab-using-accumulation-functions-and-definite-integrals-in-applied-contexts-8-3"
         },
         {
           "id": "8.4",
-          "title": "Finding the Area Between Curves Expressed as Functions of x"
+          "title": "Finding the Area Between Curves Expressed as Functions of x", "lesson": "calc-ab-finding-the-area-between-curves-expressed-as-functions-of-x-8-4"
         },
         {
           "id": "8.5",
-          "title": "Finding the Area Between Curves Expressed as Functions of y"
+          "title": "Finding the Area Between Curves Expressed as Functions of y", "lesson": "calc-ab-finding-the-area-between-curves-expressed-as-functions-of-y-8-5"
         },
         {
           "id": "8.6",
-          "title": "Finding the Area Between Curves That Intersect at More Than Two Points"
+          "title": "Finding the Area Between Curves That Intersect at More Than Two Points", "lesson": "calc-ab-finding-the-area-between-curves-that-intersect-at-more-than-two-points-8-6"
         },
         {
           "id": "8.7",
-          "title": "Volumes with Cross Sections: Squares and Rectangles"
+          "title": "Volumes with Cross Sections: Squares and Rectangles", "lesson": "calc-ab-volumes-with-cross-sections-squares-and-rectangles-8-7"
         },
         {
           "id": "8.8",
-          "title": "Volumes with Cross Sections: Triangles and Semicircles"
+          "title": "Volumes with Cross Sections: Triangles and Semicircles", "lesson": "calc-ab-volumes-with-cross-sections-triangles-and-semicircles-8-8"
         },
         {
           "id": "8.9",
-          "title": "Volume with Disc Method: Revolving Around the x- or y-Axis"
+          "title": "Volume with Disc Method: Revolving Around the x- or y-Axis", "lesson": "calc-ab-volume-with-disc-method-revolving-around-the-x-or-y-axis-8-9"
         },
         {
           "id": "8.10",
-          "title": "Volume with Disc Method: Revolving Around Other Axes"
+          "title": "Volume with Disc Method: Revolving Around Other Axes", "lesson": "calc-ab-volume-with-disc-method-revolving-around-other-axes-8-10"
         },
         {
           "id": "8.11",
-          "title": "Volume with Washer Method: Revolving Around the x- or y-Axis"
+          "title": "Volume with Washer Method: Revolving Around the x- or y-Axis", "lesson": "calc-ab-volume-with-washer-method-revolving-around-the-x-or-y-axis-8-11"
         },
         {
           "id": "8.12",
-          "title": "Volume with Washer Method: Revolving Around Other Axes"
+          "title": "Volume with Washer Method: Revolving Around Other Axes", "lesson": "calc-ab-volume-with-washer-method-revolving-around-other-axes-8-12"
         }
       ]
     }

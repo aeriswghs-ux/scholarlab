@@ -12,11 +12,11 @@
       "title": "Kinematics",
       "weighting": "10–15%",
       "topics": [
-        { "id": "1.1", "title": "Scalars and Vectors in One Dimension" },
-        { "id": "1.2", "title": "Displacement, Velocity, and Acceleration" },
-        { "id": "1.3", "title": "Representing Motion" },
-        { "id": "1.4", "title": "Reference Frames and Relative Motion" },
-        { "id": "1.5", "title": "Vectors and Motion in Two Dimensions" }
+        { "id": "1.1", "title": "Scalars and Vectors in One Dimension", "lesson": "phys1-scalars-and-vectors-in-one-dimension" },
+        { "id": "1.2", "title": "Displacement, Velocity, and Acceleration", "lesson": "phys1-displacement-velocity-and-acceleration" },
+        { "id": "1.3", "title": "Representing Motion", "lesson": "phys1-representing-motion" },
+        { "id": "1.4", "title": "Reference Frames and Relative Motion", "lesson": "phys1-reference-frames-and-relative-motion" },
+        { "id": "1.5", "title": "Vectors and Motion in Two Dimensions", "lesson": "phys1-vectors-and-motion-in-two-dimensions" }
       ]
     },
     {
@@ -24,15 +24,15 @@
       "title": "Force and Translational Dynamics",
       "weighting": "18–23%",
       "topics": [
-        { "id": "2.1", "title": "Systems and Center of Mass" },
-        { "id": "2.2", "title": "Forces and Free-Body Diagrams" },
-        { "id": "2.3", "title": "Newton's Third Law" },
-        { "id": "2.4", "title": "Newton's First Law" },
-        { "id": "2.5", "title": "Newton's Second Law" },
-        { "id": "2.6", "title": "Gravitational Force" },
-        { "id": "2.7", "title": "Kinetic and Static Friction" },
-        { "id": "2.8", "title": "Spring Forces" },
-        { "id": "2.9", "title": "Circular Motion" }
+        { "id": "2.1", "title": "Systems and Center of Mass", "lesson": "phys1-systems-and-center-of-mass" },
+        { "id": "2.2", "title": "Forces and Free-Body Diagrams", "lesson": "phys1-forces-and-free-body-diagrams" },
+        { "id": "2.3", "title": "Newton's Third Law", "lesson": "phys1-newton-s-third-law" },
+        { "id": "2.4", "title": "Newton's First Law", "lesson": "phys1-newton-s-first-law" },
+        { "id": "2.5", "title": "Newton's Second Law", "lesson": "phys1-newton-s-second-law" },
+        { "id": "2.6", "title": "Gravitational Force", "lesson": "phys1-gravitational-force" },
+        { "id": "2.7", "title": "Kinetic and Static Friction", "lesson": "phys1-kinetic-and-static-friction" },
+        { "id": "2.8", "title": "Spring Forces", "lesson": "phys1-spring-forces" },
+        { "id": "2.9", "title": "Circular Motion", "lesson": "phys1-circular-motion" }
       ]
     },
     {
@@ -40,11 +40,11 @@
       "title": "Work, Energy, and Power",
       "weighting": "18–23%",
       "topics": [
-        { "id": "3.1", "title": "Translational Kinetic Energy" },
-        { "id": "3.2", "title": "Work" },
-        { "id": "3.3", "title": "Potential Energy" },
-        { "id": "3.4", "title": "Conservation of Energy" },
-        { "id": "3.5", "title": "Power" }
+        { "id": "3.1", "title": "Translational Kinetic Energy", "lesson": "phys1-translational-kinetic-energy" },
+        { "id": "3.2", "title": "Work", "lesson": "phys1-work" },
+        { "id": "3.3", "title": "Potential Energy", "lesson": "phys1-potential-energy" },
+        { "id": "3.4", "title": "Conservation of Energy", "lesson": "phys1-conservation-of-energy" },
+        { "id": "3.5", "title": "Power", "lesson": "phys1-power" }
       ]
     },
     {
@@ -52,11 +52,11 @@
       "title": "Linear Momentum",
       "weighting": "10–15%",
       "topics": [
-        { "id": "4.1", "title": "Linear Momentum" },
-        { "id": "4.2", "title": "Change in Momentum and Impulse" },
-        { "id": "4.3", "title": "Conservation of Linear Momentum" },
-        { "id": "4.4", "title": "Elastic and Inelastic Collisions" },
-        { "id": "4.5", "title": "Motion of the Center of Mass" }
+        { "id": "4.1", "title": "Linear Momentum", "lesson": "phys1-linear-momentum" },
+        { "id": "4.2", "title": "Change in Momentum and Impulse", "lesson": "phys1-change-in-momentum-and-impulse" },
+        { "id": "4.3", "title": "Conservation of Linear Momentum", "lesson": "phys1-conservation-of-linear-momentum" },
+        { "id": "4.4", "title": "Elastic and Inelastic Collisions", "lesson": "phys1-elastic-and-inelastic-collisions" },
+        { "id": "4.5", "title": "Motion of the Center of Mass", "lesson": "phys1-motion-of-the-center-of-mass" }
       ]
     },
     {
@@ -64,12 +64,12 @@
       "title": "Torque and Rotational Dynamics",
       "weighting": "10–15%",
       "topics": [
-        { "id": "5.1", "title": "Rotational Kinematics" },
-        { "id": "5.2", "title": "Connecting Linear and Rotational Motion" },
-        { "id": "5.3", "title": "Torque" },
-        { "id": "5.4", "title": "Rotational Inertia" },
-        { "id": "5.5", "title": "Rotational Equilibrium and Newton's First Law in Rotational Form" },
-        { "id": "5.6", "title": "Newton's Second Law in Rotational Form" }
+        { "id": "5.1", "title": "Rotational Kinematics", "lesson": "phys1-rotational-kinematics" },
+        { "id": "5.2", "title": "Connecting Linear and Rotational Motion", "lesson": "phys1-connecting-linear-and-rotational-motion" },
+        { "id": "5.3", "title": "Torque", "lesson": "phys1-torque" },
+        { "id": "5.4", "title": "Rotational Inertia", "lesson": "phys1-rotational-inertia" },
+        { "id": "5.5", "title": "Rotational Equilibrium and Newton's First Law in Rotational Form", "lesson": "phys1-rotational-equilibrium-and-newton-s-first-law-in-rotational-form" },
+        { "id": "5.6", "title": "Newton's Second Law in Rotational Form", "lesson": "phys1-newton-s-second-law-in-rotational-form" }
       ]
     },
     {
@@ -77,12 +77,12 @@
       "title": "Energy and Momentum of Rotating Systems",
       "weighting": "5–8%",
       "topics": [
-        { "id": "6.1", "title": "Rotational Kinetic Energy" },
-        { "id": "6.2", "title": "Torque and Work" },
-        { "id": "6.3", "title": "Angular Momentum and Angular Impulse" },
-        { "id": "6.4", "title": "Conservation of Angular Momentum" },
-        { "id": "6.5", "title": "Rolling" },
-        { "id": "6.6", "title": "Motion of Orbiting Satellites" }
+        { "id": "6.1", "title": "Rotational Kinetic Energy", "lesson": "phys1-rotational-kinetic-energy" },
+        { "id": "6.2", "title": "Torque and Work", "lesson": "phys1-torque-and-work" },
+        { "id": "6.3", "title": "Angular Momentum and Angular Impulse", "lesson": "phys1-angular-momentum-and-angular-impulse" },
+        { "id": "6.4", "title": "Conservation of Angular Momentum", "lesson": "phys1-conservation-of-angular-momentum" },
+        { "id": "6.5", "title": "Rolling", "lesson": "phys1-rolling" },
+        { "id": "6.6", "title": "Motion of Orbiting Satellites", "lesson": "phys1-motion-of-orbiting-satellites" }
       ]
     },
     {
@@ -90,10 +90,10 @@
       "title": "Oscillations",
       "weighting": "5–8%",
       "topics": [
-        { "id": "7.1", "title": "Defining Simple Harmonic Motion (SHM)" },
-        { "id": "7.2", "title": "Frequency and Period of SHM" },
-        { "id": "7.3", "title": "Representing and Analyzing SHM" },
-        { "id": "7.4", "title": "Energy of Simple Harmonic Oscillators" }
+        { "id": "7.1", "title": "Defining Simple Harmonic Motion (SHM)", "lesson": "phys1-defining-simple-harmonic-motion-shm" },
+        { "id": "7.2", "title": "Frequency and Period of SHM", "lesson": "phys1-frequency-and-period-of-shm" },
+        { "id": "7.3", "title": "Representing and Analyzing SHM", "lesson": "phys1-representing-and-analyzing-shm" },
+        { "id": "7.4", "title": "Energy of Simple Harmonic Oscillators", "lesson": "phys1-energy-of-simple-harmonic-oscillators" }
       ]
     },
     {
@@ -101,10 +101,10 @@
       "title": "Fluids",
       "weighting": "10–15%",
       "topics": [
-        { "id": "8.1", "title": "Internal Structure and Density" },
-        { "id": "8.2", "title": "Pressure" },
-        { "id": "8.3", "title": "Fluids and Newton's Laws" },
-        { "id": "8.4", "title": "Fluids and Conservation Laws" }
+        { "id": "8.1", "title": "Internal Structure and Density", "lesson": "phys1-internal-structure-and-density" },
+        { "id": "8.2", "title": "Pressure", "lesson": "phys1-pressure" },
+        { "id": "8.3", "title": "Fluids and Newton's Laws", "lesson": "phys1-fluids-and-newton-s-laws" },
+        { "id": "8.4", "title": "Fluids and Conservation Laws", "lesson": "phys1-fluids-and-conservation-laws" }
       ]
     }
   ],

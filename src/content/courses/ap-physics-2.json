@@ -12,12 +12,12 @@
       "title": "Thermodynamics",
       "weighting": "15–18%",
       "topics": [
-        { "id": "9.1", "title": "Kinetic Theory of Temperature and Pressure" },
-        { "id": "9.2", "title": "The Ideal Gas Law" },
-        { "id": "9.3", "title": "Thermal Energy Transfer and Equilibrium" },
-        { "id": "9.4", "title": "The First Law of Thermodynamics" },
-        { "id": "9.5", "title": "Specific Heat and Thermal Conductivity" },
-        { "id": "9.6", "title": "Entropy and the Second Law of Thermodynamics" }
+        { "id": "9.1", "title": "Kinetic Theory of Temperature and Pressure", "lesson": "phys2-kinetic-theory-of-temperature-and-pressure" },
+        { "id": "9.2", "title": "The Ideal Gas Law", "lesson": "phys2-the-ideal-gas-law" },
+        { "id": "9.3", "title": "Thermal Energy Transfer and Equilibrium", "lesson": "phys2-thermal-energy-transfer-and-equilibrium" },
+        { "id": "9.4", "title": "The First Law of Thermodynamics", "lesson": "phys2-the-first-law-of-thermodynamics" },
+        { "id": "9.5", "title": "Specific Heat and Thermal Conductivity", "lesson": "phys2-specific-heat-and-thermal-conductivity" },
+        { "id": "9.6", "title": "Entropy and the Second Law of Thermodynamics", "lesson": "phys2-entropy-and-the-second-law-of-thermodynamics" }
       ]
     },
     {
@@ -25,13 +25,13 @@
       "title": "Electric Force, Field, and Potential",
       "weighting": "15–18%",
       "topics": [
-        { "id": "10.1", "title": "Electric Charge and Electric Force" },
-        { "id": "10.2", "title": "Conservation of Electric Charge and the Process of Charging" },
-        { "id": "10.3", "title": "Electric Fields" },
-        { "id": "10.4", "title": "Electric Potential Energy" },
-        { "id": "10.5", "title": "Electric Potential" },
-        { "id": "10.6", "title": "Capacitors" },
-        { "id": "10.7", "title": "Conservation of Electric Energy" }
+        { "id": "10.1", "title": "Electric Charge and Electric Force", "lesson": "phys2-electric-charge-and-electric-force" },
+        { "id": "10.2", "title": "Conservation of Electric Charge and the Process of Charging", "lesson": "phys2-conservation-of-electric-charge-and-the-process-of-charging" },
+        { "id": "10.3", "title": "Electric Fields", "lesson": "phys2-electric-fields" },
+        { "id": "10.4", "title": "Electric Potential Energy", "lesson": "phys2-electric-potential-energy" },
+        { "id": "10.5", "title": "Electric Potential", "lesson": "phys2-electric-potential" },
+        { "id": "10.6", "title": "Capacitors", "lesson": "phys2-capacitors" },
+        { "id": "10.7", "title": "Conservation of Electric Energy", "lesson": "phys2-conservation-of-electric-energy" }
       ]
     },
     {
@@ -39,14 +39,14 @@
       "title": "Electric Circuits",
       "weighting": "15–18%",
       "topics": [
-        { "id": "11.1", "title": "Electric Current" },
-        { "id": "11.2", "title": "Simple Circuits" },
-        { "id": "11.3", "title": "Resistance, Resistivity, and Ohm's Law" },
-        { "id": "11.4", "title": "Electric Power" },
-        { "id": "11.5", "title": "Compound Direct Current (DC) Circuits" },
-        { "id": "11.6", "title": "Kirchhoff's Loop Rule" },
-        { "id": "11.7", "title": "Kirchhoff's Junction Rule" },
-        { "id": "11.8", "title": "Resistor-Capacitor (RC) Circuits" }
+        { "id": "11.1", "title": "Electric Current", "lesson": "phys2-electric-current" },
+        { "id": "11.2", "title": "Simple Circuits", "lesson": "phys2-simple-circuits" },
+        { "id": "11.3", "title": "Resistance, Resistivity, and Ohm's Law", "lesson": "phys2-resistance-resistivity-and-ohm-s-law" },
+        { "id": "11.4", "title": "Electric Power", "lesson": "phys2-electric-power" },
+        { "id": "11.5", "title": "Compound Direct Current (DC) Circuits", "lesson": "phys2-compound-direct-current-dc-circuits" },
+        { "id": "11.6", "title": "Kirchhoff's Loop Rule", "lesson": "phys2-kirchhoff-s-loop-rule" },
+        { "id": "11.7", "title": "Kirchhoff's Junction Rule", "lesson": "phys2-kirchhoff-s-junction-rule" },
+        { "id": "11.8", "title": "Resistor-Capacitor (RC) Circuits", "lesson": "phys2-resistor-capacitor-rc-circuits" }
       ]
     },
     {
@@ -54,10 +54,10 @@
       "title": "Magnetism and Electromagnetism",
       "weighting": "12–15%",
       "topics": [
-        { "id": "12.1", "title": "Magnetic Fields" },
-        { "id": "12.2", "title": "Magnetism and Moving Charges" },
-        { "id": "12.3", "title": "Magnetism and Current-Carrying Wires" },
-        { "id": "12.4", "title": "Electromagnetic Induction and Faraday's Law" }
+        { "id": "12.1", "title": "Magnetic Fields", "lesson": "phys2-magnetic-fields" },
+        { "id": "12.2", "title": "Magnetism and Moving Charges", "lesson": "phys2-magnetism-and-moving-charges" },
+        { "id": "12.3", "title": "Magnetism and Current-Carrying Wires", "lesson": "phys2-magnetism-and-current-carrying-wires" },
+        { "id": "12.4", "title": "Electromagnetic Induction and Faraday's Law", "lesson": "phys2-electromagnetic-induction-and-faraday-s-law" }
       ]
     },
     {
@@ -65,10 +65,10 @@
       "title": "Geometric Optics",
       "weighting": "12–15%",
       "topics": [
-        { "id": "13.1", "title": "Reflection" },
-        { "id": "13.2", "title": "Images Formed by Mirrors" },
-        { "id": "13.3", "title": "Refraction" },
-        { "id": "13.4", "title": "Images Formed by Lenses" }
+        { "id": "13.1", "title": "Reflection", "lesson": "phys2-reflection" },
+        { "id": "13.2", "title": "Images Formed by Mirrors", "lesson": "phys2-images-formed-by-mirrors" },
+        { "id": "13.3", "title": "Refraction", "lesson": "phys2-refraction" },
+        { "id": "13.4", "title": "Images Formed by Lenses", "lesson": "phys2-images-formed-by-lenses" }
       ]
     },
     {
@@ -76,15 +76,15 @@
       "title": "Waves, Sound, and Physical Optics",
       "weighting": "12–15%",
       "topics": [
-        { "id": "14.1", "title": "Properties of Wave Pulses and Waves" },
-        { "id": "14.2", "title": "Periodic Waves" },
-        { "id": "14.3", "title": "Boundary Behavior of Waves and Polarization" },
-        { "id": "14.4", "title": "Electromagnetic Waves" },
-        { "id": "14.5", "title": "The Doppler Effect" },
-        { "id": "14.6", "title": "Wave Interference and Standing Waves" },
-        { "id": "14.7", "title": "Diffraction" },
-        { "id": "14.8", "title": "Double-Slit Interference and Diffraction Gratings" },
-        { "id": "14.9", "title": "Thin-Film Interference" }
+        { "id": "14.1", "title": "Properties of Wave Pulses and Waves", "lesson": "phys2-properties-of-wave-pulses-and-waves" },
+        { "id": "14.2", "title": "Periodic Waves", "lesson": "phys2-periodic-waves" },
+        { "id": "14.3", "title": "Boundary Behavior of Waves and Polarization", "lesson": "phys2-boundary-behavior-of-waves-and-polarization" },
+        { "id": "14.4", "title": "Electromagnetic Waves", "lesson": "phys2-electromagnetic-waves" },
+        { "id": "14.5", "title": "The Doppler Effect", "lesson": "phys2-the-doppler-effect" },
+        { "id": "14.6", "title": "Wave Interference and Standing Waves", "lesson": "phys2-wave-interference-and-standing-waves" },
+        { "id": "14.7", "title": "Diffraction", "lesson": "phys2-diffraction" },
+        { "id": "14.8", "title": "Double-Slit Interference and Diffraction Gratings", "lesson": "phys2-double-slit-interference-and-diffraction-gratings" },
+        { "id": "14.9", "title": "Thin-Film Interference", "lesson": "phys2-thin-film-interference" }
       ]
     },
     {
@@ -92,14 +92,14 @@
       "title": "Modern Physics",
       "weighting": "12–15%",
       "topics": [
-        { "id": "15.1", "title": "Quantum Theory and Wave-Particle Duality" },
-        { "id": "15.2", "title": "The Bohr Model of Atomic Structure" },
-        { "id": "15.3", "title": "Emission and Absorption Spectra" },
-        { "id": "15.4", "title": "Blackbody Radiation" },
-        { "id": "15.5", "title": "The Photoelectric Effect" },
-        { "id": "15.6", "title": "Compton Scattering" },
-        { "id": "15.7", "title": "Fission, Fusion, and Nuclear Decay" },
-        { "id": "15.8", "title": "Types of Radioactive Decay" }
+        { "id": "15.1", "title": "Quantum Theory and Wave-Particle Duality", "lesson": "phys2-quantum-theory-and-wave-particle-duality" },
+        { "id": "15.2", "title": "The Bohr Model of Atomic Structure", "lesson": "phys2-the-bohr-model-of-atomic-structure" },
+        { "id": "15.3", "title": "Emission and Absorption Spectra", "lesson": "phys2-emission-and-absorption-spectra" },
+        { "id": "15.4", "title": "Blackbody Radiation", "lesson": "phys2-blackbody-radiation" },
+        { "id": "15.5", "title": "The Photoelectric Effect", "lesson": "phys2-the-photoelectric-effect" },
+        { "id": "15.6", "title": "Compton Scattering", "lesson": "phys2-compton-scattering" },
+        { "id": "15.7", "title": "Fission, Fusion, and Nuclear Decay", "lesson": "phys2-fission-fusion-and-nuclear-decay" },
+        { "id": "15.8", "title": "Types of Radioactive Decay", "lesson": "phys2-types-of-radioactive-decay" }
       ]
     }
   ],

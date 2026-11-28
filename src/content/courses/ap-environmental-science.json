@@ -12,17 +12,17 @@
       "title": "The Living World: Ecosystems",
       "weighting": "6–8%",
       "topics": [
-        { "id": "1.1", "title": "Introduction to Ecosystems" },
-        { "id": "1.2", "title": "Terrestrial Biomes" },
-        { "id": "1.3", "title": "Aquatic Biomes" },
-        { "id": "1.4", "title": "The Carbon Cycle" },
-        { "id": "1.5", "title": "The Nitrogen Cycle" },
-        { "id": "1.6", "title": "The Phosphorus Cycle" },
-        { "id": "1.7", "title": "The Hydrologic (Water) Cycle" },
-        { "id": "1.8", "title": "Primary Productivity" },
-        { "id": "1.9", "title": "Trophic Levels" },
-        { "id": "1.10", "title": "Energy Flow and the 10% Rule" },
-        { "id": "1.11", "title": "Food Chains and Food Webs" }
+        { "id": "1.1", "title": "Introduction to Ecosystems", "lesson": "env-sci-introduction-to-ecosystems" },
+        { "id": "1.2", "title": "Terrestrial Biomes", "lesson": "env-sci-terrestrial-biomes" },
+        { "id": "1.3", "title": "Aquatic Biomes", "lesson": "env-sci-aquatic-biomes" },
+        { "id": "1.4", "title": "The Carbon Cycle", "lesson": "env-sci-the-carbon-cycle" },
+        { "id": "1.5", "title": "The Nitrogen Cycle", "lesson": "env-sci-the-nitrogen-cycle" },
+        { "id": "1.6", "title": "The Phosphorus Cycle", "lesson": "env-sci-the-phosphorus-cycle" },
+        { "id": "1.7", "title": "The Hydrologic (Water) Cycle", "lesson": "env-sci-the-hydrologic-water-cycle" },
+        { "id": "1.8", "title": "Primary Productivity", "lesson": "env-sci-primary-productivity" },
+        { "id": "1.9", "title": "Trophic Levels", "lesson": "env-sci-trophic-levels" },
+        { "id": "1.10", "title": "Energy Flow and the 10% Rule", "lesson": "env-sci-energy-flow-and-the-10-rule" },
+        { "id": "1.11", "title": "Food Chains and Food Webs", "lesson": "env-sci-food-chains-and-food-webs" }
       ]
     },
     {
@@ -30,13 +30,13 @@
       "title": "The Living World: Biodiversity",
       "weighting": "6–8%",
       "topics": [
-        { "id": "2.1", "title": "Introduction to Biodiversity" },
-        { "id": "2.2", "title": "Ecosystem Services" },
-        { "id": "2.3", "title": "Island Biogeography" },
-        { "id": "2.4", "title": "Ecological Tolerance" },
-        { "id": "2.5", "title": "Natural Disruptions to Ecosystems" },
-        { "id": "2.6", "title": "Adaptations" },
-        { "id": "2.7", "title": "Ecological Succession" }
+        { "id": "2.1", "title": "Introduction to Biodiversity", "lesson": "env-sci-introduction-to-biodiversity" },
+        { "id": "2.2", "title": "Ecosystem Services", "lesson": "env-sci-ecosystem-services" },
+        { "id": "2.3", "title": "Island Biogeography", "lesson": "env-sci-island-biogeography" },
+        { "id": "2.4", "title": "Ecological Tolerance", "lesson": "env-sci-ecological-tolerance" },
+        { "id": "2.5", "title": "Natural Disruptions to Ecosystems", "lesson": "env-sci-natural-disruptions-to-ecosystems" },
+        { "id": "2.6", "title": "Adaptations", "lesson": "env-sci-adaptations" },
+        { "id": "2.7", "title": "Ecological Succession", "lesson": "env-sci-ecological-succession" }
       ]
     },
     {
@@ -44,15 +44,15 @@
       "title": "Populations",
       "weighting": "10–15%",
       "topics": [
-        { "id": "3.1", "title": "Generalist and Specialist Species" },
-        { "id": "3.2", "title": "K-Selected and r-Selected Species" },
-        { "id": "3.3", "title": "Survivorship Curves" },
-        { "id": "3.4", "title": "Carrying Capacity" },
-        { "id": "3.5", "title": "Population Growth and Resource Availability" },
-        { "id": "3.6", "title": "Age Structure Diagrams" },
-        { "id": "3.7", "title": "Total Fertility Rate" },
-        { "id": "3.8", "title": "Human Population Dynamics" },
-        { "id": "3.9", "title": "Demographic Transition" }
+        { "id": "3.1", "title": "Generalist and Specialist Species", "lesson": "env-sci-generalist-and-specialist-species" },
+        { "id": "3.2", "title": "K-Selected and r-Selected Species", "lesson": "env-sci-k-selected-and-r-selected-species" },
+        { "id": "3.3", "title": "Survivorship Curves", "lesson": "env-sci-survivorship-curves" },
+        { "id": "3.4", "title": "Carrying Capacity", "lesson": "env-sci-carrying-capacity" },
+        { "id": "3.5", "title": "Population Growth and Resource Availability", "lesson": "env-sci-population-growth-and-resource-availability" },
+        { "id": "3.6", "title": "Age Structure Diagrams", "lesson": "env-sci-age-structure-diagrams" },
+        { "id": "3.7", "title": "Total Fertility Rate", "lesson": "env-sci-total-fertility-rate" },
+        { "id": "3.8", "title": "Human Population Dynamics", "lesson": "env-sci-human-population-dynamics" },
+        { "id": "3.9", "title": "Demographic Transition", "lesson": "env-sci-demographic-transition" }
       ]
     },
     {
@@ -60,15 +60,15 @@
       "title": "Earth Systems and Resources",
       "weighting": "10–15%",
       "topics": [
-        { "id": "4.1", "title": "Plate Tectonics" },
-        { "id": "4.2", "title": "Soil Formation and Erosion" },
-        { "id": "4.3", "title": "Soil Composition and Properties" },
-        { "id": "4.4", "title": "Earth's Atmosphere" },
-        { "id": "4.5", "title": "Global Wind Patterns" },
-        { "id": "4.6", "title": "Watersheds" },
-        { "id": "4.7", "title": "Solar Radiation and Earth's Seasons" },
-        { "id": "4.8", "title": "Earth's Geography and Climate" },
-        { "id": "4.9", "title": "El Niño and La Niña" }
+        { "id": "4.1", "title": "Plate Tectonics", "lesson": "env-sci-plate-tectonics" },
+        { "id": "4.2", "title": "Soil Formation and Erosion", "lesson": "env-sci-soil-formation-and-erosion" },
+        { "id": "4.3", "title": "Soil Composition and Properties", "lesson": "env-sci-soil-composition-and-properties" },
+        { "id": "4.4", "title": "Earth's Atmosphere", "lesson": "env-sci-earth-s-atmosphere" },
+        { "id": "4.5", "title": "Global Wind Patterns", "lesson": "env-sci-global-wind-patterns" },
+        { "id": "4.6", "title": "Watersheds", "lesson": "env-sci-watersheds" },
+        { "id": "4.7", "title": "Solar Radiation and Earth's Seasons", "lesson": "env-sci-solar-radiation-and-earth-s-seasons" },
+        { "id": "4.8", "title": "Earth's Geography and Climate", "lesson": "env-sci-earth-s-geography-and-climate" },
+        { "id": "4.9", "title": "El Niño and La Niña", "lesson": "env-sci-el-ni-o-and-la-ni-a" }
       ]
     },
     {
@@ -76,23 +76,23 @@
       "title": "Land and Water Use",
       "weighting": "10–15%",
       "topics": [
-        { "id": "5.1", "title": "The Tragedy of the Commons" },
-        { "id": "5.2", "title": "Clearcutting" },
-        { "id": "5.3", "title": "The Green Revolution" },
-        { "id": "5.4", "title": "Impacts of Agricultural Practices" },
-        { "id": "5.5", "title": "Irrigation Methods" },
-        { "id": "5.6", "title": "Pest Control Methods" },
-        { "id": "5.7", "title": "Meat Production Methods" },
-        { "id": "5.8", "title": "Impacts of Overfishing" },
-        { "id": "5.9", "title": "Impacts of Mining" },
-        { "id": "5.10", "title": "Impacts of Urbanization" },
-        { "id": "5.11", "title": "Ecological Footprints" },
-        { "id": "5.12", "title": "Introduction to Sustainability" },
-        { "id": "5.13", "title": "Methods to Reduce Urban Runoff" },
-        { "id": "5.14", "title": "Integrated Pest Management" },
-        { "id": "5.15", "title": "Sustainable Agriculture" },
-        { "id": "5.16", "title": "Aquaculture" },
-        { "id": "5.17", "title": "Sustainable Forestry" }
+        { "id": "5.1", "title": "The Tragedy of the Commons", "lesson": "env-sci-the-tragedy-of-the-commons" },
+        { "id": "5.2", "title": "Clearcutting", "lesson": "env-sci-clearcutting" },
+        { "id": "5.3", "title": "The Green Revolution", "lesson": "env-sci-the-green-revolution" },
+        { "id": "5.4", "title": "Impacts of Agricultural Practices", "lesson": "env-sci-impacts-of-agricultural-practices" },
+        { "id": "5.5", "title": "Irrigation Methods", "lesson": "env-sci-irrigation-methods" },
+        { "id": "5.6", "title": "Pest Control Methods", "lesson": "env-sci-pest-control-methods" },
+        { "id": "5.7", "title": "Meat Production Methods", "lesson": "env-sci-meat-production-methods" },
+        { "id": "5.8", "title": "Impacts of Overfishing", "lesson": "env-sci-impacts-of-overfishing" },
+        { "id": "5.9", "title": "Impacts of Mining", "lesson": "env-sci-impacts-of-mining" },
+        { "id": "5.10", "title": "Impacts of Urbanization", "lesson": "env-sci-impacts-of-urbanization" },
+        { "id": "5.11", "title": "Ecological Footprints", "lesson": "env-sci-ecological-footprints" },
+        { "id": "5.12", "title": "Introduction to Sustainability", "lesson": "env-sci-introduction-to-sustainability" },
+        { "id": "5.13", "title": "Methods to Reduce Urban Runoff", "lesson": "env-sci-methods-to-reduce-urban-runoff" },
+        { "id": "5.14", "title": "Integrated Pest Management", "lesson": "env-sci-integrated-pest-management" },
+        { "id": "5.15", "title": "Sustainable Agriculture", "lesson": "env-sci-sustainable-agriculture" },
+        { "id": "5.16", "title": "Aquaculture", "lesson": "env-sci-aquaculture" },
+        { "id": "5.17", "title": "Sustainable Forestry", "lesson": "env-sci-sustainable-forestry" }
       ]
     },
     {
@@ -100,19 +100,19 @@
       "title": "Energy Resources and Consumption",
       "weighting": "10–15%",
       "topics": [
-        { "id": "6.1", "title": "Renewable and Nonrenewable Resources" },
-        { "id": "6.2", "title": "Global Energy Consumption" },
-        { "id": "6.3", "title": "Fuel Types and Uses" },
-        { "id": "6.4", "title": "Distribution of Natural Energy Resources" },
-        { "id": "6.5", "title": "Fossil Fuels" },
-        { "id": "6.6", "title": "Nuclear Power" },
-        { "id": "6.7", "title": "Energy from Biomass" },
-        { "id": "6.8", "title": "Solar Energy" },
-        { "id": "6.9", "title": "Hydroelectric Power" },
-        { "id": "6.10", "title": "Geothermal Energy" },
-        { "id": "6.11", "title": "Hydrogen Fuel Cell" },
-        { "id": "6.12", "title": "Wind Energy" },
-        { "id": "6.13", "title": "Energy Conservation" }
+        { "id": "6.1", "title": "Renewable and Nonrenewable Resources", "lesson": "env-sci-renewable-and-nonrenewable-resources" },
+        { "id": "6.2", "title": "Global Energy Consumption", "lesson": "env-sci-global-energy-consumption" },
+        { "id": "6.3", "title": "Fuel Types and Uses", "lesson": "env-sci-fuel-types-and-uses" },
+        { "id": "6.4", "title": "Distribution of Natural Energy Resources", "lesson": "env-sci-distribution-of-natural-energy-resources" },
+        { "id": "6.5", "title": "Fossil Fuels", "lesson": "env-sci-fossil-fuels" },
+        { "id": "6.6", "title": "Nuclear Power", "lesson": "env-sci-nuclear-power" },
+        { "id": "6.7", "title": "Energy from Biomass", "lesson": "env-sci-energy-from-biomass" },
+        { "id": "6.8", "title": "Solar Energy", "lesson": "env-sci-solar-energy" },
+        { "id": "6.9", "title": "Hydroelectric Power", "lesson": "env-sci-hydroelectric-power" },
+        { "id": "6.10", "title": "Geothermal Energy", "lesson": "env-sci-geothermal-energy" },
+        { "id": "6.11", "title": "Hydrogen Fuel Cell", "lesson": "env-sci-hydrogen-fuel-cell" },
+        { "id": "6.12", "title": "Wind Energy", "lesson": "env-sci-wind-energy" },
+        { "id": "6.13", "title": "Energy Conservation", "lesson": "env-sci-energy-conservation" }
       ]
     },
     {
@@ -120,14 +120,14 @@
       "title": "Atmospheric Pollution",
       "weighting": "7–10%",
       "topics": [
-        { "id": "7.1", "title": "Introduction to Air Pollution" },
-        { "id": "7.2", "title": "Photochemical Smog" },
-        { "id": "7.3", "title": "Thermal Inversion" },
-        { "id": "7.4", "title": "Atmospheric CO2 and Particulates" },
-        { "id": "7.5", "title": "Indoor Air Pollutants" },
-        { "id": "7.6", "title": "Reduction of Air Pollutants" },
-        { "id": "7.7", "title": "Acid Rain" },
-        { "id": "7.8", "title": "Noise Pollution" }
+        { "id": "7.1", "title": "Introduction to Air Pollution", "lesson": "env-sci-introduction-to-air-pollution" },
+        { "id": "7.2", "title": "Photochemical Smog", "lesson": "env-sci-photochemical-smog" },
+        { "id": "7.3", "title": "Thermal Inversion", "lesson": "env-sci-thermal-inversion" },
+        { "id": "7.4", "title": "Atmospheric CO2 and Particulates", "lesson": "env-sci-atmospheric-co2-and-particulates" },
+        { "id": "7.5", "title": "Indoor Air Pollutants", "lesson": "env-sci-indoor-air-pollutants" },
+        { "id": "7.6", "title": "Reduction of Air Pollutants", "lesson": "env-sci-reduction-of-air-pollutants" },
+        { "id": "7.7", "title": "Acid Rain", "lesson": "env-sci-acid-rain" },
+        { "id": "7.8", "title": "Noise Pollution", "lesson": "env-sci-noise-pollution" }
       ]
     },
     {
@@ -135,21 +135,21 @@
       "title": "Aquatic and Terrestrial Pollution",
       "weighting": "7–10%",
       "topics": [
-        { "id": "8.1", "title": "Sources of Pollution" },
-        { "id": "8.2", "title": "Human Impacts on Ecosystems" },
-        { "id": "8.3", "title": "Endocrine Disruptors" },
-        { "id": "8.4", "title": "Human Impacts on Wetlands and Mangroves" },
-        { "id": "8.5", "title": "Eutrophication" },
-        { "id": "8.6", "title": "Thermal Pollution" },
-        { "id": "8.7", "title": "Persistent Organic Pollutants (POPs)" },
-        { "id": "8.8", "title": "Bioaccumulation and Biomagnification" },
-        { "id": "8.9", "title": "Solid Waste Disposal" },
-        { "id": "8.10", "title": "Waste Reduction Methods" },
-        { "id": "8.11", "title": "Sewage Treatment" },
-        { "id": "8.12", "title": "Lethal Dose 50% (LD50)" },
-        { "id": "8.13", "title": "Dose-Response Curve" },
-        { "id": "8.14", "title": "Pollution and Human Health" },
-        { "id": "8.15", "title": "Pathogens and Infectious Diseases" }
+        { "id": "8.1", "title": "Sources of Pollution", "lesson": "env-sci-sources-of-pollution" },
+        { "id": "8.2", "title": "Human Impacts on Ecosystems", "lesson": "env-sci-human-impacts-on-ecosystems" },
+        { "id": "8.3", "title": "Endocrine Disruptors", "lesson": "env-sci-endocrine-disruptors" },
+        { "id": "8.4", "title": "Human Impacts on Wetlands and Mangroves", "lesson": "env-sci-human-impacts-on-wetlands-and-mangroves" },
+        { "id": "8.5", "title": "Eutrophication", "lesson": "env-sci-eutrophication" },
+        { "id": "8.6", "title": "Thermal Pollution", "lesson": "env-sci-thermal-pollution" },
+        { "id": "8.7", "title": "Persistent Organic Pollutants (POPs)", "lesson": "env-sci-persistent-organic-pollutants-pops" },
+        { "id": "8.8", "title": "Bioaccumulation and Biomagnification", "lesson": "env-sci-bioaccumulation-and-biomagnification" },
+        { "id": "8.9", "title": "Solid Waste Disposal", "lesson": "env-sci-solid-waste-disposal" },
+        { "id": "8.10", "title": "Waste Reduction Methods", "lesson": "env-sci-waste-reduction-methods" },
+        { "id": "8.11", "title": "Sewage Treatment", "lesson": "env-sci-sewage-treatment" },
+        { "id": "8.12", "title": "Lethal Dose 50% (LD50)", "lesson": "env-sci-lethal-dose-50-ld50" },
+        { "id": "8.13", "title": "Dose-Response Curve", "lesson": "env-sci-dose-response-curve" },
+        { "id": "8.14", "title": "Pollution and Human Health", "lesson": "env-sci-pollution-and-human-health" },
+        { "id": "8.15", "title": "Pathogens and Infectious Diseases", "lesson": "env-sci-pathogens-and-infectious-diseases" }
       ]
     },
     {
@@ -157,16 +157,16 @@
       "title": "Global Change",
       "weighting": "15–20%",
       "topics": [
-        { "id": "9.1", "title": "Stratospheric Ozone Depletion" },
-        { "id": "9.2", "title": "Reducing Ozone Depletion" },
-        { "id": "9.3", "title": "The Greenhouse Effect" },
-        { "id": "9.4", "title": "Increases in Greenhouse Gases" },
-        { "id": "9.5", "title": "Global Climate Change" },
-        { "id": "9.6", "title": "Ocean Warming" },
-        { "id": "9.7", "title": "Ocean Acidification" },
-        { "id": "9.8", "title": "Invasive Species" },
-        { "id": "9.9", "title": "Endangered Species" },
-        { "id": "9.10", "title": "Human Impacts on Biodiversity" }
+        { "id": "9.1", "title": "Stratospheric Ozone Depletion", "lesson": "env-sci-stratospheric-ozone-depletion" },
+        { "id": "9.2", "title": "Reducing Ozone Depletion", "lesson": "env-sci-reducing-ozone-depletion" },
+        { "id": "9.3", "title": "The Greenhouse Effect", "lesson": "env-sci-the-greenhouse-effect" },
+        { "id": "9.4", "title": "Increases in Greenhouse Gases", "lesson": "env-sci-increases-in-greenhouse-gases" },
+        { "id": "9.5", "title": "Global Climate Change", "lesson": "env-sci-global-climate-change" },
+        { "id": "9.6", "title": "Ocean Warming", "lesson": "env-sci-ocean-warming" },
+        { "id": "9.7", "title": "Ocean Acidification", "lesson": "env-sci-ocean-acidification" },
+        { "id": "9.8", "title": "Invasive Species", "lesson": "env-sci-invasive-species" },
+        { "id": "9.9", "title": "Endangered Species", "lesson": "env-sci-endangered-species" },
+        { "id": "9.10", "title": "Human Impacts on Biodiversity", "lesson": "env-sci-human-impacts-on-biodiversity" }
       ]
     }
   ],
