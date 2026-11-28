@@ -35,7 +35,8 @@ Phases follow the project specification. Completed items are marked.
 ## Phase 4 — Initial educational content
 
 - [x] One complete sample lesson per course (9 lessons)
-- [x] Systematic coverage of all CED topics per course
+- [x] Complete AP English Language and Composition (11 of 11 topics)
+- [ ] Systematic coverage of the remaining 338 topics across eight courses
 
 ## Phase 5 — Interactive learning
 

@@ -12,28 +12,28 @@
       "title": "Rhetoric and the Rhetorical Situation",
       "topics": [
         { "id": "1.1", "title": "The Rhetorical Situation (SOAPS)", "lesson": "rhetorical-situation" },
-        { "id": "1.2", "title": "Claims and Evidence" },
-        { "id": "1.3", "title": "Reasoning and Organization" },
-        { "id": "1.4", "title": "Style" }
+        { "id": "1.2", "title": "Claims and Evidence", "lesson": "claims-and-evidence" },
+        { "id": "1.3", "title": "Reasoning and Organization", "lesson": "reasoning-and-organization" },
+        { "id": "1.4", "title": "Style", "lesson": "style" }
       ]
     },
     {
       "id": "2",
       "title": "Reading and Analyzing Arguments",
       "topics": [
-        { "id": "2.1", "title": "Analyzing Arguments: Speaker, Occasion, Audience" },
-        { "id": "2.2", "title": "Rhetorical Choices: Diction, Syntax, Imagery" },
-        { "id": "2.3", "title": "Synthesis of Multiple Sources" }
+        { "id": "2.1", "title": "Analyzing Arguments: Speaker, Occasion, Audience", "lesson": "analyzing-arguments" },
+        { "id": "2.2", "title": "Rhetorical Choices: Diction, Syntax, Imagery", "lesson": "rhetorical-choices" },
+        { "id": "2.3", "title": "Synthesis of Multiple Sources", "lesson": "synthesis" }
       ]
     },
     {
       "id": "3",
       "title": "Writing Arguments",
       "topics": [
-        { "id": "3.1", "title": "Developing a Defensible Claim" },
-        { "id": "3.2", "title": "Evidence and Commentary" },
-        { "id": "3.3", "title": "Sophistication and Style" },
-        { "id": "3.4", "title": "Revision and Rubric-Based Self-Assessment" }
+        { "id": "3.1", "title": "Developing a Defensible Claim", "lesson": "defensible-claim" },
+        { "id": "3.2", "title": "Evidence and Commentary", "lesson": "evidence-and-commentary" },
+        { "id": "3.3", "title": "Sophistication and Style", "lesson": "sophistication" },
+        { "id": "3.4", "title": "Revision and Rubric-Based Self-Assessment", "lesson": "revision-and-rubric" }
       ]
     }
   ],
