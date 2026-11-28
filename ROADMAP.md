@@ -38,7 +38,7 @@ Phases follow the project specification. Completed items are marked.
 - [x] Complete AP English Language and Composition (11 of 11 topics)
 - [x] Complete Aerospace Engineering (16 of 16 topics, provisional curriculum)
 - [x] Complete AP Statistics (26 of 26 topics)
-- [ ] Systematic coverage of the remaining 297 topics across six courses
+- [ ] Systematic coverage of the remaining 298 topics across six courses
 
 ## Phase 5 — Interactive learning
 
