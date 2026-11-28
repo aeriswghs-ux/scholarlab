@@ -1,0 +1,190 @@
+---
+title: "Faraday's Law of Induction"
+course: ap-physics-c-em
+unit: "5"
+topics: ["5.2"]
+objectives:
+  - "State Faraday's law and compute induced EMF from changing flux."
+  - "Apply the law to motional EMF and rotating coils."
+  - "Distinguish EMF from voltage and from current."
+  - "Use the sign in Faraday's law consistently with Lenz's law."
+prerequisites:
+  - "Magnetic flux"
+  - "Kirchhoff's loop rule"
+  - "Derivatives"
+essentialQuestion: "Why does moving a magnet near a coil generate electricity without any battery?"
+difficulty: advanced
+order: 21
+masteryCheck: "Compute the induced EMF for a loop entering a magnetic field, a rotating coil, and a moving rod, and determine the direction of the induced current."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "PhET — Faraday's Electromagnetic Lab"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+A changing magnetic flux through a loop induces an EMF equal to the negative rate of change of that flux.
+
+## The law
+
+$$
+\varepsilon = -N\frac{d\Phi_B}{dt}
+$$
+
+where $N$ is the number of turns and $\Phi_B$ is the flux through one turn. The minus sign encodes Lenz's law (topic 5.3): the induced EMF opposes the change in flux that produced it.
+
+EMF is not the same as voltage. EMF is the work done per unit charge by the nonconservative induced electric field; it can drive current around a loop even when no electrostatic potential difference exists.
+
+<Callout type="insight">
+Faraday's law says the induced EMF depends on how *fast* the flux changes, not on how large it is. A large static flux induces nothing; a small flux changing rapidly can induce a large EMF.
+</Callout>
+
+## Motional EMF
+
+A conducting rod of length $L$ moving with speed $v$ perpendicular to a uniform field $B$ has charges that experience a magnetic force $qvB$ along the rod. The resulting EMF is
+
+$$
+\varepsilon = BLv
+$$
+
+If the rod slides on rails forming a circuit of resistance $R$, the current is $I = BLv/R$, and the power dissipated is $B^2L^2v^2/R$. The mechanical power needed to keep the rod moving at constant speed equals this electrical power — a direct check on energy conservation.
+
+## Rotating coil
+
+A coil of $N$ turns and area $A$ rotating at angular velocity $\omega$ in a uniform field has flux
+
+$$
+\Phi_B = BA\cos(\omega t)
+$$
+
+so
+
+$$
+\varepsilon = -N\frac{d\Phi}{dt} = NBA\omega\sin(\omega t)
+$$
+
+The induced EMF is sinusoidal with peak value $NBA\omega$. This is the principle of the AC generator.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A square loop of side 0.20 m and resistance 2.0 $\Omega$ is pulled at 3.0 m/s into a region of uniform 0.50 T field pointing into the page. Find the induced EMF and current while the loop is entering the field.
+
+<Solution>
+
+While the loop is partially inside, the flux through it is $B$ times the area inside. The area inside grows at rate $Lv$, where $L = 0.20$ m is the side length:
+
+$$
+\frac{d\Phi}{dt} = B\frac{dA}{dt} = BLv
+= (0.50)(0.20)(3.0) = 0.30\ \text{Wb/s}
+$$
+
+**EMF:**
+
+$$
+|\varepsilon| = 0.30\ \text{V}
+$$
+
+**Current:**
+
+$$
+I = \frac{\varepsilon}{R} = \frac{0.30}{2.0} = 0.15\ \text{A}
+$$
+
+**Direction:** the flux into the page is increasing. By Lenz's law, the induced current must create a field out of the page to oppose the increase. By the right-hand grip rule, the current is counterclockwise.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A 100-turn coil experiences a flux change of 0.02 Wb in 0.10 s. What is the average induced EMF?
+
+<Hint>Use $\varepsilon = -N\Delta\Phi/\Delta t$.</Hint>
+
+<Answer>$|\varepsilon| = 100(0.02/0.10) = 20$ V.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A rod of length 0.50 m moves at 4.0 m/s perpendicular to a 0.20 T field. What EMF is induced?
+
+<Hint>Use $\varepsilon = BLv$.</Hint>
+
+<Answer>$\varepsilon = (0.20)(0.50)(4.0) = 0.40$ V.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a stationary magnet near a coil induce no current?
+
+<Hint>What is $d\Phi/dt$?</Hint>
+
+<Answer>The flux is constant, so $d\Phi/dt = 0$ and the induced EMF is zero. Only a *changing* flux induces an EMF.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A magnetic field alone induces a current.">
+Only a *changing* magnetic flux induces an EMF. A static field through a stationary loop produces no current.
+</Misconception>
+
+<Misconception claim="The induced EMF is always in the direction of the flux.">
+The induced EMF drives current that opposes the change in flux, not the flux itself. This is Lenz's law.
+</Misconception>
+
+<Misconception claim="EMF and voltage are interchangeable.">
+EMF is the work per unit charge from a nonconservative source. It can exist around a loop with no electrostatic potential difference, as in a moving rod.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 5.1** — flux is the quantity that changes.
+- **Topic 5.3** — Lenz's law fixes the direction.
+- **Topic 5.4** — inductance is the circuit's response to changing current.
+- **Technology** — generators, transformers, induction cooktops, and wireless charging.
+
+## Active recall
+
+<ol>
+<li>
+
+State Faraday's law.
+
+</li>
+<li>
+
+Derive motional EMF for a moving rod.
+
+</li>
+<li>
+
+Derive the EMF of a rotating coil.
+
+</li>
+<li>
+
+Why does a static field induce nothing?
+
+</li>
+<li>
+
+How does energy conservation constrain motional EMF?
+
+</li>
+</ol>
+
+## Mastery check
+
+Compute the induced EMF and current for a loop entering a field, a rotating coil, and a moving rod. In each case, determine the direction of the induced current using Lenz's law and verify energy conservation.

@@ -1,0 +1,223 @@
+---
+title: "Gauss's Law"
+course: ap-physics-c-em
+unit: "1"
+topics: ["1.4"]
+objectives:
+  - "Define electric flux and evaluate it through simple surfaces."
+  - "State Gauss's law and use it to derive fields for symmetric distributions."
+  - "Choose a Gaussian surface that exploits symmetry."
+  - "Explain why the field inside a conductor in equilibrium is zero."
+prerequisites:
+  - "Electric field and potential of point charges"
+  - "Extended charge distributions"
+  - "Surface integrals and symmetry"
+essentialQuestion: "Why can a closed surface tell you the charge inside it without measuring the field everywhere?"
+difficulty: advanced
+order: 4
+masteryCheck: "Use Gauss's law to derive the field of a point charge, an infinite line, and an infinite sheet, and explain the role of symmetry in each derivation."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "MIT OpenCourseWare — 8.02 Electricity and Magnetism"
+    url: "https://ocw.mit.edu/courses/8-02sc-physics-ii-electricity-and-magnetism-fall-2010/"
+---
+
+## The idea in one sentence
+
+The net electric flux through any closed surface equals the enclosed charge divided by $\varepsilon_0$, and symmetry turns that statement into a field formula.
+
+## Electric flux
+
+<Def term="Electric flux">
+  $$
+  \Phi_E = \int \vec{E}\cdot d\vec{A}
+  $$
+  The amount of field passing through a surface. For a uniform field and a flat surface, $\Phi_E = E A\cos\theta$, where $\theta$ is the angle between the field and the surface normal.
+</Def>
+
+Flux is signed: field leaving a closed surface counts positive, field entering counts negative. For a closed surface, the outward normal is the convention.
+
+## Gauss's law
+
+$$
+\oint \vec{E}\cdot d\vec{A} = \frac{q_{\text{enc}}}{\varepsilon_0}
+$$
+
+The law is exact and always true. It is useful for calculating fields only when the charge distribution has enough symmetry that $E$ is constant on a chosen surface and either parallel or perpendicular to the normal.
+
+<Callout type="insight">
+Gauss's law is a statement about the *net* flux through a closed surface. Charges outside the surface contribute field lines that enter and leave, so their net contribution is zero. That is why only enclosed charge appears on the right side.
+</Callout>
+
+## The three standard derivations
+
+### Point charge or spherical shell
+
+Choose a sphere of radius $r$ centered on the charge. By symmetry, $\vec{E}$ is radial and has the same magnitude everywhere on the surface:
+
+$$
+E(4\pi r^2) = \frac{q}{\varepsilon_0}
+\quad\Longrightarrow\quad
+E = \frac{q}{4\pi\varepsilon_0 r^2} = k\frac{q}{r^2}
+$$
+
+For a spherical shell, a Gaussian surface inside the shell encloses no charge, so $E = 0$ inside. Outside, the shell behaves as if all its charge were at the center.
+
+### Infinite line of charge
+
+Choose a cylinder of radius $r$ and length $L$ coaxial with the line. The field is radial and constant on the curved surface; the flux through the end caps is zero because the field is parallel to them.
+
+$$
+E(2\pi r L) = \frac{\lambda L}{\varepsilon_0}
+\quad\Longrightarrow\quad
+E = \frac{\lambda}{2\pi\varepsilon_0 r}
+$$
+
+### Infinite sheet of charge
+
+Choose a pillbox straddling the sheet. The field points away from the sheet on both sides, so flux passes through both faces:
+
+$$
+E(2A) = \frac{\sigma A}{\varepsilon_0}
+\quad\Longrightarrow\quad
+E = \frac{\sigma}{2\varepsilon_0}
+$$
+
+The field of an infinite sheet is uniform — independent of distance.
+
+## Conductors
+
+In electrostatic equilibrium, the electric field inside a conductor is zero. If it were not, free charges would move until it was. Gauss's law then implies that any excess charge resides on the surface. Just outside a conductor, the field is perpendicular to the surface with magnitude
+
+$$
+E = \frac{\sigma}{\varepsilon_0}
+$$
+
+This is twice the field of a thin sheet because the conductor's field exists only on the outside.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A solid insulating sphere of radius $R$ has uniform charge density $\rho$ and total charge $Q$. Find the electric field inside and outside the sphere.
+
+<Solution>
+
+**Outside ($r > R$):** choose a sphere of radius $r$. The enclosed charge is $Q$:
+
+$$
+E(4\pi r^2) = \frac{Q}{\varepsilon_0}
+\quad\Longrightarrow\quad
+E = \frac{Q}{4\pi\varepsilon_0 r^2}
+$$
+
+**Inside ($r < R$):** the enclosed charge is the fraction of the volume inside $r$:
+
+$$
+q_{\text{enc}} = \rho \cdot \frac{4}{3}\pi r^3
+= Q\frac{r^3}{R^3}
+$$
+
+Gauss's law gives
+
+$$
+E(4\pi r^2) = \frac{Q r^3}{\varepsilon_0 R^3}
+\quad\Longrightarrow\quad
+E = \frac{Q r}{4\pi\varepsilon_0 R^3}
+$$
+
+The field grows linearly inside and falls as $1/r^2$ outside, matching at $r = R$. This is the same shape as the gravitational field inside a uniform planet.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+What is the net flux through a closed surface that encloses $+3\ \mu\text{C}$ and $-1\ \mu\text{C}$?
+
+<Hint>Use the net enclosed charge.</Hint>
+
+<Answer>$\Phi = (2\times10^{-6})/\varepsilon_0 \approx 2.26\times10^5\ \text{N·m}^2/\text{C}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is the field inside a hollow conducting shell zero?
+
+<Hint>What does a Gaussian surface inside the shell enclose?</Hint>
+
+<Answer>A Gaussian surface inside the conductor encloses no charge (assuming no charge in the cavity), so the net flux is zero. By symmetry, the field must be zero everywhere on that surface.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does the infinite-sheet field not depend on distance?
+
+<Hint>How much charge does a pillbox enclose as it moves away?</Hint>
+
+<Answer>The enclosed charge grows in proportion to the pillbox area, while the flux is spread over that same area. The two effects cancel, leaving a uniform field independent of distance.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Gauss's law gives the field everywhere.">
+It gives the flux, and it gives the field only when symmetry makes $E$ constant on the Gaussian surface. For arbitrary distributions, it is true but not directly calculable.
+</Misconception>
+
+<Misconception claim="Charges outside the surface affect the flux.">
+They contribute zero net flux because their field lines enter and leave. They do affect the field at individual points, but not the net flux.
+</Misconception>
+
+<Misconception claim="The field inside a conductor is zero because the conductor blocks it.">
+It is zero because free charges rearrange until the internal field vanishes. The conductor does not block the field; it cancels it internally.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.1** — conductor properties follow from Gauss's law.
+- **Topic 1.3** — integration and Gauss's law are complementary tools.
+- **Topic 5.6** — Gauss's law for magnetism and Ampère's law complete Maxwell's equations.
+- **Astronomy** — the field inside a uniform planet has the same linear form.
+
+## Active recall
+
+<ol>
+<li>
+
+Define electric flux and its sign convention.
+
+</li>
+<li>
+
+State Gauss's law.
+
+</li>
+<li>
+
+Derive the field of an infinite line and an infinite sheet.
+
+</li>
+<li>
+
+Why is the field inside a conductor zero?
+
+</li>
+<li>
+
+When is Gauss's law useful for calculating a field?
+
+</li>
+</ol>
+
+## Mastery check
+
+Use Gauss's law to derive the field inside and outside a uniformly charged spherical shell and a solid sphere. State the symmetry argument for each Gaussian surface and check that the two results match at the surface.

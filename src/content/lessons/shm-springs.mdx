@@ -1,0 +1,216 @@
+---
+title: "Simple Harmonic Motion: Springs"
+course: ap-physics-c-mechanics
+unit: "7"
+topics: ["7.2"]
+objectives:
+  - "Derive the angular frequency of a mass-spring system."
+  - "Compute period and frequency from mass and spring constant."
+  - "Analyze horizontal and vertical spring oscillations."
+  - "Solve initial-condition problems for SHM."
+prerequisites:
+  - "Hooke's law"
+  - "Newton's second law"
+  - "Simple harmonic motion"
+essentialQuestion: "Why does a stiffer spring oscillate faster while a heavier mass oscillates slower?"
+difficulty: core
+order: 38
+masteryCheck: "Derive and apply the mass-spring frequency and period, and solve for amplitude and phase from initial conditions."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Masses and Springs"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+A mass on an ideal spring obeys $F = -kx$, so it oscillates with angular frequency $\sqrt{k/m}$ independent of amplitude.
+
+## Derivation
+
+Newton's second law for a horizontal mass-spring system:
+
+$$
+-kx = ma
+$$
+
+$$
+a = -\frac{k}{m}x
+$$
+
+Comparing with the SHM condition $a = -\omega^2 x$:
+
+$$
+\omega = \sqrt{\frac{k}{m}}
+$$
+
+Therefore
+
+$$
+T = 2\pi\sqrt{\frac{m}{k}},
+\qquad
+f = \frac{1}{2\pi}\sqrt{\frac{k}{m}}
+$$
+
+A stiffer spring (larger $k$) gives a higher frequency; a heavier mass (larger $m$) gives a lower frequency. Amplitude does not affect the period — a defining feature of SHM.
+
+<Callout type="insight">
+The period is independent of amplitude only for an ideal linear spring. Real springs deviate at large extensions, and the period then depends slightly on amplitude.
+</Callout>
+
+## Vertical springs
+
+For a mass hanging from a vertical spring, gravity shifts the equilibrium position downward by
+
+$$
+x_0 = \frac{mg}{k}
+$$
+
+If you measure displacement from this new equilibrium, the equation of motion is again
+
+$$
+a = -\frac{k}{m}x
+$$
+
+so the oscillation frequency is unchanged. Gravity changes the equilibrium point but not the period. This is a common and useful simplification.
+
+## Initial conditions
+
+The general solution is
+
+$$
+x(t) = A\cos(\omega t + \phi)
+$$
+
+Given $x(0)$ and $v(0)$:
+
+$$
+x(0) = A\cos\phi,
+\qquad
+v(0) = -A\omega\sin\phi
+$$
+
+These determine $A$ and $\phi$. For example, released from rest at $x = x_0$: $A = |x_0|$ and $\phi = 0$ (or $\pi$).
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 0.50 kg mass on a spring with $k = 50$ N/m is pulled 0.10 m from equilibrium and released from rest. Find the angular frequency, period, amplitude, and maximum speed.
+
+<Solution>
+
+**Angular frequency:**
+
+$$
+\omega = \sqrt{\frac{k}{m}} = \sqrt{\frac{50}{0.50}} = \sqrt{100} = 10\ \text{rad/s}
+$$
+
+**Period:**
+
+$$
+T = \frac{2\pi}{\omega} = \frac{2\pi}{10} \approx 0.63\ \text{s}
+$$
+
+**Amplitude:** released from rest at 0.10 m, so $A = 0.10$ m.
+
+**Maximum speed:**
+
+$$
+v_{\max} = A\omega = (0.10)(10) = 1.0\ \text{m/s}
+$$
+
+The motion is $x(t) = 0.10\cos(10t)$ m.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A 2.0 kg mass is attached to a spring with $k = 200$ N/m. What is the period?
+
+<Hint>Use $T = 2\pi\sqrt{m/k}$.</Hint>
+
+<Answer>$T = 2\pi\sqrt{2.0/200} = 2\pi(0.10) \approx 0.63$ s.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If the mass is quadrupled, how does the period change?
+
+<Hint>$T \propto \sqrt{m}$.</Hint>
+
+<Answer>The period doubles.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does a vertical spring have a different period than a horizontal one with the same $k$ and $m$?
+
+<Hint>What changes when gravity is added?</Hint>
+
+<Answer>No. Gravity shifts the equilibrium position but does not change $\omega = \sqrt{k/m}$.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A larger amplitude means a longer period.">
+For SHM, the period is independent of amplitude. Larger amplitude means larger maximum speed and acceleration, but the same timing.
+</Misconception>
+
+<Misconception claim="Gravity changes the period of a vertical spring.">
+It shifts the equilibrium but leaves the frequency unchanged.
+</Misconception>
+
+<Misconception claim="The mass-spring period depends on the spring's length.">
+It depends on $k$ and $m$. For a given spring, $k$ already encodes its length and material.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 7.1** — describing oscillations.
+- **Topic 7.3** — energy in SHM.
+- **Topic 7.5** — damping and resonance.
+- **Engineering** — suspension systems, seismometers, and vibration isolation.
+
+## Active recall
+
+<ol>
+<li>
+
+Derive $\omega = \sqrt{k/m}$.
+
+</li>
+<li>
+
+Write the period and frequency formulas.
+
+</li>
+<li>
+
+Why does amplitude not affect the period?
+
+</li>
+<li>
+
+How does gravity affect a vertical spring?
+
+</li>
+<li>
+
+How do initial conditions determine amplitude and phase?
+
+</li>
+</ol>
+
+## Mastery check
+
+Derive the mass-spring frequency, solve for the motion from given initial conditions, and analyze how changing mass or spring constant affects the period.

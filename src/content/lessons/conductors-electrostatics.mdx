@@ -1,0 +1,188 @@
+---
+title: "Electrostatics with Conductors"
+course: ap-physics-c-em
+unit: "2"
+topics: ["2.1"]
+objectives:
+  - "Explain why the electric field inside a conductor in equilibrium is zero."
+  - "Describe how excess charge distributes on conductors and why it collects at sharp points."
+  - "Analyze cavities, shielding, and induced charge."
+  - "Use Gauss's law to find the field just outside a conductor."
+prerequisites:
+  - "Gauss's law"
+  - "Electric potential"
+essentialQuestion: "Why is it safe to sit inside a metal car during a lightning storm?"
+difficulty: core
+order: 5
+masteryCheck: "Explain the shielding of a conducting shell, determine the charge on each surface of a shell with a cavity, and compute the field just outside the conductor."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "PhET — Charges and Fields"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+In electrostatic equilibrium, free charges in a conductor move until the internal field is zero, which forces excess charge to the surface and makes the surface an equipotential.
+
+## The four rules
+
+For a conductor in electrostatic equilibrium:
+
+1. **The electric field inside is zero.** Any nonzero field would push free charges, so equilibrium requires $E = 0$.
+2. **The field just outside is perpendicular to the surface.** A tangential component would move surface charges.
+3. **The surface is an equipotential.** Since $E = 0$ inside, no work is done moving a charge within the conductor, so the potential is constant.
+4. **Excess charge resides on the surface.** Gauss's law with a surface just inside the conductor encloses zero net charge.
+
+<Callout type="insight">
+These rules hold only in *electrostatic equilibrium*. A current-carrying conductor has a nonzero internal field — that field is what drives the current. The distinction matters in circuits (Unit 3).
+</Callout>
+
+## Charge distribution and sharp points
+
+Excess charge spreads over the surface, but not uniformly unless the conductor is a sphere. Charge density is highest where the surface curves most sharply. The field just outside is
+
+$$
+E = \frac{\sigma}{\varepsilon_0}
+$$
+
+so sharp points have strong fields. This is the principle behind lightning rods and corona discharge: the field near a point can exceed the breakdown strength of air, ionizing it and providing a path for charge.
+
+## Cavities and shielding
+
+Consider a conducting shell with a cavity:
+
+- If there is no charge in the cavity, the inner surface carries no charge and the cavity field is zero. The shell shields its interior from external fields.
+- If a charge $+q$ sits in the cavity, the inner surface acquires $-q$ (by Gauss's law applied to a surface inside the conductor), and the outer surface acquires $+q$ if the shell was neutral. The field in the cavity is due to the cavity charge and its induced inner-surface charge; the field outside depends only on the total charge on the outer surface.
+
+This is why a car or an airplane is relatively safe in a lightning strike: the metal shell routes current around the interior, and the interior field is nearly zero.
+
+<Callout type="warning">
+Shielding works for static fields and for slowly varying fields. A conducting enclosure does not perfectly shield against rapidly changing fields or high-frequency electromagnetic waves unless it is designed with appropriate thickness and seams. "Faraday cage" is an idealization.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A neutral conducting spherical shell has inner radius $a$ and outer radius $b$. A point charge $+Q$ is placed at the center. Find the charge on the inner and outer surfaces and the field in each region.
+
+<Solution>
+
+**Charge on surfaces:** apply Gauss's law to a spherical surface inside the conductor ($a < r < b$). The field there is zero, so the enclosed charge must be zero:
+
+$$
+Q + q_{\text{inner}} = 0
+\quad\Longrightarrow\quad
+q_{\text{inner}} = -Q
+$$
+
+The shell is neutral overall, so
+
+$$
+q_{\text{inner}} + q_{\text{outer}} = 0
+\quad\Longrightarrow\quad
+q_{\text{outer}} = +Q
+$$
+
+**Field regions:**
+
+- $r < a$: $E = kQ/r^2$, radial outward.
+- $a < r < b$: $E = 0$.
+- $r > b$: $E = kQ/r^2$, radial outward.
+
+Outside the shell, the field is the same as if the charge were at the center, because the outer surface carries $+Q$ uniformly (by symmetry). The shell does not hide the charge from the outside world; it only zeroes the field within its metal.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A conductor carries excess charge $+5\ \mu\text{C}$. Where does the charge reside?
+
+<Hint>Use Gauss's law inside the conductor.</Hint>
+
+<Answer>On the surface. A Gaussian surface inside the conductor encloses zero field and therefore zero net charge, so the excess charge cannot be in the interior.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is the electric field just outside a conductor $E = \sigma/\varepsilon_0$ rather than $\sigma/(2\varepsilon_0)$?
+
+<Hint>Where does the field exist relative to the surface?</Hint>
+
+<Answer>A thin sheet has field on both sides, so the flux is split between two faces. A conductor's field exists only outside; the interior field is zero, so all the flux passes through one face, giving twice the field.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A charged object is placed inside a closed metal box. Does the box shield the object from outside fields? Does it shield the outside from the object?
+
+<Hint>Consider the inner and outer surfaces separately.</Hint>
+
+<Answer>The box shields the cavity from external static fields if there is no charge in the cavity. If there is charge inside, the outside field still depends on the total charge on the outer surface; the box does not hide the object's presence, though it redistributes the field.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A conductor always has zero field inside, even when current flows.">
+The zero-field rule applies only in electrostatic equilibrium. A current-carrying conductor has an internal field that drives the current.
+</Misconception>
+
+<Misconception claim="Excess charge spreads uniformly on any conductor.">
+Charge density concentrates at sharp points. Only a sphere has uniform surface density.
+</Misconception>
+
+<Misconception claim="A conducting shell blocks the field of a charge inside it from the outside.">
+The outer surface still carries charge, so the external field remains. The shell zeroes the field inside the metal, not outside.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.2** — capacitor plates are conductors; the field between them follows these rules.
+- **Topic 3.1** — current requires a nonzero internal field, so equilibrium does not apply.
+- **Topic 5.3** — Lenz's law and eddy currents involve moving conductors.
+- **Safety** — lightning rods, shielding, and grounding all rely on these properties.
+
+## Active recall
+
+<ol>
+<li>
+
+State the four rules for conductors in equilibrium.
+
+</li>
+<li>
+
+Why does charge concentrate at sharp points?
+
+</li>
+<li>
+
+How does a conducting shell shield a cavity?
+
+</li>
+<li>
+
+What charges appear on the surfaces of a shell with a cavity charge?
+
+</li>
+<li>
+
+Why is the field just outside a conductor $\sigma/\varepsilon_0$?
+
+</li>
+</ol>
+
+## Mastery check
+
+A conducting shell with a cavity contains a charge $+Q$ in the cavity and carries a net charge $-2Q$. Determine the charge on each surface and the field in every region. Explain each step with Gauss's law.

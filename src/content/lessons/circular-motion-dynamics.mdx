@@ -1,0 +1,230 @@
+---
+title: "Circular Motion Dynamics"
+course: ap-physics-c-mechanics
+unit: "2"
+topics: ["2.10"]
+objectives:
+  - "Identify the real force that provides centripetal force in a given situation."
+  - "Analyze banked curves, vertical circles, and conical pendulums."
+  - "Compute the minimum speed for a vertical loop and the maximum speed on a curve."
+  - "Apply Newton's second law radially and tangentially."
+prerequisites:
+  - "Uniform circular motion"
+  - "Newton's second law"
+  - "Friction"
+essentialQuestion: "When a roller coaster car is upside down at the top of a loop, why doesn't it fall?"
+difficulty: advanced
+order: 15
+masteryCheck: "Analyze a vertical circle and a banked curve, computing the forces at the critical points and the conditions for maintaining contact."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Forces and Motion: Basics"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Circular motion requires a net inward force of $mv^2/r$, and the physics of each problem is identifying which real force supplies it.
+
+## The radial equation
+
+Choose the radial direction positive toward the center:
+
+$$
+\sum F_r = \frac{mv^2}{r}
+$$
+
+If the object also speeds up or slows down, there is a tangential equation:
+
+$$
+\sum F_t = ma_t
+$$
+
+For uniform circular motion, $a_t = 0$.
+
+## Banked curves
+
+On a frictionless bank of angle $\theta$, the normal force has a vertical component $N\cos\theta$ and a horizontal component $N\sin\theta$ toward the center.
+
+**Vertical equilibrium:**
+
+$$
+N\cos\theta = mg
+$$
+
+**Radial:**
+
+$$
+N\sin\theta = \frac{mv^2}{r}
+$$
+
+Dividing:
+
+$$
+\tan\theta = \frac{v^2}{rg}
+\quad\Longrightarrow\quad
+v = \sqrt{rg\tan\theta}
+$$
+
+This is the design speed of the bank. At this speed, no friction is needed. Slower traffic tends to slide down; faster traffic tends to slide up.
+
+## Vertical circles
+
+At the top of a vertical loop of radius $r$, both gravity and the normal force point downward (toward the center):
+
+$$
+N + mg = \frac{mv^2}{r}
+$$
+
+The minimum speed to maintain contact is when $N = 0$:
+
+$$
+v_{\min} = \sqrt{gr}
+$$
+
+At the bottom, the normal force points up and gravity down:
+
+$$
+N - mg = \frac{mv^2}{r}
+\quad\Longrightarrow\quad
+N = mg + \frac{mv^2}{r}
+$$
+
+The normal force is largest at the bottom, which is why you feel heaviest there.
+
+## Conical pendulum
+
+A mass on a string of length $L$ swings in a horizontal circle at angle $\theta$ from the vertical. The tension has vertical component $T\cos\theta$ and horizontal component $T\sin\theta$:
+
+$$
+T\cos\theta = mg,
+\qquad
+T\sin\theta = \frac{mv^2}{r}
+$$
+
+with $r = L\sin\theta$. Dividing gives
+
+$$
+\tan\theta = \frac{v^2}{rg}
+$$
+
+the same condition as a banked curve.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A car rounds a frictionless curve of radius 80 m banked at $15^\circ$. Find the design speed. Then find the minimum speed for a roller coaster loop of radius 12 m.
+
+<Solution>
+
+**Banked curve:**
+
+$$
+v = \sqrt{rg\tan\theta}
+= \sqrt{(80)(9.8)\tan 15^\circ}
+= \sqrt{784(0.268)}
+\approx \sqrt{210} \approx 14.5\ \text{m/s}
+$$
+
+**Loop:**
+
+$$
+v_{\min} = \sqrt{gr} = \sqrt{(9.8)(12)} \approx 10.8\ \text{m/s}
+$$
+
+At the top of the loop, the car needs at least this speed for gravity alone to supply the centripetal force. Below it, the car would lose contact.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A ball on a string moves in a vertical circle. At the top, what forces act, and in which direction?
+
+<Hint>Consider tension and weight.</Hint>
+
+<Answer>Both tension and weight point downward, toward the center. Their sum provides the centripetal force.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is the normal force larger at the bottom of a loop than at the top?
+
+<Hint>Write the radial equation at each point.</Hint>
+
+<Answer>At the bottom, the normal force must support the weight *and* provide the centripetal force: $N = mg + mv^2/r$. At the top, gravity helps provide the centripetal force, so $N = mv^2/r - mg$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What happens to a car on a banked curve if it travels faster than the design speed?
+
+<Hint>Compare the required centripetal force with the available component.</Hint>
+
+<Answer>It tends to slide up the bank. The available inward component $N\sin\theta$ is insufficient, so friction (if present) must point down the slope, or the car will move outward.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Centrifugal force pushes the car outward.">
+In an inertial frame, there is no outward force. The net force points inward; the sensation of being pushed outward is inertia.
+</Misconception>
+
+<Misconception claim="At the top of a loop, the normal force always points up.">
+At the top of a loop, the normal force from the track points downward, toward the center.
+</Misconception>
+
+<Misconception claim="A banked curve needs friction to work.">
+At the design speed, a frictionless bank provides exactly the needed centripetal force.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 1.5** — kinematics of circular motion.
+- **Topic 2.7** — friction on curves.
+- **Topic 3.3** — energy in vertical circles.
+- **Topic 6.5** — orbits are circular motion under gravity.
+
+## Active recall
+
+<ol>
+<li>
+
+Write the radial equation of motion.
+
+</li>
+<li>
+
+Derive the design speed of a banked curve.
+
+</li>
+<li>
+
+Find the minimum speed at the top of a vertical loop.
+
+</li>
+<li>
+
+Why is the normal force largest at the bottom of a loop?
+
+</li>
+<li>
+
+What force provides centripetal force for a conical pendulum?
+
+</li>
+</ol>
+
+## Mastery check
+
+Analyze a vertical loop and a banked curve, computing forces at the top and bottom and the conditions for maintaining contact or staying on the road.

@@ -1,0 +1,196 @@
+---
+title: "Ampère's Law"
+course: ap-physics-c-em
+unit: "4"
+topics: ["4.5"]
+objectives:
+  - "State Ampère's law and evaluate line integrals of magnetic field."
+  - "Use Ampère's law to derive the field of a long wire, solenoid, and toroid."
+  - "Choose an Amperian loop that exploits symmetry."
+  - "Explain why Ampère's law alone is incomplete without the displacement current."
+prerequisites:
+  - "Biot–Savart law"
+  - "Magnetic field lines and flux"
+  - "Line integrals"
+essentialQuestion: "Why can a loop integral of the magnetic field tell you the current passing through it, much like Gauss's law tells you the charge inside a surface?"
+difficulty: advanced
+order: 19
+masteryCheck: "Use Ampère's law to derive the field inside a solenoid and around a long wire, and explain the role of symmetry and the displacement current."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "MIT OpenCourseWare — 8.02 Electricity and Magnetism"
+    url: "https://ocw.mit.edu/courses/8-02sc-physics-ii-electricity-and-magnetism-fall-2010/"
+---
+
+## The idea in one sentence
+
+The circulation of the magnetic field around a closed loop equals $\mu_0$ times the current passing through the loop, and symmetry turns that statement into field formulas.
+
+## The law
+
+$$
+\oint \vec{B}\cdot d\vec{l} = \mu_0 I_{\text{enc}}
+$$
+
+The integral is taken around a closed path (an Amperian loop), and $I_{\text{enc}}$ is the net current passing through any surface bounded by the loop. Currents outside the loop contribute zero net circulation, just as charges outside a Gaussian surface contribute zero net flux.
+
+For a steady current, the law is exact. For time-varying fields, it must be modified with the displacement current (topic 5.6).
+
+<Callout type="insight">
+Ampère's law and Gauss's law are cousins. Gauss relates flux through a closed surface to enclosed charge; Ampère relates circulation around a closed loop to enclosed current. Both are useful only when symmetry makes the integrand constant.
+</Callout>
+
+## Long straight wire
+
+Choose a circular Amperian loop of radius $r$ centered on the wire. By symmetry, $B$ is constant in magnitude and tangent to the loop:
+
+$$
+B(2\pi r) = \mu_0 I
+\quad\Longrightarrow\quad
+B = \frac{\mu_0 I}{2\pi r}
+$$
+
+This reproduces the Biot–Savart result with much less work.
+
+## Solenoid
+
+An ideal solenoid has $n$ turns per unit length and carries current $I$. The field inside is uniform and parallel to the axis; outside it is approximately zero.
+
+Choose a rectangular Amperian loop with one side inside the solenoid (length $L$, parallel to the axis) and one side outside. Only the inside side contributes:
+
+$$
+B L = \mu_0 n L I
+\quad\Longrightarrow\quad
+B = \mu_0 n I
+$$
+
+The field is independent of the solenoid's radius and of position inside, as long as end effects are negligible.
+
+## Toroid
+
+A toroid is a solenoid bent into a doughnut. Choose a circular Amperian loop of radius $r$ inside the toroid. The enclosed current is $N I$, where $N$ is the total number of turns:
+
+$$
+B(2\pi r) = \mu_0 N I
+\quad\Longrightarrow\quad
+B = \frac{\mu_0 N I}{2\pi r}
+$$
+
+The field is confined to the toroid's interior and varies with radius.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A solenoid is 0.30 m long, has 900 turns, and carries 2.0 A. Find the field inside, assuming it is long enough to be treated as ideal.
+
+<Solution>
+
+Turns per unit length:
+
+$$
+n = \frac{N}{L} = \frac{900}{0.30} = 3000\ \text{turns/m}
+$$
+
+Field:
+
+$$
+B = \mu_0 n I = (4\pi\times10^{-7})(3000)(2.0)
+\approx 7.5\times10^{-3}\ \text{T}
+$$
+
+This is about 75 gauss, comparable to a strong refrigerator magnet.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A long wire carries 5.0 A. What is the circulation $\oint \vec{B}\cdot d\vec{l}$ around a circle of radius 0.10 m centered on the wire?
+
+<Hint>Use Ampère's law directly.</Hint>
+
+<Answer>$\mu_0 I = (4\pi\times10^{-7})(5.0) \approx 6.3\times10^{-6}$ T·m, independent of the loop radius.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is the field outside an ideal solenoid approximately zero?
+
+<Hint>What does a rectangular Amperian loop enclosing the whole solenoid give?</Hint>
+
+<Answer>The net current through a loop that encloses the solenoid is zero because each turn carries current in both directions across the loop's surface. With the field also taken to be uniform outside, the circulation is zero, so the exterior field vanishes.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What modification does Ampère's law need for a charging capacitor?
+
+<Hint>Is there a current through the gap?</Hint>
+
+<Answer>The displacement current term, $\mu_0\varepsilon_0\,d\Phi_E/dt$, must be added. Between the capacitor plates there is no conduction current, but the changing electric flux produces a magnetic field, preserving consistency.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Ampère's law gives the field everywhere.">
+It gives the circulation. A field formula follows only when symmetry makes $B$ constant along the loop and tangent to it.
+</Misconception>
+
+<Misconception claim="The field outside a solenoid is exactly zero.">
+It is approximately zero for an ideal, infinitely long solenoid. Real solenoids have end effects and a small external field.
+</Misconception>
+
+<Misconception claim="Ampère's law is always sufficient for magnetic fields.">
+For time-varying fields, the displacement current is required. Ampère's original law is inconsistent with charge conservation without it.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 4.4** — Biot–Savart and Ampère give the same results for symmetric currents.
+- **Topic 5.1** — flux through a loop.
+- **Topic 5.6** — Maxwell's correction and electromagnetic waves.
+- **Technology** — solenoids, toroidal transformers, and magnetic confinement.
+
+## Active recall
+
+<ol>
+<li>
+
+State Ampère's law.
+
+</li>
+<li>
+
+Derive the field of a long straight wire.
+
+</li>
+<li>
+
+Derive the field inside an ideal solenoid.
+
+</li>
+<li>
+
+Derive the field inside a toroid.
+
+</li>
+<li>
+
+Why is the displacement current needed?
+
+</li>
+</ol>
+
+## Mastery check
+
+Use Ampère's law to derive the field of a long wire, inside a solenoid, and inside a toroid. For each, draw the Amperian loop and justify why the integral simplifies.

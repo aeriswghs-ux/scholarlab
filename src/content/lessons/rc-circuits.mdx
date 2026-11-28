@@ -1,0 +1,226 @@
+---
+title: "Resistor–Capacitor (RC) Circuits"
+course: ap-physics-c-em
+unit: "3"
+topics: ["3.7"]
+objectives:
+  - "Derive the charging and discharging equations for an RC circuit."
+  - "Use the time constant to describe how quickly a capacitor charges or discharges."
+  - "Compute charge, current, and voltage as functions of time."
+  - "Explain the initial and long-time limits physically."
+prerequisites:
+  - "Capacitors"
+  - "Kirchhoff's loop rule"
+  - "Exponential functions and differential equations"
+essentialQuestion: "Why does a capacitor charge quickly at first and then more and more slowly?"
+difficulty: advanced
+order: 14
+masteryCheck: "Derive and apply the charging and discharging equations, sketch the curves, and interpret the time constant."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "PhET — Circuit Construction Kit"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+In an RC circuit, the capacitor voltage and the resistor voltage must always sum to the source voltage, which forces the charge to approach its final value exponentially.
+
+## Charging
+
+A capacitor $C$ in series with a resistor $R$ and a battery $\varepsilon$ starts uncharged. Applying the loop rule:
+
+$$
+\varepsilon - IR - \frac{q}{C} = 0
+$$
+
+With $I = dq/dt$:
+
+$$
+\varepsilon = R\frac{dq}{dt} + \frac{q}{C}
+$$
+
+This is a separable first-order differential equation. Its solution, with $q(0) = 0$, is
+
+$$
+q(t) = C\varepsilon\left(1 - e^{-t/RC}\right)
+$$
+
+The current is the derivative:
+
+$$
+I(t) = \frac{\varepsilon}{R}e^{-t/RC}
+$$
+
+## Discharging
+
+With the battery removed, the loop rule gives
+
+$$
+-R\frac{dq}{dt} - \frac{q}{C} = 0
+$$
+
+whose solution is
+
+$$
+q(t) = Q_0 e^{-t/RC},
+\qquad
+I(t) = -\frac{Q_0}{RC}e^{-t/RC}
+$$
+
+The negative sign indicates that the current direction is opposite to the charging current.
+
+## The time constant
+
+<Def term="Time constant ($\tau$)">
+  $$
+  \tau = RC
+  $$
+  The time for the charge (or current) to fall to $1/e$ of its initial value, about 37%. After one time constant, a charging capacitor reaches about 63% of its final charge.
+</Def>
+
+After $t = \tau$: $1 - e^{-1} \approx 0.632$.
+
+After $t = 2\tau$: $1 - e^{-2} \approx 0.865$.
+
+After $t = 5\tau$: $1 - e^{-5} \approx 0.993$ — practically fully charged.
+
+<Callout type="insight">
+The time constant has units of time: $R$ in ohms times $C$ in farads gives seconds. Check this dimensionally whenever you use it. A large resistor slows the current; a large capacitor holds more charge for the same voltage. Both lengthen the charging time.
+</Callout>
+
+## Limits
+
+- **At $t = 0$:** the capacitor is uncharged, so its voltage is zero. It behaves like a wire (short circuit). The current is $\varepsilon/R$, set entirely by the resistor.
+- **As $t \to \infty$:** the capacitor is fully charged, so the current is zero. It behaves like an open circuit, and the full source voltage appears across it.
+
+These two limits are the fastest way to check an RC result and to reason about circuits without solving the differential equation.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 12 V battery, a $2.0\ \text{k}\Omega$ resistor, and a $100\ \mu\text{F}$ capacitor are in series. Find the time constant, the initial current, the final charge, and the charge at $t = 0.2$ s.
+
+<Solution>
+
+**Time constant:**
+
+$$
+\tau = RC = (2.0\times10^3)(100\times10^{-6}) = 0.20\ \text{s}
+$$
+
+**Initial current:**
+
+$$
+I_0 = \frac{\varepsilon}{R} = \frac{12}{2000} = 6.0\times10^{-3}\ \text{A} = 6.0\ \text{mA}
+$$
+
+**Final charge:**
+
+$$
+Q_{\max} = C\varepsilon = (100\times10^{-6})(12) = 1.2\times10^{-3}\ \text{C}
+$$
+
+**Charge at $t = 0.2$ s = $\tau$:**
+
+$$
+q = Q_{\max}(1 - e^{-1}) \approx 1.2\times10^{-3}(0.632)
+\approx 7.6\times10^{-4}\ \text{C}
+$$
+
+At one time constant, the capacitor has about 63% of its final charge, as expected.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A $1.0\ \text{k}\Omega$ resistor and a $10\ \mu\text{F}$ capacitor form an RC circuit. What is the time constant?
+
+<Hint>$\tau = RC$.</Hint>
+
+<Answer>$\tau = (1000)(10\times10^{-6}) = 0.010$ s = 10 ms.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+At $t = 0$, what is the current through an uncharged capacitor in series with a resistor?
+
+<Hint>What is the capacitor's voltage at $t = 0$?</Hint>
+
+<Answer>The capacitor has zero voltage, so it acts like a short. The current is $\varepsilon/R$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+After a long time, what is the current in a charging RC circuit?
+
+<Hint>What is the capacitor's voltage after a long time?</Hint>
+
+<Answer>Zero. The capacitor is fully charged to the source voltage, so there is no potential difference across the resistor and no current.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The capacitor charges at a constant rate.">
+The rate falls exponentially because the growing capacitor voltage opposes the source, reducing the current.
+</Misconception>
+
+<Misconception claim="The current is zero immediately after the switch closes.">
+The current is maximum at $t = 0$ because the uncharged capacitor has no voltage to oppose the source. It is the *final* current that is zero.
+</Misconception>
+
+<Misconception claim="After one time constant, the capacitor is fully charged.">
+It is about 63% charged. "Fully" charged takes many time constants; five is a common practical rule.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.2** — capacitance sets the final charge.
+- **Topic 3.5** — the loop rule gives the differential equation.
+- **Topic 5.5** — RL and LC circuits have analogous exponential and oscillatory behavior.
+- **Electronics** — RC filters, timers, and debounce circuits rely on this exponential response.
+
+## Active recall
+
+<ol>
+<li>
+
+Write the charging equation for $q(t)$ and $I(t)$.
+
+</li>
+<li>
+
+Write the discharging equation.
+
+</li>
+<li>
+
+Define the time constant and its units.
+
+</li>
+<li>
+
+What are the initial and long-time limits?
+
+</li>
+<li>
+
+Why does the charging rate decrease over time?
+
+</li>
+</ol>
+
+## Mastery check
+
+Derive the charging equation from the loop rule, sketch $q(t)$ and $I(t)$, and compute the charge and current at $t = \tau$, $2\tau$, and $5\tau$. Explain the physical meaning of each limit.

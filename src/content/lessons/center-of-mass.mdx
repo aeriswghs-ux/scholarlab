@@ -1,0 +1,189 @@
+---
+title: "Systems and Center of Mass"
+course: ap-physics-c-mechanics
+unit: "2"
+topics: ["2.1"]
+objectives:
+  - "Define a system and explain why the choice of system matters."
+  - "Compute the center of mass for discrete and continuous distributions."
+  - "Describe the motion of the center of mass under external forces."
+  - "Use center-of-mass reasoning to simplify multi-body problems."
+prerequisites:
+  - "Newton's laws"
+  - "Integration"
+  - "Vectors"
+essentialQuestion: "Why can a wrench thrown across a room be treated as a single point for some purposes but not others?"
+difficulty: core
+order: 6
+masteryCheck: "Compute the center of mass of a composite object and explain how the center of mass moves when internal forces act."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "The Physics Classroom — Center of mass"
+    url: "https://www.physicsclassroom.com/"
+---
+
+## The idea in one sentence
+
+The center of mass is the mass-weighted average position, and it moves as if all external forces acted on a single particle of the total mass.
+
+## Systems
+
+A **system** is whatever you choose to analyze. The choice determines which forces are internal and which are external. Internal forces cancel in pairs by Newton's third law; external forces do not.
+
+Choosing the system well is half of mechanics. A two-block system connected by a string can be analyzed as one object with total mass $m_1 + m_2$ when the string is taut and the blocks move together. The tension is internal and drops out.
+
+## Center of mass
+
+For discrete masses:
+
+$$
+\vec{r}_{\text{cm}} = \frac{\sum_i m_i\vec{r}_i}{\sum_i m_i}
+$$
+
+For a continuous distribution:
+
+$$
+\vec{r}_{\text{cm}} = \frac{1}{M}\int \vec{r}\,dm
+$$
+
+In one dimension:
+
+$$
+x_{\text{cm}} = \frac{\sum_i m_i x_i}{\sum_i m_i}
+$$
+
+The center of mass is the balance point. For a uniform rod, it is at the midpoint; for a uniform disk, at the center; for a composite object, it may lie outside the material.
+
+<Callout type="insight">
+The center of mass can lie in empty space — for a doughnut, it is at the hole. This is not a problem: it is a mathematical point that moves according to Newton's laws, not a physical particle.
+</Callout>
+
+## Motion of the center of mass
+
+Differentiating the definition twice gives
+
+$$
+\vec{F}_{\text{net, ext}} = M_{\text{total}}\,\vec{a}_{\text{cm}}
+$$
+
+The center of mass accelerates only due to external forces. Internal forces — explosions, collisions, springs between parts — cannot change the motion of the center of mass.
+
+This is why a firework's center of mass continues on its parabolic path after the explosion, even though the fragments scatter in all directions. It is also why a system with no external force has a center of mass that moves at constant velocity.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Three masses lie on the $x$-axis: 2.0 kg at $x = 0$, 3.0 kg at $x = 1.0$ m, and 5.0 kg at $x = 2.0$ m. Find the center of mass. Then a 1.0 kg mass is added at $x = 4.0$ m. Find the new center of mass.
+
+<Solution>
+
+**Original:**
+
+$$
+x_{\text{cm}} = \frac{(2.0)(0) + (3.0)(1.0) + (5.0)(2.0)}{2.0 + 3.0 + 5.0}
+= \frac{0 + 3.0 + 10.0}{10.0} = 1.3\ \text{m}
+$$
+
+**With the added mass:**
+
+$$
+x_{\text{cm}} = \frac{13.0 + (1.0)(4.0)}{11.0}
+= \frac{17.0}{11.0} \approx 1.55\ \text{m}
+$$
+
+The added mass on the right pulls the center of mass to the right, as expected.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Where is the center of mass of two equal masses separated by 1.0 m?
+
+<Hint>Symmetry.</Hint>
+
+<Answer>At the midpoint, 0.5 m from each mass.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A uniform meter stick has a 100 g mass at the 0 cm end and a 200 g mass at the 100 cm end. Where is the center of mass?
+
+<Hint>Treat the stick's mass separately or ignore it if uniform and centered.</Hint>
+
+<Answer>Ignoring the stick: $x_{\text{cm}} = (100(0) + 200(100))/(300) \approx 66.7$ cm.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+An astronaut pushes off a spacecraft. What happens to the center of mass of the astronaut–spacecraft system?
+
+<Hint>Are there external forces?</Hint>
+
+<Answer>It continues at constant velocity (or remains at rest). The push is internal, so it cannot change the center-of-mass motion.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The center of mass is always inside the object.">
+It can lie outside, as with a doughnut or a bent rod.
+</Misconception>
+
+<Misconception claim="Internal forces can accelerate the center of mass.">
+They cannot. Only external forces change the center-of-mass motion; internal forces cancel in pairs.
+</Misconception>
+
+<Misconception claim="The center of mass is the same as the geometric center.">
+Only for uniform symmetric objects. For nonuniform or composite objects, the mass distribution matters.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.2** — free-body diagrams for extended systems.
+- **Topic 4.3** — momentum conservation is center-of-mass motion.
+- **Topic 5.5** — rotational equilibrium uses the center of mass.
+- **Engineering** — stability, balancing, and vehicle design.
+
+## Active recall
+
+<ol>
+<li>
+
+Define a system and explain why the choice matters.
+
+</li>
+<li>
+
+Write the center-of-mass formula for discrete masses.
+
+</li>
+<li>
+
+How does the center of mass move under external forces?
+
+</li>
+<li>
+
+Can the center of mass lie outside the object?
+
+</li>
+<li>
+
+Why do internal forces not affect the center of mass?
+
+</li>
+</ol>
+
+## Mastery check
+
+Compute the center of mass of a composite object, then analyze a two-body system with internal forces and describe the motion of the center of mass.

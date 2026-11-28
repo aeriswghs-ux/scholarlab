@@ -1,0 +1,197 @@
+---
+title: "Spring Forces"
+course: ap-physics-c-mechanics
+unit: "2"
+topics: ["2.8"]
+objectives:
+  - "State Hooke's law and interpret the spring constant."
+  - "Compute spring forces and extensions for single and combined springs."
+  - "Analyze equilibrium with springs and hanging masses."
+  - "Connect spring force to potential energy and simple harmonic motion."
+prerequisites:
+  - "Newton's second law"
+  - "Free-body diagrams"
+  - "Equilibrium"
+essentialQuestion: "Why is the force from a spring proportional to how far it is stretched, and what does the minus sign mean?"
+difficulty: core
+order: 13
+masteryCheck: "Solve equilibrium and acceleration problems with springs, including combinations, and explain the restoring nature of the force."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Masses and Springs"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+An ideal spring pulls or pushes in proportion to its displacement from equilibrium, always opposing that displacement.
+
+## Hooke's law
+
+$$
+\vec{F}_s = -k\vec{x}
+$$
+
+where:
+
+- $k$ is the spring constant (N/m), measuring stiffness,
+- $\vec{x}$ is the displacement from the natural length,
+- the minus sign means the force is **restoring** — opposite the displacement.
+
+The magnitude is $F = k|x|$. A stiff spring has a large $k$; a soft spring has a small $k$.
+
+<Callout type="insight">
+The minus sign is the physics. A spring stretched to the right pulls left; a spring compressed to the left pushes right. Remove the minus sign and you have a force that drives the system away from equilibrium, which is not a spring.
+</Callout>
+
+## Equilibrium with a hanging mass
+
+A mass hanging from a vertical spring stretches it until the spring force balances weight:
+
+$$
+kx = mg
+\quad\Longrightarrow\quad
+x = \frac{mg}{k}
+$$
+
+This is the equilibrium extension. If the mass is pulled down further and released, it oscillates about this point (topic 7.2).
+
+## Springs in combination
+
+**Parallel:** the forces add for the same displacement, so
+
+$$
+k_{\text{eq}} = k_1 + k_2
+$$
+
+**Series:** the forces are the same and the extensions add, so
+
+$$
+\frac{1}{k_{\text{eq}}} = \frac{1}{k_1} + \frac{1}{k_2}
+$$
+
+These rules are the mechanical analogues of capacitors in parallel and series.
+
+## Beyond the linear regime
+
+Hooke's law is a linear approximation valid for small displacements. Real springs stiffen or soften when stretched too far, and a spring can permanently deform if overstretched. The linear model is an idealization, but a very good one for typical laboratory springs.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 2.0 kg mass hangs from a spring with $k = 200$ N/m. Find the equilibrium extension. If the mass is then pulled down an additional 5.0 cm and released, find the initial acceleration.
+
+<Solution>
+
+**Equilibrium extension:**
+
+$$
+x = \frac{mg}{k} = \frac{(2.0)(9.8)}{200} = 0.098\ \text{m} \approx 9.8\ \text{cm}
+$$
+
+**Initial acceleration:** at 5.0 cm below equilibrium, the spring is stretched by $9.8 + 5.0 = 14.8$ cm. The net upward force is
+
+$$
+F_{\text{net}} = k(0.148) - mg = (200)(0.148) - 19.6 = 29.6 - 19.6 = 10.0\ \text{N}
+$$
+
+$$
+a = \frac{10.0}{2.0} = 5.0\ \text{m/s}^2
+$$
+
+upward. Equivalently, the extra displacement of 5.0 cm produces an extra force $k(0.050) = 10$ N, giving the same acceleration. The equilibrium offset cancels, which is why SHM is analyzed about the equilibrium point.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A spring with $k = 100$ N/m is stretched 0.20 m. What force does it exert?
+
+<Hint>Use $F = kx$.</Hint>
+
+<Answer>$F = 20$ N, directed opposite the stretch.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Two identical springs of constant $k$ are connected in parallel. What is the equivalent constant?
+
+<Hint>Forces add at the same displacement.</Hint>
+
+<Answer>$k_{\text{eq}} = 2k$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a spring's force decrease as it returns to equilibrium?
+
+<Hint>What happens to $x$?</Hint>
+
+<Answer>The displacement $x$ decreases, so the restoring force $kx$ decreases. At equilibrium, the force is zero.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The spring force is constant.">
+It varies linearly with displacement. It is maximum at maximum stretch or compression and zero at equilibrium.
+</Misconception>
+
+<Misconception claim="The minus sign means the force is negative in magnitude.">
+The minus sign is directional: the force opposes displacement. The magnitude is $k|x|$.
+</Misconception>
+
+<Misconception claim="A vertical spring's equilibrium position is its natural length.">
+Gravity shifts the equilibrium to $x = mg/k$ below the natural length.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 3.4** — spring force is conservative, with potential energy $\tfrac{1}{2}kx^2$.
+- **Topic 7.2** — mass-spring systems undergo SHM.
+- **Topic 7.3** — energy exchange in SHM.
+- **Engineering** — suspension systems, scales, and mechanical watches.
+
+## Active recall
+
+<ol>
+<li>
+
+State Hooke's law and define $k$.
+
+</li>
+<li>
+
+What does the minus sign mean?
+
+</li>
+<li>
+
+Find the equilibrium extension of a hanging mass.
+
+</li>
+<li>
+
+How do springs combine in parallel and series?
+
+</li>
+<li>
+
+When does Hooke's law fail?
+
+</li>
+</ol>
+
+## Mastery check
+
+Solve for the equilibrium extension of a hanging mass, the acceleration after an additional displacement, and the equivalent constant of a parallel and series combination.

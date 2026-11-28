@@ -1,0 +1,226 @@
+---
+title: "Work and Energy Transfer"
+course: ap-physics-c-mechanics
+unit: "3"
+topics: ["3.2"]
+objectives:
+  - "Compute work for constant and variable forces."
+  - "Determine the sign of work from the angle between force and displacement."
+  - "Calculate work done by gravity, friction, and springs."
+  - "Apply the work–energy theorem to multi-force situations."
+prerequisites:
+  - "Kinetic energy"
+  - "Vector dot products"
+  - "Integration"
+essentialQuestion: "When does a force do positive, negative, or zero work, and where does the energy go?"
+difficulty: core
+order: 17
+masteryCheck: "Compute work for constant and variable forces, including gravity and springs, and relate the net work to the change in kinetic energy."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Energy Skate Park"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Work is the energy transferred by a force acting through a displacement, and its sign tells you whether the force adds or removes energy.
+
+## Definition
+
+For a constant force:
+
+$$
+W = \vec{F}\cdot\vec{d} = Fd\cos\theta
+$$
+
+where $\theta$ is the angle between force and displacement. Work is a scalar measured in joules.
+
+For a variable force along one dimension:
+
+$$
+W = \int_{x_i}^{x_f} F_x\,dx
+$$
+
+Geometrically, work is the area under a force–displacement graph.
+
+## Sign of work
+
+- **Positive work:** force has a component along the displacement. The object speeds up (or gains energy).
+- **Negative work:** force opposes the displacement. The object slows down (or loses energy).
+- **Zero work:** force is perpendicular to displacement, or there is no displacement.
+
+A centripetal force does zero work because it is always perpendicular to velocity. A normal force on a horizontal surface does zero work for horizontal motion. Carrying a box horizontally does zero work against gravity, because the force is vertical and the displacement is horizontal.
+
+<Callout type="insight">
+Work is about the component of force *along* the displacement. A strong force perpendicular to motion transfers no energy. This is why a satellite in a circular orbit can move forever without work being done by gravity.
+</Callout>
+
+## Work by common forces
+
+**Gravity:** for a vertical displacement $h$ upward,
+
+$$
+W_g = -mgh
+$$
+
+For a displacement downward, $W_g = +mgh$.
+
+**Friction:** kinetic friction opposes sliding, so
+
+$$
+W_f = -f_k d
+$$
+
+**Spring:** for an extension from $x_i$ to $x_f$,
+
+$$
+W_s = \int_{x_i}^{x_f}(-kx)\,dx
+= -\frac{1}{2}k(x_f^2 - x_i^2)
+$$
+
+If the spring starts at natural length and is stretched to $x$, the work done by the spring is $-\tfrac{1}{2}kx^2$; the work done *on* the spring is $+\tfrac{1}{2}kx^2$.
+
+## Net work
+
+The net work is the sum of the works done by all forces:
+
+$$
+W_{\text{net}} = \sum W_i = \Delta K
+$$
+
+Alternatively, compute the net force first and then its work. Both routes must agree.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 20 kg crate is pulled 5.0 m across a horizontal floor by a rope at $30^\circ$ above the horizontal with tension 100 N. Kinetic friction is 40 N. Find the work done by each force and the final speed, starting from rest.
+
+<Solution>
+
+**Tension:**
+
+$$
+W_T = (100)(5.0)\cos 30^\circ \approx 433\ \text{J}
+$$
+
+**Friction:**
+
+$$
+W_f = -(40)(5.0) = -200\ \text{J}
+$$
+
+**Gravity and normal force:** both perpendicular to the horizontal displacement, so
+
+$$
+W_g = W_N = 0
+$$
+
+**Net work:**
+
+$$
+W_{\text{net}} = 433 - 200 = 233\ \text{J}
+$$
+
+**Final speed:**
+
+$$
+W_{\text{net}} = \frac{1}{2}mv^2
+\quad\Longrightarrow\quad
+v = \sqrt{\frac{2(233)}{20}} \approx 4.8\ \text{m/s}
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A 10 N force pushes a block 3.0 m in the direction of the force. How much work is done?
+
+<Hint>Use $W = Fd\cos\theta$ with $\theta = 0$.</Hint>
+
+<Answer>$W = (10)(3.0) = 30$ J.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+How much work does gravity do on a 2.0 kg object that falls 4.0 m?
+
+<Hint>Gravity and displacement are in the same direction.</Hint>
+
+<Answer>$W = mgh = (2.0)(9.8)(4.0) = 78.4$ J.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A satellite moves in a circular orbit. How much work does gravity do in one orbit?
+
+<Hint>What is the angle between gravity and velocity?</Hint>
+
+<Answer>Zero. Gravity is perpendicular to the velocity at every point, so it does no work and the speed is constant.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Work is always positive.">
+It can be negative (friction) or zero (perpendicular force). The sign indicates energy transfer direction.
+</Misconception>
+
+<Misconception claim="If you carry a box, you do work against gravity.">
+Carrying horizontally does no work against gravity because the displacement is perpendicular to weight. Your muscles may tire, but that is a biological, not mechanical, accounting.
+</Misconception>
+
+<Misconception claim="The work done by a force depends only on the force.">
+It also depends on the displacement and the angle between them.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 3.3** — work by conservative forces defines potential energy.
+- **Topic 3.4** — path dependence distinguishes conservative from nonconservative forces.
+- **Topic 3.5** — power is the rate of doing work.
+- **Topic 7.3** — spring work and energy in SHM.
+
+## Active recall
+
+<ol>
+<li>
+
+Define work for constant and variable forces.
+
+</li>
+<li>
+
+What does the sign of work mean?
+
+</li>
+<li>
+
+How much work does gravity do during a fall?
+
+</li>
+<li>
+
+How much work does friction do?
+
+</li>
+<li>
+
+Why does a centripetal force do no work?
+
+</li>
+</ol>
+
+## Mastery check
+
+Compute the work done by each force on an object moving along a surface, find the net work, and use it to determine the final speed. Include at least one force that does zero work.

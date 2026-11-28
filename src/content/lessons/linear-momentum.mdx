@@ -1,0 +1,204 @@
+---
+title: "Linear Momentum"
+course: ap-physics-c-mechanics
+unit: "4"
+topics: ["4.1"]
+objectives:
+  - "Define linear momentum and compute it for a system."
+  - "Relate momentum to Newton's second law in its general form."
+  - "Distinguish momentum from kinetic energy."
+  - "Compute the momentum of a system of particles."
+prerequisites:
+  - "Newton's laws"
+  - "Vectors"
+  - "Kinetic energy"
+essentialQuestion: "Why is a heavy slow object harder to stop than a light fast one, even when their kinetic energies are equal?"
+difficulty: core
+order: 21
+masteryCheck: "Compute the momentum of individual objects and systems, and explain the difference between momentum and kinetic energy in a collision."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Collision Lab"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Momentum is mass times velocity, a vector quantity that measures an object's resistance to being stopped and is conserved in isolated systems.
+
+## Definition
+
+$$
+\vec{p} = m\vec{v}
+$$
+
+Momentum is measured in kg·m/s. It is a vector, so direction matters. For a system of particles:
+
+$$
+\vec{P}_{\text{total}} = \sum_i m_i\vec{v}_i = M\vec{v}_{\text{cm}}
+$$
+
+The total momentum equals the total mass times the velocity of the center of mass.
+
+## Momentum and Newton's second law
+
+The general form of Newton's second law is
+
+$$
+\vec{F}_{\text{net}} = \frac{d\vec{p}}{dt}
+$$
+
+For constant mass, this reduces to $\vec{F} = m\vec{a}$. The momentum form is more fundamental: it applies to variable-mass systems such as rockets and to relativistic particles.
+
+## Momentum versus kinetic energy
+
+Both depend on mass and velocity, but differently:
+
+$$
+p = mv,
+\qquad
+K = \frac{1}{2}mv^2 = \frac{p^2}{2m}
+$$
+
+- Momentum is a vector; kinetic energy is a scalar.
+- Momentum is conserved in all collisions (in an isolated system); kinetic energy is conserved only in elastic collisions.
+- For equal kinetic energies, the heavier object has more momentum.
+- For equal momenta, the lighter object has more kinetic energy.
+
+<Callout type="insight">
+A truck and a bicycle can have the same momentum, but the truck has far more kinetic energy. This is why momentum and energy answer different questions: momentum measures "how hard is it to stop," energy measures "how much damage can it do."
+</Callout>
+
+## Momentum of a system
+
+Internal forces cancel in pairs by Newton's third law, so they cannot change the total momentum. Only external forces can:
+
+$$
+\vec{F}_{\text{net, ext}} = \frac{d\vec{P}_{\text{total}}}{dt}
+$$
+
+If the net external force is zero, total momentum is constant. This is the conservation law developed in topic 4.3.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 1,200 kg car moves east at 15 m/s. A 2,000 kg truck moves west at 10 m/s. Find the total momentum.
+
+<Solution>
+
+Take east as positive.
+
+**Car:**
+
+$$
+p_c = (1200)(15) = 1.8\times10^4\ \text{kg·m/s}
+$$
+
+**Truck:**
+
+$$
+p_t = (2000)(-10) = -2.0\times10^4\ \text{kg·m/s}
+$$
+
+**Total:**
+
+$$
+P = 1.8\times10^4 - 2.0\times10^4 = -2.0\times10^3\ \text{kg·m/s}
+$$
+
+The total momentum is $2.0\times10^3$ kg·m/s west. The truck dominates despite its lower speed because its mass is larger.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A 0.10 kg ball moves at 20 m/s. What is its momentum?
+
+<Hint>Use $p = mv$.</Hint>
+
+<Answer>$p = 2.0$ kg·m/s in the direction of motion.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Two objects have equal momentum. Which has more kinetic energy?
+
+<Hint>Use $K = p^2/(2m)$.</Hint>
+
+<Answer>The lighter object, because kinetic energy is inversely proportional to mass at fixed momentum.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A system's center of mass moves at constant velocity. What is the net external force?
+
+<Hint>Use $\vec{F}_{\text{ext}} = d\vec{P}/dt$.</Hint>
+
+<Answer>Zero. Constant center-of-mass velocity means constant total momentum.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Momentum is a scalar.">
+It is a vector. Direction matters, and momenta in opposite directions subtract.
+</Misconception>
+
+<Misconception claim="Momentum and kinetic energy are interchangeable.">
+They are different quantities with different conservation properties. A system can have zero total momentum and nonzero kinetic energy.
+</Misconception>
+
+<Misconception claim="Internal forces can change total momentum.">
+They cancel in pairs. Only external forces change the total momentum of a system.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 4.2** — impulse is the change in momentum.
+- **Topic 4.3** — conservation of momentum.
+- **Topic 4.4** — collisions.
+- **Topic 6.2** — angular momentum is the rotational analogue.
+
+## Active recall
+
+<ol>
+<li>
+
+Define linear momentum.
+
+</li>
+<li>
+
+State Newton's second law in momentum form.
+
+</li>
+<li>
+
+Relate momentum and kinetic energy.
+
+</li>
+<li>
+
+How do you compute the momentum of a system?
+
+</li>
+<li>
+
+What can change the total momentum of a system?
+
+</li>
+</ol>
+
+## Mastery check
+
+Compute the total momentum of a multi-object system in two dimensions, relate it to the center-of-mass velocity, and compare momentum and kinetic energy for objects with equal momentum.

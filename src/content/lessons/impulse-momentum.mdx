@@ -1,0 +1,203 @@
+---
+title: "Change in Momentum and Impulse"
+course: ap-physics-c-mechanics
+unit: "4"
+topics: ["4.2"]
+objectives:
+  - "Define impulse as the integral of force over time."
+  - "Apply the impulse–momentum theorem."
+  - "Compute average force from a momentum change."
+  - "Explain how airbags and crumple zones reduce force."
+prerequisites:
+  - "Linear momentum"
+  - "Newton's second law"
+  - "Integration and area under curves"
+essentialQuestion: "Why does landing on a mattress hurt less than landing on concrete, even at the same speed?"
+difficulty: core
+order: 22
+masteryCheck: "Compute impulse from a force–time graph and use the impulse–momentum theorem to find average force or final velocity."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Collision Lab"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Impulse is force multiplied by the time it acts, and it equals the change in momentum.
+
+## Impulse
+
+$$
+\vec{J} = \int_{t_i}^{t_f} \vec{F}\,dt
+$$
+
+For a constant force:
+
+$$
+\vec{J} = \vec{F}\Delta t
+$$
+
+Impulse is a vector measured in N·s, equivalent to kg·m/s. Geometrically, impulse is the area under a force–time graph.
+
+## Impulse–momentum theorem
+
+$$
+\vec{J} = \Delta\vec{p} = m\vec{v}_f - m\vec{v}_i
+$$
+
+This follows directly from $\vec{F} = d\vec{p}/dt$ integrated over time. It is especially useful when the force is complicated but the initial and final momenta are known.
+
+<Callout type="insight">
+The impulse–momentum theorem is the "cause and effect" version of Newton's second law for collisions. You often cannot measure the force during a collision, but you can measure the momentum change and the duration, then infer the average force.
+</Callout>
+
+## Average force
+
+$$
+\vec{F}_{\text{avg}} = \frac{\Delta\vec{p}}{\Delta t}
+$$
+
+For a given momentum change, a longer collision time means a smaller average force. This is the physics of:
+
+- **Airbags:** they extend the stopping time from milliseconds to about 0.1 s.
+- **Crumple zones:** they deform gradually, increasing $\Delta t$.
+- **Bending your knees when landing:** it increases the stopping distance and time.
+- **Follow-through in sports:** it extends the contact time, increasing impulse for a given force.
+
+## Bouncing versus sticking
+
+A ball that bounces reverses momentum, so the change is larger than if it sticks:
+
+- Sticking: $\Delta p = m(0 - v) = -mv$.
+- Bouncing elastically: $\Delta p = m(-v - v) = -2mv$.
+
+The bouncing ball experiences twice the impulse (and roughly twice the average force) of a ball that sticks. This is why a bouncing ball exerts a larger force on the floor than one that lands and stays.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 0.15 kg ball hits a wall at 20 m/s horizontally and rebounds at 15 m/s. The contact lasts 0.020 s. Find the impulse and the average force.
+
+<Solution>
+
+Take the initial direction as positive.
+
+$$
+p_i = (0.15)(20) = 3.0\ \text{kg·m/s}
+$$
+
+$$
+p_f = (0.15)(-15) = -2.25\ \text{kg·m/s}
+$$
+
+**Impulse:**
+
+$$
+J = p_f - p_i = -2.25 - 3.0 = -5.25\ \text{N·s}
+$$
+
+The magnitude is 5.25 N·s, directed away from the wall.
+
+**Average force:**
+
+$$
+F_{\text{avg}} = \frac{J}{\Delta t} = \frac{-5.25}{0.020} = -262.5\ \text{N}
+$$
+
+The wall exerts about 263 N on the ball, away from the wall. The ball exerts an equal force on the wall in the opposite direction.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A 2.0 kg object changes velocity from 3.0 m/s to 7.0 m/s in the same direction. What impulse acted on it?
+
+<Hint>Use $\Delta p$.</Hint>
+
+<Answer>$J = 2.0(7.0 - 3.0) = 8.0$ N·s in the direction of motion.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does an airbag reduce injury?
+
+<Hint>What happens to the collision time?</Hint>
+
+<Answer>It increases the stopping time, so the average force for the same momentum change is smaller.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A ball bounces back at the same speed it arrived. How does its impulse compare with a ball that sticks?
+
+<Hint>Compare the momentum changes.</Hint>
+
+<Answer>The bouncing ball's impulse is twice as large, because its momentum reverses rather than going to zero.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Impulse and force are the same.">
+Impulse is force integrated over time. A small force over a long time can produce the same impulse as a large force over a short time.
+</Misconception>
+
+<Misconception claim="A longer collision time increases the force.">
+For a fixed momentum change, a longer time decreases the average force.
+</Misconception>
+
+<Misconception claim="Impulse is always positive.">
+It is a vector. A force opposite the initial motion gives a negative impulse in that coordinate system.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 4.1** — momentum is the quantity that changes.
+- **Topic 4.3** — conservation of momentum in collisions.
+- **Topic 4.4** — elastic and inelastic collisions.
+- **Safety engineering** — airbags, helmets, and crash barriers.
+
+## Active recall
+
+<ol>
+<li>
+
+Define impulse.
+
+</li>
+<li>
+
+State the impulse–momentum theorem.
+
+</li>
+<li>
+
+How do you find impulse from a force–time graph?
+
+</li>
+<li>
+
+Why does a bouncing ball exert a larger force than one that sticks?
+
+</li>
+<li>
+
+How do airbags reduce force?
+
+</li>
+</ol>
+
+## Mastery check
+
+Use a force–time graph to compute impulse, then find the average force and final velocity. Compare bouncing and sticking collisions.

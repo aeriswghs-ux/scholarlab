@@ -1,0 +1,217 @@
+---
+title: "Resistive Forces (Drag)"
+course: ap-physics-c-mechanics
+unit: "2"
+topics: ["2.9"]
+objectives:
+  - "Describe the direction and speed dependence of drag."
+  - "Derive terminal velocity for linear and quadratic drag."
+  - "Analyze motion with drag qualitatively and quantitatively."
+  - "Explain why heavy objects fall faster in air."
+prerequisites:
+  - "Newton's second law"
+  - "Differential equations (separation of variables)"
+  - "Exponential functions"
+essentialQuestion: "Why does a skydiver stop speeding up, and why doesn't a feather fall like a rock?"
+difficulty: advanced
+order: 14
+masteryCheck: "Derive terminal velocity for a given drag model and describe the approach to terminal speed."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Forces and Motion: Basics"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Drag opposes motion and grows with speed, so a falling object accelerates less and less until drag balances weight at terminal velocity.
+
+## Drag models
+
+Drag is a resistive force exerted by a fluid. Its direction is opposite the velocity. Two common models:
+
+**Linear drag** (small speeds, viscous fluids):
+
+$$
+f_d = bv
+$$
+
+**Quadratic drag** (larger speeds, air):
+
+$$
+f_d = \frac{1}{2}C\rho A v^2
+$$
+
+where $C$ is a drag coefficient, $\rho$ is fluid density, and $A$ is cross-sectional area. Both models are approximations; the quadratic form is typical for everyday objects in air.
+
+## Terminal velocity
+
+For an object falling under gravity with drag, choose downward positive:
+
+$$
+mg - f_d = ma
+$$
+
+As speed increases, drag increases, so acceleration decreases. Terminal velocity is reached when $a = 0$:
+
+$$
+mg = f_d
+$$
+
+**Linear drag:**
+
+$$
+v_t = \frac{mg}{b}
+$$
+
+**Quadratic drag:**
+
+$$
+v_t = \sqrt{\frac{2mg}{C\rho A}}
+$$
+
+Terminal speed grows with mass and shrinks with area and drag coefficient. A skydiver in a spread-eagle position has a larger $A$ and a lower terminal speed than one diving headfirst.
+
+<Callout type="insight">
+Terminal velocity is not the absence of gravity. It is the speed at which drag exactly cancels weight. The net force is zero, so the velocity is constant — Newton's first law in action.
+</Callout>
+
+## Approach to terminal velocity
+
+For linear drag, the equation of motion is
+
+$$
+m\frac{dv}{dt} = mg - bv
+$$
+
+Separating and integrating with $v(0) = 0$:
+
+$$
+v(t) = v_t\left(1 - e^{-t/\tau}\right),
+\qquad
+\tau = \frac{m}{b}
+$$
+
+The speed approaches $v_t$ exponentially with time constant $\tau$. After one time constant, the object has reached about 63% of terminal speed; after five, about 99%.
+
+For quadratic drag, the solution involves a hyperbolic tangent, but the qualitative behavior is the same: rapid initial acceleration, then a smooth approach to terminal speed.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 70 kg skydiver falls with quadratic drag. Take $C = 1.0$, $\rho = 1.2\ \text{kg/m}^3$, and $A = 0.70\ \text{m}^2$. Find the terminal speed.
+
+<Solution>
+
+$$
+v_t = \sqrt{\frac{2mg}{C\rho A}}
+= \sqrt{\frac{2(70)(9.8)}{(1.0)(1.2)(0.70)}}
+$$
+
+$$
+= \sqrt{\frac{1372}{0.84}}
+= \sqrt{1633} \approx 40\ \text{m/s}
+$$
+
+That is about 145 km/h, or 90 mph. A headfirst dive with $A \approx 0.20\ \text{m}^2$ would give
+
+$$
+v_t = \sqrt{\frac{1372}{0.24}} \approx 76\ \text{m/s}
+$$
+
+which is why skydivers control their speed by changing posture.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+What is the net force on an object falling at terminal velocity?
+
+<Hint>Apply the definition of terminal velocity.</Hint>
+
+<Answer>Zero. Drag equals weight, so acceleration is zero.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a heavier object usually have a higher terminal speed?
+
+<Hint>Compare $mg$ with the drag parameters.</Hint>
+
+<Answer>For the same size and shape, a heavier object has a larger weight to balance, so it must fall faster for drag to equal weight.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does a falling object with drag ever exceed terminal velocity?
+
+<Hint>What happens if it starts faster than terminal speed?</Hint>
+
+<Answer>If it starts faster, drag exceeds weight, so the net force is upward and it decelerates toward terminal speed. It approaches terminal velocity from above.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Heavy objects always fall faster than light ones.">
+In a vacuum, all objects fall at the same rate. In air, heavier objects often have higher terminal speeds because weight scales with mass while drag scales with area.
+</Misconception>
+
+<Misconception claim="At terminal velocity, gravity stops acting.">
+Gravity still acts. Drag balances it, so the net force is zero.
+</Misconception>
+
+<Misconception claim="Drag is constant.">
+Drag depends on speed (and possibly on orientation and fluid properties). It is not a fixed force.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.5** — drag enters Newton's second law.
+- **Topic 3.4** — drag is nonconservative; mechanical energy is not conserved.
+- **Topic 6.6** — atmospheric drag affects escape and reentry.
+- **Engineering** — parachutes, vehicle aerodynamics, and terminal-velocity design.
+
+## Active recall
+
+<ol>
+<li>
+
+Write the linear and quadratic drag models.
+
+</li>
+<li>
+
+Derive terminal velocity for each model.
+
+</li>
+<li>
+
+Describe the approach to terminal velocity.
+
+</li>
+<li>
+
+Why do heavier objects often fall faster in air?
+
+</li>
+<li>
+
+What is the net force at terminal velocity?
+
+</li>
+</ol>
+
+## Mastery check
+
+Derive terminal velocity for a given drag model, sketch $v(t)$ for an object dropped from rest, and explain the effect of changing mass or cross-sectional area.

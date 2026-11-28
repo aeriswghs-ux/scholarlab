@@ -1,0 +1,211 @@
+---
+title: "Magnetic Fields and Forces on Moving Charges"
+course: ap-physics-c-em
+unit: "4"
+topics: ["4.1"]
+objectives:
+  - "Describe the magnetic field and its units."
+  - "Apply the Lorentz force law for a charge moving in a magnetic field."
+  - "Use the right-hand rule to determine force direction."
+  - "Explain why magnetic forces do no work."
+prerequisites:
+  - "Electric force and field"
+  - "Vectors and cross products"
+  - "Circular motion"
+essentialQuestion: "How can a force that never does work change a particle's direction so dramatically?"
+difficulty: core
+order: 15
+masteryCheck: "Compute the magnetic force on a moving charge in vector form, determine its direction, and explain why the speed remains constant."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "PhET — Magnets and Electromagnets"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+A magnetic field exerts a force on a moving charge perpendicular to both its velocity and the field, so it bends the path without changing the speed.
+
+## Magnetic field
+
+<Def term="Magnetic field ($\vec{B}$)">
+  A vector field that exerts forces on moving charges and on currents, measured in teslas (T). One tesla is one newton per ampere-meter.
+</Def>
+
+Reference values: Earth's surface field is about $5\times10^{-5}$ T; a refrigerator magnet about $5\times10^{-3}$ T; an MRI scanner about 1.5–3 T; a strong laboratory electromagnet can exceed 10 T.
+
+Magnetic field lines form closed loops — they have no sources or sinks. This is the content of Gauss's law for magnetism, $\oint \vec{B}\cdot d\vec{A} = 0$ (topic 5.6).
+
+## The magnetic force
+
+For a charge $q$ moving with velocity $\vec{v}$ in a field $\vec{B}$:
+
+$$
+\vec{F}_B = q\vec{v}\times\vec{B}
+$$
+
+The magnitude is
+
+$$
+F_B = |q|vB\sin\theta
+$$
+
+where $\theta$ is the angle between $\vec{v}$ and $\vec{B}$. The force is zero when the charge is at rest or moving parallel to the field, and maximum when it moves perpendicular to the field.
+
+In the presence of both electric and magnetic fields, the total force is the **Lorentz force**:
+
+$$
+\vec{F} = q(\vec{E} + \vec{v}\times\vec{B})
+$$
+
+## Direction: right-hand rule
+
+For a positive charge:
+
+1. Point the fingers of your right hand along $\vec{v}$.
+2. Curl them toward $\vec{B}$.
+3. Your thumb points along $\vec{F}$.
+
+Equivalently, use the cross-product determinant. For a negative charge, reverse the result.
+
+<Callout type="warning">
+The right-hand rule gives the force on a *positive* charge. For an electron or other negative charge, flip the direction. This is the single most common sign error in magnetism.
+</Callout>
+
+## Why magnetic forces do no work
+
+The force is always perpendicular to velocity, so the instantaneous power is
+
+$$
+P = \vec{F}\cdot\vec{v} = 0
+$$
+
+A magnetic force changes direction but not speed. The kinetic energy is constant. This is why a charged particle in a uniform magnetic field moves in a circle at constant speed rather than speeding up or slowing down.
+
+<Callout type="insight">
+"Do no work" does not mean "does nothing." The force continuously redirects the velocity, which is a real change in momentum. Work and momentum change are different questions.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A proton moves with velocity $\vec{v} = (2.0\times10^5\ \hat{i})\ \text{m/s}$ through a magnetic field $\vec{B} = (0.50\ \hat{k})\ \text{T}$. Find the magnetic force.
+
+<Solution>
+
+Use the cross product:
+
+$$
+\vec{v}\times\vec{B}
+= (v\hat{i})\times(B\hat{k})
+= vB(\hat{i}\times\hat{k})
+= vB(-\hat{j})
+$$
+
+So
+
+$$
+\vec{F} = q\vec{v}\times\vec{B}
+= (1.6\times10^{-19})(2.0\times10^5)(0.50)(-\hat{j})
+$$
+
+$$
+= -1.6\times10^{-14}\ \hat{j}\ \text{N}
+$$
+
+The force is $1.6\times10^{-14}$ N in the $-y$ direction. Check with the right-hand rule: fingers along $+x$, curl toward $+z$, thumb points along $-y$. The proton curves downward.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A charge moves parallel to a magnetic field. What is the magnetic force?
+
+<Hint>Evaluate $\sin\theta$.</Hint>
+
+<Answer>Zero, because $\sin 0 = 0$. A charge moving along the field feels no magnetic force.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+An electron moves east through a magnetic field pointing north. Which way is the force?
+
+<Hint>Apply the right-hand rule, then flip for negative charge.</Hint>
+
+<Answer>For a positive charge, east × north gives upward. For an electron, the force is downward.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a magnetic field not change a particle's kinetic energy?
+
+<Hint>What is the angle between force and velocity?</Hint>
+
+<Answer>The magnetic force is always perpendicular to velocity, so it does no work. Kinetic energy depends on speed, which is unchanged.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A magnetic field exerts a force on any charge.">
+It exerts a force only on *moving* charges, and only when the velocity has a component perpendicular to the field.
+</Misconception>
+
+<Misconception claim="The force is along the magnetic field.">
+It is perpendicular to both the velocity and the field.
+</Misconception>
+
+<Misconception claim="A magnetic force speeds up a particle.">
+It changes direction, not speed. The kinetic energy is constant.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 4.3** — circular and helical motion in a uniform field.
+- **Topic 4.2** — force on a current-carrying wire.
+- **Topic 4.5** — Ampère's law for fields produced by currents.
+- **Technology** — mass spectrometers, cyclotrons, MRI, and particle detectors all use this force.
+
+## Active recall
+
+<ol>
+<li>
+
+Define the magnetic field and its unit.
+
+</li>
+<li>
+
+Write the magnetic force law in vector and magnitude form.
+
+</li>
+<li>
+
+State the right-hand rule.
+
+</li>
+<li>
+
+Why does a magnetic force do no work?
+
+</li>
+<li>
+
+When is the magnetic force zero?
+
+</li>
+</ol>
+
+## Mastery check
+
+Compute the magnetic force on a moving charge in vector form, determine its direction with the right-hand rule, and explain why the particle's speed is unaffected. Then describe the resulting motion qualitatively.

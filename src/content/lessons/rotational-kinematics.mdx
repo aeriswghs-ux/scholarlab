@@ -1,0 +1,203 @@
+---
+title: "Rotational Kinematics"
+course: ap-physics-c-mechanics
+unit: "5"
+topics: ["5.1"]
+objectives:
+  - "Define angular position, angular velocity, and angular acceleration."
+  - "Apply the rotational kinematic equations for constant angular acceleration."
+  - "Convert between angular and linear quantities."
+  - "Solve problems involving rotating wheels and pulleys."
+prerequisites:
+  - "Linear kinematics"
+  - "Circular motion"
+  - "Radians"
+essentialQuestion: "Why can rotational motion be described with equations that look exactly like linear kinematics?"
+difficulty: core
+order: 25
+masteryCheck: "Solve constant-angular-acceleration problems and convert between angular and linear quantities at a given radius."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Ladybug Revolution"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Rotational kinematics mirrors linear kinematics with angle replacing position, angular velocity replacing velocity, and angular acceleration replacing acceleration.
+
+## Angular quantities
+
+- **Angular position** $\theta$: angle measured in radians.
+- **Angular velocity** $\omega = d\theta/dt$: radians per second.
+- **Angular acceleration** $\alpha = d\omega/dt$: radians per second squared.
+
+One full revolution is $2\pi$ radians. Radians are dimensionless, which is why $v = \omega r$ works without conversion factors.
+
+## Rotational kinematic equations
+
+For constant $\alpha$:
+
+$$
+\omega = \omega_0 + \alpha t
+$$
+
+$$
+\theta = \theta_0 + \omega_0 t + \frac{1}{2}\alpha t^2
+$$
+
+$$
+\omega^2 = \omega_0^2 + 2\alpha(\theta - \theta_0)
+$$
+
+$$
+\theta = \theta_0 + \frac{\omega_0 + \omega}{2}t
+$$
+
+These are exactly the linear equations with $x \to \theta$, $v \to \omega$, $a \to \alpha$. Every technique from linear kinematics transfers.
+
+<Callout type="insight">
+The analogy is not a coincidence: rotation is motion along a circular coordinate. The same calculus underlies both, so the constant-acceleration equations have the same structure.
+</Callout>
+
+## Connecting angular and linear
+
+For a point at radius $r$ from the axis:
+
+$$
+s = r\theta,
+\qquad
+v = r\omega,
+\qquad
+a_t = r\alpha
+$$
+
+The tangential acceleration $a_t$ changes the speed. The centripetal acceleration $a_c = v^2/r = \omega^2 r$ changes the direction. A point on a rotating body has both unless $\alpha = 0$.
+
+For a rolling object without slipping, the center-of-mass speed is $v = \omega R$, where $R$ is the radius.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A wheel starts from rest and accelerates uniformly to 30 rad/s in 6.0 s. Find its angular acceleration, the number of revolutions it turns, and the tangential acceleration of a point 0.25 m from the axis.
+
+<Solution>
+
+**Angular acceleration:**
+
+$$
+\alpha = \frac{\omega - \omega_0}{t} = \frac{30}{6.0} = 5.0\ \text{rad/s}^2
+$$
+
+**Angular displacement:**
+
+$$
+\theta = \frac{1}{2}\alpha t^2 = \frac{1}{2}(5.0)(36) = 90\ \text{rad}
+$$
+
+**Revolutions:**
+
+$$
+N = \frac{90}{2\pi} \approx 14.3\ \text{rev}
+$$
+
+**Tangential acceleration:**
+
+$$
+a_t = r\alpha = (0.25)(5.0) = 1.25\ \text{m/s}^2
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A disk rotates at 4.0 rad/s. What is the linear speed of a point 0.50 m from the center?
+
+<Hint>Use $v = \omega r$.</Hint>
+
+<Answer>$v = (4.0)(0.50) = 2.0$ m/s.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+How many radians are in 3.0 revolutions?
+
+<Hint>One revolution is $2\pi$ radians.</Hint>
+
+<Answer>$3(2\pi) = 6\pi \approx 18.8$ rad.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A wheel spins at constant angular velocity. What is its angular acceleration, and what is the tangential acceleration of a point on its rim?
+
+<Hint>Constant $\omega$ means $\alpha = 0$.</Hint>
+
+<Answer>Both are zero. The point still has centripetal acceleration because its direction changes.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Angular velocity and linear velocity are the same.">
+They are related by $v = \omega r$. Points farther from the axis move faster linearly but have the same angular velocity.
+</Misconception>
+
+<Misconception claim="A point on a rotating body has no acceleration if $\omega$ is constant.">
+It has centripetal acceleration $\omega^2 r$ toward the axis, even though its speed is constant.
+</Misconception>
+
+<Misconception claim="Degrees can be used directly in $v = \omega r$.">
+The formula requires radians. Using degrees introduces a factor of $\pi/180$.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 1.5** — uniform circular motion.
+- **Topic 5.2** — connecting linear and rotational motion.
+- **Topic 5.3** — torque causes angular acceleration.
+- **Topic 6.4** — rolling without slipping.
+
+## Active recall
+
+<ol>
+<li>
+
+Define angular position, velocity, and acceleration.
+
+</li>
+<li>
+
+Write the rotational kinematic equations.
+
+</li>
+<li>
+
+Relate linear and angular speed.
+
+</li>
+<li>
+
+Distinguish tangential and centripetal acceleration.
+
+</li>
+<li>
+
+How many radians are in one revolution?
+
+</li>
+</ol>
+
+## Mastery check
+
+Solve a constant-angular-acceleration problem for a rotating wheel, including angular displacement in revolutions, and compute the tangential and centripetal accelerations of a point at a given radius.

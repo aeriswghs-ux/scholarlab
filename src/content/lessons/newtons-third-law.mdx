@@ -1,0 +1,180 @@
+---
+title: "Newton's Third Law"
+course: ap-physics-c-mechanics
+unit: "2"
+topics: ["2.3"]
+objectives:
+  - "State Newton's third law and identify action-reaction pairs."
+  - "Explain why action-reaction forces do not cancel."
+  - "Analyze systems where third-law pairs are internal."
+  - "Apply the law to contact, tension, and gravitational interactions."
+prerequisites:
+  - "Forces and free-body diagrams"
+  - "Newton's second law"
+essentialQuestion: "If every force has an equal and opposite reaction, why does anything ever accelerate?"
+difficulty: core
+order: 8
+masteryCheck: "Identify action-reaction pairs in a multi-object situation and explain why they do not produce equilibrium."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "The Physics Classroom — Newton's third law"
+    url: "https://www.physicsclassroom.com/"
+---
+
+## The idea in one sentence
+
+Forces come in pairs: if A exerts a force on B, then B exerts an equal-magnitude, opposite-direction force on A, and the two forces act on different objects.
+
+## The law
+
+$$
+\vec{F}_{AB} = -\vec{F}_{BA}
+$$
+
+The two forces are equal in magnitude, opposite in direction, and simultaneous. They act on **different objects**, which is why they never cancel in a single free-body diagram.
+
+Examples:
+
+- You push a wall; the wall pushes you back.
+- Earth pulls a book down; the book pulls Earth up.
+- A horse pulls a cart; the cart pulls the horse backward.
+- A book rests on a table; the table pushes up on the book, and the book pushes down on the table.
+
+<Callout type="insight">
+The pair to the book's weight is *not* the normal force. Weight is Earth pulling the book; its pair is the book pulling Earth. The normal force is the table pushing the book; its pair is the book pushing the table. Mixing these up is the most common third-law error.
+</Callout>
+
+## Why things accelerate
+
+If the forces are equal and opposite, why does the cart move? Because the horse's forward force on the cart and the cart's backward force on the horse act on different objects. The cart's acceleration depends only on the forces acting *on the cart*. The horse's acceleration depends on the forces acting *on the horse*, including friction from the ground.
+
+A system accelerates when the external forces on it are unbalanced. Third-law pairs are internal to the combined horse-cart system and cancel there.
+
+## Systems and internal forces
+
+Choosing a larger system can make third-law pairs internal:
+
+- Two blocks pushed together: the contact forces between them are a third-law pair and cancel if you analyze the two-block system as a whole. They matter if you analyze one block alone.
+- A rocket: the rocket pushes gas backward; the gas pushes the rocket forward. The force on the rocket is external to the rocket, so the rocket accelerates.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 4.0 kg block and a 2.0 kg block are pushed together across a frictionless surface by a 12 N force applied to the 4.0 kg block. Find the acceleration and the force between the blocks.
+
+<Solution>
+
+**Whole system:**
+
+$$
+a = \frac{F_{\text{net}}}{m_{\text{total}}} = \frac{12}{6.0} = 2.0\ \text{m/s}^2
+$$
+
+**Force between blocks:** analyze the 2.0 kg block alone. The only horizontal force on it is the contact force $F_c$ from the 4.0 kg block:
+
+$$
+F_c = m_2 a = (2.0)(2.0) = 4.0\ \text{N}
+$$
+
+By Newton's third law, the 2.0 kg block pushes back on the 4.0 kg block with 4.0 N. Check the 4.0 kg block:
+
+$$
+12 - 4.0 = 8.0 = (4.0)(2.0)
+$$
+
+Consistent.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A book weighs 10 N on a table. What is the reaction force to the book's weight?
+
+<Hint>Who exerts the weight?</Hint>
+
+<Answer>The book pulls Earth upward with 10 N. The normal force is a separate interaction with the table.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a rocket accelerate in space if it has nothing to push against?
+
+<Hint>What does it push out?</Hint>
+
+<Answer>It pushes exhaust gas backward, and the gas pushes the rocket forward. The rocket does not need an external medium; the interaction is with its own exhaust.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Two ice skaters push off each other. The 60 kg skater moves at 2 m/s. What is the speed of the 40 kg skater?
+
+<Hint>Momentum conservation follows from third law.</Hint>
+
+<Answer>$60(2) = 40v$, so $v = 3$ m/s in the opposite direction.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Action-reaction forces cancel because they are equal and opposite.">
+They act on different objects, so they never appear on the same free-body diagram. They cancel only when both objects are included in one system.
+</Misconception>
+
+<Misconception claim="The normal force is the reaction to weight.">
+Weight pairs with the object's gravitational pull on Earth. The normal force pairs with the object's push on the surface.
+</Misconception>
+
+<Misconception claim="The larger object exerts a larger force.">
+The forces are equal in magnitude regardless of mass. The accelerations differ because $a = F/m$.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.2** — free-body diagrams show forces on one object.
+- **Topic 2.5** — acceleration depends on net external force.
+- **Topic 4.3** — momentum conservation is a consequence of the third law.
+- **Topic 6.6** — rocket propulsion.
+
+## Active recall
+
+<ol>
+<li>
+
+State Newton's third law.
+
+</li>
+<li>
+
+Why don't action-reaction pairs cancel?
+
+</li>
+<li>
+
+What is the reaction to the normal force?
+
+</li>
+<li>
+
+How does a rocket accelerate in a vacuum?
+
+</li>
+<li>
+
+When do third-law pairs become internal?
+
+</li>
+</ol>
+
+## Mastery check
+
+For a multi-object system, identify three action-reaction pairs, draw separate free-body diagrams, and explain why the system as a whole can accelerate even though every pair is balanced.

@@ -1,0 +1,201 @@
+---
+title: "Rotational Equilibrium and Newton's First Law in Rotational Form"
+course: ap-physics-c-mechanics
+unit: "5"
+topics: ["5.5"]
+objectives:
+  - "State the conditions for static equilibrium of an extended body."
+  - "Apply the zero-net-torque condition about a convenient axis."
+  - "Locate the center of gravity and analyze balance."
+  - "Solve beam, ladder, and sign problems."
+prerequisites:
+  - "Torque"
+  - "Center of mass"
+  - "Translational equilibrium"
+essentialQuestion: "Why can a wide base keep a tall object from tipping over, and how do engineers predict when a ladder will slip?"
+difficulty: advanced
+order: 29
+masteryCheck: "Solve a static equilibrium problem with multiple forces and torques, choosing a convenient axis and verifying both force and torque balance."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Balancing Act"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+An extended body is in static equilibrium when the net force is zero and the net torque about any axis is zero.
+
+## Conditions
+
+$$
+\sum \vec{F} = 0,
+\qquad
+\sum \tau = 0
+$$
+
+In two dimensions, this gives three equations:
+
+$$
+\sum F_x = 0,
+\qquad
+\sum F_y = 0,
+\qquad
+\sum \tau = 0
+$$
+
+For static equilibrium, the object is at rest and remains at rest. For rotational equilibrium alone, the object may rotate at constant angular velocity.
+
+## Choosing the axis
+
+The torque equation holds about any axis. Choose the axis to eliminate unknowns: place it at the point where an unknown force acts, so that force produces zero torque.
+
+For a beam with two supports, putting the axis at one support eliminates that support's force and lets you solve for the other directly.
+
+<Callout type="insight">
+Torque balance is not a separate law from force balance; it is the rotational analogue of Newton's first law. For an extended body, both are needed because forces can cancel while still producing a net torque.
+</Callout>
+
+## Center of gravity
+
+For a uniform gravitational field, the center of gravity coincides with the center of mass. The weight of an extended body acts at this point for torque calculations.
+
+An object tips when its center of gravity moves outside its base of support. A wide base or a low center of gravity increases stability.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A uniform 4.0 m beam of mass 20 kg rests on two supports, one at each end. A 60 kg mass sits 1.0 m from the left end. Find the force exerted by each support.
+
+<Solution>
+
+Let $F_L$ and $F_R$ be the support forces. The beam's weight acts at its center, 2.0 m from either end.
+
+**Force balance:**
+
+$$
+F_L + F_R = (20 + 60)(9.8) = 784\ \text{N}
+$$
+
+**Torque about the left end:** take counterclockwise positive. The beam's weight (196 N) acts at 2.0 m, and the 60 kg load (588 N) acts at 1.0 m. Both produce clockwise torques. The right support produces a counterclockwise torque at 4.0 m:
+
+$$
+4.0F_R = (196)(2.0) + (588)(1.0) = 392 + 588 = 980
+$$
+
+$$
+F_R = 245\ \text{N}
+$$
+
+Then
+
+$$
+F_L = 784 - 245 = 539\ \text{N}
+$$
+
+**Check about the right end:** the left support is 4.0 m away, the beam's weight 2.0 m away, and the load 3.0 m away:
+
+$$
+4.0F_L = (196)(2.0) + (588)(3.0) = 392 + 1764 = 2156
+$$
+
+$$
+F_L = 539\ \text{N}
+$$
+
+The check agrees. The left support carries more because the 60 kg load is closer to it.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A uniform meter stick balances at the 50 cm mark. Where is its center of gravity?
+
+<Hint>Uniform stick.</Hint>
+
+<Answer>At the 50 cm mark, its geometric center.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is it easier to balance a broom vertically with the heavy end down?
+
+<Hint>Where is the center of gravity?</Hint>
+
+<Answer>The center of gravity is lower, so a small tilt produces a smaller torque and the broom is easier to correct.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A beam has forces that sum to zero but a nonzero net torque. Is it in equilibrium?
+
+<Hint>Check both conditions.</Hint>
+
+<Answer>No. It has zero translational acceleration but nonzero angular acceleration, so it is not in rotational equilibrium.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Zero net force is enough for equilibrium.">
+An extended body also needs zero net torque. A force couple can have zero net force but nonzero torque.
+</Misconception>
+
+<Misconception claim="The normal force from a support always equals the weight above it.">
+It depends on the torque balance and the positions of loads. A support closer to a heavy load carries more.
+</Misconception>
+
+<Misconception claim="The center of gravity must be inside the object.">
+It can be outside, and an object tips when its center of gravity passes outside the base.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 5.3** — torque is the key quantity.
+- **Topic 5.6** — nonzero net torque produces angular acceleration.
+- **Topic 6.3** — angular momentum conservation.
+- **Engineering** — bridges, ladders, cranes, and structural balance.
+
+## Active recall
+
+<ol>
+<li>
+
+State the two conditions for static equilibrium.
+
+</li>
+<li>
+
+Why choose the axis at an unknown force?
+
+</li>
+<li>
+
+Where does the weight of an extended body act?
+
+</li>
+<li>
+
+When does an object tip?
+
+</li>
+<li>
+
+Why can zero net force still allow rotation?
+
+</li>
+</ol>
+
+## Mastery check
+
+Solve a beam problem with two supports and an off-center load, choosing the axis to simplify the torque equation, and verify the result with a second axis.

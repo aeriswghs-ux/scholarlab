@@ -1,0 +1,195 @@
+---
+title: "Rotational Inertia"
+course: ap-physics-c-mechanics
+unit: "5"
+topics: ["5.4"]
+objectives:
+  - "Define rotational inertia as the resistance to angular acceleration."
+  - "Compute rotational inertia for discrete masses and common shapes."
+  - "Apply the parallel-axis theorem."
+  - "Explain how mass distribution affects rotational inertia."
+prerequisites:
+  - "Torque"
+  - "Rotational kinematics"
+  - "Integration"
+essentialQuestion: "Why is it easier to spin a hollow cylinder than a solid one of the same mass and radius?"
+difficulty: core
+order: 28
+masteryCheck: "Compute rotational inertia for point-mass systems, rods, disks, and hoops, and apply the parallel-axis theorem."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Balancing Act"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Rotational inertia measures how mass is distributed about an axis, and it determines how much torque is needed for a given angular acceleration.
+
+## Definition
+
+For discrete masses:
+
+$$
+I = \sum_i m_i r_i^2
+$$
+
+where $r_i$ is the perpendicular distance from the axis. For a continuous body:
+
+$$
+I = \int r^2\,dm
+$$
+
+The unit is kg·m². Rotational inertia is the rotational analogue of mass: it measures resistance to angular acceleration.
+
+<Callout type="insight">
+Rotational inertia depends on the axis. The same object has different rotational inertias about different axes. Always specify the axis before computing or quoting $I$.
+</Callout>
+
+## Common shapes
+
+| Object | Axis | $I$ |
+|---|---|---|
+| Point mass | distance $r$ | $mr^2$ |
+| Hoop/ring | central axis | $MR^2$ |
+| Solid disk/cylinder | central axis | $\tfrac{1}{2}MR^2$ |
+| Solid sphere | diameter | $\tfrac{2}{5}MR^2$ |
+| Hollow sphere | diameter | $\tfrac{2}{3}MR^2$ |
+| Rod | through center, perpendicular | $\tfrac{1}{12}ML^2$ |
+| Rod | through end, perpendicular | $\tfrac{1}{3}ML^2$ |
+
+The hoop has all its mass at radius $R$, so $I = MR^2$. The solid disk has mass spread inward, so $I = \tfrac{1}{2}MR^2$ is smaller. Mass farther from the axis contributes more to $I$ because of the $r^2$ factor.
+
+## Parallel-axis theorem
+
+For an axis parallel to one through the center of mass:
+
+$$
+I = I_{\text{cm}} + Md^2
+$$
+
+where $d$ is the distance between the axes. This lets you compute $I$ about an off-center axis from the known center-of-mass value.
+
+For example, a rod about its end:
+
+$$
+I = \frac{1}{12}ML^2 + M\left(\frac{L}{2}\right)^2
+= \frac{1}{12}ML^2 + \frac{1}{4}ML^2
+= \frac{1}{3}ML^2
+$$
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A solid disk of mass 2.0 kg and radius 0.30 m rotates about its central axis. Find its rotational inertia. Then find the inertia about an axis parallel to the central axis, located 0.50 m from the center.
+
+<Solution>
+
+**Central axis:**
+
+$$
+I_{\text{cm}} = \frac{1}{2}MR^2 = \frac{1}{2}(2.0)(0.30)^2 = 0.090\ \text{kg·m}^2
+$$
+
+**Parallel axis:**
+
+$$
+I = I_{\text{cm}} + Md^2 = 0.090 + (2.0)(0.50)^2 = 0.090 + 0.50 = 0.59\ \text{kg·m}^2
+$$
+
+The off-center axis has much larger rotational inertia because the mass is farther from it on average.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Two 2.0 kg masses are 0.50 m from an axis. What is the rotational inertia?
+
+<Hint>Use $I = \sum mr^2$.</Hint>
+
+<Answer>$I = 2(2.0)(0.50)^2 = 1.0$ kg·m².</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a hoop have a larger rotational inertia than a solid disk of the same mass and radius?
+
+<Hint>Where is the mass located?</Hint>
+
+<Answer>All the hoop's mass is at radius $R$, while the disk's mass is distributed inward. Since $I$ weights mass by $r^2$, the hoop has more rotational inertia.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A rod has $I = \tfrac{1}{12}ML^2$ about its center. What is $I$ about one end?
+
+<Hint>Use the parallel-axis theorem with $d = L/2$.</Hint>
+
+<Answer>$I = \tfrac{1}{12}ML^2 + M(L/2)^2 = \tfrac{1}{3}ML^2$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Rotational inertia is the same as mass.">
+Mass is intrinsic; rotational inertia depends on the axis and mass distribution.
+</Misconception>
+
+<Misconception claim="Rotational inertia is the same for all axes.">
+It varies with the axis. The parallel-axis theorem quantifies the change.
+</Misconception>
+
+<Misconception claim="A larger mass always means a larger rotational inertia.">
+Distribution matters. A small mass far from the axis can have a larger $I$ than a larger mass close to it.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 5.3** — torque and rotational inertia determine angular acceleration.
+- **Topic 6.1** — rotational kinetic energy uses $I$.
+- **Topic 6.4** — rolling depends on $I$.
+- **Engineering** — flywheels, gears, and balancing.
+
+## Active recall
+
+<ol>
+<li>
+
+Define rotational inertia.
+
+</li>
+<li>
+
+Give the formulas for a hoop, disk, solid sphere, and rod.
+
+</li>
+<li>
+
+State the parallel-axis theorem.
+
+</li>
+<li>
+
+Why does mass distribution matter?
+
+</li>
+<li>
+
+How does $I$ about a rod's end compare with $I$ about its center?
+
+</li>
+</ol>
+
+## Mastery check
+
+Compute rotational inertia for a composite object and for a shape about an off-center axis, and explain how the result would change if the mass were redistributed.

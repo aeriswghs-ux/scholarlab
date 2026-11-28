@@ -1,0 +1,198 @@
+---
+title: "Damped and Forced Oscillations"
+course: ap-physics-c-mechanics
+unit: "7"
+topics: ["7.5"]
+objectives:
+  - "Describe underdamped, critically damped, and overdamped motion."
+  - "Explain how damping reduces amplitude over time."
+  - "Analyze forced oscillations and resonance."
+  - "Relate resonance to driving frequency and natural frequency."
+prerequisites:
+  - "Simple harmonic motion"
+  - "Energy of SHM"
+  - "Differential equations (qualitative)"
+essentialQuestion: "Why can a small repeated push make a swing go very high, while a push at the wrong time does almost nothing?"
+difficulty: advanced
+order: 41
+masteryCheck: "Describe the three damping regimes, sketch amplitude versus driving frequency, and explain resonance in a physical system."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Pendulum Lab"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Damping removes mechanical energy and shrinks the amplitude, while a periodic driving force can pump energy in, producing the largest response at resonance.
+
+## Damped oscillations
+
+A damping force opposes motion, often modeled as $F_d = -bv$. The equation of motion becomes
+
+$$
+m\frac{d^2x}{dt^2} + b\frac{dx}{dt} + kx = 0
+$$
+
+For weak damping, the solution is approximately
+
+$$
+x(t) = A e^{-bt/(2m)}\cos(\omega_d t + \phi)
+$$
+
+The amplitude decays exponentially with time constant $\tau = 2m/b$, and the frequency is slightly lower than the undamped frequency.
+
+### Three regimes
+
+- **Underdamped:** the system oscillates with decreasing amplitude. Most real oscillators are underdamped.
+- **Critically damped:** the system returns to equilibrium as fast as possible without oscillating. This is ideal for door closers and measuring instruments.
+- **Overdamped:** the system returns slowly without oscillating, because damping is too strong.
+
+<Callout type="insight">
+Critical damping is the fastest return to equilibrium without overshoot. Both underdamping and overdamping take longer to settle: underdamping oscillates around the target, and overdamping moves too sluggishly.
+</Callout>
+
+## Forced oscillations
+
+A periodic driving force $F(t) = F_0\cos(\omega_d t)$ adds energy to the system. After transients decay, the system oscillates at the driving frequency $\omega_d$, not its natural frequency.
+
+The amplitude depends on how close $\omega_d$ is to the natural frequency $\omega_0 = \sqrt{k/m}$:
+
+$$
+A(\omega_d) = \frac{F_0/m}{\sqrt{(\omega_0^2 - \omega_d^2)^2 + (b\omega_d/m)^2}}
+$$
+
+The response is largest when $\omega_d \approx \omega_0$.
+
+## Resonance
+
+**Resonance** is the large-amplitude response that occurs when the driving frequency matches the natural frequency. At resonance, each push adds energy in phase with the motion, so the amplitude builds.
+
+Examples:
+
+- Pushing a swing at its natural rhythm.
+- A singer shattering a glass with a matching pitch.
+- Bridges oscillating in wind (Tacoma Narrows, though the full story involves aeroelastic flutter).
+- Magnetic resonance imaging, which drives nuclear spins at their resonant frequency.
+
+Resonance can be destructive. Engineers design structures to keep natural frequencies away from expected driving frequencies, and add damping to reduce resonant amplitudes.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 0.50 kg mass on a spring with $k = 50$ N/m is driven by a periodic force. At what driving frequency does resonance occur? If the damping constant is $b = 0.50$ kg/s, is the system underdamped, critically damped, or overdamped?
+
+<Solution>
+
+**Natural angular frequency:**
+
+$$
+\omega_0 = \sqrt{\frac{k}{m}} = \sqrt{\frac{50}{0.50}} = 10\ \text{rad/s}
+$$
+
+$$
+f_0 = \frac{\omega_0}{2\pi} \approx 1.59\ \text{Hz}
+$$
+
+Resonance occurs near 1.6 Hz.
+
+**Damping regime:** compare $b$ with the critical damping value
+
+$$
+b_c = 2\sqrt{km} = 2\sqrt{(50)(0.50)} = 2\sqrt{25} = 10\ \text{kg/s}
+$$
+
+Since $b = 0.50 \ll 10$, the system is strongly underdamped. It will oscillate many times before settling, and the resonance peak will be sharp.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+What happens to the amplitude of an underdamped oscillator over time?
+
+<Hint>Look at the exponential factor.</Hint>
+
+<Answer>It decays exponentially toward zero.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is critical damping desirable in a car's suspension?
+
+<Hint>What do you want after a bump?</Hint>
+
+<Answer>It returns to equilibrium quickly without oscillating, so the car settles smoothly instead of bouncing repeatedly.</Answer>
+</PracticeItem>
+<PracticeItem>
+
+At what driving frequency is the response largest?
+
+<Hint>Resonance condition.</Hint>
+
+<Answer>When the driving frequency matches the natural frequency of the system.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Damping changes the natural frequency dramatically.">
+Weak damping lowers it only slightly. Strong damping can shift and broaden the response.
+</Misconception>
+
+<Misconception claim="A forced oscillator always moves at its natural frequency.">
+After transients, it moves at the driving frequency. It moves at its natural frequency only when displaced and released freely.
+</Misconception>
+
+<Misconception claim="Resonance always means destruction.">
+It is a tool in MRI, radio tuning, and musical instruments. It is dangerous only when unwanted and undamped.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 7.2–7.3** — natural frequency and energy.
+- **Topic 7.4** — pendulum damping.
+- **Engineering** — suspension, seismometers, and vibration isolation.
+- **Music** — resonance in instruments and room acoustics.
+
+## Active recall
+
+<ol>
+<li>
+
+Describe the three damping regimes.
+
+</li>
+<li>
+
+How does amplitude decay in underdamped motion?
+
+</li>
+<li>
+
+What determines the steady-state frequency of a driven oscillator?
+
+</li>
+<li>
+
+Define resonance.
+
+</li>
+<li>
+
+Why is critical damping useful?
+
+</li>
+</ol>
+
+## Mastery check
+
+Classify a damped system from its parameters, sketch the amplitude versus driving frequency, and explain resonance and its risks in a real structure.

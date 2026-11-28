@@ -1,0 +1,217 @@
+---
+title: "Angular Momentum and Angular Impulse"
+course: ap-physics-c-mechanics
+unit: "6"
+topics: ["6.2"]
+objectives:
+  - "Define angular momentum for a particle and a rigid body."
+  - "Apply the angular impulse–momentum theorem."
+  - "Compute angular momentum about a chosen axis."
+  - "Relate torque to the rate of change of angular momentum."
+prerequisites:
+  - "Torque"
+  - "Rotational inertia"
+  - "Linear momentum"
+essentialQuestion: "Why does a figure skater spin faster when she pulls her arms in?"
+difficulty: advanced
+order: 32
+masteryCheck: "Compute angular momentum for particles and rigid bodies, and use angular impulse to find the change in angular velocity."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Ladybug Revolution"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Angular momentum measures rotational motion, changes only under a net torque, and is conserved when no external torque acts.
+
+## Definitions
+
+For a particle moving with linear momentum $\vec{p}$ at position $\vec{r}$ relative to an axis:
+
+$$
+\vec{L} = \vec{r}\times\vec{p}
+$$
+
+The magnitude is
+
+$$
+L = rp\sin\theta = mvr\sin\theta
+$$
+
+For a rigid body rotating about a fixed axis:
+
+$$
+L = I\omega
+$$
+
+The unit is kg·m²/s, equivalent to J·s.
+
+<Callout type="insight">
+Angular momentum depends on the choice of axis. A particle moving in a straight line has nonzero angular momentum about any point not on its line of motion, because $\vec{r}\times\vec{p}$ is nonzero.
+</Callout>
+
+## Torque and angular momentum
+
+The rotational analogue of $\vec{F} = d\vec{p}/dt$ is
+
+$$
+\vec{\tau}_{\text{net}} = \frac{d\vec{L}}{dt}
+$$
+
+This is more general than $\tau = I\alpha$: it holds even when the rotational inertia changes, as when a skater pulls in her arms.
+
+## Angular impulse
+
+Integrating over time:
+
+$$
+\int \tau\,dt = \Delta L
+$$
+
+The integral is the **angular impulse**. For a constant torque:
+
+$$
+\tau\Delta t = I\omega_f - I\omega_i
+$$
+
+## Conservation
+
+If the net external torque is zero, angular momentum is conserved:
+
+$$
+L_i = L_f
+$$
+
+For a rigid body with changing rotational inertia:
+
+$$
+I_i\omega_i = I_f\omega_f
+$$
+
+This explains the skater: pulling in her arms decreases $I$, so $\omega$ increases to keep $L$ constant. The kinetic energy increases, supplied by the work she does pulling her arms inward.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A figure skater with $I_i = 4.0\ \text{kg·m}^2$ spins at 2.0 rev/s. She pulls her arms in, reducing $I$ to $1.0\ \text{kg·m}^2$. Find her new angular speed and the ratio of final to initial kinetic energy.
+
+<Solution>
+
+**Angular momentum conservation:**
+
+$$
+I_i\omega_i = I_f\omega_f
+$$
+
+$$
+(4.0)(2.0) = (1.0)\omega_f
+\quad\Longrightarrow\quad
+\omega_f = 8.0\ \text{rev/s}
+$$
+
+**Kinetic energy ratio:**
+
+$$
+\frac{K_f}{K_i}
+= \frac{\tfrac{1}{2}I_f\omega_f^2}{\tfrac{1}{2}I_i\omega_i^2}
+= \frac{(1.0)(8.0)^2}{(4.0)(2.0)^2}
+= \frac{64}{16} = 4
+$$
+
+The kinetic energy quadruples. The skater does work pulling her arms inward against the centrifugal tendency; that work becomes rotational kinetic energy.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A disk with $I = 3.0$ kg·m² spins at 5.0 rad/s. What is its angular momentum?
+
+<Hint>Use $L = I\omega$.</Hint>
+
+<Answer>$L = 15$ kg·m²/s.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A constant torque of 4.0 N·m acts for 2.0 s on a wheel starting from rest. What is its final angular momentum?
+
+<Hint>Use angular impulse.</Hint>
+
+<Answer>$L = \tau\Delta t = 8.0$ kg·m²/s.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a skater speed up when pulling her arms in?
+
+<Hint>What happens to $I$, and what is conserved?</Hint>
+
+<Answer>$I$ decreases, and angular momentum $I\omega$ is conserved, so $\omega$ must increase.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Angular momentum is conserved whenever torque is zero about one axis.">
+It is conserved about an axis only if the net external torque about that axis is zero. Torque about other axes may be nonzero.
+</Misconception>
+
+<Misconception claim="Angular momentum and linear momentum are unrelated.">
+They are related: $\vec{L} = \vec{r}\times\vec{p}$ for a particle. A system can have zero linear momentum and nonzero angular momentum.
+</Misconception>
+
+<Misconception claim="Pulling arms in increases kinetic energy from nothing.">
+The skater does work pulling her arms inward against the outward tendency, and that work becomes rotational kinetic energy. Angular momentum, not kinetic energy, is conserved.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 6.3** — conservation of angular momentum.
+- **Topic 6.4** — rolling and orbital angular momentum.
+- **Topic 5.6** — rotational dynamics.
+- **Astronomy** — spinning stars, accretion disks, and orbital motion.
+
+## Active recall
+
+<ol>
+<li>
+
+Define angular momentum for a particle and a rigid body.
+
+</li>
+<li>
+
+State the torque–angular momentum relation.
+
+</li>
+<li>
+
+Define angular impulse.
+
+</li>
+<li>
+
+When is angular momentum conserved?
+
+</li>
+<li>
+
+Why does a skater speed up when pulling in her arms?
+
+</li>
+</ol>
+
+## Mastery check
+
+Compute angular momentum for a particle and a rigid body, apply angular impulse to find a change in angular speed, and analyze a system with changing rotational inertia.

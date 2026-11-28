@@ -1,0 +1,194 @@
+---
+title: "Force and Free-Body Diagrams"
+course: ap-physics-c-mechanics
+unit: "2"
+topics: ["2.2"]
+objectives:
+  - "Identify the forces acting on an object and draw a complete free-body diagram."
+  - "Distinguish contact forces from long-range forces."
+  - "Resolve forces into components on inclines."
+  - "Recognize that normal force is not always equal to weight."
+prerequisites:
+  - "Newton's laws"
+  - "Vector components"
+  - "Trigonometry"
+essentialQuestion: "Why is drawing the forces on an object the single most important step in a mechanics problem?"
+difficulty: core
+order: 7
+masteryCheck: "Draw a correct free-body diagram for an object on an incline, in an elevator, and hanging from ropes, and write the component equations."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Forces and Motion: Basics"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+A free-body diagram isolates one object and shows every external force acting on it, which turns a physical situation into a solvable vector equation.
+
+## Force
+
+A **force** is an interaction that can change an object's motion. Forces are vectors: they have magnitude and direction. Common forces:
+
+- **Weight** $mg$: gravitational force, always downward near Earth.
+- **Normal force** $N$: perpendicular contact force from a surface.
+- **Tension** $T$: pulling force along a rope or string.
+- **Friction** $f$: parallel contact force opposing relative motion or its tendency.
+- **Applied force**: a push or pull from an external agent.
+- **Spring force** $F = -kx$: restoring force from a stretched or compressed spring.
+
+## Drawing a free-body diagram
+
+1. Choose the object (the system).
+2. Draw it as a point or simple shape.
+3. Draw every external force acting **on** it, starting at the object.
+4. Label each force with its symbol and, if known, its magnitude.
+5. Choose axes and resolve forces into components.
+
+Do not include forces the object exerts on other things, and do not include "ma" as a force. The net force causes acceleration; it is not an additional force.
+
+<Callout type="warning">
+The normal force is a constraint force, not a fixed formula. It equals $mg$ only when the object is on a horizontal surface with no vertical acceleration and no other vertical forces. In an accelerating elevator or on an incline, $N \ne mg$.
+</Callout>
+
+## Inclines
+
+On a frictionless incline of angle $\theta$, choose axes parallel and perpendicular to the surface. Weight has components
+
+$$
+mg\sin\theta \quad \text{down the incline},
+\qquad
+mg\cos\theta \quad \text{into the surface}
+$$
+
+Perpendicular equilibrium gives
+
+$$
+N = mg\cos\theta
+$$
+
+Parallel motion gives
+
+$$
+mg\sin\theta = ma
+\quad\Longrightarrow\quad
+a = g\sin\theta
+$$
+
+The acceleration is independent of mass. This is a key result: on a frictionless incline, heavy and light objects slide with the same acceleration.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 5.0 kg block sits on a frictionless incline of $30^\circ$. Find the normal force and the acceleration.
+
+<Solution>
+
+**Normal force:**
+
+$$
+N = mg\cos 30^\circ = (5.0)(9.8)(0.866) \approx 42.4\ \text{N}
+$$
+
+**Acceleration down the incline:**
+
+$$
+a = g\sin 30^\circ = (9.8)(0.5) = 4.9\ \text{m/s}^2
+$$
+
+The mass cancels. If the block were 50 kg, the acceleration would still be 4.9 m/s².
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A book rests on a table. What forces act on it, and what is the net force?
+
+<Hint>Weight and normal force.</Hint>
+
+<Answer>Weight downward and normal force upward, equal in magnitude. The net force is zero because the book is at rest.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+An elevator accelerates upward. How does the normal force compare with the passenger's weight?
+
+<Hint>Write Newton's second law vertically.</Hint>
+
+<Answer>$N - mg = ma$, so $N = m(g + a) > mg$. The passenger feels heavier.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is the normal force perpendicular to the surface rather than vertical?
+
+<Hint>What direction can a surface push?</Hint>
+
+<Answer>A surface can only push perpendicular to itself (ignoring friction). On an incline, that direction is tilted from vertical.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The normal force always equals $mg$.">
+Only in the simplest horizontal case. It adjusts to satisfy perpendicular acceleration constraints.
+</Misconception>
+
+<Misconception claim="Motion implies a force in the direction of motion.">
+An object can move at constant velocity with zero net force. Motion does not require a forward force.
+</Misconception>
+
+<Misconception claim="Forces the object exerts belong on its free-body diagram.">
+Only forces acting *on* the chosen object belong. Forces it exerts on other objects act elsewhere.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.3** — Newton's third law pairs forces between objects.
+- **Topic 2.5** — the net force determines acceleration.
+- **Topic 2.7** — friction adds a parallel surface force.
+- **Topic 5.5** — extended objects need torque as well as force.
+
+## Active recall
+
+<ol>
+<li>
+
+List five common forces and their directions.
+
+</li>
+<li>
+
+What are the steps for drawing a free-body diagram?
+
+</li>
+<li>
+
+Why is $N \ne mg$ on an incline?
+
+</li>
+<li>
+
+What is the acceleration on a frictionless incline?
+
+</li>
+<li>
+
+Why should "ma" not appear on a free-body diagram?
+
+</li>
+</ol>
+
+## Mastery check
+
+Draw free-body diagrams for a block on an incline, a passenger in an accelerating elevator, and a sign hanging from two ropes. Write the component equations and solve for the unknown forces.

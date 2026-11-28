@@ -1,0 +1,252 @@
+---
+title: "Projectile Motion"
+course: ap-physics-c-mechanics
+unit: "1"
+topics: ["1.3"]
+objectives:
+  - "Separate projectile motion into independent horizontal and vertical components."
+  - "Derive the trajectory equation and the range formula."
+  - "Compute time of flight, maximum height, and range."
+  - "Explain how launch angle and speed affect the path."
+prerequisites:
+  - "One-dimensional kinematics"
+  - "Vector components"
+  - "Trigonometry"
+essentialQuestion: "Why does a horizontally fired bullet and a dropped bullet hit the ground at the same time?"
+difficulty: core
+order: 3
+masteryCheck: "Solve projectile problems for time of flight, maximum height, and range, and derive the trajectory equation from the component equations."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Projectile Motion"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Projectile motion is two independent one-dimensional problems: constant velocity horizontally and constant acceleration vertically.
+
+## The setup
+
+Ignoring air resistance, the only force on a projectile is gravity, so
+
+$$
+a_x = 0,
+\qquad
+a_y = -g
+$$
+
+The horizontal and vertical motions are independent: the horizontal velocity stays constant while the vertical velocity changes at rate $g$.
+
+With launch speed $v_0$ at angle $\theta$ above the horizontal:
+
+$$
+v_{0x} = v_0\cos\theta,
+\qquad
+v_{0y} = v_0\sin\theta
+$$
+
+## Equations
+
+**Horizontal:**
+
+$$
+x = v_{0x}t = (v_0\cos\theta)t
+$$
+
+**Vertical:**
+
+$$
+y = (v_0\sin\theta)t - \frac{1}{2}gt^2
+$$
+
+$$
+v_y = v_0\sin\theta - gt
+$$
+
+$$
+v_y^2 = (v_0\sin\theta)^2 - 2g(y - y_0)
+$$
+
+## Key results
+
+**Time to maximum height:** set $v_y = 0$:
+
+$$
+t_{\text{up}} = \frac{v_0\sin\theta}{g}
+$$
+
+**Maximum height:**
+
+$$
+H = \frac{(v_0\sin\theta)^2}{2g}
+$$
+
+**Time of flight (returning to launch height):**
+
+$$
+T = \frac{2v_0\sin\theta}{g}
+$$
+
+**Range (returning to launch height):**
+
+$$
+R = v_{0x}T = \frac{v_0^2\sin(2\theta)}{g}
+$$
+
+The range is maximum at $\theta = 45^\circ$, and complementary angles (such as $30^\circ$ and $60^\circ$) give the same range for the same speed.
+
+<Callout type="insight">
+The range formula assumes the projectile lands at the same height it was launched. If the landing height differs, solve the vertical equation for $t$ and substitute into the horizontal equation. Do not use the range formula blindly.
+</Callout>
+
+## Trajectory equation
+
+Eliminate $t$ between the horizontal and vertical equations:
+
+$$
+t = \frac{x}{v_0\cos\theta}
+$$
+
+$$
+y = x\tan\theta - \frac{gx^2}{2v_0^2\cos^2\theta}
+$$
+
+This is a parabola. The trajectory is parabolic because $y$ depends on $x^2$.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A ball is launched at 20 m/s at $30^\circ$ above the horizontal from ground level. Find the time of flight, maximum height, and range.
+
+<Solution>
+
+Components:
+
+$$
+v_{0x} = 20\cos 30^\circ \approx 17.3\ \text{m/s},
+\qquad
+v_{0y} = 20\sin 30^\circ = 10\ \text{m/s}
+$$
+
+**Time of flight:**
+
+$$
+T = \frac{2(10)}{9.8} \approx 2.04\ \text{s}
+$$
+
+**Maximum height:**
+
+$$
+H = \frac{10^2}{2(9.8)} \approx 5.1\ \text{m}
+$$
+
+**Range:**
+
+$$
+R = (17.3)(2.04) \approx 35.3\ \text{m}
+$$
+
+Check with the range formula:
+
+$$
+R = \frac{20^2\sin 60^\circ}{9.8}
+= \frac{400(0.866)}{9.8} \approx 35.3\ \text{m}
+$$
+
+The two methods agree.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A ball is dropped from rest and another is fired horizontally from the same height at the same instant. Which lands first?
+
+<Hint>What determines the vertical motion?</Hint>
+
+<Answer>They land at the same time. The horizontal velocity does not affect the vertical motion, and both start with zero vertical velocity from the same height.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+At what angle is the range maximum for a given launch speed?
+
+<Hint>Maximize $\sin(2\theta)$.</Hint>
+
+<Answer>$45^\circ$, where $\sin(2\theta) = 1$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A projectile is launched horizontally at 12 m/s from a 20 m cliff. How long is it in the air?
+
+<Hint>The initial vertical velocity is zero.</Hint>
+
+<Answer>$20 = \tfrac{1}{2}(9.8)t^2$, so $t = \sqrt{40/9.8} \approx 2.02$ s.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Horizontal velocity affects the fall time.">
+The vertical and horizontal motions are independent. Horizontal speed does not change the time to fall a given height.
+</Misconception>
+
+<Misconception claim="At the top of the path, acceleration is zero.">
+Velocity is zero (vertically), but acceleration is still $g$ downward.
+</Misconception>
+
+<Misconception claim="The range formula works for any landing height.">
+It assumes the projectile returns to its launch height. For different heights, solve the vertical equation first.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 1.1** — the component equations are 1D kinematics.
+- **Topic 1.5** — circular motion is another two-dimensional motion.
+- **Topic 2.6** — gravity is the force causing the acceleration.
+- **Sports and engineering** — ballistics, fountains, and projectile design.
+
+## Active recall
+
+<ol>
+<li>
+
+Why are the horizontal and vertical motions independent?
+
+</li>
+<li>
+
+Write the time-of-flight and range formulas.
+
+</li>
+<li>
+
+Derive the trajectory equation.
+
+</li>
+<li>
+
+What launch angle maximizes range?
+
+</li>
+<li>
+
+How does the problem change if the landing height differs?
+
+</li>
+</ol>
+
+## Mastery check
+
+Solve a projectile problem with a non-level landing height: find the time of flight, impact speed components, and horizontal distance, and sketch the trajectory.

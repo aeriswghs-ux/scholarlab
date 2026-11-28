@@ -1,0 +1,230 @@
+---
+title: "Elastic and Inelastic Collisions"
+course: ap-physics-c-mechanics
+unit: "4"
+topics: ["4.4"]
+objectives:
+  - "Distinguish elastic, inelastic, and perfectly inelastic collisions."
+  - "Apply momentum and kinetic energy conservation appropriately."
+  - "Solve one-dimensional collision problems for final velocities."
+  - "Compute the kinetic energy lost in an inelastic collision."
+prerequisites:
+  - "Conservation of momentum"
+  - "Kinetic energy"
+  - "Impulse"
+essentialQuestion: "Why do some collisions bounce and others stick, and what determines how much energy is lost?"
+difficulty: advanced
+order: 24
+masteryCheck: "Classify a collision, solve for final velocities using the appropriate conservation laws, and compute the energy lost."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Collision Lab"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+All collisions conserve momentum, but only elastic collisions also conserve kinetic energy; perfectly inelastic collisions lose the maximum possible kinetic energy.
+
+## Classification
+
+- **Elastic:** momentum and kinetic energy are both conserved. Objects bounce apart with no energy loss to deformation or heat.
+- **Inelastic:** momentum is conserved; kinetic energy is not. Some energy is converted to heat, sound, or deformation.
+- **Perfectly inelastic:** the objects stick together and move with a common final velocity. This is the maximum possible kinetic energy loss consistent with momentum conservation.
+
+Real collisions lie between elastic and perfectly inelastic. "Elastic" is an idealization, approached by billiard balls and atomic collisions.
+
+<Callout type="insight">
+Momentum conservation is non-negotiable in an isolated collision. Kinetic energy conservation is a bonus that holds only for elastic collisions. Never assume kinetic energy is conserved unless the problem says the collision is elastic.
+</Callout>
+
+## One-dimensional elastic collision
+
+Conserve momentum:
+
+$$
+m_1v_{1i} + m_2v_{2i} = m_1v_{1f} + m_2v_{2f}
+$$
+
+Conserve kinetic energy:
+
+$$
+\frac{1}{2}m_1v_{1i}^2 + \frac{1}{2}m_2v_{2i}^2
+= \frac{1}{2}m_1v_{1f}^2 + \frac{1}{2}m_2v_{2f}^2
+$$
+
+Solving the two equations gives
+
+$$
+v_{1f} = \frac{m_1 - m_2}{m_1 + m_2}v_{1i} + \frac{2m_2}{m_1 + m_2}v_{2i}
+$$
+
+$$
+v_{2f} = \frac{2m_1}{m_1 + m_2}v_{1i} + \frac{m_2 - m_1}{m_1 + m_2}v_{2i}
+$$
+
+For equal masses with $v_{2i} = 0$: $v_{1f} = 0$ and $v_{2f} = v_{1i}$. The first object stops and the second moves off with the first's velocity — a familiar billiard-ball result.
+
+## Perfectly inelastic collision
+
+The objects stick together:
+
+$$
+m_1v_{1i} + m_2v_{2i} = (m_1 + m_2)v_f
+$$
+
+$$
+v_f = \frac{m_1v_{1i} + m_2v_{2i}}{m_1 + m_2}
+$$
+
+The final velocity is the center-of-mass velocity, as it must be: with no external force, the center of mass moves at constant velocity.
+
+## Energy loss
+
+The kinetic energy lost is
+
+$$
+\Delta K = K_f - K_i
+$$
+
+For a perfectly inelastic collision with $v_{2i} = 0$:
+
+$$
+\Delta K = -\frac{1}{2}\frac{m_1m_2}{m_1 + m_2}v_{1i}^2
+$$
+
+The loss is largest when the masses are equal, and small when one mass is much larger than the other.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 2.0 kg cart moving at 6.0 m/s collides with a 4.0 kg cart at rest. Find the final velocities if the collision is (a) perfectly inelastic and (b) elastic. Find the kinetic energy lost in (a).
+
+<Solution>
+
+**(a) Perfectly inelastic:**
+
+$$
+v_f = \frac{(2.0)(6.0)}{6.0} = 2.0\ \text{m/s}
+$$
+
+**Energy lost:**
+
+$$
+K_i = \frac{1}{2}(2.0)(36) = 36\ \text{J}
+$$
+
+$$
+K_f = \frac{1}{2}(6.0)(4.0) = 12\ \text{J}
+$$
+
+$$
+\Delta K = 12 - 36 = -24\ \text{J}
+$$
+
+**(b) Elastic:** use the formulas with $m_1 = 2.0$, $m_2 = 4.0$, $v_{1i} = 6.0$, $v_{2i} = 0$:
+
+$$
+v_{1f} = \frac{2.0 - 4.0}{6.0}(6.0) = -2.0\ \text{m/s}
+$$
+
+$$
+v_{2f} = \frac{2(2.0)}{6.0}(6.0) = 4.0\ \text{m/s}
+$$
+
+The light cart rebounds at 2.0 m/s; the heavy cart moves forward at 4.0 m/s. Check momentum: $2(-2) + 4(4) = 12$, equal to the initial $2(6) = 12$. Check energy: $\tfrac{1}{2}(2)(4) + \tfrac{1}{2}(4)(16) = 4 + 32 = 36$ J, equal to the initial energy.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Two equal-mass carts collide elastically, one at rest. What happens?
+
+<Hint>Use the elastic formulas with $m_1 = m_2$.</Hint>
+
+<Answer>The moving cart stops, and the stationary cart moves off with the first cart's velocity.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Is kinetic energy conserved when a lump of clay sticks to a wall?
+
+<Hint>What kind of collision is this?</Hint>
+
+<Answer>No. It is perfectly inelastic; kinetic energy is converted to deformation and heat, while momentum is transferred to Earth through the wall.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is the final velocity in a perfectly inelastic collision equal to the center-of-mass velocity?
+
+<Hint>What does momentum conservation say about the center of mass?</Hint>
+
+<Answer>With no external force, the center of mass moves at constant velocity. After sticking, the combined object moves with the center of mass, so its velocity is the center-of-mass velocity.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Kinetic energy is conserved in all collisions.">
+Only in elastic collisions. Inelastic collisions lose kinetic energy while conserving momentum.
+</Misconception>
+
+<Misconception claim="Perfectly inelastic means no momentum is conserved.">
+Momentum is always conserved in an isolated collision. "Perfectly inelastic" refers to the maximum kinetic energy loss, not momentum loss.
+</Misconception>
+
+<Misconception claim="Equal masses always stop in a collision.">
+Only in a one-dimensional elastic collision with one initially at rest. In other cases, both may move.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 4.3** — conservation of momentum is the foundation.
+- **Topic 6.2** — angular momentum in collisions.
+- **Topic 6.4** — rolling and rotational energy.
+- **Safety** — crumple zones are designed to make collisions inelastic in controlled ways.
+
+## Active recall
+
+<ol>
+<li>
+
+Classify elastic, inelastic, and perfectly inelastic collisions.
+
+</li>
+<li>
+
+Which conservation laws apply to each?
+
+</li>
+<li>
+
+Solve a perfectly inelastic collision.
+
+</li>
+<li>
+
+What happens in an elastic collision of equal masses?
+
+</li>
+<li>
+
+How do you compute the kinetic energy lost?
+
+</li>
+</ol>
+
+## Mastery check
+
+Solve one elastic and one perfectly inelastic collision, compute final velocities and energy loss, and verify both momentum and (where applicable) kinetic energy conservation.

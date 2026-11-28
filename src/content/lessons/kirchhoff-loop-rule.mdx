@@ -1,0 +1,209 @@
+---
+title: "Kirchhoff's Loop Rule"
+course: ap-physics-c-em
+unit: "3"
+topics: ["3.5"]
+objectives:
+  - "State Kirchhoff's loop rule as energy conservation per unit charge."
+  - "Apply consistent sign conventions for batteries and resistors."
+  - "Solve multi-loop circuits using loop equations."
+  - "Interpret a negative result as an assumed-direction error, not a physical impossibility."
+prerequisites:
+  - "Series and parallel resistors"
+  - "Electric potential"
+  - "Power in circuits"
+essentialQuestion: "Why must the voltage changes around any closed loop sum to zero, even when the circuit has several batteries and branches?"
+difficulty: advanced
+order: 12
+masteryCheck: "Write and solve loop equations for a two-loop circuit, find each current with direction, and verify energy conservation."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "PhET — Circuit Construction Kit"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+The electric potential is a state function, so traversing any closed path must return you to the same potential: the signed voltage changes around a loop sum to zero.
+
+## The rule
+
+$$
+\oint \vec{E}\cdot d\vec{l} = 0
+\quad\Longrightarrow\quad
+\sum_{\text{loop}} \Delta V = 0
+$$
+
+This is energy conservation per unit charge. If the sum were not zero, a charge could circulate forever and gain energy from nothing.
+
+## Sign conventions
+
+Choose a traversal direction (clockwise or counterclockwise) and stick to it.
+
+**Batteries (ideal):**
+
+- Traversing from the negative terminal to the positive terminal: $\Delta V = +\varepsilon$.
+- Traversing from positive to negative: $\Delta V = -\varepsilon$.
+
+**Resistors:**
+
+- Traversing in the direction of the assumed current: $\Delta V = -IR$.
+- Traversing opposite the current: $\Delta V = +IR$.
+
+The signs look arbitrary but are consistent: a resistor drops potential in the direction current flows, and a battery raises potential from negative to positive.
+
+<Callout type="warning">
+Choose current directions before writing equations, and do not change them mid-problem. If a solved current comes out negative, the actual current flows opposite to your assumption. That is a valid answer, not a mistake — just state the direction.
+</Callout>
+
+## Multi-loop strategy
+
+1. Label each branch current with an assumed direction.
+2. Write a junction equation for each independent node (topic 3.6).
+3. Write a loop equation for each independent loop.
+4. Solve the linear system.
+5. Check: power supplied by sources equals power dissipated in resistors.
+
+The number of independent equations equals the number of unknown currents. For a two-loop circuit with two unknown currents, one junction equation and one loop equation usually suffice.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 12 V battery with negligible internal resistance is connected to a 4 $\Omega$ resistor in series with a parallel pair of 6 $\Omega$ and 3 $\Omega$ resistors. Use loop equations to find the total current and the branch currents.
+
+<Solution>
+
+Let $I$ be the total current leaving the battery, $I_1$ through the 6 $\Omega$ branch, and $I_2$ through the 3 $\Omega$ branch. The junction rule gives
+
+$$
+I = I_1 + I_2
+$$
+
+**Outer loop (battery, 4 $\Omega$, 6 $\Omega$):** traversing clockwise,
+
+$$
++12 - 4I - 6I_1 = 0
+\quad\Longrightarrow\quad
+4I + 6I_1 = 12
+$$
+
+**Inner loop (6 $\Omega$ and 3 $\Omega$):** the two are in parallel, so their voltage drops are equal:
+
+$$
+6I_1 = 3I_2
+\quad\Longrightarrow\quad
+I_2 = 2I_1
+$$
+
+Substitute into the junction equation:
+
+$$
+I = I_1 + 2I_1 = 3I_1
+$$
+
+Substitute into the outer loop:
+
+$$
+4(3I_1) + 6I_1 = 12
+\quad\Longrightarrow\quad
+18I_1 = 12
+\quad\Longrightarrow\quad
+I_1 = \frac{2}{3}\ \text{A}
+$$
+
+Then $I_2 = \tfrac{4}{3}$ A and $I = 2$ A. These match the equivalent-resistance result. The loop method is more general: it does not require the circuit to reduce to simple series and parallel groups.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A loop contains a 9 V battery and two resistors, 2 $\Omega$ and 4 $\Omega$, in series. Find the current.
+
+<Hint>Sum the voltage changes around the loop.</Hint>
+
+<Answer>$9 - 2I - 4I = 0$, so $I = 1.5$ A.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+You traverse a resistor opposite to the assumed current. What is the sign of $\Delta V$?
+
+<Hint>Current flows from higher to lower potential.</Hint>
+
+<Answer>Positive. Moving opposite the current means moving from lower to higher potential, so $\Delta V = +IR$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A solved current is negative. What does that mean?
+
+<Hint>What was the assumption?</Hint>
+
+<Answer>The actual current flows opposite to the assumed direction. The magnitude is correct; reverse the arrow in the final answer.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The loop rule says voltage is lost around a circuit.">
+The net change is zero. Energy is transferred from sources to resistors, but the potential returns to its starting value after a full loop.
+</Misconception>
+
+<Misconception claim="You need a loop equation for every loop you can draw.">
+Only independent loops are needed. Extra equations are redundant and can make the system appear inconsistent if algebra is mishandled.
+</Misconception>
+
+<Misconception claim="A negative current means the circuit is impossible.">
+It means the assumed direction was wrong. Reverse it and keep the magnitude.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 3.6** — junction rule completes the system.
+- **Topic 3.7** — RC circuits use the loop rule with a time-dependent capacitor voltage.
+- **Topic 5.4** — inductors add a time-dependent term to the loop rule.
+- **Circuit simulation** — nodal and mesh analysis are systematic versions of these rules.
+
+## Active recall
+
+<ol>
+<li>
+
+State the loop rule and its physical meaning.
+
+</li>
+<li>
+
+Give the sign convention for a battery and a resistor.
+
+</li>
+<li>
+
+How many independent loop equations do you need?
+
+</li>
+<li>
+
+What does a negative current mean?
+
+</li>
+<li>
+
+How do you check a solved circuit?
+
+</li>
+</ol>
+
+## Mastery check
+
+Solve a two-loop circuit with two batteries and three resistors. State your assumed directions, write the junction and loop equations, solve for all currents, and verify that the power supplied equals the power dissipated.

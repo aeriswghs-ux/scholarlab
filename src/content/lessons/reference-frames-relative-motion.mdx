@@ -1,0 +1,204 @@
+---
+title: "Reference Frames and Relative Motion"
+course: ap-physics-c-mechanics
+unit: "1"
+topics: ["1.4"]
+objectives:
+  - "Distinguish inertial from non-inertial reference frames."
+  - "Apply the relative velocity equation in one and two dimensions."
+  - "Solve river-crossing and wind problems using vector addition."
+  - "Explain why Newton's laws hold only in inertial frames."
+prerequisites:
+  - "Vector addition"
+  - "One-dimensional kinematics"
+  - "Newton's laws"
+essentialQuestion: "If motion is always measured relative to something, which observer is 'really' moving?"
+difficulty: core
+order: 4
+masteryCheck: "Solve a two-dimensional relative-velocity problem, including a river crossing, and explain which frames are inertial."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "The Physics Classroom — Relative velocity"
+    url: "https://www.physicsclassroom.com/"
+---
+
+## The idea in one sentence
+
+Velocity depends on the observer, and velocities combine by vector addition: the velocity of A relative to C equals the velocity of A relative to B plus the velocity of B relative to C.
+
+## Reference frames
+
+A **reference frame** is a coordinate system plus a clock. An **inertial frame** is one in which an isolated object remains at rest or moves at constant velocity. Newton's laws hold in inertial frames; in an accelerating frame, fictitious forces appear.
+
+Earth's surface is approximately inertial for most laboratory experiments, though it rotates and orbits. A car braking sharply is not inertial: a loose object appears to lurch forward because the car is accelerating backward.
+
+<Callout type="insight">
+"Fictitious forces" are not fake in the accelerating frame — they are real effects of using a non-inertial frame. In an inertial frame, the same phenomenon is explained by inertia: the object keeps moving while the car slows.
+</Callout>
+
+## Relative velocity
+
+For velocities measured in a common inertial frame:
+
+$$
+\vec{v}_{AC} = \vec{v}_{AB} + \vec{v}_{BC}
+$$
+
+where $\vec{v}_{AC}$ is the velocity of A relative to C. Rearranging:
+
+$$
+\vec{v}_{AB} = \vec{v}_{AC} - \vec{v}_{BC}
+$$
+
+In one dimension, this is ordinary signed subtraction. In two dimensions, subtract components.
+
+## River crossing
+
+A boat with speed $v_{\text{boat}}$ relative to water crosses a river with current $v_{\text{water}}$ relative to shore.
+
+- If the boat points straight across, it drifts downstream. The crossing time is $W/v_{\text{boat}}$, where $W$ is the river width, because the current does not affect the across-stream component.
+- To land directly across, the boat must aim upstream at an angle whose upstream component cancels the current:
+
+$$
+v_{\text{boat}}\sin\theta = v_{\text{water}}
+$$
+
+The across-stream component is then $v_{\text{boat}}\cos\theta$, and the crossing takes longer than in still water.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A river is 80 m wide and flows at 3.0 m/s. A boat can travel at 5.0 m/s relative to the water. (a) If the boat points straight across, how long does the crossing take and how far downstream does it land? (b) At what angle should it aim to land directly across?
+
+<Solution>
+
+**(a) Straight across:** the across-stream component is 5.0 m/s.
+
+$$
+t = \frac{80}{5.0} = 16\ \text{s}
+$$
+
+Downstream drift:
+
+$$
+d = v_{\text{water}}t = (3.0)(16) = 48\ \text{m}
+$$
+
+**(b) Aiming upstream:** the upstream component must cancel the current:
+
+$$
+5.0\sin\theta = 3.0
+\quad\Longrightarrow\quad
+\sin\theta = 0.60
+\quad\Longrightarrow\quad
+\theta \approx 37^\circ
+$$
+
+upstream from straight across. The across-stream component is
+
+$$
+5.0\cos 37^\circ \approx 4.0\ \text{m/s}
+$$
+
+so the crossing time is
+
+$$
+t = \frac{80}{4.0} = 20\ \text{s}
+$$
+
+Aiming upstream takes longer but lands directly across.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A train moves at 20 m/s east. A passenger walks 2 m/s west relative to the train. What is the passenger's velocity relative to the ground?
+
+<Hint>Add signed velocities.</Hint>
+
+<Answer>$20 - 2 = 18$ m/s east.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why do Newton's laws fail in an accelerating car?
+
+<Hint>What frame is the car?</Hint>
+
+<Answer>The car is a non-inertial frame. A loose object appears to accelerate without a real horizontal force, which violates Newton's second law unless a fictitious force is introduced.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A plane flies at 200 km/h relative to the air, and the wind blows at 50 km/h north. How fast is the plane moving relative to the ground if it heads due north?
+
+<Hint>Add the velocities as vectors.</Hint>
+
+<Answer>250 km/h north.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="There is an absolute rest frame.">
+All inertial frames are equally valid. There is no experiment that distinguishes "at rest" from "moving at constant velocity" without reference to another object.
+</Misconception>
+
+<Misconception claim="Relative velocity is always simple addition.">
+It is vector addition. In two dimensions, directions matter, and speeds do not add algebraically unless the velocities are parallel.
+</Misconception>
+
+<Misconception claim="The river current changes the crossing time when the boat points straight across.">
+The current is perpendicular to the crossing direction, so it does not affect the across-stream component or the crossing time. It only causes drift.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 1.1** — kinematics in a single frame.
+- **Topic 2.5** — Newton's laws in inertial frames.
+- **Topic 5.2** — rolling motion combines translation and rotation.
+- **Navigation** — aircraft, boats, and GPS all use relative velocity.
+
+## Active recall
+
+<ol>
+<li>
+
+Define an inertial frame.
+
+</li>
+<li>
+
+Write the relative velocity equation.
+
+</li>
+<li>
+
+Why does a river current not change the crossing time when the boat points straight across?
+
+</li>
+<li>
+
+How do you aim a boat to land directly across a river?
+
+</li>
+<li>
+
+Why do fictitious forces appear in accelerating frames?
+
+</li>
+</ol>
+
+## Mastery check
+
+Solve a two-dimensional relative-velocity problem involving a boat or aircraft, computing the ground velocity, crossing time, and necessary heading. Explain which frames are inertial and why.

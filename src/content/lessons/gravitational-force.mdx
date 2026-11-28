@@ -1,0 +1,199 @@
+---
+title: "Gravitational Force"
+course: ap-physics-c-mechanics
+unit: "2"
+topics: ["2.6"]
+objectives:
+  - "State Newton's law of universal gravitation."
+  - "Compute gravitational field strength at a distance from a spherical mass."
+  - "Explain the shell theorem and its consequences."
+  - "Distinguish mass from weight."
+prerequisites:
+  - "Newton's second law"
+  - "Inverse-square relationships"
+  - "Circular motion"
+essentialQuestion: "Why is the gravitational field at Earth's surface approximately constant, even though gravity is an inverse-square force?"
+difficulty: core
+order: 11
+masteryCheck: "Compute gravitational force and field strength at arbitrary distances, and explain why $g$ is approximately constant near Earth's surface."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Gravity and Orbits"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Every pair of masses attracts with a force proportional to both masses and inversely proportional to the square of their separation.
+
+## The law
+
+$$
+F = G\frac{m_1 m_2}{r^2}
+$$
+
+where
+
+$$
+G = 6.67\times10^{-11}\ \text{N·m}^2/\text{kg}^2
+$$
+
+and $r$ is the distance between the centers of the masses. The force is always attractive and acts along the line joining the centers.
+
+For a spherical mass distribution, the shell theorem states:
+
+1. Outside a uniform sphere, the gravitational force is the same as if all the mass were concentrated at the center.
+2. Inside a uniform spherical shell, the gravitational force is zero.
+3. Inside a uniform solid sphere, the force is proportional to the distance from the center.
+
+## Gravitational field strength
+
+The gravitational field strength is force per unit mass:
+
+$$
+g = \frac{F}{m} = \frac{GM}{r^2}
+$$
+
+At Earth's surface, $M = 5.97\times10^{24}$ kg and $R = 6.37\times10^6$ m:
+
+$$
+g = \frac{(6.67\times10^{-11})(5.97\times10^{24})}{(6.37\times10^6)^2}
+\approx 9.8\ \text{m/s}^2
+$$
+
+The value is approximately constant near the surface because the variation over ordinary heights is small: at 1 km altitude, $g$ changes by only about 0.03%.
+
+<Callout type="insight">
+"$g$ is constant" is an approximation valid when the height is much smaller than Earth's radius. For satellites and long-range projectiles, use the full $1/r^2$ form.
+</Callout>
+
+## Mass and weight
+
+- **Mass** is an intrinsic property, measured in kilograms. It is the same everywhere.
+- **Weight** is the gravitational force on an object, $W = mg$, measured in newtons. It depends on the local field strength.
+
+A 10 kg object has a mass of 10 kg on the Moon but a weight of about 16 N there, compared with 98 N on Earth.
+
+## Superposition
+
+Gravitational forces add as vectors. For multiple masses, compute each pairwise force and add. The shell theorem lets you treat spherical bodies as point masses located at their centers.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the gravitational field strength at an altitude of $400$ km above Earth's surface. Use $M_E = 5.97\times10^{24}$ kg and $R_E = 6.37\times10^6$ m.
+
+<Solution>
+
+The distance from Earth's center is
+
+$$
+r = R_E + h = 6.37\times10^6 + 4.00\times10^5 = 6.77\times10^6\ \text{m}
+$$
+
+$$
+g = \frac{GM_E}{r^2}
+= \frac{(6.67\times10^{-11})(5.97\times10^{24})}{(6.77\times10^6)^2}
+$$
+
+$$
+= \frac{3.98\times10^{14}}{4.58\times10^{13}}
+\approx 8.69\ \text{m/s}^2
+$$
+
+At the International Space Station's altitude, gravity is about 89% of its surface value. Astronauts float not because gravity is absent, but because they and the station are in free fall together.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+If the distance between two masses doubles, by what factor does the gravitational force change?
+
+<Hint>Inverse-square law.</Hint>
+
+<Answer>It becomes one quarter of its original value.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What is the gravitational field inside a uniform spherical shell?
+
+<Hint>Shell theorem.</Hint>
+
+<Answer>Zero. The shell's mass pulls equally in all directions, canceling.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why do astronauts on the ISS float?
+
+<Hint>What is their acceleration relative to the station?</Hint>
+
+<Answer>They are in free fall around Earth along with the station. Gravity is still acting, but everything falls together, so there is no normal force to feel as weight.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="There is no gravity in space.">
+Gravity extends indefinitely. Astronauts float because they are in orbit, not because gravity is absent.
+</Misconception>
+
+<Misconception claim="Mass and weight are the same.">
+Mass is intrinsic; weight depends on the local gravitational field.
+</Misconception>
+
+<Misconception claim="Gravitational force is zero between small objects.">
+It is nonzero but extremely small. Every pair of masses attracts.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 6.5** — the force law used in orbital problems.
+- **Topic 3.3** — gravitational potential energy near Earth and in general.
+- **Topic 6.5** — Kepler's laws and orbital motion.
+- **Topic 6.6** — escape velocity.
+
+## Active recall
+
+<ol>
+<li>
+
+State Newton's law of universal gravitation.
+
+</li>
+<li>
+
+Define gravitational field strength.
+
+</li>
+<li>
+
+State the shell theorem.
+
+</li>
+<li>
+
+Why is $g$ approximately constant near Earth's surface?
+
+</li>
+<li>
+
+Distinguish mass and weight.
+
+</li>
+</ol>
+
+## Mastery check
+
+Compute gravitational field strength at a satellite altitude and at Earth's surface, and explain why the surface value can be treated as constant for laboratory-scale problems. Then compute the force between two arbitrary masses.

@@ -1,0 +1,211 @@
+---
+title: "Newton's Second Law"
+course: ap-physics-c-mechanics
+unit: "2"
+topics: ["2.5"]
+objectives:
+  - "State Newton's second law in both force and momentum forms."
+  - "Apply the law in component form to multi-force problems."
+  - "Analyze systems with connected objects and pulleys."
+  - "Explain why the law is a cause-and-effect statement, not a definition of force."
+prerequisites:
+  - "Free-body diagrams"
+  - "Newton's first and third laws"
+  - "Vector components"
+essentialQuestion: "Why does the same force produce different accelerations for different objects, and why does the second law need a direction?"
+difficulty: core
+order: 10
+masteryCheck: "Solve a multi-body problem with pulleys or connected masses, writing separate equations for each object and checking consistency."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Forces and Motion: Basics"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+The net force on an object equals its mass times its acceleration, with both force and acceleration pointing in the same direction.
+
+## The law
+
+$$
+\vec{F}_{\text{net}} = m\vec{a}
+$$
+
+or, more generally,
+
+$$
+\vec{F}_{\text{net}} = \frac{d\vec{p}}{dt}
+$$
+
+where $\vec{p} = m\vec{v}$ is momentum. The two forms agree when mass is constant. The momentum form is more fundamental and handles variable-mass systems such as rockets.
+
+In components:
+
+$$
+\sum F_x = ma_x,
+\qquad
+\sum F_y = ma_y
+$$
+
+The acceleration is always in the direction of the net force. If the net force is zero, the acceleration is zero — Newton's first law is the special case.
+
+<Callout type="insight">
+$\vec{F} = m\vec{a}$ is not a definition of force. Force is an interaction measured independently (by a spring scale, for example); the law claims that the net interaction determines the acceleration. This is a physical statement that can be tested.
+</Callout>
+
+## Problem strategy
+
+1. Choose the system.
+2. Draw a free-body diagram.
+3. Choose axes, often along the acceleration.
+4. Write $\sum F = ma$ in each direction.
+5. Solve, using constraints (strings, pulleys) to relate accelerations.
+6. Check units and limiting cases.
+
+## Connected objects
+
+For objects connected by an inextensible string over an ideal pulley:
+
+- The string tension is the same on both sides if the pulley is massless and frictionless.
+- The accelerations have equal magnitudes, related by the constraint.
+
+Write a separate equation for each object. Do not add the equations blindly; the signs depend on the chosen positive directions.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 3.0 kg block on a frictionless table is connected by a string over a pulley to a hanging 2.0 kg block. Find the acceleration and the tension.
+
+<Solution>
+
+Let $a$ be the acceleration of the system, with the hanging block moving down and the table block moving toward the pulley. Let $T$ be the tension.
+
+**Table block:**
+
+$$
+T = m_1 a = 3.0a
+$$
+
+**Hanging block:** taking down as positive,
+
+$$
+m_2 g - T = m_2 a
+$$
+
+$$
+(2.0)(9.8) - T = 2.0a
+$$
+
+Substitute $T = 3.0a$:
+
+$$
+19.6 - 3.0a = 2.0a
+\quad\Longrightarrow\quad
+5.0a = 19.6
+\quad\Longrightarrow\quad
+a = 3.92\ \text{m/s}^2
+$$
+
+**Tension:**
+
+$$
+T = 3.0(3.92) \approx 11.8\ \text{N}
+$$
+
+Check: the tension is less than the hanging weight (19.6 N), so the hanging block accelerates downward, as assumed. If the table block were enormous, the acceleration would approach zero and the tension would approach the hanging weight.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A 5.0 kg object experiences a net force of 20 N. What is its acceleration?
+
+<Hint>Use $a = F/m$.</Hint>
+
+<Answer>$a = 4.0$ m/s² in the direction of the force.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A 2.0 kg object moves at constant velocity while two forces act on it. What is the net force?
+
+<Hint>Constant velocity means zero acceleration.</Hint>
+
+<Answer>Zero. The two forces must be equal and opposite.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a heavier object not necessarily accelerate less than a lighter one under the same applied force?
+
+<Hint>Compare the force-to-mass ratio.</Hint>
+
+<Answer>It does accelerate less for the same force, since $a = F/m$. The statement is false as written: for a fixed force, larger mass means smaller acceleration. Under gravity, however, the force also scales with mass, so all objects fall at the same rate.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The second law says forces cause velocity.">
+Forces cause *acceleration* — changes in velocity. A net force is not needed to maintain constant velocity.
+</Misconception>
+
+<Misconception claim="You can add forces on different objects.">
+Each object has its own $\vec{F}_{\text{net}} = m\vec{a}$. Forces on different objects do not combine into one equation.
+</Misconception>
+
+<Misconception claim="Tension equals the hanging weight in a pulley problem.">
+Only in static equilibrium. When the system accelerates, the tension differs from the hanging weight.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.2** — free-body diagrams organize the forces.
+- **Topic 2.6–2.9** — specific force laws to substitute.
+- **Topic 3.2** — work is the integral of the net force.
+- **Topic 4.2** — impulse is the integral of force over time.
+
+## Active recall
+
+<ol>
+<li>
+
+State Newton's second law in two forms.
+
+</li>
+<li>
+
+What is the direction of acceleration relative to net force?
+
+</li>
+<li>
+
+How do you handle connected objects?
+
+</li>
+<li>
+
+Why is the tension not equal to the hanging weight in an accelerating system?
+
+</li>
+<li>
+
+When is the momentum form necessary?
+
+</li>
+</ol>
+
+## Mastery check
+
+Solve a two-body pulley problem and an object on an incline with an applied force. Write separate equations, apply constraints, and verify the results in a limiting case.

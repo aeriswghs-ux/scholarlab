@@ -1,0 +1,212 @@
+---
+title: "Orbital Motion and Gravitation (Kepler's Laws)"
+course: ap-physics-c-mechanics
+unit: "6"
+topics: ["6.5"]
+objectives:
+  - "Derive the speed and period of a circular orbit."
+  - "State and apply Kepler's three laws."
+  - "Compute orbital energy and explain bound versus unbound orbits."
+  - "Relate orbital radius to period."
+prerequisites:
+  - "Gravitational force"
+  - "Circular motion"
+  - "Conservation of angular momentum"
+essentialQuestion: "Why does the same law that makes an apple fall also predict the orbit of the Moon?"
+difficulty: advanced
+order: 35
+masteryCheck: "Derive the circular orbital speed and period, apply Kepler's third law, and compute orbital energy."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Gravity and Orbits"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Gravity provides the centripetal force for orbits, which yields circular orbital speed, Kepler's period law, and a negative total energy for bound orbits.
+
+## Circular orbital speed
+
+For a satellite of mass $m$ in a circular orbit of radius $r$ around mass $M$:
+
+$$
+\frac{GMm}{r^2} = \frac{mv^2}{r}
+$$
+
+$$
+v = \sqrt{\frac{GM}{r}}
+$$
+
+The speed does not depend on the satellite's mass. Lower orbits are faster: the ISS at about 400 km altitude moves at roughly 7.7 km/s.
+
+## Orbital period
+
+$$
+T = \frac{2\pi r}{v} = 2\pi\sqrt{\frac{r^3}{GM}}
+$$
+
+Squaring:
+
+$$
+T^2 = \frac{4\pi^2}{GM}r^3
+$$
+
+This is **Kepler's third law**: the square of the period is proportional to the cube of the orbital radius. For all planets orbiting the Sun, the constant is the same.
+
+## Kepler's laws
+
+1. **Ellipses:** planets move in elliptical orbits with the Sun at one focus.
+2. **Equal areas:** a line from the Sun to a planet sweeps equal areas in equal times. This is angular momentum conservation.
+3. **Harmonic law:** $T^2 \propto r^3$.
+
+For circular orbits, the ellipse degenerates to a circle, and the first law is trivially satisfied with the center at the focus.
+
+<Callout type="insight">
+Kepler's laws were empirical. Newton showed that all three follow from the inverse-square law of gravitation plus his laws of motion — one of the strongest unifications in physics.
+</Callout>
+
+## Orbital energy
+
+For a circular orbit:
+
+$$
+E = K + U = \frac{1}{2}mv^2 - \frac{GMm}{r}
+$$
+
+Substituting $v^2 = GM/r$:
+
+$$
+E = \frac{GMm}{2r} - \frac{GMm}{r} = -\frac{GMm}{2r}
+$$
+
+The total energy is negative for a bound orbit. The kinetic energy is positive and equal to half the magnitude of the potential energy — a useful check.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A satellite orbits Earth at an altitude of 400 km. Find its orbital speed and period. Use $M_E = 5.97\times10^{24}$ kg, $R_E = 6.37\times10^6$ m.
+
+<Solution>
+
+Orbital radius:
+
+$$
+r = 6.37\times10^6 + 4.00\times10^5 = 6.77\times10^6\ \text{m}
+$$
+
+**Speed:**
+
+$$
+v = \sqrt{\frac{GM_E}{r}}
+= \sqrt{\frac{(6.67\times10^{-11})(5.97\times10^{24})}{6.77\times10^6}}
+$$
+
+$$
+= \sqrt{\frac{3.98\times10^{14}}{6.77\times10^6}}
+= \sqrt{5.88\times10^7} \approx 7.67\times10^3\ \text{m/s}
+$$
+
+**Period:**
+
+$$
+T = \frac{2\pi r}{v}
+= \frac{2\pi(6.77\times10^6)}{7.67\times10^3}
+\approx 5.55\times10^3\ \text{s} \approx 92.5\ \text{min}
+$$
+
+The ISS completes about 15.5 orbits per day. This matches the familiar figure.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+If a satellite's orbital radius increases by a factor of 4, by what factor does its period change?
+
+<Hint>Use $T^2 \propto r^3$.</Hint>
+
+<Answer>$T$ increases by $4^{3/2} = 8$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is a geostationary satellite placed at a specific altitude?
+
+<Hint>What period must it have?</Hint>
+
+<Answer>It must have a period of one day (24 hours), which fixes its orbital radius. At that radius, it orbits in sync with Earth's rotation.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What is the sign of the total energy of a bound orbit?
+
+<Hint>Compare $K$ and $|U|$.</Hint>
+
+<Answer>Negative. The kinetic energy is half the magnitude of the potential energy, so the total is $-GMm/(2r)$.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Satellites stay up because there is no gravity.">
+Gravity provides the centripetal force. Satellites are in continuous free fall around Earth.
+</Misconception>
+
+<Misconception claim="A heavier satellite needs a higher speed to orbit.">
+The orbital speed is independent of the satellite's mass; the mass cancels.
+</Misconception>
+
+<Misconception claim="Kepler's third law applies only to circles.">
+It applies to ellipses with $r$ replaced by the semi-major axis.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.6** — gravitational force.
+- **Topic 6.3** — angular momentum and equal areas.
+- **Topic 6.6** — escape velocity.
+- **Astronomy** — planetary orbits, binary stars, and exoplanets.
+
+## Active recall
+
+<ol>
+<li>
+
+Derive circular orbital speed.
+
+</li>
+<li>
+
+Derive the orbital period law.
+
+</li>
+<li>
+
+State Kepler's three laws.
+
+</li>
+<li>
+
+What is the total energy of a circular orbit?
+
+</li>
+<li>
+
+Why does orbital speed not depend on satellite mass?
+
+</li>
+</ol>
+
+## Mastery check
+
+Derive the orbital speed and period for a given radius, apply Kepler's third law to compare two orbits, and compute the total orbital energy.

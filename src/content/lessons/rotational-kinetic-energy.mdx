@@ -1,0 +1,199 @@
+---
+title: "Rotational Kinetic Energy"
+course: ap-physics-c-mechanics
+unit: "6"
+topics: ["6.1"]
+objectives:
+  - "Compute rotational kinetic energy for a rotating body."
+  - "Combine translational and rotational kinetic energy for rolling objects."
+  - "Apply the work–energy theorem in rotational form."
+  - "Analyze energy storage in flywheels."
+prerequisites:
+  - "Rotational inertia"
+  - "Kinetic energy"
+  - "Work and power"
+essentialQuestion: "Where does the energy of a spinning flywheel go when it is connected to a load?"
+difficulty: core
+order: 31
+masteryCheck: "Compute the rotational kinetic energy of a rotating body and the total kinetic energy of a rolling object, and apply rotational work–energy."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Energy Skate Park"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+A rotating body stores kinetic energy $\tfrac{1}{2}I\omega^2$, and a rolling body stores both translational and rotational kinetic energy.
+
+## Rotational kinetic energy
+
+$$
+K_{\text{rot}} = \frac{1}{2}I\omega^2
+$$
+
+This is the rotational analogue of $\tfrac{1}{2}mv^2$, with $I$ replacing $m$ and $\omega$ replacing $v$. The unit is the joule.
+
+For a system with both translation and rotation:
+
+$$
+K_{\text{total}} = \frac{1}{2}mv_{\text{cm}}^2 + \frac{1}{2}I_{\text{cm}}\omega^2
+$$
+
+The first term is the kinetic energy of the center of mass; the second is the energy of rotation about the center of mass.
+
+## Rotational work–energy theorem
+
+Work done by a torque is
+
+$$
+W = \int \tau\,d\theta
+$$
+
+For a constant torque:
+
+$$
+W = \tau\Delta\theta
+$$
+
+The rotational work–energy theorem is
+
+$$
+W_{\text{net}} = \Delta K_{\text{rot}} = \frac{1}{2}I\omega_f^2 - \frac{1}{2}I\omega_i^2
+$$
+
+## Flywheels
+
+A flywheel stores energy in its rotation. The stored energy is $\tfrac{1}{2}I\omega^2$, so both large rotational inertia and high angular speed matter. Because energy scales with $\omega^2$, high-speed flywheels are attractive for energy storage, but material strength limits how fast they can spin before failing.
+
+<Callout type="insight">
+Doubling a flywheel's angular speed quadruples its stored energy, but also quadruples the centripetal stress on the rim. Material failure, not energy capacity, is usually the design limit.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A solid disk flywheel of mass 50 kg and radius 0.40 m spins at 300 rad/s. Find its rotational kinetic energy. If it slows to 150 rad/s, how much energy is released?
+
+<Solution>
+
+**Rotational inertia:**
+
+$$
+I = \frac{1}{2}MR^2 = \frac{1}{2}(50)(0.40)^2 = 4.0\ \text{kg·m}^2
+$$
+
+**Initial energy:**
+
+$$
+K_i = \frac{1}{2}(4.0)(300)^2 = \frac{1}{2}(4.0)(90{,}000) = 1.8\times10^5\ \text{J}
+$$
+
+**Final energy:**
+
+$$
+K_f = \frac{1}{2}(4.0)(150)^2 = \frac{1}{2}(4.0)(22{,}500) = 4.5\times10^4\ \text{J}
+$$
+
+**Energy released:**
+
+$$
+\Delta K = 1.8\times10^5 - 4.5\times10^4 = 1.35\times10^5\ \text{J}
+$$
+
+Halving the angular speed releases 75% of the stored energy, because energy depends on $\omega^2$.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A wheel with $I = 2.0$ kg·m² spins at 10 rad/s. What is its rotational kinetic energy?
+
+<Hint>Use $K = \tfrac{1}{2}I\omega^2$.</Hint>
+
+<Answer>$K = 0.5(2.0)(100) = 100$ J.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A rolling object has both translational and rotational kinetic energy. Which term is larger for a solid disk?
+
+<Hint>Compare $\tfrac{1}{2}mv^2$ and $\tfrac{1}{4}mv^2$ for rolling.</Hint>
+
+<Answer>The translational term is larger: $\tfrac{1}{2}mv^2$ versus $\tfrac{1}{4}mv^2$ for a disk rolling without slipping.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A torque of 5.0 N·m acts through 4.0 rad. How much work is done?
+
+<Hint>Use $W = \tau\Delta\theta$.</Hint>
+
+<Answer>$W = (5.0)(4.0) = 20$ J.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A rotating object has no kinetic energy if its center of mass is at rest.">
+It has rotational kinetic energy $\tfrac{1}{2}I\omega^2$.
+</Misconception>
+
+<Misconception claim="Rotational kinetic energy depends only on angular speed.">
+It also depends on rotational inertia. A larger $I$ stores more energy at the same $\omega$.
+</Misconception>
+
+<Misconception claim="Work done by torque is $\tau \times$ time.">
+It is torque times angular displacement. Torque times time is angular impulse, which changes angular momentum.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 5.4** — rotational inertia determines energy storage.
+- **Topic 6.4** — rolling kinetic energy.
+- **Topic 6.3** — angular momentum conservation.
+- **Engineering** — flywheels, regenerative braking, and turbines.
+
+## Active recall
+
+<ol>
+<li>
+
+Write the rotational kinetic energy formula.
+
+</li>
+<li>
+
+Write the total kinetic energy of a rolling object.
+
+</li>
+<li>
+
+State the rotational work–energy theorem.
+
+</li>
+<li>
+
+Why does doubling $\omega$ quadruple the energy?
+
+</li>
+<li>
+
+What limits flywheel energy storage?
+
+</li>
+</ol>
+
+## Mastery check
+
+Compute the rotational kinetic energy of a flywheel and the total kinetic energy of a rolling object, and use the rotational work–energy theorem to find the work needed to change its angular speed.

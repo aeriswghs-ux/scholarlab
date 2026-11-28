@@ -1,0 +1,201 @@
+---
+title: "Power"
+course: ap-physics-c-mechanics
+unit: "3"
+topics: ["3.5"]
+objectives:
+  - "Define power as the rate of doing work or transferring energy."
+  - "Compute power from force and velocity."
+  - "Solve problems involving constant-speed motion against resistive forces."
+  - "Distinguish average power from instantaneous power and explain efficiency."
+prerequisites:
+  - "Work"
+  - "Energy conservation"
+  - "Kinematics"
+essentialQuestion: "Why does a car need more power to climb a hill at the same speed than to cruise on flat ground?"
+difficulty: core
+order: 20
+masteryCheck: "Compute average and instantaneous power in mechanical systems, including a vehicle climbing a slope, and analyze efficiency."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "The Physics Classroom — Power"
+    url: "https://www.physicsclassroom.com/"
+---
+
+## The idea in one sentence
+
+Power is energy transferred per unit time, and for a force acting on a moving object it equals the force times the velocity component along the force.
+
+## Definition
+
+$$
+P = \frac{dW}{dt} = \frac{dE}{dt}
+$$
+
+Average power over an interval is
+
+$$
+P_{\text{avg}} = \frac{\Delta W}{\Delta t}
+$$
+
+The unit is the watt (W): one joule per second. A kilowatt is 1,000 W; a horsepower is about 746 W.
+
+## Power and velocity
+
+For a constant force,
+
+$$
+P = \vec{F}\cdot\vec{v} = Fv\cos\theta
+$$
+
+If the force is along the velocity, $P = Fv$. This form is useful for vehicles: at constant speed, the driving force equals the total resistive force, so
+
+$$
+P = F_{\text{drive}}v = f_{\text{resistive}}v
+$$
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 1,200 kg car climbs a $5.0^\circ$ incline at a constant 20 m/s against a total resistive force (friction and drag) of 500 N. Find the power required from the engine, assuming no losses.
+
+<Solution>
+
+At constant speed, the driving force balances the downhill forces:
+
+$$
+F_{\text{drive}} = mg\sin\theta + f_{\text{resistive}}
+$$
+
+$$
+= (1200)(9.8)\sin 5.0^\circ + 500
+\approx 1025 + 500 = 1525\ \text{N}
+$$
+
+**Power:**
+
+$$
+P = Fv = (1525)(20) \approx 3.05\times10^4\ \text{W} \approx 30\ \text{kW}
+$$
+
+On flat ground, the grade term vanishes:
+
+$$
+P = (500)(20) = 10\ \text{kW}
+$$
+
+Climbing the hill triples the power requirement. This is why trucks lose speed on grades and why fuel economy drops.
+
+</Solution>
+
+</WorkedExample>
+
+## Efficiency
+
+Real machines lose energy to friction, heat, and sound. Efficiency is
+
+$$
+\eta = \frac{P_{\text{useful}}}{P_{\text{input}}}
+$$
+
+An electric motor might be 90% efficient; a gasoline engine, 20–30%; an incandescent bulb, about 5% for light.
+
+Efficiency is dimensionless and always less than 1 for real devices (unless a heat pump is credited for moving heat rather than generating it).
+
+## Average versus instantaneous
+
+- **Average power** smooths over an interval: useful for billing and overall performance.
+- **Instantaneous power** is the rate at a particular moment: useful when force or speed varies.
+
+For a car accelerating, the instantaneous power $Fv$ rises as speed rises even if the force is constant, which is why acceleration feels weaker at high speed.
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A 50 N force moves an object at 4.0 m/s in the direction of the force. What power is delivered?
+
+<Hint>Use $P = Fv$.</Hint>
+
+<Answer>$P = (50)(4.0) = 200$ W.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A motor lifts a 20 kg crate 5.0 m in 4.0 s at constant speed. What is its average power?
+
+<Hint>Compute the work against gravity, then divide by time.</Hint>
+
+<Answer>$W = mgh = (20)(9.8)(5.0) = 980$ J, so $P = 980/4.0 = 245$ W.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a car's acceleration decrease at high speed even with constant engine power?
+
+<Hint>Use $P = Fv$.</Hint>
+
+<Answer>At constant power, $F = P/v$. As speed rises, the available force falls, so acceleration $F/m$ decreases.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Power and energy are the same.">
+Power is the rate of energy transfer; energy is the total amount. A low-power device can use more energy if it runs longer.
+</Misconception>
+
+<Misconception claim="A more powerful engine always means more force.">
+Power is force times speed. At high speed, a given power produces less force.
+</Misconception>
+
+<Misconception claim="Efficiency can exceed 100%.">
+For energy conversion, no. Heat pumps can move more heat than the work they consume, but that is a different accounting, not a violation of energy conservation.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 3.2** — power is work per time.
+- **Topic 3.3** — energy conservation constrains power.
+- **Topic 2.9** — drag sets the power needed at a given speed.
+- **Engineering** — vehicle design, motors, and energy efficiency.
+
+## Active recall
+
+<ol>
+<li>
+
+Define power and its unit.
+
+</li>
+<li>
+
+Write the power–velocity relation.
+
+</li>
+<li>
+
+Why does climbing require more power at the same speed?
+
+</li>
+<li>
+
+Define efficiency.
+
+</li>
+<li>
+
+Why does acceleration decrease at high speed for constant power?
+
+</li>
+</ol>
+
+## Mastery check
+
+Compute the power required for a vehicle to climb a slope at constant speed and on flat ground, and analyze how efficiency affects the input power needed.

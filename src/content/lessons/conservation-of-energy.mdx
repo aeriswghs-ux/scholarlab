@@ -1,0 +1,216 @@
+---
+title: "Conservation of Energy and Gravitational Potential Energy"
+course: ap-physics-c-mechanics
+unit: "3"
+topics: ["3.3"]
+objectives:
+  - "Define gravitational potential energy near Earth and in general."
+  - "State and apply conservation of mechanical energy."
+  - "Use energy methods to solve motion problems without forces."
+  - "Interpret energy bar charts and exchanges."
+prerequisites:
+  - "Work and kinetic energy"
+  - "Gravitational force"
+  - "Conservative forces"
+essentialQuestion: "How can energy bookkeeping replace force analysis and give the same answer?"
+difficulty: core
+order: 18
+masteryCheck: "Solve a conservation-of-energy problem involving gravitational and kinetic energy, and explain when mechanical energy is conserved."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Energy Skate Park"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+When only conservative forces act, the sum of kinetic and potential energy is constant, so energy can be traded between forms but never lost.
+
+## Potential energy
+
+Potential energy is energy stored in a configuration of a system. It is defined only for conservative forces, through
+
+$$
+\Delta U = -W_{\text{conservative}}
+$$
+
+Near Earth's surface, for a vertical displacement $h$:
+
+$$
+U_g = mgh
+$$
+
+with the zero of potential energy chosen arbitrarily, usually at the lowest point of the motion.
+
+In general, for two masses:
+
+$$
+U_g = -\frac{GMm}{r}
+$$
+
+The negative sign reflects the choice of zero at infinite separation; the force is attractive, so the bound system has negative energy.
+
+## Mechanical energy
+
+$$
+E = K + U
+$$
+
+If only conservative forces do work, $E$ is constant:
+
+$$
+K_i + U_i = K_f + U_f
+$$
+
+If nonconservative forces such as friction act, the change in mechanical energy equals the work they do:
+
+$$
+\Delta E = W_{\text{nc}}
+$$
+
+For friction, $W_{\text{nc}} < 0$, so mechanical energy decreases and the missing energy appears as thermal energy.
+
+<Callout type="insight">
+The choice of where $U = 0$ is free, because only *changes* in potential energy matter. Pick the most convenient reference point — usually the lowest point in the problem — and stay consistent.
+</Callout>
+
+## Solving with energy
+
+1. Choose the system and the initial and final states.
+2. Identify all energy forms present.
+3. Set $E_i = E_f$ if only conservative forces act, or include $W_{\text{nc}}$.
+4. Solve for the unknown.
+
+Energy methods often avoid vector components and time entirely. They are especially powerful when the path is complicated but the endpoints are known.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 0.50 kg ball is released from rest at the top of a frictionless ramp of height 2.0 m. Find its speed at the bottom. Then find the speed if friction does $-3.0$ J of work.
+
+<Solution>
+
+**Frictionless:** take $U = 0$ at the bottom.
+
+$$
+mgh = \frac{1}{2}mv^2
+$$
+
+Mass cancels:
+
+$$
+v = \sqrt{2gh} = \sqrt{2(9.8)(2.0)} \approx 6.26\ \text{m/s}
+$$
+
+**With friction:**
+
+$$
+mgh + W_f = \frac{1}{2}mv^2
+$$
+
+$$
+(0.50)(9.8)(2.0) - 3.0 = \frac{1}{2}(0.50)v^2
+$$
+
+$$
+9.8 - 3.0 = 6.8 = 0.25v^2
+\quad\Longrightarrow\quad
+v = \sqrt{27.2} \approx 5.2\ \text{m/s}
+$$
+
+Friction removes energy, so the final speed is lower. The "missing" 3.0 J became thermal energy.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A 2.0 kg object is 3.0 m above the ground. What is its gravitational potential energy relative to the ground?
+
+<Hint>Use $U = mgh$.</Hint>
+
+<Answer>$U = (2.0)(9.8)(3.0) = 58.8$ J.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A pendulum swings from rest at height $h$. What is its speed at the lowest point?
+
+<Hint>Conservation of mechanical energy.</Hint>
+
+<Answer>$v = \sqrt{2gh}$, independent of mass and string length.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is gravitational potential energy negative in the general formula $U = -GMm/r$?
+
+<Hint>Where is the zero chosen?</Hint>
+
+<Answer>The zero is at infinite separation. A bound object has less energy than a free one, so its potential energy is negative.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Potential energy belongs to a single object.">
+It belongs to the system of interacting objects. For gravity, it is the Earth–object system.
+</Misconception>
+
+<Misconception claim="Energy is destroyed by friction.">
+It is converted to thermal energy and other forms. Total energy is conserved; mechanical energy is not.
+</Misconception>
+
+<Misconception claim="The zero of potential energy is physically special.">
+Only differences matter. Any convenient reference point works.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 3.4** — conservative versus nonconservative forces.
+- **Topic 6.6** — escape velocity from energy conservation.
+- **Topic 7.3** — energy in SHM.
+- **Engineering** — roller coasters, hydroelectric power, and projectile design.
+
+## Active recall
+
+<ol>
+<li>
+
+Define gravitational potential energy near Earth and in general.
+
+</li>
+<li>
+
+State conservation of mechanical energy.
+
+</li>
+<li>
+
+How does friction change mechanical energy?
+
+</li>
+<li>
+
+Why can the zero of potential energy be chosen freely?
+
+</li>
+<li>
+
+Derive the speed of a pendulum at its lowest point.
+
+</li>
+</ol>
+
+## Mastery check
+
+Solve a problem with gravitational and kinetic energy, with and without friction, and explain the energy transfers using a bar chart or accounting table.

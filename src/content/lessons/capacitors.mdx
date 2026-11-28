@@ -1,0 +1,226 @@
+---
+title: "Capacitors"
+course: ap-physics-c-em
+unit: "2"
+topics: ["2.2"]
+objectives:
+  - "Define capacitance and compute it for a parallel-plate capacitor."
+  - "Compute the energy stored in a capacitor in three equivalent forms."
+  - "Analyze capacitors in series and parallel."
+  - "Explain how a dielectric changes capacitance, field, and stored energy."
+prerequisites:
+  - "Electric field and potential"
+  - "Conductors in electrostatics"
+  - "Work and energy"
+essentialQuestion: "Why does a capacitor store energy in the field between its plates rather than in the plates themselves?"
+difficulty: core
+order: 6
+masteryCheck: "Compute the capacitance, charge, field, and stored energy of a parallel-plate capacitor, and analyze a series and parallel combination."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "PhET — Capacitor Lab"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+A capacitor stores separated charge, and the energy of that separation lives in the electric field between the conductors.
+
+## Capacitance
+
+<Def term="Capacitance">
+  $$
+  C = \frac{Q}{V}
+  $$
+  The charge stored per unit potential difference, measured in farads (F). One farad is one coulomb per volt.
+</Def>
+
+Capacitance depends on geometry and the material between the conductors, not on the charge or voltage. For a parallel-plate capacitor with plate area $A$ and separation $d$:
+
+$$
+C = \frac{\varepsilon_0 A}{d}
+$$
+
+The field between the plates is uniform (ignoring edge effects):
+
+$$
+E = \frac{V}{d} = \frac{\sigma}{\varepsilon_0}
+$$
+
+## Energy storage
+
+Charging a capacitor requires work, because each additional charge must be pushed against the growing potential. The stored energy is
+
+$$
+U = \frac{1}{2}QV = \frac{1}{2}CV^2 = \frac{Q^2}{2C}
+$$
+
+The three forms are equivalent; choose the one whose variables are known. The energy can also be written as an integral over the field:
+
+$$
+U = \frac{1}{2}\varepsilon_0 E^2 \times \text{volume}
+$$
+
+which is the first hint that energy is stored in the field itself, not in the metal.
+
+<Callout type="insight">
+The factor of $\tfrac{1}{2}$ appears because the voltage rises as charge accumulates. If the voltage were constant during charging, the energy would be $QV$; the average voltage is $V/2$, giving $\tfrac{1}{2}QV$.
+</Callout>
+
+## Series and parallel
+
+For capacitors in **parallel**, the voltage across each is the same and the charges add:
+
+$$
+C_{\text{eq}} = C_1 + C_2 + \cdots
+$$
+
+For capacitors in **series**, the charge on each is the same and the voltages add:
+
+$$
+\frac{1}{C_{\text{eq}}} = \frac{1}{C_1} + \frac{1}{C_2} + \cdots
+$$
+
+These rules are opposite to resistors. The reason is that capacitance measures charge per volt: adding area in parallel increases charge for the same voltage, while stacking dielectrics in series increases the effective separation.
+
+## Dielectrics
+
+Inserting a dielectric of constant $\kappa$ between the plates:
+
+- Reduces the field to $E = E_0/\kappa$ if the charge is fixed.
+- Increases the capacitance to $C = \kappa C_0$.
+- Increases the stored energy if the capacitor is disconnected (charge fixed), but decreases it if the capacitor remains connected to a battery (voltage fixed).
+
+<Callout type="warning">
+Whether the energy increases or decreases depends on what is held constant. With $Q$ fixed, $U = Q^2/(2C)$ falls as $C$ rises. With $V$ fixed, $U = \tfrac{1}{2}CV^2$ rises. Always identify the constraint before computing.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A parallel-plate capacitor has plate area $0.02\ \text{m}^2$ and separation $1.0\ \text{mm}$. It is connected to a 12 V battery. Find the capacitance, charge, field, and stored energy.
+
+<Solution>
+
+**Capacitance:**
+
+$$
+C = \frac{(8.85\times10^{-12})(0.02)}{1.0\times10^{-3}}
+= 1.77\times10^{-10}\ \text{F} \approx 177\ \text{pF}
+$$
+
+**Charge:**
+
+$$
+Q = CV = (1.77\times10^{-10})(12) \approx 2.12\times10^{-9}\ \text{C}
+$$
+
+**Field:**
+
+$$
+E = \frac{V}{d} = \frac{12}{1.0\times10^{-3}} = 1.2\times10^4\ \text{V/m}
+$$
+
+**Energy:**
+
+$$
+U = \frac{1}{2}CV^2 = \frac{1}{2}(1.77\times10^{-10})(144)
+\approx 1.27\times10^{-8}\ \text{J}
+$$
+
+Equivalently, $U = \tfrac{1}{2}QV \approx \tfrac{1}{2}(2.12\times10^{-9})(12) \approx 1.27\times10^{-8}$ J.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Two $10\ \mu\text{F}$ capacitors are connected in parallel. What is the equivalent capacitance?
+
+<Hint>Parallel capacitances add.</Hint>
+
+<Answer>$C_{\text{eq}} = 10 + 10 = 20\ \mu\text{F}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Two $10\ \mu\text{F}$ capacitors are connected in series. What is the equivalent capacitance?
+
+<Hint>Use the reciprocal rule.</Hint>
+
+<Answer>$1/C = 1/10 + 1/10 = 2/10$, so $C = 5\ \mu\text{F}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A capacitor is disconnected from its battery, then a dielectric is inserted. What happens to its energy?
+
+<Hint>Is charge or voltage held fixed?</Hint>
+
+<Answer>Charge is fixed because the capacitor is isolated. $C$ increases by $\kappa$, so $U = Q^2/(2C)$ decreases. The energy goes into pulling the dielectric in (the field does work on it).</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Capacitance depends on the charge stored.">
+It depends on geometry and the dielectric. $C = Q/V$ defines it, but $Q/V$ is the same for any charge on a given capacitor.
+</Misconception>
+
+<Misconception claim="Capacitors in series add like resistors in series.">
+They add reciprocally. Series capacitors have the same charge and add voltages, so the equivalent capacitance is smaller than any individual capacitance.
+</Misconception>
+
+<Misconception claim="A dielectric always increases stored energy.">
+It increases capacitance, but the energy change depends on whether charge or voltage is held fixed. With fixed charge, energy decreases; with fixed voltage, it increases.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.3** — dielectrics modify capacitance and breakdown limits.
+- **Topic 3.7** — RC circuits charge and discharge capacitors exponentially.
+- **Topic 5.5** — LC circuits exchange energy between a capacitor and an inductor.
+- **Electronics** — capacitors filter, couple, and store energy in nearly every circuit.
+
+## Active recall
+
+<ol>
+<li>
+
+Define capacitance and give the parallel-plate formula.
+
+</li>
+<li>
+
+Write the three forms of stored energy.
+
+</li>
+<li>
+
+State the series and parallel rules for capacitors.
+
+</li>
+<li>
+
+How does a dielectric change the field and capacitance?
+
+</li>
+<li>
+
+When does inserting a dielectric increase stored energy?
+
+</li>
+</ol>
+
+## Mastery check
+
+Design a parallel-plate capacitor with a specified capacitance and voltage rating. Compute its plate area or separation, the stored charge and energy, and the field. Then analyze a series-parallel combination and find the equivalent capacitance.

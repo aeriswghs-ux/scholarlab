@@ -1,0 +1,228 @@
+---
+title: "Kirchhoff's Junction Rule"
+course: ap-physics-c-em
+unit: "3"
+topics: ["3.6"]
+objectives:
+  - "State the junction rule as conservation of charge."
+  - "Apply the junction rule to multi-branch nodes."
+  - "Combine junction and loop equations to solve circuits with multiple sources."
+  - "Recognize when a junction equation is redundant."
+prerequisites:
+  - "Electric current"
+  - "Kirchhoff's loop rule"
+essentialQuestion: "Where does the current go when a wire splits, and why can it never pile up at the junction?"
+difficulty: core
+order: 13
+masteryCheck: "Solve a two-source circuit using one junction equation and two loop equations, and verify charge conservation at every node."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "PhET — Circuit Construction Kit"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Charge cannot accumulate at a steady-state junction, so the total current entering equals the total current leaving.
+
+## The rule
+
+$$
+\sum I_{\text{in}} = \sum I_{\text{out}}
+$$
+
+or, with signs,
+
+$$
+\sum I = 0
+$$
+
+where currents entering are positive and currents leaving are negative (or the reverse — be consistent).
+
+This is charge conservation applied to a node. In steady state, the charge at the junction is constant, so the net rate of charge arrival must be zero. If it were not, charge would build up and the potential would change, which contradicts steady state.
+
+<Callout type="insight">
+The junction rule is not a separate physical law from the loop rule. Together they express charge conservation and energy conservation for circuits. The loop rule is about potential; the junction rule is about charge.
+</Callout>
+
+## Independent equations
+
+For a circuit with $N$ nodes, only $N - 1$ junction equations are independent. The last one is implied by the others: if charge is conserved at every other node, it is automatically conserved at the final one.
+
+In practice, choose the nodes where the most branches meet and write equations there. More equations than independent unknowns will not help; they will only create redundant algebra.
+
+## Two-source circuit
+
+A circuit with two batteries and three resistors is the standard test case. The procedure:
+
+1. Label the nodes and assign a current to each branch, with a direction.
+2. Write junction equations at the nodes.
+3. Write loop equations for independent loops.
+4. Solve the system.
+5. Check that each junction balances and that power is conserved.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Two batteries, $\varepsilon_1 = 12$ V and $\varepsilon_2 = 6$ V, are connected in parallel across a 4 $\Omega$ resistor. The batteries have negligible internal resistance. Find the current through each battery and the resistor.
+
+<Solution>
+
+Let $I_1$ flow from the 12 V battery into the top node, $I_2$ flow from the 6 V battery into the top node, and $I_3$ flow down through the 4 $\Omega$ resistor.
+
+**Junction at the top node:**
+
+$$
+I_1 + I_2 = I_3
+$$
+
+**Loop through the 12 V battery and the resistor:** traversing clockwise,
+
+$$
+12 - 4I_3 = 0
+\quad\Longrightarrow\quad
+I_3 = 3\ \text{A}
+$$
+
+**Loop through the 6 V battery and the resistor:** traversing clockwise,
+
+$$
+6 - 4I_3 = 0
+$$
+
+This gives $I_3 = 1.5$ A, which contradicts the first loop. The resolution is that the 6 V battery is being charged, not discharging: current flows *into* its positive terminal.
+
+Let $I_2$ instead flow into the 6 V battery (opposite the assumed direction). Then the junction is
+
+$$
+I_1 = I_3 + I_2
+$$
+
+and the loop through the 6 V battery, traversed in the direction of $I_2$, gives
+
+$$
+-6 - 4I_3 = 0
+$$
+
+which is still inconsistent. The correct treatment must include the internal resistance or recognize that two ideal batteries of different voltages cannot be in parallel without infinite current. **Ideal voltage sources of different values must not be connected in parallel.** This is a circuit-design error, not a solvable steady state.
+
+A physically meaningful version adds internal resistances $r_1 = r_2 = 1\ \Omega$. Then the loop equations become
+
+$$
+12 - I_1(1) - 4I_3 = 0,
+\qquad
+6 - I_2(1) - 4I_3 = 0
+$$
+
+with $I_3 = I_1 + I_2$. Solving:
+
+$$
+I_1 = 12 - 4I_3,
+\qquad
+I_2 = 6 - 4I_3
+$$
+
+$$
+I_3 = 18 - 8I_3
+\quad\Longrightarrow\quad
+9I_3 = 18
+\quad\Longrightarrow\quad
+I_3 = 2\ \text{A}
+$$
+
+Then $I_1 = 4$ A and $I_2 = -2$ A. The negative sign means the 6 V battery is being charged at 2 A. This is exactly what happens when a stronger battery is paralleled with a weaker one: the weaker battery absorbs energy.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+At a junction, 3 A enters and 1 A leaves along one branch. What is the current in the third branch?
+
+<Hint>Use the junction rule.</Hint>
+
+<Answer>$3 - 1 = 2$ A leaving along the third branch.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+How many independent junction equations does a circuit with 4 nodes have?
+
+<Hint>$N - 1$.</Hint>
+
+<Answer>3 independent junction equations.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why can two ideal batteries of different voltages not be connected in parallel?
+
+<Hint>What would the loop equation require?</Hint>
+
+<Answer>The loop containing only the two batteries would require their voltage difference to be zero. Since it is not, the equation is inconsistent — the model predicts infinite current. Real batteries have internal resistance, which limits the current and allows the stronger battery to charge the weaker one.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Current can pile up at a junction.">
+In steady state, charge does not accumulate. The incoming and outgoing currents balance at every instant.
+</Misconception>
+
+<Misconception claim="Every node gives an independent equation.">
+Only $N - 1$ junction equations are independent for $N$ nodes. The remaining one is implied.
+</Misconception>
+
+<Misconception claim="Ideal batteries can be paralleled at different voltages.">
+They cannot. The loop rule would be violated. Real batteries have internal resistance, which makes the parallel connection physical but causes the weaker battery to be charged.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 3.5** — loop rule supplies the other equations.
+- **Topic 3.7** — RC circuits use junction and loop rules with time dependence.
+- **Topic 5.4** — inductors and mutual inductance add coupling terms.
+- **Power systems** — paralleling sources requires matched voltages or current-limiting impedance.
+
+## Active recall
+
+<ol>
+<li>
+
+State the junction rule.
+
+</li>
+<li>
+
+Why is it charge conservation?
+
+</li>
+<li>
+
+How many independent junction equations does an $N$-node circuit have?
+
+</li>
+<li>
+
+Why can ideal batteries of different voltages not be paralleled?
+
+</li>
+<li>
+
+What does a negative branch current mean?
+
+</li>
+</ol>
+
+## Mastery check
+
+Solve a circuit with two batteries, three resistors, and two nodes using one junction equation and two loop equations. Identify which battery is discharging and which is charging, and verify power balance.

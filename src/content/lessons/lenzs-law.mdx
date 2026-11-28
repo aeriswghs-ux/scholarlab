@@ -1,0 +1,174 @@
+---
+title: "Lenz's Law"
+course: ap-physics-c-em
+unit: "5"
+topics: ["5.3"]
+objectives:
+  - "State Lenz's law and use it to determine the direction of induced current."
+  - "Apply the law to magnets approaching and leaving coils."
+  - "Explain Lenz's law as a consequence of energy conservation."
+  - "Analyze eddy currents and magnetic braking."
+prerequisites:
+  - "Magnetic flux"
+  - "Faraday's law"
+  - "Right-hand grip rule"
+essentialQuestion: "Why must an induced current oppose the change that created it, and what would happen if it didn't?"
+difficulty: core
+order: 22
+masteryCheck: "Determine the direction of induced current in at least three geometries using Lenz's law, and explain the energy argument behind the minus sign."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "PhET — Faraday's Electromagnetic Lab"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+An induced current flows in the direction that creates a magnetic field opposing the change in flux that caused it.
+
+## The rule
+
+The minus sign in Faraday's law,
+
+$$
+\varepsilon = -N\frac{d\Phi_B}{dt}
+$$
+
+is Lenz's law. To apply it:
+
+1. Determine the direction of the existing magnetic flux through the loop.
+2. Decide whether that flux is increasing or decreasing.
+3. Choose the induced current direction whose own field opposes the change:
+   - If flux is increasing, the induced field points opposite the external field.
+   - If flux is decreasing, the induced field points in the same direction, trying to maintain it.
+4. Use the right-hand grip rule to convert the induced field direction into a current direction.
+
+<Callout type="insight">
+Lenz's law is not an independent law. It follows from energy conservation. If the induced current aided the change, it would increase the flux, which would increase the current, which would increase the flux further — a runaway that creates energy from nothing.
+</Callout>
+
+## Standard cases
+
+**Magnet approaching a loop:** the flux through the loop increases. The loop's induced current creates a field opposing the magnet's field, which means the loop repels the approaching magnet. You must do work to push the magnet in; that work becomes electrical energy.
+
+**Magnet leaving a loop:** the flux decreases. The induced current creates a field in the same direction as the magnet's field, attracting the magnet back. Again, the induced current opposes the motion.
+
+**Loop entering a field region:** the flux increases. The induced current creates a field opposite the external field.
+
+**Loop leaving a field region:** the flux decreases. The induced current creates a field in the same direction as the external field.
+
+**Field strength decreasing:** the induced current creates a field in the same direction to oppose the decrease.
+
+## Eddy currents and magnetic braking
+
+A conductor moving through a nonuniform magnetic field develops circulating **eddy currents**. By Lenz's law, these currents create fields that oppose the motion, producing a drag force. This is magnetic braking: it is used in trains, roller coasters, and sensitive balances.
+
+The braking force is proportional to speed, so it is strong at high speed and vanishes as the conductor stops. Unlike friction, it does not wear surfaces, but the kinetic energy is dissipated as heat in the conductor.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A bar magnet is held with its north pole facing a horizontal conducting loop and is pushed toward the loop. Determine the direction of the induced current as seen from the magnet.
+
+<Solution>
+
+The magnet's field lines point away from the north pole, so at the loop they point toward the magnet (out of the loop's plane, toward the viewer if the magnet is on the viewer's side).
+
+As the magnet approaches, the flux through the loop increases. By Lenz's law, the induced current must create a field pointing opposite to the magnet's field — away from the viewer, into the page.
+
+Using the right-hand grip rule: to produce a field into the page, the current must flow clockwise as seen from the magnet's side. That current makes the loop's near face a south pole, which repels the approaching north pole — exactly the opposition Lenz's law requires.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A loop is pulled out of a region where the field points into the page. What is the direction of the induced current?
+
+<Hint>The flux into the page is decreasing.</Hint>
+
+<Answer>The induced current must create flux into the page to oppose the decrease. By the right-hand rule, the current is clockwise.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a magnet falling through a copper tube fall slowly?
+
+<Hint>What do the changing flux and eddy currents do?</Hint>
+
+<Answer>The changing flux induces eddy currents in the tube. By Lenz's law, their fields oppose the magnet's motion, producing an upward drag force. The magnet reaches a terminal velocity where drag balances gravity.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What would happen if Lenz's law had the opposite sign?
+
+<Hint>Consider the feedback loop.</Hint>
+
+<Answer>The induced current would reinforce the change in flux, increasing it further, which would increase the current indefinitely. This would violate energy conservation — you could extract unlimited energy from a magnet and a loop.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The induced current is in the same direction as the change in flux.">
+It opposes the change. If flux increases, the induced field opposes the external field; if flux decreases, it reinforces it.
+</Misconception>
+
+<Misconception claim="Lenz's law applies only to magnets.">
+It applies to any changing flux: moving loops, rotating coils, changing currents in nearby circuits, and time-varying fields.
+</Misconception>
+
+<Misconception claim="Magnetic braking stops a conductor instantly.">
+The braking force is proportional to speed, so it decreases as the conductor slows. It approaches zero at rest.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 5.2** — Faraday's law supplies the magnitude.
+- **Topic 5.4** — self-inductance produces an opposing EMF when current changes.
+- **Topic 5.5** — RL and LC circuits exhibit Lenz-like opposition.
+- **Technology** — magnetic braking, induction cooktops, metal detectors, and eddy-current testing.
+
+## Active recall
+
+<ol>
+<li>
+
+State Lenz's law.
+
+</li>
+<li>
+
+Give the four-step procedure for determining current direction.
+
+</li>
+<li>
+
+What happens when a magnet approaches a loop?
+
+</li>
+<li>
+
+What are eddy currents?
+
+</li>
+<li>
+
+How does Lenz's law follow from energy conservation?
+
+</li>
+</ol>
+
+## Mastery check
+
+For a magnet approaching a coil, a loop entering a field, and a loop rotating in a field, determine the direction of the induced current at a specified instant and justify it with Lenz's law.

@@ -1,0 +1,204 @@
+---
+title: "Kinetic and Static Friction"
+course: ap-physics-c-mechanics
+unit: "2"
+topics: ["2.7"]
+objectives:
+  - "Distinguish static from kinetic friction and state the friction model."
+  - "Determine the direction of friction from relative motion or its tendency."
+  - "Solve problems with friction on horizontal and inclined surfaces."
+  - "Explain the limits of the simple friction model."
+prerequisites:
+  - "Free-body diagrams"
+  - "Newton's second law"
+  - "Inclines"
+essentialQuestion: "Why does it take more force to start a box moving than to keep it moving?"
+difficulty: core
+order: 12
+masteryCheck: "Solve for acceleration and required force in problems with static and kinetic friction, including an incline."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Forces and Motion: Basics"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Friction is a contact force parallel to a surface that opposes relative motion (kinetic) or the tendency toward it (static), with a maximum set by the normal force.
+
+## The model
+
+**Static friction** acts when there is no relative motion:
+
+$$
+f_s \le \mu_s N
+$$
+
+The equality holds at the threshold of slipping. Static friction is a *range*, not a fixed value: it adjusts to whatever is needed to prevent motion, up to the maximum.
+
+**Kinetic friction** acts when surfaces slide:
+
+$$
+f_k = \mu_k N
+$$
+
+Usually $\mu_k < \mu_s$, which is why it is harder to start a box moving than to keep it moving.
+
+<Callout type="insight">
+Static friction is like a smart force: it supplies exactly the force needed to keep the surfaces from sliding, up to a limit. If you push with 3 N and the maximum is 10 N, static friction is 3 N, not 10 N.
+</Callout>
+
+## Direction
+
+Friction acts opposite to the *relative motion* of the surfaces (kinetic) or opposite to the *tendency* of relative motion (static).
+
+For a block on an accelerating truck, static friction on the block points in the direction of the truck's acceleration — because the block tends to slip backward relative to the truck bed. Direction is determined by relative motion, not by absolute motion.
+
+## Friction on an incline
+
+For a block on an incline of angle $\theta$:
+
+$$
+N = mg\cos\theta
+$$
+
+The component of weight down the slope is $mg\sin\theta$.
+
+- If $mg\sin\theta \le \mu_s mg\cos\theta$, the block stays at rest.
+- If it slides, the kinetic friction is $\mu_k mg\cos\theta$ up the slope.
+
+The condition for slipping is
+
+$$
+\tan\theta > \mu_s
+$$
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 10 kg box is pulled horizontally with 50 N on a surface with $\mu_s = 0.60$ and $\mu_k = 0.40$. Does it move? If so, find its acceleration.
+
+<Solution>
+
+Normal force:
+
+$$
+N = mg = (10)(9.8) = 98\ \text{N}
+$$
+
+Maximum static friction:
+
+$$
+f_{s,\max} = \mu_s N = (0.60)(98) = 58.8\ \text{N}
+$$
+
+The applied force (50 N) is less than 58.8 N, so the box does **not** move. Static friction balances the applied force at 50 N, and the acceleration is zero.
+
+If the applied force were 70 N, the box would move, and kinetic friction would be
+
+$$
+f_k = (0.40)(98) = 39.2\ \text{N}
+$$
+
+giving
+
+$$
+a = \frac{70 - 39.2}{10} = 3.08\ \text{m/s}^2
+$$
+
+Notice the jump: once sliding begins, friction drops from the static maximum to the smaller kinetic value.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A 5.0 kg block sits on a horizontal surface with $\mu_s = 0.50$. What is the maximum static friction?
+
+<Hint>Use $\mu_s N$ with $N = mg$.</Hint>
+
+<Answer>$f_{s,\max} = 0.50(5.0)(9.8) = 24.5$ N.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A box slides down a ramp at constant speed. What is the relationship between friction and the weight component?
+
+<Hint>Constant speed means zero acceleration.</Hint>
+
+<Answer>They are equal in magnitude and opposite in direction: $f_k = mg\sin\theta$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does friction not depend on the area of contact in this model?
+
+<Hint>Think about microscopic contact points and pressure.</Hint>
+
+<Answer>The model assumes that pressure and microscopic contact area adjust so that the total friction depends only on the normal force and the surfaces' materials.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Static friction always equals $\mu_s N$.">
+It equals whatever is needed up to $\mu_s N$. The maximum is $\mu_s N$, not the actual value.
+</Misconception>
+
+<Misconception claim="Friction always opposes motion.">
+It opposes *relative* motion or its tendency. Static friction can cause acceleration, as when it pushes a block forward on an accelerating truck.
+</Misconception>
+
+<Misconception claim="Friction depends on contact area.">
+In the simple model, it depends on the normal force and the coefficient, not the apparent area.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.2** — normal force sets the friction limit.
+- **Topic 2.5** — friction enters Newton's second law.
+- **Topic 3.4** — friction is a nonconservative force.
+- **Topic 2.10** — friction provides centripetal force for turning vehicles.
+
+## Active recall
+
+<ol>
+<li>
+
+State the static and kinetic friction formulas.
+
+</li>
+<li>
+
+Why is $\mu_k$ usually less than $\mu_s$?
+
+</li>
+<li>
+
+How do you determine the direction of friction?
+
+</li>
+<li>
+
+What is the condition for slipping on an incline?
+
+</li>
+<li>
+
+Why does static friction not always equal its maximum?
+
+</li>
+</ol>
+
+## Mastery check
+
+Solve a problem with static friction determining whether motion begins, then compute the acceleration once sliding starts. Then analyze a block on an incline at the threshold of slipping.

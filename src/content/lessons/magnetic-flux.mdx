@@ -1,0 +1,200 @@
+---
+title: "Magnetic Flux"
+course: ap-physics-c-em
+unit: "5"
+topics: ["5.1"]
+objectives:
+  - "Define magnetic flux through a surface and compute it for uniform fields."
+  - "Use the orientation factor correctly."
+  - "Relate flux to the number of field lines crossing a surface."
+  - "Compute flux through a rotating or changing-area loop."
+prerequisites:
+  - "Magnetic field"
+  - "Surface integrals and dot products"
+essentialQuestion: "Why does the same magnetic field produce different flux through a loop depending on how the loop is tilted?"
+difficulty: core
+order: 20
+masteryCheck: "Compute magnetic flux through flat and tilted surfaces, and determine how flux changes as a loop rotates or its area changes."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "PhET — Faraday's Electromagnetic Lab"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Magnetic flux counts how much magnetic field passes through a surface, weighted by the angle between the field and the surface normal.
+
+## Definition
+
+<Def term="Magnetic flux">
+  $$
+  \Phi_B = \int \vec{B}\cdot d\vec{A}
+  $$
+  The magnetic field passing through a surface, measured in webers (Wb). One weber is one tesla-square meter.
+</Def>
+
+For a uniform field and a flat surface of area $A$:
+
+$$
+\Phi_B = BA\cos\theta
+$$
+
+where $\theta$ is the angle between $\vec{B}$ and the surface normal $\hat{n}$. The sign depends on the choice of normal direction; for a closed surface, the outward normal is conventional.
+
+<Callout type="insight">
+Flux is maximum when the field is perpendicular to the surface ($\theta = 0$) and zero when the field lies in the surface ($\theta = 90^\circ$). A loop "catching" field lines is like a net catching rain: tilt the net and it catches less.
+</Callout>
+
+## Flux through a closed surface
+
+For any closed surface,
+
+$$
+\oint \vec{B}\cdot d\vec{A} = 0
+$$
+
+This is **Gauss's law for magnetism**: there are no magnetic monopoles. Every field line that enters a closed surface must exit it, so the net flux is zero. Magnetic field lines form closed loops.
+
+This is why you cannot separate a north pole from a south pole: cutting a magnet in half produces two smaller dipoles, each with both poles.
+
+## Changing flux
+
+Flux changes when:
+
+- the field strength changes,
+- the loop area changes,
+- the loop rotates relative to the field.
+
+For a loop of area $A$ rotating with angular velocity $\omega$ in a uniform field, the angle is $\theta = \omega t$, so
+
+$$
+\Phi_B(t) = BA\cos(\omega t)
+$$
+
+This oscillating flux is the basis of the AC generator (topic 5.2).
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A circular loop of radius 0.10 m lies in a uniform magnetic field of 0.50 T. Find the flux when the loop's plane is (a) perpendicular to the field, (b) at $30^\circ$ to the field, and (c) parallel to the field.
+
+<Solution>
+
+Area:
+
+$$
+A = \pi(0.10)^2 = 3.14\times10^{-2}\ \text{m}^2
+$$
+
+**(a) Plane perpendicular to field:** the normal is parallel to $\vec{B}$, so $\theta = 0$:
+
+$$
+\Phi = BA = (0.50)(3.14\times10^{-2}) \approx 1.57\times10^{-2}\ \text{Wb}
+$$
+
+**(b) Plane at $30^\circ$ to field:** the angle between the normal and the field is $60^\circ$, so
+
+$$
+\Phi = BA\cos 60^\circ = (1.57\times10^{-2})(0.50)
+\approx 7.85\times10^{-3}\ \text{Wb}
+$$
+
+Be careful: the angle in the formula is measured from the *normal*, not from the plane.
+
+**(c) Plane parallel to field:** the normal is perpendicular to $\vec{B}$, so $\theta = 90^\circ$ and $\Phi = 0$.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A square loop of side 0.20 m sits perpendicular to a 0.30 T field. What is the flux?
+
+<Hint>Area is side squared; $\cos 0 = 1$.</Hint>
+
+<Answer>$\Phi = (0.30)(0.04) = 1.2\times10^{-2}$ Wb.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What is the net magnetic flux through a closed surface?
+
+<Hint>Gauss's law for magnetism.</Hint>
+
+<Answer>Zero, because there are no magnetic monopoles. Every field line that enters also exits.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A loop rotates from perpendicular to parallel to a field. How does the flux change?
+
+<Hint>Evaluate $\cos\theta$ at both orientations.</Hint>
+
+<Answer>It goes from maximum ($BA$) to zero. The flux varies as $\cos\theta$ during the rotation.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Magnetic flux and magnetic field are the same.">
+Field is a local vector; flux is an integral over a surface. A strong field through a tiny area can give less flux than a weaker field through a large area.
+</Misconception>
+
+<Misconception claim="The angle in $BA\cos\theta$ is measured from the surface.">
+It is measured from the surface *normal*. A loop parallel to the field has zero flux, corresponding to $\theta = 90^\circ$ from the normal.
+</Misconception>
+
+<Misconception claim="Net flux through a closed surface can be nonzero.">
+It cannot, because magnetic monopoles do not exist. This is Gauss's law for magnetism.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 5.2** — Faraday's law relates changing flux to induced EMF.
+- **Topic 5.3** — Lenz's law gives the direction of the induced current.
+- **Topic 5.4** — inductance is flux per unit current.
+- **Technology** — generators, transformers, and magnetic recording all depend on flux.
+
+## Active recall
+
+<ol>
+<li>
+
+Define magnetic flux and its unit.
+
+</li>
+<li>
+
+Write the formula for uniform field and flat surface.
+
+</li>
+<li>
+
+State Gauss's law for magnetism.
+
+</li>
+<li>
+
+What three changes can alter flux?
+
+</li>
+<li>
+
+How does flux vary for a rotating loop?
+
+</li>
+</ol>
+
+## Mastery check
+
+Compute the flux through a loop in several orientations, then describe how the flux changes as the loop rotates at constant angular velocity. Sketch the flux-versus-time graph.

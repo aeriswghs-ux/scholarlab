@@ -1,0 +1,218 @@
+---
+title: "Energy of Simple Harmonic Motion"
+course: ap-physics-c-mechanics
+unit: "7"
+topics: ["7.3"]
+objectives:
+  - "Write the potential and kinetic energy of a spring oscillator."
+  - "Show that total mechanical energy is constant in SHM."
+  - "Relate speed to position using energy conservation."
+  - "Interpret energy graphs for SHM."
+prerequisites:
+  - "Spring potential energy"
+  - "Conservation of energy"
+  - "Simple harmonic motion"
+essentialQuestion: "Why does the total energy of an ideal oscillator depend on amplitude but not on time?"
+difficulty: core
+order: 39
+masteryCheck: "Use energy conservation to find speed at an arbitrary position and to relate amplitude to maximum speed."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Masses and Springs"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+In an ideal oscillator, energy alternates between spring potential and kinetic energy while the total remains constant.
+
+## Energy forms
+
+For a mass-spring system:
+
+$$
+U = \frac{1}{2}kx^2,
+\qquad
+K = \frac{1}{2}mv^2
+$$
+
+The total mechanical energy is
+
+$$
+E = \frac{1}{2}kx^2 + \frac{1}{2}mv^2
+$$
+
+At maximum displacement $x = A$, the speed is zero:
+
+$$
+E = \frac{1}{2}kA^2
+$$
+
+Since $E$ is constant, this equals the total energy at every point.
+
+## Speed at any position
+
+Set the total energy equal to the maximum potential energy:
+
+$$
+\frac{1}{2}mv^2 + \frac{1}{2}kx^2 = \frac{1}{2}kA^2
+$$
+
+$$
+v = \pm\sqrt{\frac{k}{m}(A^2 - x^2)} = \pm\omega\sqrt{A^2 - x^2}
+$$
+
+The maximum speed occurs at $x = 0$:
+
+$$
+v_{\max} = A\omega
+$$
+
+The speed is zero at the turning points $x = \pm A$.
+
+<Callout type="insight">
+The energy graph is a parabola $U = \tfrac{1}{2}kx^2$. The total energy is a horizontal line at $\tfrac{1}{2}kA^2$. The kinetic energy is the gap between the line and the parabola. Turning points occur where the line meets the parabola.
+</Callout>
+
+## Averages
+
+Over a full cycle, the average kinetic energy equals the average potential energy:
+
+$$
+\langle K\rangle = \langle U\rangle = \frac{1}{4}kA^2 = \frac{1}{2}E
+$$
+
+This equipartition-like result is useful for oscillation energetics but is not the same as thermodynamic equipartition.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 0.20 kg mass oscillates on a spring with $k = 80$ N/m and amplitude 0.050 m. Find the total energy, the maximum speed, and the speed when $x = 0.030$ m.
+
+<Solution>
+
+**Total energy:**
+
+$$
+E = \frac{1}{2}kA^2 = \frac{1}{2}(80)(0.050)^2 = 0.10\ \text{J}
+$$
+
+**Maximum speed:**
+
+$$
+\frac{1}{2}mv_{\max}^2 = E
+\quad\Longrightarrow\quad
+v_{\max} = \sqrt{\frac{2E}{m}} = \sqrt{\frac{0.20}{0.20}} = 1.0\ \text{m/s}
+$$
+
+**Speed at $x = 0.030$ m:** first find $\omega$:
+
+$$
+\omega = \sqrt{\frac{k}{m}} = \sqrt{400} = 20\ \text{rad/s}
+$$
+
+$$
+v = \omega\sqrt{A^2 - x^2}
+= 20\sqrt{(0.050)^2 - (0.030)^2}
+= 20\sqrt{0.0025 - 0.0009}
+$$
+
+$$
+= 20\sqrt{0.0016} = 20(0.040) = 0.80\ \text{m/s}
+$$
+
+As expected, the speed is less than the maximum because some energy is stored in the spring.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Where is all the energy potential in SHM?
+
+<Hint>Where is the speed zero?</Hint>
+
+<Answer>At the turning points, $x = \pm A$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Where is all the energy kinetic?
+
+<Hint>Where is the spring at natural length?</Hint>
+
+<Answer>At equilibrium, $x = 0$, where the potential energy is zero.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If the amplitude doubles while the frequency stays the same, how does the total energy change?
+
+<Hint>$E = \tfrac{1}{2}kA^2$.</Hint>
+
+<Answer>It quadruples.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Total energy depends on the phase of the oscillation.">
+It is constant in an ideal oscillator, determined by amplitude and spring constant.
+</Misconception>
+
+<Misconception claim="Kinetic and potential energy are both maximum at the same point.">
+They are complementary: one is maximum where the other is zero.
+</Misconception>
+
+<Misconception claim="Doubling amplitude doubles energy.">
+It quadruples energy, because $E \propto A^2$.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 7.2** — mass-spring frequency.
+- **Topic 7.4** — pendulum energy.
+- **Topic 7.5** — damping removes mechanical energy.
+- **Engineering** — vibration energy harvesting and shock absorbers.
+
+## Active recall
+
+<ol>
+<li>
+
+Write the potential and kinetic energy of a spring oscillator.
+
+</li>
+<li>
+
+Express total energy in terms of amplitude.
+
+</li>
+<li>
+
+Derive speed as a function of position.
+
+</li>
+<li>
+
+Where are the turning points?
+
+</li>
+<li>
+
+How does energy scale with amplitude?
+
+</li>
+</ol>
+
+## Mastery check
+
+Compute the total energy, maximum speed, and speed at a given position for a spring oscillator, and sketch the potential, kinetic, and total energy versus position.

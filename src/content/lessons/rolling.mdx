@@ -1,0 +1,214 @@
+---
+title: "Rolling"
+course: ap-physics-c-mechanics
+unit: "6"
+topics: ["6.4"]
+objectives:
+  - "Apply the rolling-without-slipping condition."
+  - "Compute total kinetic energy of a rolling object."
+  - "Derive the acceleration of a rolling object on an incline."
+  - "Compare rolling speeds of different shapes."
+prerequisites:
+  - "Rotational kinetic energy"
+  - "Rotational inertia"
+  - "Newton's second law"
+essentialQuestion: "Why does a solid sphere beat a hollow sphere down the same ramp?"
+difficulty: advanced
+order: 34
+masteryCheck: "Derive the acceleration of a rolling object on an incline and compare the motion of different shapes."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Energy Skate Park"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+A rolling object both translates and rotates, with the two motions locked together by the no-slip condition, so its energy and acceleration depend on its shape.
+
+## Rolling without slipping
+
+$$
+v_{\text{cm}} = \omega R,
+\qquad
+a_{\text{cm}} = \alpha R
+$$
+
+The contact point is instantaneously at rest. Static friction enforces this condition; without it, the object would slide.
+
+## Kinetic energy
+
+$$
+K = \frac{1}{2}mv_{\text{cm}}^2 + \frac{1}{2}I_{\text{cm}}\omega^2
+$$
+
+Using $\omega = v/R$:
+
+$$
+K = \frac{1}{2}mv^2\left(1 + \frac{I}{mR^2}\right)
+$$
+
+The factor in parentheses depends only on the shape. Define the shape factor
+
+$$
+\beta = \frac{I}{mR^2}
+$$
+
+Then $K = \tfrac{1}{2}mv^2(1 + \beta)$.
+
+| Shape | $\beta$ |
+|---|---|
+| Hoop | 1 |
+| Solid disk | 1/2 |
+| Solid sphere | 2/5 |
+| Hollow sphere | 2/3 |
+
+A hoop needs more energy for the same speed because more of its mass is far from the axis.
+
+## Rolling down an incline
+
+Energy conservation from height $h$:
+
+$$
+mgh = \frac{1}{2}mv^2(1 + \beta)
+$$
+
+$$
+v = \sqrt{\frac{2gh}{1 + \beta}}
+$$
+
+The acceleration is
+
+$$
+a = \frac{g\sin\theta}{1 + \beta}
+$$
+
+Shapes with smaller $\beta$ accelerate faster. A solid sphere ($\beta = 2/5$) beats a disk ($1/2$), which beats a hoop ($1$). Mass and radius cancel entirely — the race depends only on shape.
+
+<Callout type="insight">
+A block sliding without friction has $\beta = 0$ and accelerates at $g\sin\theta$. Rolling is slower because some gravitational energy goes into rotation rather than translation.
+</Callout>
+
+## Friction's role
+
+Static friction does no work at the contact point because that point is instantaneously at rest. It is still necessary to provide the torque that makes the object rotate. If the surface is frictionless, the object slides without rolling.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A solid sphere rolls from rest down a 1.0 m high incline. Find its speed at the bottom and its acceleration if the incline is at $30^\circ$.
+
+<Solution>
+
+For a solid sphere, $\beta = 2/5$.
+
+**Speed:**
+
+$$
+v = \sqrt{\frac{2gh}{1 + \beta}}
+= \sqrt{\frac{2(9.8)(1.0)}{1.4}}
+= \sqrt{14} \approx 3.74\ \text{m/s}
+$$
+
+**Acceleration:**
+
+$$
+a = \frac{g\sin 30^\circ}{1.4}
+= \frac{4.9}{1.4} = 3.5\ \text{m/s}^2
+$$
+
+A frictionless block would accelerate at 4.9 m/s² and reach $\sqrt{19.6} \approx 4.4$ m/s. The sphere is slower because energy is shared with rotation.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A hoop and a disk of the same mass and radius roll down the same ramp. Which arrives first?
+
+<Hint>Compare their $\beta$ values.</Hint>
+
+<Answer>The disk, because $\beta = 1/2$ is less than the hoop's $\beta = 1$, so it accelerates faster.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What fraction of a rolling disk's kinetic energy is rotational?
+
+<Hint>Compare $\tfrac{1}{2}I\omega^2$ with the total.</Hint>
+
+<Answer>For a disk, rotational energy is $\tfrac{1}{4}mv^2$ out of a total $\tfrac{3}{4}mv^2$, so one third.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is static friction necessary for rolling?
+
+<Hint>What would happen on a frictionless surface?</Hint>
+
+<Answer>Static friction provides the torque that spins the object. Without it, the object would slide without rotating.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Rolling objects have only translational kinetic energy.">
+They have both translational and rotational kinetic energy.
+</Misconception>
+
+<Misconception claim="Heavier objects roll faster down a ramp.">
+Mass and radius cancel; only the shape factor matters (ignoring air resistance and deformation).
+</Misconception>
+
+<Misconception claim="Static friction does negative work on a rolling object.">
+At the contact point, the instantaneous velocity is zero, so static friction does no work. It redirects energy into rotation.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 6.1** — rotational kinetic energy.
+- **Topic 6.2** — angular momentum of rolling objects.
+- **Topic 5.6** — torque and angular acceleration.
+- **Engineering** — wheels, bearings, and vehicle dynamics.
+
+## Active recall
+
+<ol>
+<li>
+
+State the rolling-without-slipping condition.
+
+</li>
+<li>
+
+Write the total kinetic energy of a rolling object.
+
+</li>
+<li>
+
+Derive the acceleration down an incline.
+
+</li>
+<li>
+
+Which shape wins a rolling race, and why?
+
+</li>
+<li>
+
+What role does static friction play?
+
+</li>
+</ol>
+
+## Mastery check
+
+Derive the speed and acceleration of a rolling object on an incline, compare two shapes, and verify the result with energy conservation.

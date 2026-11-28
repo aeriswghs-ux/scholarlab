@@ -1,0 +1,200 @@
+---
+title: "Newton's First Law"
+course: ap-physics-c-mechanics
+unit: "2"
+topics: ["2.4"]
+objectives:
+  - "State Newton's first law and define inertia."
+  - "Identify when an object is in translational equilibrium."
+  - "Distinguish static from dynamic equilibrium."
+  - "Explain why the first law defines inertial frames."
+prerequisites:
+  - "Forces and free-body diagrams"
+  - "Vector addition"
+essentialQuestion: "Why did it take until Newton to realize that constant motion needs no cause?"
+difficulty: introductory
+order: 9
+masteryCheck: "Analyze an object in equilibrium with three or more forces, and explain the role of inertia in a familiar situation."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Forces and Motion: Basics"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+An object maintains its velocity — including zero velocity — unless a net external force acts on it.
+
+## The law
+
+$$
+\text{If } \vec{F}_{\text{net}} = 0, \text{ then } \vec{v} = \text{constant}
+$$
+
+This includes the case $\vec{v} = 0$. The law has two parts:
+
+1. **Inertia:** objects resist changes in motion. Mass is the measure of inertia.
+2. **Equilibrium:** zero net force means constant velocity, not necessarily rest.
+
+Before Newton, the prevailing view was that motion requires a force to sustain it. The first law corrects this: uniform motion is the natural state, and friction is the force that makes everyday objects slow down.
+
+<Callout type="insight">
+"Constant velocity" includes rest. A book on a table and a spaceship cruising at 10 km/s are both in equilibrium. The difference is only the choice of reference frame.
+</Callout>
+
+## Equilibrium
+
+An object is in **translational equilibrium** when
+
+$$
+\sum \vec{F} = 0
+$$
+
+In components:
+
+$$
+\sum F_x = 0,
+\qquad
+\sum F_y = 0
+$$
+
+- **Static equilibrium:** the object is at rest.
+- **Dynamic equilibrium:** the object moves with constant velocity.
+
+The analysis is identical; only the value of $\vec{v}$ differs.
+
+## Problem strategy
+
+1. Draw a free-body diagram.
+2. Choose axes.
+3. Write $\sum F_x = 0$ and $\sum F_y = 0$.
+4. Solve for unknowns.
+5. Check that the number of equations matches the number of unknowns.
+
+For three forces in equilibrium, the vectors form a closed triangle. This geometric view can replace algebra when the angles are simple.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 20 N sign hangs from two ropes that each make a $30^\circ$ angle with the horizontal. Find the tension in each rope.
+
+<Solution>
+
+By symmetry, the tensions are equal. Let $T$ be the tension in each rope.
+
+**Vertical equilibrium:** each rope contributes $T\sin 30^\circ$ upward:
+
+$$
+2T\sin 30^\circ - 20 = 0
+$$
+
+$$
+2T(0.5) = 20
+\quad\Longrightarrow\quad
+T = 20\ \text{N}
+$$
+
+**Horizontal equilibrium:** the horizontal components are equal and opposite:
+
+$$
+T\cos 30^\circ - T\cos 30^\circ = 0
+$$
+
+which is satisfied automatically.
+
+Each rope carries 20 N. Note that the tension is greater than half the weight because the ropes pull partly horizontally.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A puck slides across frictionless ice at constant speed. What is the net force?
+
+<Hint>Apply the first law.</Hint>
+
+<Answer>Zero. Constant velocity means zero net force.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why do passengers lurch forward when a bus brakes?
+
+<Hint>What happens to their motion while the bus slows?</Hint>
+
+<Answer>Inertia: the passengers continue moving forward at the bus's original speed while the bus decelerates beneath them. In the bus frame, a fictitious forward force appears.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A 10 N block hangs from a single vertical rope. What is the tension?
+
+<Hint>Vertical equilibrium.</Hint>
+
+<Answer>10 N upward.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="An object at rest has no forces acting on it.">
+It has zero *net* force. Individual forces can be large and balanced.
+</Misconception>
+
+<Misconception claim="A moving object must have a net force in its direction of motion.">
+Constant velocity requires zero net force. A forward force is needed only to balance friction or to accelerate.
+</Misconception>
+
+<Misconception claim="Inertia depends on velocity.">
+Mass measures inertia; it does not depend on speed (in the nonrelativistic limit).
+</Misconception>
+
+## Applications and connections
+
+- **Topic 1.4** — inertial frames are defined by the first law.
+- **Topic 2.5** — the second law extends this to nonzero net force.
+- **Topic 5.5** — rotational equilibrium is the angular analogue.
+- **Safety** — seat belts and airbags are inertia-management devices.
+
+## Active recall
+
+<ol>
+<li>
+
+State Newton's first law.
+
+</li>
+<li>
+
+Define inertia and its measure.
+
+</li>
+<li>
+
+Distinguish static and dynamic equilibrium.
+
+</li>
+<li>
+
+What are the equilibrium conditions in components?
+
+</li>
+<li>
+
+How does the first law define an inertial frame?
+
+</li>
+</ol>
+
+## Mastery check
+
+Analyze an object held in equilibrium by three non-collinear forces, solve for an unknown tension or angle, and explain how inertia accounts for a familiar experience such as a sudden stop.

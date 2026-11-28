@@ -1,0 +1,199 @@
+---
+title: "Translational Kinetic Energy"
+course: ap-physics-c-mechanics
+unit: "3"
+topics: ["3.1"]
+objectives:
+  - "Define translational kinetic energy and compute it for moving objects."
+  - "Relate kinetic energy to momentum."
+  - "State the work–energy theorem."
+  - "Explain why kinetic energy depends on the square of speed."
+prerequisites:
+  - "Newton's second law"
+  - "Kinematics"
+  - "Work (preview)"
+essentialQuestion: "Why does doubling a car's speed quadruple its braking distance?"
+difficulty: introductory
+order: 16
+masteryCheck: "Compute kinetic energy and use the work–energy theorem to relate net work to speed change."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Energy Skate Park"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Translational kinetic energy is the energy of motion, $\tfrac{1}{2}mv^2$, and the net work done on an object equals its change in kinetic energy.
+
+## Definition
+
+$$
+K = \frac{1}{2}mv^2
+$$
+
+Kinetic energy is a scalar, always nonnegative, measured in joules (J). A 2 kg object moving at 3 m/s has
+
+$$
+K = \frac{1}{2}(2)(9) = 9\ \text{J}
+$$
+
+Because $v$ is squared, kinetic energy grows rapidly with speed. Doubling the speed quadruples the kinetic energy.
+
+## Kinetic energy and momentum
+
+Momentum is $\vec{p} = m\vec{v}$. Eliminating $v$ gives
+
+$$
+K = \frac{p^2}{2m}
+$$
+
+This form is useful when momentum is known, as in collisions. Two objects with the same momentum have kinetic energies inversely proportional to their masses: the lighter object carries more kinetic energy.
+
+<Callout type="insight">
+Momentum is a vector and is conserved in collisions; kinetic energy is a scalar and is *not* generally conserved. In an inelastic collision, momentum is conserved while kinetic energy is converted to heat, sound, and deformation.
+</Callout>
+
+## Work–energy theorem
+
+The net work done on an object equals its change in kinetic energy:
+
+$$
+W_{\text{net}} = \Delta K = \frac{1}{2}mv_f^2 - \frac{1}{2}mv_i^2
+$$
+
+This follows from Newton's second law and the definition of work. It is a scalar equation, often simpler than tracking vectors.
+
+For a constant net force over a displacement $d$ along the force:
+
+$$
+F_{\text{net}}d = \frac{1}{2}mv_f^2 - \frac{1}{2}mv_i^2
+$$
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 1,000 kg car traveling at 20 m/s brakes to rest with a constant friction force of 5,000 N. Find its initial kinetic energy and the stopping distance. Then find the stopping distance from 40 m/s.
+
+<Solution>
+
+**Initial kinetic energy:**
+
+$$
+K_i = \frac{1}{2}(1000)(20)^2 = 2.0\times10^5\ \text{J}
+$$
+
+**Stopping distance:** the net work is $-fd$, so
+
+$$
+-fd = 0 - K_i
+\quad\Longrightarrow\quad
+d = \frac{K_i}{f} = \frac{2.0\times10^5}{5000} = 40\ \text{m}
+$$
+
+**From 40 m/s:** the kinetic energy is four times larger:
+
+$$
+K_i = \frac{1}{2}(1000)(40)^2 = 8.0\times10^5\ \text{J}
+$$
+
+$$
+d = \frac{8.0\times10^5}{5000} = 160\ \text{m}
+$$
+
+Doubling the speed quadruples the stopping distance. This is the physics behind speed limits.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A 0.50 kg ball moves at 4.0 m/s. What is its kinetic energy?
+
+<Hint>Use $K = \tfrac{1}{2}mv^2$.</Hint>
+
+<Answer>$K = 0.5(0.50)(16) = 4.0$ J.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Two objects have the same momentum. Which has more kinetic energy, the lighter or the heavier?
+
+<Hint>Use $K = p^2/(2m)$.</Hint>
+
+<Answer>The lighter object, because kinetic energy is inversely proportional to mass for fixed momentum.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A net force does negative work on a moving object. What happens to its speed?
+
+<Hint>Use the work–energy theorem.</Hint>
+
+<Answer>The kinetic energy decreases, so the speed decreases. The force opposes the motion.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Kinetic energy is a vector.">
+It is a scalar. Direction matters only through the speed, which is the magnitude of velocity.
+</Misconception>
+
+<Misconception claim="An object at rest has negative kinetic energy.">
+Kinetic energy is always nonnegative. At rest, it is zero.
+</Misconception>
+
+<Misconception claim="Doubling speed doubles kinetic energy.">
+It quadruples it, because $K \propto v^2$.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 3.2** — work is the transfer of energy.
+- **Topic 3.3** — conservation of mechanical energy.
+- **Topic 4.4** — kinetic energy in collisions.
+- **Safety** — stopping distance and crash severity scale with $v^2$.
+
+## Active recall
+
+<ol>
+<li>
+
+Define translational kinetic energy.
+
+</li>
+<li>
+
+Relate kinetic energy and momentum.
+
+</li>
+<li>
+
+State the work–energy theorem.
+
+</li>
+<li>
+
+Why does doubling speed quadruple braking distance?
+
+</li>
+<li>
+
+Is kinetic energy conserved in an inelastic collision?
+
+</li>
+</ol>
+
+## Mastery check
+
+Use the work–energy theorem to compute the stopping distance of a vehicle and the speed change produced by a given net work, and explain the scaling with speed.

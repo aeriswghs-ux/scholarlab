@@ -1,0 +1,203 @@
+---
+title: "Magnetic Force on a Current-Carrying Wire"
+course: ap-physics-c-em
+unit: "4"
+topics: ["4.2"]
+objectives:
+  - "Derive the force on a current-carrying wire from the force on individual charges."
+  - "Apply the magnetic force formula to straight and curved wires."
+  - "Determine force direction with the right-hand rule."
+  - "Compute the force between parallel current-carrying wires."
+prerequisites:
+  - "Magnetic force on moving charges"
+  - "Electric current"
+essentialQuestion: "Why do two parallel wires carrying current in the same direction attract each other?"
+difficulty: core
+order: 16
+masteryCheck: "Compute the magnitude and direction of the magnetic force on a straight wire and on a segment of a current loop, and analyze the force between two parallel wires."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "PhET — Magnets and Electromagnets"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+A current is a stream of moving charges, so a magnetic field exerts a force on the wire equal to the sum of the forces on all the charges drifting inside it.
+
+## From charges to wire
+
+For a wire of length $L$, cross-sectional area $A$, carrier density $n$, and drift velocity $\vec{v}_d$, the total force is the force on each carrier times the number of carriers:
+
+$$
+\vec{F} = (nAL)(q\vec{v}_d\times\vec{B})
+$$
+
+Since $I = nqAv_d$ and the direction of conventional current is the direction of $\vec{v}_d$ for positive carriers:
+
+$$
+\vec{F} = I\vec{L}\times\vec{B}
+$$
+
+where $\vec{L}$ points along the current. The magnitude is
+
+$$
+F = ILB\sin\theta
+$$
+
+with $\theta$ the angle between the wire and the field.
+
+## Direction
+
+Use the right-hand rule with the current direction in place of velocity:
+
+1. Fingers along the current.
+2. Curl toward $\vec{B}$.
+3. Thumb gives the force.
+
+For a wire carrying current to the right in a field pointing into the page, the force is upward. Reverse the current and the force reverses; reverse the field and the force reverses.
+
+## Curved wires
+
+For a curved wire, integrate:
+
+$$
+\vec{F} = \int I\,d\vec{l}\times\vec{B}
+$$
+
+In a uniform field, the net force on a current-carrying segment depends only on the vector from its start to its end:
+
+$$
+\vec{F} = I(\vec{L}_{\text{end}} - \vec{L}_{\text{start}})\times\vec{B}
+$$
+
+For a closed loop in a uniform field, the net force is zero. The loop may still experience a torque — this is the basis of the electric motor (topic 4.3 and beyond).
+
+## Parallel wires
+
+Two long parallel wires separated by distance $d$, carrying currents $I_1$ and $I_2$, each sits in the other's magnetic field. The field from wire 1 at wire 2 is
+
+$$
+B_1 = \frac{\mu_0 I_1}{2\pi d}
+$$
+
+so the force per unit length on wire 2 is
+
+$$
+\frac{F}{L} = I_2 B_1 = \frac{\mu_0 I_1 I_2}{2\pi d}
+$$
+
+- Currents in the **same** direction attract.
+- Currents in **opposite** directions repel.
+
+The result is a consequence of the right-hand rule applied twice, and it is the historical basis for the definition of the ampere.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 0.20 m wire carries 3.0 A horizontally to the right through a uniform magnetic field of 0.40 T pointing into the page. Find the magnitude and direction of the force.
+
+<Solution>
+
+The wire is perpendicular to the field, so $\sin\theta = 1$:
+
+$$
+F = ILB = (3.0)(0.20)(0.40) = 0.24\ \text{N}
+$$
+
+Direction: current to the right, field into the page. By the right-hand rule, the force is upward (toward the top of the page).
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A wire carries current north in a magnetic field pointing east. Which way is the force?
+
+<Hint>Right-hand rule: north × east.</Hint>
+
+<Answer>North × east points downward (into the ground).</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A wire is parallel to the magnetic field. What is the force?
+
+<Hint>Evaluate $\sin\theta$.</Hint>
+
+<Answer>Zero, because $\sin 0 = 0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Two parallel wires carry current in opposite directions. Do they attract or repel?
+
+<Hint>Apply the right-hand rule twice.</Hint>
+
+<Answer>They repel. Opposite currents produce forces that push the wires apart.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The force is along the wire.">
+It is perpendicular to both the wire and the field.
+</Misconception>
+
+<Misconception claim="A current loop in a uniform field feels a net force.">
+The net force is zero; the loop may feel a torque. A net force requires a nonuniform field or an open path.
+</Misconception>
+
+<Misconception claim="Parallel currents repel.">
+Currents in the same direction attract; opposite currents repel. This is the reverse of the electrostatic intuition for like charges, because the moving charges create fields that act on each other.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 4.3** — current loops and magnetic torque.
+- **Topic 4.5** — Ampère's law gives the field of a long wire.
+- **Topic 5.2** — motional EMF in a moving wire.
+- **Technology** — motors, loudspeakers, and maglev trains use forces on currents.
+
+## Active recall
+
+<ol>
+<li>
+
+Derive $\vec{F} = I\vec{L}\times\vec{B}$ from the force on a moving charge.
+
+</li>
+<li>
+
+State the magnitude formula and when it is maximum.
+
+</li>
+<li>
+
+How do you find the direction of the force?
+
+</li>
+<li>
+
+What is the net force on a closed loop in a uniform field?
+
+</li>
+<li>
+
+Do parallel currents attract or repel?
+
+</li>
+</ol>
+
+## Mastery check
+
+Compute the force on a straight wire and on each side of a rectangular current loop in a uniform field. Determine the net force and the direction of the torque, and analyze the force between two parallel wires.

@@ -1,0 +1,200 @@
+---
+title: "Connecting Linear and Rotational Motion"
+course: ap-physics-c-mechanics
+unit: "5"
+topics: ["5.2"]
+objectives:
+  - "Relate arc length, tangential speed, and tangential acceleration to angular quantities."
+  - "Analyze rolling without slipping."
+  - "Solve problems involving pulleys, belts, and gears."
+  - "Distinguish tangential from centripetal acceleration."
+prerequisites:
+  - "Rotational kinematics"
+  - "Uniform circular motion"
+  - "Newton's second law"
+essentialQuestion: "How can a bicycle's pedals and wheels have different angular speeds but the same linear speed at the rim?"
+difficulty: core
+order: 26
+masteryCheck: "Solve rolling and connected-rotation problems, converting correctly between angular and linear quantities."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Ladybug Revolution"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Every rotational quantity has a linear counterpart scaled by the radius, and constraints such as rolling or belts link the motions of different parts.
+
+## The bridge equations
+
+For a point at radius $r$ from the axis:
+
+$$
+s = r\theta,
+\qquad
+v = r\omega,
+\qquad
+a_t = r\alpha
+$$
+
+The tangential acceleration changes the speed; the centripetal acceleration
+
+$$
+a_c = \frac{v^2}{r} = \omega^2 r
+$$
+
+changes the direction. A point on a rotating body generally has both.
+
+<Callout type="insight">
+All points on a rigid body share the same $\theta$, $\omega$, and $\alpha$. Their linear speeds differ in proportion to their distance from the axis. This is why the outer edge of a record spins faster than the label.
+</Callout>
+
+## Rolling without slipping
+
+A wheel rolling without slipping has its contact point instantaneously at rest. The center-of-mass speed and angular speed are related by
+
+$$
+v_{\text{cm}} = \omega R
+$$
+
+and the acceleration by
+
+$$
+a_{\text{cm}} = \alpha R
+$$
+
+The contact point is the instantaneous axis of rotation, which is why the top of the wheel moves at $2v_{\text{cm}}$ relative to the ground: it is $2R$ from the contact point.
+
+Rolling without slipping requires static friction. Without friction, the wheel would slide rather than roll.
+
+## Belts, gears, and pulleys
+
+- **Belt or chain:** the linear speed at the rim is the same for both pulleys, so
+
+$$
+\omega_1 r_1 = \omega_2 r_2
+$$
+
+- **Meshing gears:** the tangential speeds at the contact point match, giving the same relation.
+- **Two pulleys on the same axle:** they share the same angular velocity, but their rim speeds differ.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A bicycle wheel of radius 0.35 m rolls without slipping at 7.0 m/s. Find its angular speed and the speed of the top of the wheel relative to the ground. If the wheel accelerates at 1.4 m/s², find its angular acceleration.
+
+<Solution>
+
+**Angular speed:**
+
+$$
+\omega = \frac{v}{R} = \frac{7.0}{0.35} = 20\ \text{rad/s}
+$$
+
+**Top of the wheel:** relative to the center it moves at $v = 7.0$ m/s forward; the center itself moves at 7.0 m/s. So the top moves at
+
+$$
+v_{\text{top}} = 2v_{\text{cm}} = 14\ \text{m/s}
+$$
+
+**Angular acceleration:**
+
+$$
+\alpha = \frac{a}{R} = \frac{1.4}{0.35} = 4.0\ \text{rad/s}^2
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A wheel of radius 0.20 m rotates at 10 rad/s. What is the linear speed at the rim?
+
+<Hint>Use $v = \omega r$.</Hint>
+
+<Answer>$v = (10)(0.20) = 2.0$ m/s.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Two pulleys connected by a belt have radii 0.10 m and 0.30 m. If the small one turns at 60 rpm, what is the large one's angular speed?
+
+<Hint>The rim speeds are equal.</Hint>
+
+<Answer>$60(0.10) = \omega_2(0.30)$, so $\omega_2 = 20$ rpm.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does the bottom of a rolling wheel have zero instantaneous speed?
+
+<Hint>What is rolling without slipping?</Hint>
+
+<Answer>Rolling without slipping means the contact point is instantaneously at rest relative to the ground. The rotation and translation velocities cancel there.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="All points on a rotating body have the same linear speed.">
+They share angular speed, but linear speed depends on radius.
+</Misconception>
+
+<Misconception claim="Rolling requires friction to keep moving.">
+Rolling without slipping requires static friction to prevent slipping, but once rolling steadily on a level surface, no friction is needed to maintain constant speed (ignoring deformation losses).
+</Misconception>
+
+<Misconception claim="The top of a rolling wheel moves at the same speed as the center.">
+It moves at twice the center's speed relative to the ground.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 5.1** — rotational kinematics.
+- **Topic 6.4** — rolling energy and dynamics.
+- **Topic 5.6** — torque and angular acceleration.
+- **Engineering** — gears, bicycles, and conveyor systems.
+
+## Active recall
+
+<ol>
+<li>
+
+Write the three bridge equations.
+
+</li>
+<li>
+
+What is the condition for rolling without slipping?
+
+</li>
+<li>
+
+Why does the top of a rolling wheel move at $2v$?
+
+</li>
+<li>
+
+How do belt-connected pulleys relate angular speeds?
+
+</li>
+<li>
+
+Distinguish tangential and centripetal acceleration.
+
+</li>
+</ol>
+
+## Mastery check
+
+Analyze a rolling wheel and a belt-connected pulley system, computing angular speeds, linear speeds at specified points, and accelerations.

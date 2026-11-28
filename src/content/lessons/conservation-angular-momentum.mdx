@@ -1,0 +1,201 @@
+---
+title: "Conservation of Angular Momentum"
+course: ap-physics-c-mechanics
+unit: "6"
+topics: ["6.3"]
+objectives:
+  - "State the condition for conservation of angular momentum."
+  - "Apply conservation to changing-inertia systems and collisions."
+  - "Analyze rotational collisions and orbital motion."
+  - "Explain the role of internal torques."
+prerequisites:
+  - "Angular momentum"
+  - "Angular impulse"
+  - "Rotational inertia"
+essentialQuestion: "Why does a collapsing cloud spin faster as it shrinks, and why does Earth's day lengthen when the Moon pulls on the tides?"
+difficulty: advanced
+order: 33
+masteryCheck: "Solve conservation-of-angular-momentum problems for changing inertia and rotational collisions."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Ladybug Revolution"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+If no net external torque acts about an axis, the total angular momentum about that axis is constant.
+
+## The condition
+
+$$
+\tau_{\text{net, ext}} = 0
+\quad\Longrightarrow\quad
+L_i = L_f
+$$
+
+Internal torques — between parts of a system, or between colliding bodies — cancel in pairs and cannot change total angular momentum. They can transfer angular momentum from one part to another.
+
+<Callout type="insight">
+Angular momentum conservation is a vector law, but it is often applied about a single axis. A system can conserve angular momentum about a vertical axis while gravity exerts a torque about a horizontal axis. Look at one axis at a time.
+</Callout>
+
+## Changing rotational inertia
+
+For a body whose shape changes:
+
+$$
+I_i\omega_i = I_f\omega_f
+$$
+
+If $I$ decreases, $\omega$ increases. Examples:
+
+- A skater pulling in her arms.
+- A diver tucking during a somersault.
+- A collapsing protostar spinning up as it shrinks.
+- A figure skater extending a leg to slow down.
+
+## Rotational collisions
+
+For two bodies that collide and stick, angular momentum about the collision axis is conserved:
+
+$$
+I_1\omega_1 + I_2\omega_2 = (I_1 + I_2)\omega_f
+$$
+
+For a particle striking and sticking to a rotating disk, the initial angular momentum of the particle about the axis is $mvr_\perp$, where $r_\perp$ is the perpendicular distance from the axis to the particle's velocity line.
+
+## Orbital motion
+
+For a satellite or planet, angular momentum about the central body is
+
+$$
+L = mrv_\perp
+$$
+
+If no external torque acts, $L$ is constant. A planet at perihelion (closer) moves faster than at aphelion (farther), which is one form of Kepler's second law.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A solid disk of mass 2.0 kg and radius 0.50 m rotates at 10 rad/s about its center. A 0.50 kg lump of clay is dropped onto the rim and sticks. Find the new angular speed.
+
+<Solution>
+
+**Initial angular momentum:** the disk's,
+
+$$
+I_d = \frac{1}{2}(2.0)(0.50)^2 = 0.25\ \text{kg·m}^2
+$$
+
+$$
+L_i = I_d\omega_i = (0.25)(10) = 2.5\ \text{kg·m}^2/\text{s}
+$$
+
+**Final inertia:** the clay at the rim adds $mR^2$:
+
+$$
+I_f = 0.25 + (0.50)(0.50)^2 = 0.25 + 0.125 = 0.375\ \text{kg·m}^2
+$$
+
+**Final angular speed:**
+
+$$
+\omega_f = \frac{L_i}{I_f} = \frac{2.5}{0.375} \approx 6.67\ \text{rad/s}
+$$
+
+The disk slows because the clay increases the rotational inertia. Angular momentum is conserved; kinetic energy is not — the collision is inelastic.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A skater with $I = 5.0$ kg·m² spinning at 3.0 rad/s pulls in her arms to $I = 2.0$ kg·m². What is her new angular speed?
+
+<Hint>Use $I_i\omega_i = I_f\omega_f$.</Hint>
+
+<Answer>$\omega_f = (5.0)(3.0)/2.0 = 7.5$ rad/s.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A planet moves from a far point to a near point in its orbit. What happens to its speed?
+
+<Hint>Angular momentum about the Sun is conserved.</Hint>
+
+<Answer>It speeds up, because $r$ decreases and $L = mrv_\perp$ is constant.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Is kinetic energy conserved when a skater pulls in her arms?
+
+<Hint>What happens to $I$ and $\omega$, and how does $K$ depend on them?</Hint>
+
+<Answer>No. $K = L^2/(2I)$, so as $I$ decreases, $K$ increases. The skater does work pulling her arms inward.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Angular momentum is always conserved.">
+Only when the net external torque about the chosen axis is zero.
+</Misconception>
+
+<Misconception claim="Kinetic energy is conserved when angular momentum is conserved.">
+Not generally. Changing $I$ changes $K$ even with $L$ fixed, because $K = L^2/(2I)$.
+</Misconception>
+
+<Misconception claim="Internal torques can change total angular momentum.">
+They cancel in pairs. They can redistribute angular momentum within the system but not change the total.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 6.2** — angular momentum and impulse.
+- **Topic 6.5** — Kepler's laws and orbital motion.
+- **Topic 6.6** — escape and orbital energy.
+- **Astronomy** — star formation, pulsars, and galactic dynamics.
+
+## Active recall
+
+<ol>
+<li>
+
+State the condition for angular momentum conservation.
+
+</li>
+<li>
+
+How does a skater change her spin rate?
+
+</li>
+<li>
+
+How do you handle a rotational collision?
+
+</li>
+<li>
+
+Why does a planet speed up near the Sun?
+
+</li>
+<li>
+
+Is kinetic energy conserved when $I$ changes?
+
+</li>
+</ol>
+
+## Mastery check
+
+Solve a changing-inertia problem and a rotational collision, compute the final angular speed, and explain why kinetic energy changes while angular momentum is conserved.

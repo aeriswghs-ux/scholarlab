@@ -1,0 +1,218 @@
+---
+title: "Describing Oscillations"
+course: ap-physics-c-mechanics
+unit: "7"
+topics: ["7.1"]
+objectives:
+  - "Define amplitude, period, frequency, and angular frequency."
+  - "Describe simple harmonic motion with sinusoidal functions."
+  - "Relate the defining condition for SHM to the motion."
+  - "Interpret position, velocity, and acceleration graphs."
+prerequisites:
+  - "Circular motion"
+  - "Spring forces"
+  - "Trigonometric functions"
+essentialQuestion: "What makes an oscillation 'simple harmonic' rather than just periodic?"
+difficulty: core
+order: 37
+masteryCheck: "Identify SHM from a force or acceleration law, and write and interpret the position, velocity, and acceleration functions."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Masses and Springs"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Simple harmonic motion is oscillation with a restoring force proportional to displacement, which produces sinusoidal motion with a characteristic frequency.
+
+## Vocabulary
+
+- **Amplitude** $A$: maximum displacement from equilibrium.
+- **Period** $T$: time for one complete cycle.
+- **Frequency** $f = 1/T$: cycles per second (hertz).
+- **Angular frequency** $\omega = 2\pi f = 2\pi/T$: radians per second.
+
+## The defining condition
+
+SHM occurs when the acceleration is proportional to displacement and opposite in direction:
+
+$$
+a = -\omega^2 x
+$$
+
+Equivalently, the restoring force is
+
+$$
+F = -kx
+$$
+
+with $\omega^2 = k/m$. Any system with a linear restoring force undergoes SHM for small displacements.
+
+The solution is
+
+$$
+x(t) = A\cos(\omega t + \phi)
+$$
+
+where $\phi$ is the phase constant, determined by initial conditions.
+
+<Callout type="insight">
+"Simple harmonic" means the restoring force is linear in displacement. A pendulum is only approximately simple harmonic, and only for small angles. Large-amplitude oscillations are periodic but not sinusoidal.
+</Callout>
+
+## Velocity and acceleration
+
+Differentiate:
+
+$$
+v(t) = -A\omega\sin(\omega t + \phi)
+$$
+
+$$
+a(t) = -A\omega^2\cos(\omega t + \phi) = -\omega^2 x(t)
+$$
+
+Key relations:
+
+- At maximum displacement ($x = \pm A$), $v = 0$ and $|a|$ is maximum.
+- At equilibrium ($x = 0$), $|v|$ is maximum and $a = 0$.
+- Velocity leads position by a quarter cycle; acceleration is opposite position.
+
+## Graphs
+
+Plotting $x$, $v$, and $a$ versus time shows three sinusoids with the same frequency but different phases and amplitudes:
+
+- $x$ and $a$ are $180^\circ$ out of phase.
+- $v$ is $90^\circ$ out of phase with both.
+
+The maximum speed is $v_{\max} = A\omega$, and the maximum acceleration is $a_{\max} = A\omega^2$.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** An object oscillates with $x(t) = 0.10\cos(4\pi t)$ m. Find the amplitude, period, frequency, maximum speed, and maximum acceleration.
+
+<Solution>
+
+**Amplitude:** $A = 0.10$ m.
+
+**Angular frequency:** $\omega = 4\pi$ rad/s.
+
+**Period:**
+
+$$
+T = \frac{2\pi}{\omega} = \frac{2\pi}{4\pi} = 0.50\ \text{s}
+$$
+
+**Frequency:**
+
+$$
+f = \frac{1}{T} = 2.0\ \text{Hz}
+$$
+
+**Maximum speed:**
+
+$$
+v_{\max} = A\omega = (0.10)(4\pi) \approx 1.26\ \text{m/s}
+$$
+
+**Maximum acceleration:**
+
+$$
+a_{\max} = A\omega^2 = (0.10)(16\pi^2) \approx 15.8\ \text{m/s}^2
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+An oscillation has period 0.20 s. What is its frequency?
+
+<Hint>$f = 1/T$.</Hint>
+
+<Answer>$f = 5.0$ Hz.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+At what point in SHM is the speed maximum?
+
+<Hint>Where is the acceleration zero?</Hint>
+
+<Answer>At equilibrium ($x = 0$), where the restoring force and acceleration are zero.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Is every periodic motion simple harmonic?
+
+<Hint>What is the defining condition?</Hint>
+
+<Answer>No. Only motion with a linear restoring force is SHM. A pendulum at large angles is periodic but not simple harmonic.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Amplitude and displacement are the same.">
+Amplitude is the maximum displacement, a constant for a given oscillation. Displacement varies with time.
+</Misconception>
+
+<Misconception claim="Frequency and angular frequency are the same.">
+They differ by a factor of $2\pi$: $\omega = 2\pi f$.
+</Misconception>
+
+<Misconception claim="Velocity is maximum where acceleration is maximum.">
+They are out of phase. Velocity is maximum at equilibrium, where acceleration is zero.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 7.2** — spring-mass SHM.
+- **Topic 7.3** — energy in SHM.
+- **Topic 7.4** — pendulum SHM.
+- **Topic 7.5** — damping and resonance.
+
+## Active recall
+
+<ol>
+<li>
+
+Define amplitude, period, frequency, and angular frequency.
+
+</li>
+<li>
+
+State the defining condition for SHM.
+
+</li>
+<li>
+
+Write $x(t)$, $v(t)$, and $a(t)$ for SHM.
+
+</li>
+<li>
+
+Where are speed and acceleration maximum?
+
+</li>
+<li>
+
+Why is a pendulum only approximately simple harmonic?
+
+</li>
+</ol>
+
+## Mastery check
+
+Given a position function, identify the amplitude, period, and frequency, and derive the velocity and acceleration functions. Sketch all three graphs and label their extrema.

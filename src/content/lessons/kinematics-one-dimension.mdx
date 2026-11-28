@@ -1,0 +1,214 @@
+---
+title: "Kinematics: Motion in One Dimension"
+course: ap-physics-c-mechanics
+unit: "1"
+topics: ["1.1"]
+objectives:
+  - "Distinguish position, displacement, distance, velocity, and acceleration."
+  - "Use derivatives and integrals to move among kinematic quantities."
+  - "Apply the constant-acceleration equations and identify when they do not apply."
+  - "Interpret and sketch motion graphs."
+prerequisites:
+  - "Derivatives and integrals of polynomials"
+  - "Sign conventions and coordinate systems"
+essentialQuestion: "If velocity is the slope of position and acceleration is the slope of velocity, what does the area under a graph tell you?"
+difficulty: core
+order: 1
+masteryCheck: "Given any one of position, velocity, or acceleration as a function of time, produce the other two, and solve a free-fall problem with correct signs."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Moving Man simulation"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Kinematics is the calculus of motion: position, velocity, and acceleration are related by differentiation and integration, and graphs encode those relationships geometrically.
+
+## Definitions
+
+- **Position** $x(t)$: where an object is, relative to a chosen origin.
+- **Displacement** $\Delta x = x_f - x_i$: change in position. It is a vector (signed in 1D).
+- **Distance**: total path length traveled, always nonnegative.
+- **Average velocity**: $\bar{v} = \Delta x/\Delta t$.
+- **Instantaneous velocity**: $v = dx/dt$.
+- **Average acceleration**: $\bar{a} = \Delta v/\Delta t$.
+- **Instantaneous acceleration**: $a = dv/dt = d^2x/dt^2$.
+
+Displacement and distance differ whenever the object reverses direction. A runner who goes 100 m out and 100 m back has zero displacement but 200 m distance.
+
+## Calculus relations
+
+$$
+v = \frac{dx}{dt},
+\qquad
+a = \frac{dv}{dt},
+\qquad
+x(t) = x_0 + \int_0^t v(t')\,dt',
+\qquad
+v(t) = v_0 + \int_0^t a(t')\,dt'
+$$
+
+The integral relations require an initial condition. Without $x_0$ or $v_0$, the motion is not fully determined.
+
+<Callout type="insight">
+The area under a velocity–time graph is displacement, and the area under an acceleration–time graph is change in velocity. The slope of position–time is velocity, and the slope of velocity–time is acceleration. Every kinematics graph question is one of these four facts.
+</Callout>
+
+## Constant acceleration
+
+When $a$ is constant, the calculus integrates to the standard equations:
+
+$$
+v = v_0 + at
+$$
+
+$$
+x = x_0 + v_0 t + \frac{1}{2}at^2
+$$
+
+$$
+v^2 = v_0^2 + 2a(x - x_0)
+$$
+
+$$
+x = x_0 + \frac{v_0 + v}{2}t
+$$
+
+These equations are valid **only** for constant acceleration. For time-varying acceleration, integrate.
+
+## Free fall
+
+Near Earth's surface, ignoring air resistance, a freely falling object has
+
+$$
+a_y = -g \approx -9.8\ \text{m/s}^2
+$$
+
+if upward is positive. The sign of $g$ is a coordinate choice; the physics is that acceleration points downward. Choose a direction, state it, and keep it consistent.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** An object moves with velocity $v(t) = 3t^2 - 4t$ m/s, starting at $x = 2$ m. Find its acceleration at $t = 2$ s, its displacement from $t = 0$ to $t = 3$ s, and its position at $t = 3$ s.
+
+<Solution>
+
+**Acceleration:**
+
+$$
+a(t) = \frac{dv}{dt} = 6t - 4
+$$
+
+At $t = 2$: $a = 12 - 4 = 8\ \text{m/s}^2$.
+
+**Displacement:**
+
+$$
+\Delta x = \int_0^3 (3t^2 - 4t)\,dt
+= \left[t^3 - 2t^2\right]_0^3
+= (27 - 18) - 0 = 9\ \text{m}
+$$
+
+**Position:**
+
+$$
+x(3) = x_0 + \Delta x = 2 + 9 = 11\ \text{m}
+$$
+
+Check: the velocity is negative between $t = 0$ and $t = 4/3$ s, so the object first moves backward, then forward. The net displacement is positive but smaller than the total distance traveled.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+An object starts from rest and accelerates at 3 m/s² for 4 s. How far does it travel?
+
+<Hint>Use $x = \tfrac{1}{2}at^2$.</Hint>
+
+<Answer>$x = 0.5(3)(16) = 24$ m.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A ball is thrown upward at 15 m/s. How long is it in the air before returning to the launch height?
+
+<Hint>Use symmetry or $v = v_0 - gt$ with $v = -v_0$ at return.</Hint>
+
+<Answer>Time up is $15/9.8 \approx 1.53$ s; total time is about 3.06 s.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Sketch the velocity–time graph for an object that speeds up, cruises, then slows to rest. What does the area represent?
+
+<Hint>Area under $v$–$t$.</Hint>
+
+<Answer>The graph rises, plateaus, then falls to zero. The area under the curve is the total displacement.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Zero velocity means zero acceleration.">
+At the top of a projectile's path, velocity is zero but acceleration is still $g$ downward. Velocity and acceleration are independent.
+</Misconception>
+
+<Misconception claim="Distance and displacement are the same.">
+Displacement is the net change in position; distance is the total path length. They differ whenever direction reverses.
+</Misconception>
+
+<Misconception claim="The constant-acceleration equations always apply.">
+They apply only when acceleration is constant. For drag or varying forces, integrate the actual acceleration.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 1.2** — vector kinematics in two and three dimensions.
+- **Topic 1.3** — projectile motion combines constant-acceleration components.
+- **Topic 2.5** — Newton's second law supplies the acceleration.
+- **Topic 3.2** — work is the integral of force over displacement.
+
+## Active recall
+
+<ol>
+<li>
+
+Define displacement, velocity, and acceleration in calculus terms.
+
+</li>
+<li>
+
+What does the area under a velocity–time graph represent?
+
+</li>
+<li>
+
+Write the four constant-acceleration equations.
+
+</li>
+<li>
+
+What is the acceleration of a projectile at its highest point?
+
+</li>
+<li>
+
+How do you recover position from acceleration?
+
+</li>
+</ol>
+
+## Mastery check
+
+Given $a(t)$, derive $v(t)$ and $x(t)$ with initial conditions, sketch all three graphs, and solve a free-fall problem with correct sign conventions.

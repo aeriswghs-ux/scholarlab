@@ -1,0 +1,219 @@
+---
+title: "Uniform Circular Motion"
+course: ap-physics-c-mechanics
+unit: "1"
+topics: ["1.5"]
+objectives:
+  - "Relate period, frequency, angular velocity, and linear speed."
+  - "Derive the centripetal acceleration and explain its direction."
+  - "Compute centripetal acceleration for objects moving in circles."
+  - "Distinguish tangential speed from angular velocity."
+prerequisites:
+  - "Vector kinematics"
+  - "Newton's second law"
+  - "Trigonometry"
+essentialQuestion: "If the speed is constant, why is a particle moving in a circle accelerating?"
+difficulty: core
+order: 5
+masteryCheck: "Compute centripetal acceleration and the required force for an object in uniform circular motion, and explain why the acceleration points toward the center."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Ladybug Motion 2D"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Uniform circular motion has constant speed but changing velocity direction, so the acceleration points toward the center with magnitude $v^2/r$.
+
+## Period, frequency, angular velocity
+
+For an object moving in a circle of radius $r$ at constant speed $v$:
+
+$$
+T = \frac{2\pi r}{v},
+\qquad
+f = \frac{1}{T},
+\qquad
+\omega = \frac{2\pi}{T} = 2\pi f
+$$
+
+The linear speed is
+
+$$
+v = \omega r
+$$
+
+where $\omega$ is in radians per second. Angular velocity is the same for all points on a rigid rotating body; linear speed grows with radius.
+
+## Centripetal acceleration
+
+Even though the speed is constant, the velocity vector continuously changes direction. The acceleration is
+
+$$
+a_c = \frac{v^2}{r} = \omega^2 r
+$$
+
+directed toward the center of the circle. The word **centripetal** means "center-seeking."
+
+<Callout type="insight">
+There is no outward "centrifugal force" in an inertial frame. The sensation of being pushed outward in a turning car is inertia: your body tends to move in a straight line while the car turns. In the car's frame, a fictitious centrifugal force appears, but in the ground frame only the centripetal force acts.
+</Callout>
+
+## Derivation sketch
+
+Place the object at angle $\theta = \omega t$ on a circle. Its position is
+
+$$
+\vec{r}(t) = r(\cos\omega t\,\hat{i} + \sin\omega t\,\hat{j})
+$$
+
+Differentiate once:
+
+$$
+\vec{v}(t) = r\omega(-\sin\omega t\,\hat{i} + \cos\omega t\,\hat{j})
+$$
+
+Differentiate again:
+
+$$
+\vec{a}(t) = -r\omega^2(\cos\omega t\,\hat{i} + \sin\omega t\,\hat{j})
+= -\omega^2\vec{r}(t)
+$$
+
+The acceleration is opposite the position vector — toward the center — with magnitude $\omega^2 r = v^2/r$.
+
+## Dynamics
+
+Newton's second law gives the required net force:
+
+$$
+F_{\text{net}} = \frac{mv^2}{r}
+$$
+
+This force can be tension (a ball on a string), gravity (a satellite), friction (a car turning), or a normal force (a roller coaster loop). The label "centripetal force" describes the *role*, not a new kind of force.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A car rounds a flat curve of radius 50 m at 15 m/s. Find its centripetal acceleration and the minimum coefficient of static friction needed.
+
+<Solution>
+
+**Centripetal acceleration:**
+
+$$
+a_c = \frac{v^2}{r} = \frac{225}{50} = 4.5\ \text{m/s}^2
+$$
+
+**Friction:** the static friction force provides the centripetal force:
+
+$$
+f_s = \frac{mv^2}{r}
+$$
+
+With $f_s \le \mu_s mg$:
+
+$$
+\mu_s mg \ge \frac{mv^2}{r}
+\quad\Longrightarrow\quad
+\mu_s \ge \frac{v^2}{rg}
+= \frac{225}{(50)(9.8)} \approx 0.46
+$$
+
+The curve requires a coefficient of at least 0.46. On ice, the car would slide.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A point on a wheel of radius 0.30 m rotates at 2.0 rev/s. What is its linear speed?
+
+<Hint>Convert to angular velocity, then $v = \omega r$.</Hint>
+
+<Answer>$\omega = 2\pi(2.0) = 12.6$ rad/s, so $v = (12.6)(0.30) \approx 3.8$ m/s.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A satellite orbits at constant speed. Is it accelerating?
+
+<Hint>What is happening to its velocity direction?</Hint>
+
+<Answer>Yes. Its speed is constant, but its velocity direction changes continuously, so it has centripetal acceleration toward Earth.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If the radius doubles while the speed stays the same, what happens to the centripetal acceleration?
+
+<Hint>$a_c = v^2/r$.</Hint>
+
+<Answer>It halves.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="An object in uniform circular motion has zero acceleration.">
+Its speed is constant, but its velocity direction changes, so acceleration is nonzero and points toward the center.
+</Misconception>
+
+<Misconception claim="There is an outward force balancing the centripetal force.">
+In an inertial frame, the net force is centripetal. The outward sensation is inertia, not a force. Adding an outward force would make the net force zero, which would mean no circular motion.
+</Misconception>
+
+<Misconception claim="Centripetal force is a new kind of force.">
+It is a role played by tension, gravity, friction, or another real force. "Centripetal" describes the direction, not the origin.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.10** — circular motion dynamics with specific forces.
+- **Topic 5.2** — rolling combines rotation and translation.
+- **Topic 6.5** — orbital motion is circular motion under gravity.
+- **Engineering** — banked curves, roller coasters, and centrifuges.
+
+## Active recall
+
+<ol>
+<li>
+
+Relate period, frequency, and angular velocity.
+
+</li>
+<li>
+
+Write the centripetal acceleration formula.
+
+</li>
+<li>
+
+Why is there acceleration when speed is constant?
+
+</li>
+<li>
+
+What force provides centripetal force in a car turning?
+
+</li>
+<li>
+
+Why is there no outward force in an inertial frame?
+
+</li>
+</ol>
+
+## Mastery check
+
+Analyze an object in uniform circular motion: compute its period, angular velocity, centripetal acceleration, and the real force providing the centripetal force. Explain the direction of the acceleration without invoking centrifugal force.

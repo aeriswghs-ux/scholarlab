@@ -1,0 +1,208 @@
+---
+title: "Dielectrics"
+course: ap-physics-c-em
+unit: "2"
+topics: ["2.3"]
+objectives:
+  - "Explain how polarization reduces the electric field inside a dielectric."
+  - "Use the dielectric constant to compute capacitance, field, and energy."
+  - "Analyze the difference between isolated and battery-connected capacitors."
+  - "Relate dielectric strength to maximum voltage and energy storage."
+prerequisites:
+  - "Capacitors"
+  - "Electric field and potential"
+essentialQuestion: "How can an insulating material make a capacitor store more charge without changing its geometry?"
+difficulty: core
+order: 7
+masteryCheck: "Compute the effect of inserting a dielectric on capacitance, field, charge, voltage, and energy for both an isolated capacitor and one connected to a battery."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "PhET — Capacitor Lab"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+A dielectric polarizes in an applied field, creating an opposing internal field that reduces the net field and allows more charge to be stored at the same voltage.
+
+## Polarization
+
+In an insulator, charges cannot flow freely, but molecules can stretch or rotate. In an applied field, the positive and negative parts of each molecule shift slightly in opposite directions, producing induced dipoles. The dipoles align with the field and create their own field, which points opposite to the applied field inside the material.
+
+The net field inside the dielectric is
+
+$$
+E = \frac{E_0}{\kappa}
+$$
+
+where $E_0$ is the field that would exist without the dielectric and $\kappa$ is the **dielectric constant** (also called relative permittivity), with $\kappa \ge 1$. For air, $\kappa \approx 1.0006$; for paper, about 3.7; for water, about 80; for barium titanate, in the thousands.
+
+<Def term="Dielectric constant ($\kappa$)">
+  The factor by which a material reduces the electric field inside it relative to vacuum. It is dimensionless and greater than or equal to 1.
+</Def>
+
+## Effect on capacitance
+
+For a parallel-plate capacitor, filling the gap with a dielectric gives
+
+$$
+C = \kappa C_0 = \frac{\kappa \varepsilon_0 A}{d}
+$$
+
+The capacitor can store $\kappa$ times more charge at the same voltage.
+
+## Isolated versus connected
+
+The energy change depends on the constraint:
+
+| Constraint | Charge | Voltage | Field | Energy |
+|---|---|---|---|---|
+| Isolated ($Q$ fixed) | $Q$ | $V = Q/C$ falls | $E = E_0/\kappa$ | $U = Q^2/(2C)$ falls |
+| Battery connected ($V$ fixed) | $Q = CV$ rises | $V$ | $E = V/d$ unchanged | $U = \tfrac{1}{2}CV^2$ rises |
+
+The two rows look contradictory until you notice what is held fixed. In the isolated case, inserting the dielectric reduces the field and the voltage; in the connected case, the battery replenishes charge to maintain the voltage, so the field stays the same and more energy is stored.
+
+<Callout type="warning">
+"Do not plug in numbers until you know what is constant." The same dielectric insertion can increase or decrease the stored energy depending on whether the battery is connected. This is a favorite exam trap.
+</Callout>
+
+## Dielectric strength
+
+Every dielectric has a **dielectric strength** — the maximum field it can sustain before breaking down and conducting. Air breaks down at about $3 \times 10^6$ V/m; transformer oil at about $10^7$ V/m; some ceramics higher.
+
+The maximum voltage across a capacitor is therefore
+
+$$
+V_{\max} = E_{\text{breakdown}}\,d
+$$
+
+A dielectric with high $\kappa$ and high breakdown strength allows compact, high-energy capacitors. This is why capacitor design is a materials problem as much as a geometry problem.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A parallel-plate capacitor with $C_0 = 100\ \text{pF}$ is charged to 12 V and then disconnected. A dielectric with $\kappa = 4$ is inserted. Find the new capacitance, charge, voltage, field, and energy.
+
+<Solution>
+
+**Capacitance:** $C = \kappa C_0 = 400\ \text{pF}$.
+
+**Charge:** fixed, since the capacitor is disconnected:
+
+$$
+Q = C_0 V_0 = (100\times10^{-12})(12) = 1.2\times10^{-9}\ \text{C}
+$$
+
+**Voltage:**
+
+$$
+V = \frac{Q}{C} = \frac{1.2\times10^{-9}}{400\times10^{-12}} = 3\ \text{V}
+$$
+
+The voltage dropped by the factor $\kappa$.
+
+**Field:** $E = V/d = E_0/\kappa$, so it also drops by a factor of 4.
+
+**Energy:**
+
+$$
+U = \frac{Q^2}{2C} = \frac{(1.2\times10^{-9})^2}{2(400\times10^{-12})}
+\approx 1.8\times10^{-9}\ \text{J}
+$$
+
+The initial energy was $\tfrac{1}{2}(100\times10^{-12})(144) = 7.2\times10^{-9}$ J, so the energy fell by a factor of 4. The missing energy went into the mechanical work of pulling the dielectric into the field.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A capacitor with air ($\kappa \approx 1$) has $C = 50\ \text{pF}$. What is $C$ with a dielectric of $\kappa = 5$?
+
+<Hint>Multiply by $\kappa$.</Hint>
+
+<Answer>$C = 250\ \text{pF}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A capacitor remains connected to a battery while a dielectric is inserted. What happens to the charge and the field?
+
+<Hint>What is held constant?</Hint>
+
+<Answer>The voltage is fixed, so the field $E = V/d$ is unchanged. The capacitance rises by $\kappa$, so the charge $Q = CV$ rises by $\kappa$. The battery supplies the additional charge.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a dielectric reduce the field inside it?
+
+<Hint>What field do the induced dipoles create?</Hint>
+
+<Answer>The dipoles align with the applied field and create an internal field in the opposite direction. The net field is the vector sum, which is smaller than the applied field.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A dielectric increases the field.">
+It reduces the net field inside the material. The applied field from the plates is unchanged, but the induced polarization opposes it.
+</Misconception>
+
+<Misconception claim="Inserting a dielectric always increases stored energy.">
+With fixed charge (isolated), energy decreases. With fixed voltage (battery connected), energy increases.
+</Misconception>
+
+<Misconception claim="Dielectric constant and dielectric strength are the same.">
+$\kappa$ measures how much the field is reduced; dielectric strength measures the maximum field before breakdown. A material can have a high $\kappa$ and a low breakdown strength.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.2** — capacitance with a dielectric.
+- **Topic 3.7** — RC time constants change when a dielectric is present.
+- **Topic 5.5** — energy storage and oscillation frequency depend on $C$.
+- **Materials science** — capacitor dielectrics are engineered for high $\kappa$ and high breakdown strength.
+
+## Active recall
+
+<ol>
+<li>
+
+Define the dielectric constant.
+
+</li>
+<li>
+
+How does a dielectric change capacitance and field?
+
+</li>
+<li>
+
+What happens to energy when an isolated capacitor is filled with a dielectric?
+
+</li>
+<li>
+
+What happens when a connected capacitor is filled?
+
+</li>
+<li>
+
+Define dielectric strength and its role in maximum voltage.
+
+</li>
+</ol>
+
+## Mastery check
+
+Analyze the insertion of a dielectric into a capacitor under both constraints — isolated and battery-connected — computing the changes in $C$, $Q$, $V$, $E$, and $U$. Explain the energy difference in terms of work done by or on the field.

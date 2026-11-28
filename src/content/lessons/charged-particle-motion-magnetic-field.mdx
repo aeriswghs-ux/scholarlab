@@ -1,0 +1,218 @@
+---
+title: "Motion of Charged Particles in Magnetic Fields"
+course: ap-physics-c-em
+unit: "4"
+topics: ["4.3"]
+objectives:
+  - "Derive the radius and period of circular motion in a uniform magnetic field."
+  - "Describe helical motion when velocity has a component along the field."
+  - "Compute the cyclotron frequency and apply it to particle accelerators."
+  - "Analyze velocity selection with crossed electric and magnetic fields."
+prerequisites:
+  - "Magnetic force on moving charges"
+  - "Uniform circular motion"
+  - "Newton's second law"
+essentialQuestion: "Why does a magnetic field sort particles by mass and charge, and how does a cyclotron exploit that?"
+difficulty: advanced
+order: 17
+masteryCheck: "Derive the radius and period of circular motion, then analyze a particle entering a field at an angle and a velocity selector."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "PhET — Magnets and Electromagnets"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+A magnetic force perpendicular to velocity supplies the centripetal force, so a charged particle moves in a circle whose radius depends on momentum and whose period is independent of speed.
+
+## Circular motion
+
+A charge $q$ with mass $m$ moves with speed $v$ perpendicular to a uniform field $B$. The magnetic force is perpendicular to velocity and has constant magnitude $|q|vB$, so it acts as the centripetal force:
+
+$$
+|q|vB = \frac{mv^2}{r}
+$$
+
+Solving for the radius:
+
+$$
+r = \frac{mv}{|q|B} = \frac{p}{|q|B}
+$$
+
+The radius grows with momentum and shrinks with field strength. This is the working principle of a mass spectrometer: particles with different $m/q$ follow different radii and separate spatially.
+
+## Period and frequency
+
+The period is the circumference divided by speed:
+
+$$
+T = \frac{2\pi r}{v} = \frac{2\pi m}{|q|B}
+$$
+
+Remarkably, $T$ does not depend on $v$ or $r$. The **cyclotron frequency** is
+
+$$
+f = \frac{1}{T} = \frac{|q|B}{2\pi m}
+$$
+
+and the angular frequency is $\omega = |q|B/m$. This speed independence is why cyclotrons work: particles can be accelerated repeatedly at a fixed frequency as their radius grows.
+
+<Callout type="insight">
+The period is independent of speed only in the nonrelativistic limit. At speeds approaching $c$, the relativistic mass increases, the period grows, and cyclotrons must switch to synchrocyclotron or synchrotron designs.
+</Callout>
+
+## Helical motion
+
+If the velocity has a component $v_\parallel$ along the field and $v_\perp$ perpendicular to it:
+
+- The perpendicular component produces circular motion with radius $r = mv_\perp/(|q|B)$.
+- The parallel component is unaffected, because the magnetic force has no component along the field.
+- The combination is a helix with pitch $p = v_\parallel T$.
+
+This is why charged particles from the Sun spiral along Earth's magnetic field lines toward the poles, producing auroras.
+
+## Velocity selector
+
+Crossed electric and magnetic fields can select particles of a particular speed. The electric force is $qE$ and the magnetic force is $qvB$ in the opposite direction. They cancel when
+
+$$
+qE = qvB
+\quad\Longrightarrow\quad
+v = \frac{E}{B}
+$$
+
+Only particles with this speed pass undeflected, regardless of their mass or charge. This is a standard component in mass spectrometers.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A proton with kinetic energy $2.0\ \text{MeV}$ enters a uniform 0.50 T field perpendicular to its velocity. Find the radius and period of its path.
+
+<Solution>
+
+**Speed:** convert energy to joules:
+
+$$
+K = 2.0\times10^6\ \text{eV} \times 1.6\times10^{-19}\ \text{J/eV}
+= 3.2\times10^{-13}\ \text{J}
+$$
+
+$$
+v = \sqrt{\frac{2K}{m}}
+= \sqrt{\frac{2(3.2\times10^{-13})}{1.67\times10^{-27}}}
+\approx 1.96\times10^7\ \text{m/s}
+$$
+
+**Radius:**
+
+$$
+r = \frac{mv}{qB}
+= \frac{(1.67\times10^{-27})(1.96\times10^7)}{(1.6\times10^{-19})(0.50)}
+\approx 0.41\ \text{m}
+$$
+
+**Period:**
+
+$$
+T = \frac{2\pi m}{qB}
+= \frac{2\pi(1.67\times10^{-27})}{(1.6\times10^{-19})(0.50)}
+\approx 1.3\times10^{-7}\ \text{s}
+$$
+
+The proton completes about 7.6 million revolutions per second.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+If the speed of a particle in a uniform field doubles, what happens to the radius and period?
+
+<Hint>Use $r = mv/(qB)$ and $T = 2\pi m/(qB)$.</Hint>
+
+<Answer>The radius doubles; the period is unchanged.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+An electron and a proton enter the same field with the same speed. Which has the smaller radius?
+
+<Hint>Compare $m/q$.</Hint>
+
+<Answer>The electron has a much smaller mass and therefore a much smaller radius. Its charge magnitude is the same, so $r \propto m$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What is the motion of a charge moving exactly along the field?
+
+<Hint>What is the magnetic force when $\vec{v}\parallel\vec{B}$?</Hint>
+
+<Answer>The force is zero, so the charge moves in a straight line at constant speed along the field.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A faster particle always has a longer period.">
+The period is independent of speed in the nonrelativistic limit. Faster particles move on larger circles but take the same time per revolution.
+</Misconception>
+
+<Misconception claim="The magnetic field does work to speed up the particle.">
+The magnetic force does no work. The speed is constant; only the direction changes.
+</Misconception>
+
+<Misconception claim="A velocity selector separates by mass.">
+It selects by speed, $v = E/B$. Mass separation happens afterward, in the magnetic field region, where the radius depends on $m/q$.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 4.1** — the force law that produces the circular motion.
+- **Topic 4.2** — current loops and magnetic torque.
+- **Topic 5.2** — motional EMF and induced fields.
+- **Technology** — mass spectrometers, cyclotrons, auroras, and tokamaks.
+
+## Active recall
+
+<ol>
+<li>
+
+Derive the radius of circular motion in a magnetic field.
+
+</li>
+<li>
+
+Derive the period and cyclotron frequency.
+
+</li>
+<li>
+
+Describe helical motion and its pitch.
+
+</li>
+<li>
+
+How does a velocity selector work?
+
+</li>
+<li>
+
+Why is the period independent of speed?
+
+</li>
+</ol>
+
+## Mastery check
+
+Derive the radius and period of a charged particle in a uniform field. Then analyze a particle entering at an angle to the field and a velocity selector, computing the selected speed and the resulting radius.

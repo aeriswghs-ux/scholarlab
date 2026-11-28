@@ -1,0 +1,211 @@
+---
+title: "Newton's Second Law in Rotational Form"
+course: ap-physics-c-mechanics
+unit: "5"
+topics: ["5.6"]
+objectives:
+  - "Apply the rotational form of Newton's second law to rotating bodies."
+  - "Analyze pulleys with mass and falling masses."
+  - "Combine translational and rotational equations for connected systems."
+  - "Explain how torque, inertia, and angular acceleration are related."
+prerequisites:
+  - "Torque"
+  - "Rotational inertia"
+  - "Newton's second law"
+essentialQuestion: "Why does a massive pulley change the acceleration of an Atwood machine?"
+difficulty: advanced
+order: 30
+masteryCheck: "Solve a system with a massive pulley and a falling mass, writing both translational and rotational equations."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Balancing Act"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+The net torque on a body equals its rotational inertia times its angular acceleration, the rotational analogue of $\vec{F} = m\vec{a}$.
+
+## The law
+
+$$
+\tau_{\text{net}} = I\alpha
+$$
+
+This holds about a fixed axis or about the center of mass. For a body rotating about a fixed axis, compute $\tau_{\text{net}}$ about that axis and use the corresponding $I$.
+
+In vector form:
+
+$$
+\vec{\tau}_{\text{net}} = I\vec{\alpha}
+$$
+
+The angular acceleration is in the direction of the net torque, following the right-hand rule.
+
+## Strategy
+
+1. Choose the axis of rotation.
+2. Compute the rotational inertia about that axis.
+3. Compute the net torque about that axis.
+4. Apply $\tau = I\alpha$.
+5. If the body is connected to translating objects, relate $a$ and $\alpha$ through the constraint.
+
+<Callout type="insight">
+For a pulley with mass, the tension differs on the two sides. If the pulley were massless, the tensions would be equal; with mass, the difference in tension provides the torque that spins the pulley.
+</Callout>
+
+## Massive pulley
+
+A pulley of radius $R$ and rotational inertia $I$ has angular acceleration
+
+$$
+\alpha = \frac{(T_1 - T_2)R}{I}
+$$
+
+and the string constraint gives $a = \alpha R$. Combine this with the force equations for the hanging masses.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 2.0 kg mass hangs from a string wound around a solid disk pulley of mass 4.0 kg and radius 0.20 m. The pulley rotates about its center. Find the acceleration of the mass and the tension.
+
+<Solution>
+
+For the hanging mass, taking down as positive:
+
+$$
+mg - T = ma
+$$
+
+For the pulley, the tension provides the torque:
+
+$$
+TR = I\alpha
+$$
+
+For a solid disk, $I = \tfrac{1}{2}MR^2$. The string constraint is $a = \alpha R$, so $\alpha = a/R$.
+
+$$
+TR = \left(\frac{1}{2}MR^2\right)\frac{a}{R}
+\quad\Longrightarrow\quad
+T = \frac{1}{2}Ma
+$$
+
+Substitute into the mass equation:
+
+$$
+mg - \frac{1}{2}Ma = ma
+$$
+
+$$
+mg = a\left(m + \frac{M}{2}\right)
+$$
+
+$$
+a = \frac{mg}{m + M/2}
+= \frac{(2.0)(9.8)}{2.0 + 2.0}
+= \frac{19.6}{4.0} = 4.9\ \text{m/s}^2
+$$
+
+**Tension:**
+
+$$
+T = \frac{1}{2}(4.0)(4.9) = 9.8\ \text{N}
+$$
+
+The tension is less than the hanging weight (19.6 N), so the mass accelerates downward.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A torque of 12 N·m acts on a wheel with $I = 3.0$ kg·m². What is its angular acceleration?
+
+<Hint>Use $\tau = I\alpha$.</Hint>
+
+<Answer>$\alpha = 12/3.0 = 4.0$ rad/s².</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is the tension not equal on both sides of a massive pulley?
+
+<Hint>What provides the torque to spin the pulley?</Hint>
+
+<Answer>The difference in tension provides the net torque. If the tensions were equal, the net torque would be zero and the pulley could not accelerate.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A massless pulley has equal tensions on both sides. What is its angular acceleration?
+
+<Hint>What is its rotational inertia?</Hint>
+
+<Answer>Zero, because $I = 0$ and the net torque must be zero for finite $\alpha$. A massless pulley simply redirects the string.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="$\tau = I\alpha$ holds about any axis.">
+It holds about a fixed axis or the center of mass. For other axes, additional terms can appear.
+</Misconception>
+
+<Misconception claim="Tension is the same everywhere in a string over a massive pulley.">
+It differs on the two sides because the pulley needs a net torque to accelerate.
+</Misconception>
+
+<Misconception claim="Angular acceleration depends only on torque.">
+It also depends on rotational inertia. A larger $I$ means a smaller $\alpha$ for the same torque.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 5.3–5.4** — torque and rotational inertia.
+- **Topic 6.1** — rotational kinetic energy.
+- **Topic 6.4** — rolling dynamics.
+- **Engineering** — motors, gears, and flywheels.
+
+## Active recall
+
+<ol>
+<li>
+
+State Newton's second law in rotational form.
+
+</li>
+<li>
+
+Why does a massive pulley change the acceleration?
+
+</li>
+<li>
+
+How do you relate $a$ and $\alpha$ for a string on a pulley?
+
+</li>
+<li>
+
+What happens to the tension difference as the pulley's inertia grows?
+
+</li>
+<li>
+
+About which axes does $\tau = I\alpha$ hold?
+
+</li>
+</ol>
+
+## Mastery check
+
+Solve a system with a hanging mass and a massive pulley, writing the translational and rotational equations, and verify the tension and acceleration in the limit of a massless pulley.

@@ -1,0 +1,243 @@
+---
+title: "Maxwell's Equations"
+course: ap-physics-c-em
+unit: "5"
+topics: ["5.6"]
+objectives:
+  - "State the four Maxwell equations in integral form and identify the physics in each."
+  - "Explain the displacement current and why Ampère's law needed it."
+  - "Show that Maxwell's equations predict electromagnetic waves."
+  - "Relate the speed of light to the vacuum constants."
+prerequisites:
+  - "Gauss's law"
+  - "Faraday's law"
+  - "Ampère's law"
+  - "LC circuits"
+essentialQuestion: "How did four equations unify electricity, magnetism, and light into a single theory?"
+difficulty: advanced
+order: 25
+masteryCheck: "State and interpret each Maxwell equation, explain the displacement current, and derive the speed of an electromagnetic wave."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "MIT OpenCourseWare — 8.02 Electricity and Magnetism"
+    url: "https://ocw.mit.edu/courses/8-02sc-physics-ii-electricity-and-magnetism-fall-2010/"
+---
+
+## The idea in one sentence
+
+Four equations describe how charges create fields, how changing fields create each other, and why light is an electromagnetic wave.
+
+## The four equations
+
+**1. Gauss's law for electricity:**
+
+$$
+\oint \vec{E}\cdot d\vec{A} = \frac{q_{\text{enc}}}{\varepsilon_0}
+$$
+
+Electric field lines begin and end on charges. The flux through a closed surface measures the enclosed charge.
+
+**2. Gauss's law for magnetism:**
+
+$$
+\oint \vec{B}\cdot d\vec{A} = 0
+$$
+
+There are no magnetic monopoles. Magnetic field lines form closed loops.
+
+**3. Faraday's law:**
+
+$$
+\oint \vec{E}\cdot d\vec{l} = -\frac{d\Phi_B}{dt}
+$$
+
+A changing magnetic flux induces a circulating electric field. This is the basis of generators and transformers.
+
+**4. Ampère–Maxwell law:**
+
+$$
+\oint \vec{B}\cdot d\vec{l} = \mu_0 I_{\text{enc}} + \mu_0\varepsilon_0\frac{d\Phi_E}{dt}
+$$
+
+Currents and changing electric fluxes create circulating magnetic fields.
+
+<Callout type="insight">
+The first two equations are about flux through closed surfaces; the last two are about circulation around closed loops. Together they are a complete classical theory of electricity and magnetism. Everything in Units 1–5 is a special case.
+</Callout>
+
+## The displacement current
+
+Ampère's original law, $\oint \vec{B}\cdot d\vec{l} = \mu_0 I_{\text{enc}}$, fails for a charging capacitor. Choose an Amperian loop around the wire feeding the capacitor. A surface spanning the loop that cuts the wire encloses current $I$; a surface that bulges through the capacitor gap encloses no current. The same loop would give two different answers.
+
+Maxwell fixed this by adding the **displacement current**:
+
+$$
+I_d = \varepsilon_0\frac{d\Phi_E}{dt}
+$$
+
+Between the capacitor plates, the electric flux is increasing, and this changing flux acts like a current that produces the same magnetic field. With this term, Ampère's law is consistent with charge conservation.
+
+## Electromagnetic waves
+
+In a region with no charges or currents, the equations become
+
+$$
+\oint \vec{E}\cdot d\vec{A} = 0,
+\qquad
+\oint \vec{B}\cdot d\vec{A} = 0
+$$
+
+$$
+\oint \vec{E}\cdot d\vec{l} = -\frac{d\Phi_B}{dt},
+\qquad
+\oint \vec{B}\cdot d\vec{l} = \mu_0\varepsilon_0\frac{d\Phi_E}{dt}
+$$
+
+A changing electric field creates a magnetic field, which creates an electric field, and so on. The result is a self-propagating wave with speed
+
+$$
+c = \frac{1}{\sqrt{\mu_0\varepsilon_0}}
+$$
+
+Substituting the constants:
+
+$$
+c = \frac{1}{\sqrt{(4\pi\times10^{-7})(8.85\times10^{-12})}}
+\approx 3.00\times10^8\ \text{m/s}
+$$
+
+This is the speed of light. Maxwell's equations predicted light before it was understood as an electromagnetic phenomenon — one of the great unifications in physics.
+
+In a medium, the speed is
+
+$$
+v = \frac{1}{\sqrt{\mu\varepsilon}} = \frac{c}{n}
+$$
+
+where $n$ is the refractive index.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A parallel-plate capacitor with plate area $0.010\ \text{m}^2$ and separation 1.0 mm is being charged at a rate of $2.0\ \text{A}$. Find the displacement current between the plates and the rate of change of electric flux.
+
+<Solution>
+
+The displacement current equals the conduction current in the connecting wire:
+
+$$
+I_d = \varepsilon_0\frac{d\Phi_E}{dt} = 2.0\ \text{A}
+$$
+
+The flux is $\Phi_E = EA$, and $E = \sigma/\varepsilon_0 = Q/(\varepsilon_0 A)$. Therefore
+
+$$
+\Phi_E = \frac{Q}{\varepsilon_0},
+\qquad
+\frac{d\Phi_E}{dt} = \frac{1}{\varepsilon_0}\frac{dQ}{dt}
+= \frac{I}{\varepsilon_0}
+$$
+
+so
+
+$$
+\frac{d\Phi_E}{dt} = \frac{2.0}{8.85\times10^{-12}}
+\approx 2.3\times10^{11}\ \text{V·m/s}
+$$
+
+This enormous rate of flux change produces the same magnetic field as the 2.0 A current in the wire.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Which Maxwell equation implies that magnetic monopoles do not exist?
+
+<Hint>Which one is about magnetic flux through a closed surface?</Hint>
+
+<Answer>Gauss's law for magnetism, $\oint \vec{B}\cdot d\vec{A} = 0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What is the displacement current in a region with a constant electric field?
+
+<Hint>What is $d\Phi_E/dt$?</Hint>
+
+<Answer>Zero. A constant electric flux does not change, so it produces no displacement current.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is the speed of light a consequence of Maxwell's equations rather than an independent constant?
+
+<Hint>What combination of constants appears in the wave equation?</Hint>
+
+<Answer>The wave equation derived from Maxwell's equations has speed $1/\sqrt{\mu_0\varepsilon_0}$. This combination of electric and magnetic constants equals the measured speed of light, revealing light as an electromagnetic wave.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Maxwell's equations replace everything in Units 1–5.">
+They unify and generalize the earlier laws. Gauss's law, Ampère's law, and Faraday's law are the same physics in integral form.
+</Misconception>
+
+<Misconception claim="The displacement current is a flow of charge.">
+It is a changing electric flux, not moving charge. It produces a magnetic field exactly as a real current does.
+</Misconception>
+
+<Misconception claim="Electromagnetic waves need a medium.">
+They propagate through vacuum at $c$. The changing fields sustain each other without any material medium.
+</Misconception>
+
+## Applications and connections
+
+- **Unit 1** — Gauss's law for electric fields.
+- **Unit 4** — Ampère's law for magnetic fields.
+- **Unit 5** — Faraday's law and induction.
+- **Technology** — radio, light, X-rays, microwaves, and all wireless communication.
+
+## Active recall
+
+<ol>
+<li>
+
+State the four Maxwell equations.
+
+</li>
+<li>
+
+What does each equation say physically?
+
+</li>
+<li>
+
+Why is the displacement current necessary?
+
+</li>
+<li>
+
+Derive the speed of an electromagnetic wave.
+
+</li>
+<li>
+
+What is the speed of light in a medium with index $n$?
+
+</li>
+</ol>
+
+## Mastery check
+
+State all four Maxwell equations, explain the physical content of each, and show how the displacement current fixes Ampère's law for a charging capacitor. Then derive $c = 1/\sqrt{\mu_0\varepsilon_0}$.

@@ -1,0 +1,200 @@
+---
+title: "Electric Current"
+course: ap-physics-c-em
+unit: "3"
+topics: ["3.1"]
+objectives:
+  - "Define electric current and distinguish conventional current from electron flow."
+  - "Relate current to drift velocity, charge carrier density, and cross-sectional area."
+  - "Compute current density and explain why current is conserved at a junction."
+  - "Estimate drift speeds and explain why they are much smaller than signal speeds."
+prerequisites:
+  - "Electric force and field"
+  - "Charge conservation"
+essentialQuestion: "If electrons drift through a wire at millimeters per second, why does a light turn on instantly?"
+difficulty: introductory
+order: 8
+masteryCheck: "Compute current from charge flow, drift velocity from current, and explain the difference between drift speed and the speed at which a signal propagates."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "PhET — Circuit Construction Kit"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Current is the rate at which charge passes through a surface, and it is carried by charges that drift slowly even though the electric signal travels near the speed of light.
+
+## Current
+
+<Def term="Electric current">
+  $$
+  I = \frac{dQ}{dt}
+  $$
+  The net charge passing through a cross-section per unit time, measured in amperes (A). One ampere is one coulomb per second.
+</Def>
+
+**Conventional current** is defined as the direction positive charge would flow. In a metal, electrons are the actual carriers and move opposite to the conventional current. The convention is harmless as long as you are consistent: circuit analysis uses conventional current, and the resulting voltages and powers are correct.
+
+## Drift velocity
+
+Charges in a conductor move randomly at high speeds, but an applied field adds a small average drift. The current is
+
+$$
+I = n q A v_d
+$$
+
+where:
+
+- $n$ is the number density of charge carriers (carriers per m³),
+- $q$ is the charge per carrier,
+- $A$ is the cross-sectional area,
+- $v_d$ is the drift speed.
+
+For copper, $n \approx 8.5 \times 10^{28}\ \text{m}^{-3}$. With a typical current in a 1 mm² wire, $v_d$ is on the order of $10^{-4}$ m/s — a fraction of a millimeter per second.
+
+<Callout type="insight">
+The electric field that drives the current is established throughout the wire almost immediately (at a large fraction of the speed of light), so charges everywhere start drifting at once. The light turns on quickly because the *field* propagates quickly, not because individual electrons travel from the switch to the bulb.
+</Callout>
+
+## Current density
+
+<Def term="Current density">
+  $$
+  J = \frac{I}{A}
+  $$
+  Current per unit area, measured in A/m². In vector form, $\vec{J} = nq\vec{v}_d$.
+</Def>
+
+Current density is useful because it is a local property of the material, independent of the wire's total cross-section. It appears in the microscopic form of Ohm's law, $\vec{J} = \sigma\vec{E}$, where $\sigma$ is conductivity.
+
+## Conservation at a junction
+
+Charge is conserved, so the total current entering a junction equals the total current leaving:
+
+$$
+\sum I_{\text{in}} = \sum I_{\text{out}}
+$$
+
+This is Kirchhoff's junction rule (topic 3.6). It is not an independent law of circuit theory; it is charge conservation applied to a node.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A copper wire of cross-sectional area $1.0\ \text{mm}^2$ carries a current of 2.0 A. The free-electron density is $8.5\times10^{28}\ \text{m}^{-3}$. Find the drift speed.
+
+<Solution>
+
+Convert the area:
+
+$$
+A = 1.0\ \text{mm}^2 = 1.0\times10^{-6}\ \text{m}^2
+$$
+
+Solve for drift speed:
+
+$$
+v_d = \frac{I}{nqA}
+= \frac{2.0}{(8.5\times10^{28})(1.6\times10^{-19})(1.0\times10^{-6})}
+$$
+
+$$
+= \frac{2.0}{1.36\times10^{4}} \approx 1.47\times10^{-4}\ \text{m/s}
+$$
+
+The drift speed is about 0.15 mm/s. An electron would take over an hour to travel a meter, yet the lamp lights immediately because the field, not the electron, carries the signal.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A wire carries 0.50 A. How much charge passes a point in 2.0 minutes?
+
+<Hint>Convert time to seconds.</Hint>
+
+<Answer>$Q = It = (0.50)(120) = 60$ C.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If the current in a wire doubles while the drift speed stays the same, what must change?
+
+<Hint>Use $I = nqAv_d$.</Hint>
+
+<Answer>The cross-sectional area (or the carrier density) must double. If the material and drift speed are fixed, a larger area carries more current.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is conventional current opposite to electron flow in a metal?
+
+<Hint>What sign of charge was the convention built on?</Hint>
+
+<Answer>The convention was defined before the electron was discovered, using positive charge flow. Electrons are negative, so they move opposite to the conventional current. The definitions of voltage, current, and power remain consistent.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Electrons travel from the switch to the bulb at nearly the speed of light.">
+They drift slowly. The electric field propagates quickly, causing electrons throughout the circuit to start moving almost simultaneously.
+</Misconception>
+
+<Misconception claim="Current is used up by a resistor.">
+Current is conserved; charge does not disappear. A resistor converts electrical energy to thermal energy, but the same current enters and leaves it.
+</Misconception>
+
+<Misconception claim="A thicker wire always carries more current.">
+Current depends on the applied voltage and resistance as well. For a given voltage, a thicker wire has lower resistance and carries more current, but current is not a property of the wire alone.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 3.2** — resistance relates current to voltage.
+- **Topic 3.6** — junction rule is charge conservation.
+- **Topic 4.1** — moving charges experience magnetic forces.
+- **Household wiring** — wire gauge is chosen from current density and heating limits.
+
+## Active recall
+
+<ol>
+<li>
+
+Define current and its unit.
+
+</li>
+<li>
+
+Write the relation between current and drift velocity.
+
+</li>
+<li>
+
+Define current density.
+
+</li>
+<li>
+
+Why does a lamp light almost instantly?
+
+</li>
+<li>
+
+State the junction rule in words.
+
+</li>
+</ol>
+
+## Mastery check
+
+Compute the drift speed in a wire of given material, area, and current, and compare it with the signal propagation speed. Explain why the two are different and why the circuit still responds quickly.

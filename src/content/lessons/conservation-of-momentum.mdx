@@ -1,0 +1,207 @@
+---
+title: "Conservation of Linear Momentum"
+course: ap-physics-c-mechanics
+unit: "4"
+topics: ["4.3"]
+objectives:
+  - "State the condition for conservation of linear momentum."
+  - "Apply momentum conservation to collisions, explosions, and recoil."
+  - "Use vector components in two-dimensional problems."
+  - "Explain the role of internal versus external forces."
+prerequisites:
+  - "Linear momentum"
+  - "Impulse"
+  - "Newton's third law"
+essentialQuestion: "How can a rocket move forward in empty space, and how does a gun's recoil conserve momentum?"
+difficulty: core
+order: 23
+masteryCheck: "Solve one- and two-dimensional conservation-of-momentum problems, including explosions and recoil."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Collision Lab"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+If no net external force acts on a system, its total momentum is constant, no matter what internal forces do.
+
+## The condition
+
+$$
+\vec{F}_{\text{net, ext}} = 0
+\quad\Longrightarrow\quad
+\vec{P}_{\text{initial}} = \vec{P}_{\text{final}}
+$$
+
+Internal forces — collisions, explosions, springs between parts, tension in a connecting string — cancel in pairs by Newton's third law and cannot change the total momentum.
+
+External forces such as gravity, friction, or an applied push can change momentum. In many collision problems, external forces are negligible during the brief collision, so momentum is conserved approximately even if gravity acts before and after.
+
+<Callout type="insight">
+Momentum conservation is a vector equation. In two dimensions, conserve $x$ and $y$ components separately. A system can conserve momentum in one direction while an external force acts in another.
+</Callout>
+
+## Collisions
+
+For two objects colliding in one dimension:
+
+$$
+m_1v_{1i} + m_2v_{2i} = m_1v_{1f} + m_2v_{2f}
+$$
+
+This holds for elastic and inelastic collisions alike. Kinetic energy is conserved only in elastic collisions.
+
+## Explosions and recoil
+
+An explosion is a collision in reverse: initial momentum is zero (or known), and the fragments move apart such that the vector sum remains the same.
+
+**Recoil:** a gun firing a bullet. Initially at rest, so
+
+$$
+0 = m_bv_b + m_gv_g
+\quad\Longrightarrow\quad
+v_g = -\frac{m_b}{m_g}v_b
+$$
+
+The heavier gun recoils slowly; the lighter bullet moves fast. The negative sign indicates opposite directions.
+
+## Two-dimensional conservation
+
+Resolve into components:
+
+$$
+\sum p_{x,i} = \sum p_{x,f},
+\qquad
+\sum p_{y,i} = \sum p_{y,f}
+$$
+
+A common example is a collision at an intersection, where the wreckage moves off at an angle. The final momentum vector is the vector sum of the initial momenta.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 0.020 kg bullet traveling at 400 m/s embeds in a 5.0 kg block initially at rest on a frictionless surface. Find the velocity of the block and bullet after the collision, and the kinetic energy lost.
+
+<Solution>
+
+**Momentum conservation:**
+
+$$
+m_bv_b = (m_b + m_B)v_f
+$$
+
+$$
+(0.020)(400) = (5.02)v_f
+\quad\Longrightarrow\quad
+v_f = \frac{8.0}{5.02} \approx 1.59\ \text{m/s}
+$$
+
+**Initial kinetic energy:**
+
+$$
+K_i = \frac{1}{2}(0.020)(400)^2 = 1{,}600\ \text{J}
+$$
+
+**Final kinetic energy:**
+
+$$
+K_f = \frac{1}{2}(5.02)(1.59)^2 \approx 6.35\ \text{J}
+$$
+
+Almost all the kinetic energy is lost to deformation and heat. Momentum is conserved, but kinetic energy is not — this is a perfectly inelastic collision.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A 60 kg skater at rest pushes off a 40 kg skater, who moves at 3.0 m/s. What is the first skater's velocity?
+
+<Hint>Initial momentum is zero.</Hint>
+
+<Answer>$0 = 60v + 40(3.0)$, so $v = -2.0$ m/s. The first skater moves at 2.0 m/s in the opposite direction.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A system has no external forces in the horizontal direction but gravity acts vertically. Is horizontal momentum conserved?
+
+<Hint>Consider components separately.</Hint>
+
+<Answer>Yes. Horizontal momentum is conserved because there is no horizontal external force, even though vertical momentum changes.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is momentum conserved during a collision even though the forces are large?
+
+<Hint>What is the net external force during the brief collision?</Hint>
+
+<Answer>The collision forces are internal and cancel in pairs. External forces are negligible over the short collision time, so total momentum is approximately conserved.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Momentum is conserved in every situation.">
+Only when the net external force is zero (or negligible in the relevant direction).
+</Misconception>
+
+<Misconception claim="Kinetic energy is always conserved in collisions.">
+Only in elastic collisions. Inelastic collisions convert kinetic energy to other forms.
+</Misconception>
+
+<Misconception claim="A rocket needs air to push against.">
+It pushes against its exhaust. The rocket–exhaust system conserves momentum, so the rocket accelerates in vacuum.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 4.2** — impulse changes momentum.
+- **Topic 4.4** — elastic and inelastic collisions.
+- **Topic 6.3** — angular momentum conservation.
+- **Topic 6.6** — rocket propulsion.
+
+## Active recall
+
+<ol>
+<li>
+
+State the condition for momentum conservation.
+
+</li>
+<li>
+
+Why do internal forces not change total momentum?
+
+</li>
+<li>
+
+Solve a recoil problem.
+
+</li>
+<li>
+
+How do you handle two-dimensional conservation?
+
+</li>
+<li>
+
+When is momentum conserved but kinetic energy not?
+
+</li>
+</ol>
+
+## Mastery check
+
+Solve a two-dimensional collision or explosion problem, conserving both momentum components, and verify that momentum is conserved while kinetic energy may not be.

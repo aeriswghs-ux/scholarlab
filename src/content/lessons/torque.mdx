@@ -1,0 +1,188 @@
+---
+title: "Torque"
+course: ap-physics-c-mechanics
+unit: "5"
+topics: ["5.3"]
+objectives:
+  - "Define torque as the rotational effect of a force."
+  - "Compute torque using the lever-arm method."
+  - "Determine the sign of torque."
+  - "Calculate net torque about a chosen axis."
+prerequisites:
+  - "Cross products"
+  - "Rotational kinematics"
+  - "Static equilibrium"
+essentialQuestion: "Why does pushing a door near the hinge require much more force than pushing near the handle?"
+difficulty: core
+order: 27
+masteryCheck: "Compute torque for forces applied at various angles and positions, and find the net torque about a specified axis."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Balancing Act"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Torque is the rotational effectiveness of a force, equal to the force times the perpendicular distance from the axis to its line of action.
+
+## Definition
+
+$$
+\vec{\tau} = \vec{r}\times\vec{F}
+$$
+
+The magnitude is
+
+$$
+\tau = rF\sin\theta
+$$
+
+where $\theta$ is the angle between the position vector $\vec{r}$ (from the axis to the point of application) and the force $\vec{F}$. The unit is the newton-meter (N·m).
+
+Equivalently,
+
+$$
+\tau = F \cdot r_\perp
+$$
+
+where $r_\perp$ is the **lever arm**: the perpendicular distance from the axis to the line of action of the force.
+
+<Callout type="insight">
+Torque depends on where the force is applied, not just how large it is. A force through the axis produces zero torque because its lever arm is zero — this is why pushing a door at the hinge does nothing.
+</Callout>
+
+## Sign convention
+
+Torque is a vector along the axis of rotation. In a plane:
+
+- **Counterclockwise (CCW):** positive.
+- **Clockwise (CW):** negative.
+
+The convention is arbitrary but must be consistent within a problem.
+
+## Net torque
+
+$$
+\tau_{\text{net}} = \sum_i \tau_i
+$$
+
+Compute each torque about the same axis, with the same sign convention. Changing the axis changes individual torques but not the net torque in equilibrium (where it is zero).
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A force of 50 N is applied to a wrench at 0.30 m from the bolt. Find the torque when the force is (a) perpendicular to the wrench, (b) at $30^\circ$ to the wrench, and (c) along the wrench.
+
+<Solution>
+
+**(a) Perpendicular:** $\sin 90^\circ = 1$:
+
+$$
+\tau = (0.30)(50)(1) = 15\ \text{N·m}
+$$
+
+**(b) At $30^\circ$:**
+
+$$
+\tau = (0.30)(50)\sin 30^\circ = 15(0.5) = 7.5\ \text{N·m}
+$$
+
+**(c) Along the wrench:** $\sin 0 = 0$, so $\tau = 0$. The force line passes through the axis, so it cannot rotate the bolt.
+
+The maximum torque for a given force and distance occurs when the force is perpendicular to the wrench.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A 20 N force is applied perpendicular to a 0.50 m lever. What is the torque?
+
+<Hint>Use $\tau = rF$ for a perpendicular force.</Hint>
+
+<Answer>$\tau = (0.50)(20) = 10$ N·m.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A force is applied directly toward the axis. What is its torque?
+
+<Hint>What is the lever arm?</Hint>
+
+<Answer>Zero. The line of action passes through the axis, so the lever arm is zero.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Two equal forces act on opposite sides of a pivot at equal distances. What is the net torque?
+
+<Hint>Consider their directions.</Hint>
+
+<Answer>Zero if they produce opposite rotations of equal magnitude; otherwise the torques add. The answer depends on the directions of the forces.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Torque and force are the same.">
+Torque depends on both force and distance from the axis. A small force far from the axis can produce a larger torque than a large force near it.
+</Misconception>
+
+<Misconception claim="Torque is measured in joules.">
+Torque is measured in N·m, but it is not energy. Energy is force times parallel displacement; torque is force times perpendicular distance.
+</Misconception>
+
+<Misconception claim="Any force on a body produces torque.">
+A force whose line of action passes through the axis produces zero torque.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 5.4** — torque produces angular acceleration through rotational inertia.
+- **Topic 5.5** — rotational equilibrium requires zero net torque.
+- **Topic 6.2** — angular impulse is the integral of torque.
+- **Engineering** — levers, wrenches, steering wheels, and balance.
+
+## Active recall
+
+<ol>
+<li>
+
+Define torque in vector and magnitude form.
+
+</li>
+<li>
+
+What is the lever arm?
+
+</li>
+<li>
+
+State the sign convention for torque.
+
+</li>
+<li>
+
+When is torque zero?
+
+</li>
+<li>
+
+How do you compute net torque?
+
+</li>
+</ol>
+
+## Mastery check
+
+Compute the torque produced by several forces applied at different points and angles, determine the net torque about a chosen axis, and identify the configuration that maximizes torque for a given force.

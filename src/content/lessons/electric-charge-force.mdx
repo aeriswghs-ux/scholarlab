@@ -1,0 +1,201 @@
+---
+title: "Electric Charge and Electric Force"
+course: ap-physics-c-em
+unit: "1"
+topics: ["1.1"]
+objectives:
+  - "Describe charge as quantized and conserved, and distinguish conductors from insulators."
+  - "Apply Coulomb's law in one and two dimensions, including vector superposition."
+  - "Compare the electric and gravitational forces between particles."
+  - "Use symmetry to simplify net-force calculations."
+prerequisites:
+  - "Vector addition and components"
+  - "Newton's laws"
+  - "Inverse-square relationships"
+essentialQuestion: "Why is the electric force between two protons vastly stronger than their gravitational attraction, yet ordinary matter is electrically neutral?"
+difficulty: core
+order: 1
+masteryCheck: "Compute the net electric force on a charge from two or more point charges, including direction, and explain why macroscopic objects are usually neutral."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "PhET — Charges and Fields simulations"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Electric charge is a conserved, quantized property that makes particles exert inverse-square forces on each other, and those forces add as vectors.
+
+## Charge
+
+<Def term="Electric charge">
+  A property of matter that comes in two signs, positive and negative. Like charges repel, opposite charges attract. Charge is measured in coulombs (C).
+</Def>
+
+Two facts organize the subject:
+
+1. **Quantization** — charge comes in integer multiples of the elementary charge $e = 1.602 \times 10^{-19}$ C. An object with charge $q$ carries $q = ne$ for an integer $n$.
+2. **Conservation** — the total charge of an isolated system is constant. Charging by friction or contact moves charge; it does not create it.
+
+Materials differ in how freely charge moves:
+
+- **Conductors** (metals, salt water) have mobile charges and allow charge to redistribute.
+- **Insulators** (glass, rubber, dry air) hold charge in place.
+
+A charged rod attracts a neutral scrap of paper because it polarizes the paper: the near side acquires opposite charge, and the attractive force on the near side is stronger than the repulsive force on the far side. Net attraction between a charged and a neutral object is a polarization effect, not a sign that the neutral object has net charge.
+
+## Coulomb's law
+
+The force between two point charges is
+
+$$
+F = k\frac{|q_1 q_2|}{r^2},
+\qquad
+k = \frac{1}{4\pi\varepsilon_0} \approx 8.99 \times 10^9\ \text{N·m}^2/\text{C}^2
+$$
+
+The direction is along the line joining the charges: repulsive for like signs, attractive for opposite signs. In vector form, the force on $q_1$ due to $q_2$ is
+
+$$
+\vec{F}_{12} = k\frac{q_1 q_2}{r^2}\,\hat{r}_{12}
+$$
+
+where $\hat{r}_{12}$ points from $q_2$ to $q_1$.
+
+<Callout type="insight">
+The $1/r^2$ dependence means doubling the separation quarters the force. This is the same geometry as gravity, but the electric force is about $10^{36}$ times stronger for two protons. Ordinary matter is neutral because positive and negative charges nearly cancel at macroscopic scales.
+</Callout>
+
+## Superposition
+
+The net electric force on a charge is the vector sum of the forces from every other charge:
+
+$$
+\vec{F}_{\text{net}} = \sum_i \vec{F}_i
+$$
+
+Superposition is not obvious — it is an experimental fact. It means you can compute each pair's force independently and add the vectors, which is why free-body diagrams and components are the main computational tools.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Three charges lie on a line: $q_1 = +2\ \mu\text{C}$ at $x = 0$, $q_2 = -3\ \mu\text{C}$ at $x = 0.30\ \text{m}$, and $q_3 = +1\ \mu\text{C}$ at $x = 0.50\ \text{m}$. Find the net force on $q_3$.
+
+<Solution>
+
+Force from $q_1$ on $q_3$: both positive, so repulsive, pointing to the right. Distance $0.50$ m.
+
+$$
+F_{13} = (8.99\times10^9)\frac{(2\times10^{-6})(1\times10^{-6})}{(0.50)^2}
+= \frac{0.01798}{0.25} \approx 0.0719\ \text{N}
+$$
+
+Force from $q_2$ on $q_3$: opposite signs, so attractive, pointing to the left. Distance $0.20$ m.
+
+$$
+F_{23} = (8.99\times10^9)\frac{(3\times10^{-6})(1\times10^{-6})}{(0.20)^2}
+= \frac{0.02697}{0.04} \approx 0.674\ \text{N}
+$$
+
+Net force to the right (taking right as positive):
+
+$$
+F_{\text{net}} = 0.0719 - 0.674 \approx -0.602\ \text{N}
+$$
+
+The net force is about $0.60$ N to the left. The closer charge dominates, as the inverse-square law requires.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Two charges of $+4\ \mu\text{C}$ and $+1\ \mu\text{C}$ are 0.10 m apart. Find the force magnitude.
+
+<Hint>Use Coulomb's law with both charges in coulombs.</Hint>
+
+<Answer>$F = (8.99\times10^9)(4\times10^{-6})(1\times10^{-6})/(0.10)^2 = 0.03596/0.01 \approx 3.6$ N, repulsive.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a charged balloon attract a neutral wall?
+
+<Hint>What happens to charge distribution in the wall?</Hint>
+
+<Answer>The balloon's charge polarizes the wall: opposite charge moves toward the balloon and like charge moves away. The attractive force on the nearer opposite charge is stronger than the repulsive force on the farther like charge, so the net force is attractive.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If the distance between two charges triples, by what factor does the force change?
+
+<Hint>Use the inverse-square law.</Hint>
+
+<Answer>The force becomes $1/9$ of its original value.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Charging creates charge.">
+Charge is conserved. Rubbing transfers electrons between objects; the total charge of the pair is unchanged.
+</Misconception>
+
+<Misconception claim="A neutral object feels no electric force.">
+A neutral object can be polarized and attracted to a charged object. Net charge and net force are different questions.
+</Misconception>
+
+<Misconception claim="Coulomb's law gives the net force directly for three or more charges.">
+It gives each pair's force. The net force requires vector addition of all the pair forces.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 1.2** — the field concept turns these forces into a property of space.
+- **Topic 1.4** — Gauss's law re-derives the inverse-square field for symmetric distributions.
+- **Chemistry** — chemical bonds are electric forces between charges.
+- **Mechanics** — Coulomb's law is another inverse-square central force.
+
+## Active recall
+
+<ol>
+<li>
+
+State the two organizing facts about charge.
+
+</li>
+<li>
+
+Write Coulomb's law and define each symbol.
+
+</li>
+<li>
+
+How does a charged object attract a neutral one?
+
+</li>
+<li>
+
+Why is the net force a vector sum?
+
+</li>
+<li>
+
+Compare the electric and gravitational forces between two protons.
+
+</li>
+</ol>
+
+## Mastery check
+
+Place three charges at the corners of a right triangle and compute the net force on one of them, including direction. Then explain which force dominates and why.

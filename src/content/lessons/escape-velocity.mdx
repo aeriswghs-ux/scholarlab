@@ -1,0 +1,204 @@
+---
+title: "Escape Velocity"
+course: ap-physics-c-mechanics
+unit: "6"
+topics: ["6.6"]
+objectives:
+  - "Derive escape velocity from energy conservation."
+  - "Compute escape velocity for Earth and other bodies."
+  - "Distinguish escape velocity from orbital velocity."
+  - "Explain the meaning of a gravitational potential well."
+prerequisites:
+  - "Orbital motion"
+  - "Gravitational potential energy"
+  - "Conservation of energy"
+essentialQuestion: "Why is it easier to escape the Moon than Earth, even though the Moon has no atmosphere to slow you down?"
+difficulty: advanced
+order: 36
+masteryCheck: "Derive and compute escape velocity, and explain the energy condition for escape."
+references:
+  - label: "AP Physics C: Mechanics course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "PhET — Gravity and Orbits"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Escape velocity is the minimum launch speed needed to reach infinity with zero kinetic energy, found by setting total mechanical energy to zero.
+
+## Derivation
+
+At the surface of a body of mass $M$ and radius $R$:
+
+$$
+E_i = \frac{1}{2}mv_{\text{esc}}^2 - \frac{GMm}{R}
+$$
+
+At infinity, the minimum escape condition is $K = 0$ and $U = 0$, so $E_f = 0$. Conservation gives
+
+$$
+\frac{1}{2}mv_{\text{esc}}^2 = \frac{GMm}{R}
+$$
+
+$$
+v_{\text{esc}} = \sqrt{\frac{2GM}{R}}
+$$
+
+Since $g = GM/R^2$, this can also be written
+
+$$
+v_{\text{esc}} = \sqrt{2gR}
+$$
+
+For Earth: $v_{\text{esc}} \approx 11.2$ km/s. For the Moon: about 2.4 km/s. For the Sun: about 618 km/s.
+
+## Escape versus orbit
+
+Circular orbital speed at the surface is
+
+$$
+v_{\text{orb}} = \sqrt{\frac{GM}{R}}
+$$
+
+so
+
+$$
+v_{\text{esc}} = \sqrt{2}\,v_{\text{orb}}
+$$
+
+Escape requires about 41% more speed than a low orbit. This is why reaching orbit is most of the difficulty of leaving Earth: once in orbit, the additional speed needed to escape is comparatively modest.
+
+<Callout type="insight">
+Escape velocity is a speed, not a direction. Any launch direction works if air resistance is ignored, because the energy condition depends only on speed. In practice, launching eastward and near the equator exploits Earth's rotation.
+</Callout>
+
+## Potential wells
+
+The gravitational potential energy $U = -GMm/r$ forms a well: it is negative and approaches zero at infinity. A bound object has $E < 0$ and cannot reach infinity. An object with $E \ge 0$ can escape. The depth of the well near a body is set by $GM/R$.
+
+A black hole is the extreme case: the escape speed exceeds the speed of light, so nothing can escape from inside the event horizon.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Compute Earth's escape velocity using $M_E = 5.97\times10^{24}$ kg and $R_E = 6.37\times10^6$ m. Then compute the escape velocity from a planet with twice Earth's mass and half Earth's radius.
+
+<Solution>
+
+**Earth:**
+
+$$
+v_{\text{esc}} = \sqrt{\frac{2(6.67\times10^{-11})(5.97\times10^{24})}{6.37\times10^6}}
+= \sqrt{1.25\times10^8}
+\approx 1.12\times10^4\ \text{m/s}
+$$
+
+About 11.2 km/s.
+
+**Twice mass, half radius:**
+
+$$
+v_{\text{esc}} \propto \sqrt{\frac{M}{R}}
+$$
+
+The ratio is
+
+$$
+\sqrt{\frac{2}{1/2}} = \sqrt{4} = 2
+$$
+
+so the escape velocity is about 22.4 km/s. A more massive, more compact planet has a deeper potential well.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Does escape velocity depend on the mass of the escaping object?
+
+<Hint>Check the derivation.</Hint>
+
+<Answer>No. The object's mass cancels, just as in free fall.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If a rocket reaches escape speed but is aimed horizontally, will it escape?
+
+<Hint>Does the energy condition depend on direction?</Hint>
+
+<Answer>Yes, in the absence of obstacles and atmosphere. The energy condition depends only on speed; the trajectory will be a parabola or hyperbola that recedes to infinity.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is the Moon's escape velocity lower than Earth's?
+
+<Hint>Compare $M/R$.</Hint>
+
+<Answer>The Moon has much less mass and a smaller radius; the combination $\sqrt{2GM/R}$ is smaller, about 2.4 km/s.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Escape velocity depends on launch angle.">
+It is a speed condition. Direction affects the path but not the minimum speed needed (ignoring atmosphere and terrain).
+</Misconception>
+
+<Misconception claim="A rocket must maintain escape speed all the way out.">
+It only needs enough total energy. Once above escape speed, it can coast and slow down while still escaping.
+</Misconception>
+
+<Misconception claim="Escape velocity is the same as orbital velocity.">
+Escape speed is $\sqrt{2}$ times the circular orbital speed at the same radius.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 3.3** — gravitational potential energy.
+- **Topic 6.5** — orbital motion and energy.
+- **Astronomy** — atmospheres, black holes, and galactic escape.
+- **Spaceflight** — launch energy budgets.
+
+## Active recall
+
+<ol>
+<li>
+
+Derive escape velocity.
+
+</li>
+<li>
+
+Relate escape velocity to orbital velocity.
+
+</li>
+<li>
+
+Why is escape velocity independent of the object's mass?
+
+</li>
+<li>
+
+What is a gravitational potential well?
+
+</li>
+<li>
+
+Why is the Moon easier to escape than Earth?
+
+</li>
+</ol>
+
+## Mastery check
+
+Derive escape velocity from energy conservation, compute it for two different bodies, and explain the energy condition for a bound versus unbound trajectory.

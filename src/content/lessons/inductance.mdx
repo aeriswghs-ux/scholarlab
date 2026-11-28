@@ -1,0 +1,235 @@
+---
+title: "Induced EMF and Inductance"
+course: ap-physics-c-em
+unit: "5"
+topics: ["5.4"]
+objectives:
+  - "Define self-inductance and compute it for a solenoid."
+  - "Apply the inductor EMF relation to changing currents."
+  - "Compute the energy stored in an inductor."
+  - "Explain mutual inductance and its role in transformers."
+prerequisites:
+  - "Faraday's law"
+  - "Lenz's law"
+  - "Magnetic flux"
+essentialQuestion: "Why does a circuit resist changes in its current the way a mass resists changes in velocity?"
+difficulty: advanced
+order: 23
+masteryCheck: "Compute the inductance of a solenoid, the EMF induced by a changing current, and the energy stored; explain mutual inductance."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "MIT OpenCourseWare — 8.02 Electricity and Magnetism"
+    url: "https://ocw.mit.edu/courses/8-02sc-physics-ii-electricity-and-magnetism-fall-2010/"
+---
+
+## The idea in one sentence
+
+An inductor stores magnetic energy and opposes changes in current with an EMF proportional to the rate of change of that current.
+
+## Self-inductance
+
+A current in a coil creates a magnetic flux through the coil itself. If the current changes, the flux changes, and by Faraday's law an EMF is induced in the same coil. The self-inductance is defined by
+
+$$
+L = \frac{N\Phi_B}{I}
+$$
+
+with units of henries (H). One henry is one weber per ampere.
+
+The induced EMF is
+
+$$
+\varepsilon_L = -L\frac{dI}{dt}
+$$
+
+The minus sign is Lenz's law: the inductor opposes the change in current. When current increases, the induced EMF opposes the increase; when current decreases, it opposes the decrease, trying to keep the current flowing.
+
+<Callout type="insight">
+Inductance is electrical inertia. Just as a mass resists changes in velocity, an inductor resists changes in current. The energy stored in an inductor, $\tfrac{1}{2}LI^2$, is the direct analogue of kinetic energy $\tfrac{1}{2}mv^2$.
+</Callout>
+
+## Solenoid inductance
+
+For an ideal solenoid of length $\ell$, cross-sectional area $A$, and $n$ turns per unit length:
+
+$$
+B = \mu_0 n I
+$$
+
+The flux through one turn is $BA$, and the total flux linkage is $N\Phi = (n\ell)(BA)$. Therefore
+
+$$
+L = \mu_0 n^2 A \ell
+$$
+
+Inductance grows with the square of turn density, with area, and with length. A ferromagnetic core can increase $L$ by orders of magnitude, but it also introduces nonlinearity and hysteresis.
+
+## Energy storage
+
+The energy stored in an inductor is
+
+$$
+U = \frac{1}{2}LI^2
+$$
+
+This energy resides in the magnetic field. For a solenoid, the energy density is
+
+$$
+u_B = \frac{B^2}{2\mu_0}
+$$
+
+which is the magnetic analogue of the electric energy density $\tfrac{1}{2}\varepsilon_0 E^2$.
+
+## Mutual inductance
+
+Two coils in proximity are coupled: a changing current in coil 1 produces a changing flux through coil 2, inducing an EMF there:
+
+$$
+\varepsilon_2 = -M\frac{dI_1}{dt}
+$$
+
+where $M$ is the mutual inductance. This is the principle of the transformer. An ideal transformer with $N_1$ and $N_2$ turns relates voltages and currents by
+
+$$
+\frac{V_2}{V_1} = \frac{N_2}{N_1},
+\qquad
+V_1 I_1 = V_2 I_2
+$$
+
+Step-up transformers raise voltage and lower current, which is why AC transmission is efficient.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A solenoid has 500 turns, length 0.20 m, and cross-sectional area $4.0\times10^{-4}\ \text{m}^2$. Find its inductance. If the current changes from 0 to 2.0 A in 0.10 s, find the average induced EMF. How much energy is stored at 2.0 A?
+
+<Solution>
+
+Turn density:
+
+$$
+n = \frac{500}{0.20} = 2500\ \text{turns/m}
+$$
+
+**Inductance:**
+
+$$
+L = \mu_0 n^2 A \ell
+= (4\pi\times10^{-7})(2500)^2(4.0\times10^{-4})(0.20)
+$$
+
+$$
+= (4\pi\times10^{-7})(6.25\times10^6)(8.0\times10^{-5})
+\approx 6.3\times10^{-4}\ \text{H}
+$$
+
+**Average EMF:**
+
+$$
+|\varepsilon| = L\frac{\Delta I}{\Delta t}
+= (6.3\times10^{-4})\frac{2.0}{0.10}
+\approx 1.3\times10^{-2}\ \text{V}
+$$
+
+**Energy:**
+
+$$
+U = \frac{1}{2}LI^2
+= \frac{1}{2}(6.3\times10^{-4})(4.0)
+\approx 1.3\times10^{-3}\ \text{J}
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+What is the unit of inductance?
+
+<Hint>Use $L = N\Phi/I$.</Hint>
+
+<Answer>The henry (H), equal to one weber per ampere, or one volt-second per ampere.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+An inductor has $L = 0.50$ H and carries 4.0 A. How much energy is stored?
+
+<Hint>$U = \tfrac{1}{2}LI^2$.</Hint>
+
+<Answer>$U = 0.5(0.50)(16) = 4.0$ J.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does an inductor oppose a decreasing current?
+
+<Hint>Apply Lenz's law to the collapsing field.</Hint>
+
+<Answer>As the current decreases, the magnetic flux through the coil decreases. The induced EMF drives current in the same direction as the original current, trying to maintain the field. This is Lenz's law.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="An inductor opposes current itself.">
+It opposes *changes* in current. A steady current flows through an ideal inductor with zero voltage drop.
+</Misconception>
+
+<Misconception claim="Inductance depends only on the number of turns.">
+It also depends on geometry (area, length) and the core material. Two coils with the same turns can have very different inductances.
+</Misconception>
+
+<Misconception claim="Transformers work on DC.">
+They require a changing flux, so they work on AC, not steady DC. A changing DC current can induce a transient EMF, but not a continuous transformation.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 5.2** — Faraday's law is the origin of the induced EMF.
+- **Topic 5.5** — RL and LC circuits use inductors.
+- **Topic 5.6** — the changing electric field in a capacitor acts like a current.
+- **Technology** — transformers, inductors, wireless charging, and filters.
+
+## Active recall
+
+<ol>
+<li>
+
+Define self-inductance.
+
+</li>
+<li>
+
+Write the induced EMF for an inductor.
+
+</li>
+<li>
+
+Compute the inductance of a solenoid.
+
+</li>
+<li>
+
+Write the energy stored in an inductor.
+
+</li>
+<li>
+
+What is mutual inductance and how does a transformer use it?
+
+</li>
+</ol>
+
+## Mastery check
+
+Compute the inductance of a solenoid from its geometry, the EMF induced by a specified current change, and the stored energy. Then explain how mutual inductance enables a transformer and why transformers require AC.

@@ -11,62 +11,178 @@
       "id": "1",
       "title": "Electrostatics",
       "topics": [
-        { "id": "1.1", "title": "Electric Charge and Electric Force" },
-        { "id": "1.2", "title": "Electric Field and Electric Potential of Point Charges", "lesson": "electric-fields" },
-        { "id": "1.3", "title": "Electric Field and Potential of Extended Distributions" },
-        { "id": "1.4", "title": "Gauss's Law" }
+        {
+          "id": "1.1",
+          "title": "Electric Charge and Electric Force",
+          "lesson": "electric-charge-force"
+        },
+        {
+          "id": "1.2",
+          "title": "Electric Field and Electric Potential of Point Charges",
+          "lesson": "electric-fields"
+        },
+        {
+          "id": "1.3",
+          "title": "Electric Field and Potential of Extended Distributions",
+          "lesson": "extended-charge-distributions"
+        },
+        {
+          "id": "1.4",
+          "title": "Gauss's Law",
+          "lesson": "gauss-law"
+        }
       ]
     },
     {
       "id": "2",
       "title": "Conductors, Capacitors, and Dielectrics",
       "topics": [
-        { "id": "2.1", "title": "Electrostatics with Conductors" },
-        { "id": "2.2", "title": "Capacitors" },
-        { "id": "2.3", "title": "Dielectrics" }
+        {
+          "id": "2.1",
+          "title": "Electrostatics with Conductors",
+          "lesson": "conductors-electrostatics"
+        },
+        {
+          "id": "2.2",
+          "title": "Capacitors",
+          "lesson": "capacitors"
+        },
+        {
+          "id": "2.3",
+          "title": "Dielectrics",
+          "lesson": "dielectrics"
+        }
       ]
     },
     {
       "id": "3",
       "title": "Electric Circuits",
       "topics": [
-        { "id": "3.1", "title": "Electric Current" },
-        { "id": "3.2", "title": "Resistance and Resistivity" },
-        { "id": "3.3", "title": "Power in Circuits" },
-        { "id": "3.4", "title": "Series and Parallel Resistors" },
-        { "id": "3.5", "title": "Kirchhoff's Loop Rule" },
-        { "id": "3.6", "title": "Kirchhoff's Junction Rule" },
-        { "id": "3.7", "title": "Resistor-Capacitor (RC) Circuits" }
+        {
+          "id": "3.1",
+          "title": "Electric Current",
+          "lesson": "electric-current"
+        },
+        {
+          "id": "3.2",
+          "title": "Resistance and Resistivity",
+          "lesson": "resistance-resistivity"
+        },
+        {
+          "id": "3.3",
+          "title": "Power in Circuits",
+          "lesson": "power-in-circuits"
+        },
+        {
+          "id": "3.4",
+          "title": "Series and Parallel Resistors",
+          "lesson": "series-parallel-resistors"
+        },
+        {
+          "id": "3.5",
+          "title": "Kirchhoff's Loop Rule",
+          "lesson": "kirchhoff-loop-rule"
+        },
+        {
+          "id": "3.6",
+          "title": "Kirchhoff's Junction Rule",
+          "lesson": "kirchhoff-junction-rule"
+        },
+        {
+          "id": "3.7",
+          "title": "Resistor-Capacitor (RC) Circuits",
+          "lesson": "rc-circuits"
+        }
       ]
     },
     {
       "id": "4",
       "title": "Magnetic Fields",
       "topics": [
-        { "id": "4.1", "title": "Magnetic Fields and Forces on Moving Charges" },
-        { "id": "4.2", "title": "Magnetic Force on a Current-Carrying Wire" },
-        { "id": "4.3", "title": "Motion of Charged Particles in Magnetic Fields" },
-        { "id": "4.4", "title": "Biot–Savart Law" },
-        { "id": "4.5", "title": "Ampère's Law" }
+        {
+          "id": "4.1",
+          "title": "Magnetic Fields and Forces on Moving Charges",
+          "lesson": "magnetic-force-moving-charge"
+        },
+        {
+          "id": "4.2",
+          "title": "Magnetic Force on a Current-Carrying Wire",
+          "lesson": "magnetic-force-wire"
+        },
+        {
+          "id": "4.3",
+          "title": "Motion of Charged Particles in Magnetic Fields",
+          "lesson": "charged-particle-motion-magnetic-field"
+        },
+        {
+          "id": "4.4",
+          "title": "Biot–Savart Law",
+          "lesson": "biot-savart-law"
+        },
+        {
+          "id": "4.5",
+          "title": "Ampère's Law",
+          "lesson": "amperes-law"
+        }
       ]
     },
     {
       "id": "5",
       "title": "Electromagnetism",
       "topics": [
-        { "id": "5.1", "title": "Magnetic Flux" },
-        { "id": "5.2", "title": "Faraday's Law of Induction" },
-        { "id": "5.3", "title": "Lenz's Law" },
-        { "id": "5.4", "title": "Induced EMF and Inductance" },
-        { "id": "5.5", "title": "LC and RL Circuits" },
-        { "id": "5.6", "title": "Maxwell's Equations" }
+        {
+          "id": "5.1",
+          "title": "Magnetic Flux",
+          "lesson": "magnetic-flux"
+        },
+        {
+          "id": "5.2",
+          "title": "Faraday's Law of Induction",
+          "lesson": "faradays-law"
+        },
+        {
+          "id": "5.3",
+          "title": "Lenz's Law",
+          "lesson": "lenzs-law"
+        },
+        {
+          "id": "5.4",
+          "title": "Induced EMF and Inductance",
+          "lesson": "inductance"
+        },
+        {
+          "id": "5.5",
+          "title": "LC and RL Circuits",
+          "lesson": "lc-rl-circuits"
+        },
+        {
+          "id": "5.6",
+          "title": "Maxwell's Equations",
+          "lesson": "maxwells-equations"
+        }
       ]
     }
   ],
   "resources": [
-    { "label": "OpenStax — University Physics Vol. 2", "url": "https://openstax.org/details/books/university-physics-volume-2", "type": "free textbook (CC BY)" },
-    { "label": "PhET — Electricity & magnetism sims", "url": "https://phet.colorado.edu/en/simulations/filter?subjects=physics", "type": "simulations (CC BY)" },
-    { "label": "MIT OCW — Electricity and Magnetism", "url": "https://ocw.mit.edu/courses/8-02sc-physics-ii-electricity-and-magnetism-fall-2010/", "type": "college course" },
-    { "label": "Khan Academy — AP Physics C: E&M", "url": "https://www.khanacademy.org/science/ap-physics-c-electricity-and-magnetism", "type": "lessons + practice" }
+    {
+      "label": "OpenStax — University Physics Vol. 2",
+      "url": "https://openstax.org/details/books/university-physics-volume-2",
+      "type": "free textbook (CC BY)"
+    },
+    {
+      "label": "PhET — Electricity & magnetism sims",
+      "url": "https://phet.colorado.edu/en/simulations/filter?subjects=physics",
+      "type": "simulations (CC BY)"
+    },
+    {
+      "label": "MIT OCW — Electricity and Magnetism",
+      "url": "https://ocw.mit.edu/courses/8-02sc-physics-ii-electricity-and-magnetism-fall-2010/",
+      "type": "college course"
+    },
+    {
+      "label": "Khan Academy — AP Physics C: E&M",
+      "url": "https://www.khanacademy.org/science/ap-physics-c-electricity-and-magnetism",
+      "type": "lessons + practice"
+    }
   ]
 }

@@ -1,0 +1,212 @@
+---
+title: "Power in Circuits"
+course: ap-physics-c-em
+unit: "3"
+topics: ["3.3"]
+objectives:
+  - "Compute electrical power in circuits using $P = IV$, $P = I^2R$, and $P = V^2/R$."
+  - "Distinguish power delivered by a source from power dissipated in a resistor."
+  - "Compute energy consumption and cost from power and time."
+  - "Explain why power transmission uses high voltage."
+prerequisites:
+  - "Electric current"
+  - "Resistance and resistivity"
+essentialQuestion: "Why does the same appliance use different amounts of power depending on its resistance, and why does the power grid use such high voltages?"
+difficulty: core
+order: 10
+masteryCheck: "Compute the power dissipated in each resistor of a circuit, the total energy over a stated time, and explain the advantage of high-voltage transmission."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "U.S. Energy Information Administration — electricity explained"
+    url: "https://www.eia.gov/energyexplained/electricity/"
+---
+
+## The idea in one sentence
+
+Electrical power is the rate at which charge loses potential energy, and it can be written in three equivalent forms that let you use whichever two quantities you know.
+
+## Power formulas
+
+$$
+P = IV = I^2R = \frac{V^2}{R}
+$$
+
+The three forms are algebraically equivalent for an ohmic device, but they answer different questions:
+
+- $P = IV$ is the general form: power is current times voltage.
+- $P = I^2R$ is useful when current is known, and it shows that power dissipated in a resistor grows with the square of the current.
+- $P = V^2/R$ is useful when voltage is known, and it shows that for a fixed voltage a smaller resistance draws more power.
+
+<Callout type="warning">
+The three formulas give the same answer only when $V = IR$ holds for the device. For a non-ohmic device, use $P = IV$ with the actual voltage and current; do not substitute $V^2/R$ unless the resistance is defined at that operating point.
+</Callout>
+
+## Sources and loads
+
+A battery or power supply delivers energy to the circuit. Its terminal voltage is the voltage across its terminals; the power delivered is $P = IV$ where $V$ is the terminal voltage.
+
+A resistor dissipates energy as heat. The power it dissipates is also $P = IV$, with $V$ the voltage across that resistor. In a series circuit, the same current flows through each resistor, so the larger resistance dissipates more power ($I^2R$). In a parallel circuit, the same voltage is across each branch, so the smaller resistance dissipates more power ($V^2/R$).
+
+## Energy and cost
+
+Energy is power times time:
+
+$$
+E = Pt
+$$
+
+Utility companies bill in kilowatt-hours (kWh): one kWh is $3.6\times10^6$ J. A 1,000 W appliance running for one hour uses 1 kWh.
+
+## High-voltage transmission
+
+Why does the grid transmit at hundreds of kilovolts? Because the power lost in the transmission lines is $I^2R$. For a fixed delivered power $P = IV$, raising the voltage lowers the current:
+
+$$
+I = \frac{P}{V}
+$$
+
+so the line loss $I^2R$ falls as $1/V^2$. Doubling the transmission voltage quarters the loss. This is the economic reason for transformers and high-voltage lines.
+
+<Callout type="insight">
+High voltage is dangerous, but the grid manages it with insulation, distance, and transformers. The trade is between safety and efficiency; the engineering chooses the voltage that minimizes total cost, not the voltage that is safest in isolation.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A 12 V battery is connected to a 6 $\Omega$ resistor. Find the current, the power dissipated, and the energy used in 5 minutes. Then find the power lost if the same 60 W is transmitted at 120 V versus 12,000 V through a line of resistance 2 $\Omega$.
+
+<Solution>
+
+**Current:**
+
+$$
+I = \frac{V}{R} = \frac{12}{6} = 2\ \text{A}
+$$
+
+**Power:**
+
+$$
+P = IV = (2)(12) = 24\ \text{W}
+$$
+
+Equivalently, $P = I^2R = 4(6) = 24$ W.
+
+**Energy in 5 minutes:**
+
+$$
+E = Pt = (24)(300) = 7{,}200\ \text{J}
+$$
+
+**Transmission loss at 120 V:** for 60 W,
+
+$$
+I = \frac{60}{120} = 0.5\ \text{A},
+\qquad
+P_{\text{loss}} = I^2R = (0.25)(2) = 0.5\ \text{W}
+$$
+
+**At 12,000 V:**
+
+$$
+I = \frac{60}{12000} = 0.005\ \text{A},
+\qquad
+P_{\text{loss}} = (2.5\times10^{-5})(2) = 5\times10^{-5}\ \text{W}
+$$
+
+The loss falls by a factor of $10^4$ when the voltage is raised by a factor of 100. That is the entire argument for high-voltage transmission.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A 60 W bulb operates at 120 V. What current does it draw?
+
+<Hint>$P = IV$.</Hint>
+
+<Answer>$I = 60/120 = 0.5$ A.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Two resistors, 2 $\Omega$ and 4 $\Omega$, are in series with 3 A. Which dissipates more power?
+
+<Hint>Series current is the same.</Hint>
+
+<Answer>The 4 $\Omega$ resistor: $P = I^2R = 9(4) = 36$ W versus $9(2) = 18$ W. In series, the larger resistance dissipates more.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Two resistors, 2 $\Omega$ and 4 $\Omega$, are in parallel across 12 V. Which dissipates more power?
+
+<Hint>Parallel voltage is the same.</Hint>
+
+<Answer>The 2 $\Omega$ resistor: $P = V^2/R = 144/2 = 72$ W versus $144/4 = 36$ W. In parallel, the smaller resistance dissipates more.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A higher resistance always means more power.">
+It depends on the circuit. In series (same current), higher $R$ means more power. In parallel (same voltage), higher $R$ means less power.
+</Misconception>
+
+<Misconception claim="Power is used up as current flows.">
+Current is conserved. Energy is converted from electrical to other forms; the current itself continues.
+</Misconception>
+
+<Misconception claim="High voltage is always inefficient.">
+High voltage reduces line losses for a given transmitted power. The efficiency gain is the reason the grid uses it.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 3.4** — equivalent resistance determines current and power distribution.
+- **Topic 3.7** — RC circuits dissipate energy in resistors.
+- **Household electricity** — appliances are rated by power, and wiring is sized by current.
+- **Energy policy** — transmission voltage is a major determinant of grid efficiency.
+
+## Active recall
+
+<ol>
+<li>
+
+Write the three power formulas.
+
+</li>
+<li>
+
+When is each form most useful?
+
+</li>
+<li>
+
+How do you compute energy from power and time?
+
+</li>
+<li>
+
+Why does high-voltage transmission reduce losses?
+
+</li>
+<li>
+
+In a series circuit, which resistor dissipates more power?
+
+</li>
+</ol>
+
+## Mastery check
+
+For a circuit with a source and several resistors, compute the current, the voltage across each resistor, and the power dissipated in each. Then compute the total energy over a stated time and explain the power distribution using series or parallel rules.

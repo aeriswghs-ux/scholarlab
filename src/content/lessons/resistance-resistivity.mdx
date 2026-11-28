@@ -1,0 +1,211 @@
+---
+title: "Resistance and Resistivity"
+course: ap-physics-c-em
+unit: "3"
+topics: ["3.2"]
+objectives:
+  - "Define resistance and resistivity and relate them geometrically."
+  - "Apply Ohm's law and distinguish ohmic from non-ohmic devices."
+  - "Explain how temperature affects resistivity."
+  - "Compute the resistance of a wire from its dimensions and material."
+prerequisites:
+  - "Electric current"
+  - "Electric field and potential"
+essentialQuestion: "Why does a long, thin wire have more resistance than a short, thick one of the same metal?"
+difficulty: core
+order: 9
+masteryCheck: "Compute the resistance of a conductor from its resistivity and dimensions, and explain the difference between resistance and resistivity."
+references:
+  - label: "AP Physics C: E&M course page (College Board)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Volume 2 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2"
+  - label: "PhET — Circuit Construction Kit"
+    url: "https://phet.colorado.edu/en/simulations/filter?subjects=physics"
+---
+
+## The idea in one sentence
+
+Resistance is a property of a particular conductor, while resistivity is a property of the material; geometry connects the two.
+
+## Resistance
+
+<Def term="Resistance">
+  $$
+  R = \frac{V}{I}
+  $$
+  The ratio of voltage across a conductor to the current through it, measured in ohms ($\Omega$). One ohm is one volt per ampere.
+</Def>
+
+Resistance is not a constant for every device. It can depend on voltage, temperature, and history. A device whose $R$ is constant over a range is called **ohmic**; one whose $R$ changes is **non-ohmic**.
+
+## Resistivity
+
+<Def term="Resistivity ($\rho$)">
+  An intrinsic property of a material describing how strongly it opposes current, measured in $\Omega\cdot\text{m}$. Copper has $\rho \approx 1.7\times10^{-8}\ \Omega\cdot\text{m}$; glass has $\rho$ many orders of magnitude larger.
+</Def>
+
+For a uniform conductor of length $L$ and cross-sectional area $A$:
+
+$$
+R = \rho\frac{L}{A}
+$$
+
+This explains the intuition: longer conductors have more resistance because charges collide more often; thicker conductors have less because there is more area for current to pass through.
+
+<Callout type="insight">
+Resistivity is to resistance what density is to mass. A thick copper bar and a thin copper wire have very different resistances, but the same resistivity. Do not use the words interchangeably.
+</Callout>
+
+## Ohm's law
+
+For an ohmic device at constant temperature:
+
+$$
+V = IR
+$$
+
+This is an empirical relationship, not a fundamental law. It holds well for metals over modest ranges, but not for diodes, filaments, or electrolytes. The microscopic form is
+
+$$
+\vec{J} = \frac{1}{\rho}\vec{E}
+$$
+
+which says the current density at a point is proportional to the local field.
+
+## Temperature dependence
+
+For metals, resistivity increases with temperature because lattice vibrations scatter electrons more:
+
+$$
+\rho(T) = \rho_0[1 + \alpha(T - T_0)]
+$$
+
+where $\alpha$ is the temperature coefficient. For semiconductors, resistivity typically decreases with temperature because more charge carriers become available. This difference is why a filament lamp's resistance rises as it heats, while a thermistor's falls.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A copper wire has length 2.0 m, diameter 0.50 mm, and resistivity $1.7\times10^{-8}\ \Omega\cdot\text{m}$. Find its resistance. If it carries 1.5 A, what is the voltage drop?
+
+<Solution>
+
+Radius:
+
+$$
+r = 0.25\ \text{mm} = 2.5\times10^{-4}\ \text{m}
+$$
+
+Area:
+
+$$
+A = \pi r^2 = \pi(2.5\times10^{-4})^2 \approx 1.96\times10^{-7}\ \text{m}^2
+$$
+
+Resistance:
+
+$$
+R = \rho\frac{L}{A}
+= (1.7\times10^{-8})\frac{2.0}{1.96\times10^{-7}}
+\approx 0.173\ \Omega
+$$
+
+Voltage drop:
+
+$$
+V = IR = (1.5)(0.173) \approx 0.26\ \text{V}
+$$
+
+The wire dissipates a small but nonzero voltage, which is why long extension cords can cause a voltage drop at the load.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A wire is twice as long and has twice the radius of another wire of the same material. How do their resistances compare?
+
+<Hint>Area scales as radius squared.</Hint>
+
+<Answer>The longer wire has twice the length (factor 2) and four times the area (factor 1/4), so its resistance is $2 \times 1/4 = 1/2$ of the other wire's resistance.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A device has a straight-line $V$–$I$ graph through the origin with slope 5. What is its resistance?
+
+<Hint>Slope of $V$ versus $I$ is $R$.</Hint>
+
+<Answer>$R = 5\ \Omega$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a filament lamp's resistance increase as it brightens?
+
+<Hint>What happens to the filament's temperature?</Hint>
+
+<Answer>The filament heats up, and for a metal the resistivity increases with temperature. Higher temperature means more lattice vibrations and more electron scattering, so the resistance rises.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Ohm's law is universal.">
+It holds for ohmic materials under restricted conditions. Many devices are non-ohmic, and even a metal's resistance changes with temperature.
+</Misconception>
+
+<Misconception claim="Resistance and resistivity are the same.">
+Resistance depends on the object's shape and size; resistivity is a material property. A thick wire and a thin wire of the same copper have different resistances but the same resistivity.
+</Misconception>
+
+<Misconception claim="A resistor uses up current.">
+It reduces voltage along the current path and dissipates energy, but the current entering equals the current leaving.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 3.3** — power dissipation depends on resistance.
+- **Topic 3.4** — equivalent resistance uses these values.
+- **Topic 3.7** — RC time constants depend on $R$.
+- **Engineering** — wire gauge, heating, and voltage drop are resistivity problems.
+
+## Active recall
+
+<ol>
+<li>
+
+Define resistance and resistivity.
+
+</li>
+<li>
+
+Write the geometric formula for resistance.
+
+</li>
+<li>
+
+State Ohm's law and its limits.
+
+</li>
+<li>
+
+How does temperature affect a metal's resistivity?
+
+</li>
+<li>
+
+Why does a longer wire have more resistance?
+
+</li>
+</ol>
+
+## Mastery check
+
+Compute the resistance of a conductor from its dimensions and material, then predict the voltage drop and power dissipation at a given current. Explain how the resistance would change if the wire were doubled in length and diameter.
