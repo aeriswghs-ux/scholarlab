@@ -1,0 +1,233 @@
+---
+title: "Materials for Flight"
+course: aerospace
+unit: "4"
+topics: ["4.2"]
+objectives:
+  - "Compare materials by specific strength and specific stiffness rather than absolute strength."
+  - "Explain how temperature, fatigue, and manufacturing process limit material choice."
+  - "Describe the trade between aluminum, titanium, steel, and composites for airframe and engine applications."
+  - "Select a material for a stated component and justify the choice against two alternatives."
+prerequisites:
+  - "Loads and stresses"
+  - "Density and unit conversion"
+essentialQuestion: "Why is the strongest material rarely the best material for an aircraft?"
+difficulty: core
+order: 12
+masteryCheck: "Given a component's load, temperature, and duty cycle, choose a material and defend the choice using specific strength, specific stiffness, temperature limit, and manufacturability."
+references:
+  - label: "NASA Glenn — Beginner's Guide to Aeronautics: structures and materials"
+    url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/"
+  - label: "FAA — Pilot's Handbook of Aeronautical Knowledge: aircraft structure"
+    url: "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+  - label: "MIT OpenCourseWare — 16.00 Introduction to Aerospace Engineering and Design"
+    url: "https://ocw.mit.edu/courses/16-00-introduction-to-aerospace-engineering-and-design-spring-2003/"
+---
+
+## The idea in one sentence
+
+Flight hardware is chosen by strength and stiffness *per unit mass*, within a temperature and durability envelope, and at a cost that the mission can afford.
+
+## Why specific properties matter
+
+A material's absolute strength is meaningless in flight if it is heavy. The useful figures of merit are ratios:
+
+<Def term="Specific strength">
+  $$
+  \frac{\sigma}{\rho}
+  $$
+  strength divided by density, in units of N·m/kg (or m²/s²). Higher is better for tension and bending members.
+</Def>
+
+<Def term="Specific stiffness">
+  $$
+  \frac{E}{\rho}
+  $$
+  Young's modulus divided by density. Higher is better where deflection or buckling governs.
+</Def>
+
+Some representative values:
+
+| Material | Density (kg/m³) | Strength (MPa) | Specific strength (kN·m/kg) |
+|---|---|---|---|
+| Aluminum 7075-T6 | 2,810 | 570 | ~203 |
+| Titanium Ti-6Al-4V | 4,430 | 900 | ~203 |
+| Steel 4340 | 7,850 | 1,500 | ~191 |
+| Carbon-fiber composite | 1,600 | 600 | ~375 |
+| Magnesium alloy | 1,800 | 250 | ~139 |
+
+The table explains a lot of aerospace history. Aluminum and titanium have similar specific strength, but aluminum is cheaper and easier to form; titanium wins where temperature or corrosion rules it out. Composites beat both on specific strength, which is why modern airliners are more than half composite by weight.
+
+<Callout type="insight">
+Specific strength is not the whole story. A wing spar is limited by stiffness and buckling as much as by tensile strength, so specific stiffness and geometry matter. Composites have high specific stiffness in the fiber direction but low stiffness across the fibers, which is why ply orientation is a design variable.
+</Callout>
+
+## The four families
+
+### Aluminum alloys
+
+The workhorse of airframes. 2024 and 7075 are strong, light, cheap, and easy to machine. They are limited by temperature (roughly 120–150 °C for long exposure) and by fatigue, and they corrode without protection. Almost every transport fuselage and wing skin is aluminum.
+
+### Titanium alloys
+
+Strong, corrosion-resistant, and able to hold strength to about 350 °C or higher. Titanium is expensive, hard to machine, and denser than aluminum. It appears in engine compressor sections, fasteners, landing gear, and hot airframe areas.
+
+### Steels and superalloys
+
+High strength and high temperature capability. Landing gear, engine shafts, and turbine disks use steel and nickel superalloys. Superalloys hold strength to 700 °C and beyond, which is why they line the hot section of a jet engine. Their density is high, so they are used where temperature or wear forces the choice.
+
+### Composites
+
+Carbon-fiber reinforced polymer (CFRP) offers high specific strength and stiffness, excellent fatigue behavior, and the ability to be shaped into complex, aerodynamically efficient forms. Its weaknesses are anisotropy, impact damage that is hard to see, moisture absorption, and expensive inspection and repair. Boeing's 787 and Airbus's A350 are majority composite.
+
+<Callout type="warning">
+Composites do not fail like metals. A metal dent is visible and often benign; a composite impact can leave a barely visible dent with delamination underneath. Damage-tolerant design for composites relies on ultrasonic inspection and conservative allowable strains, not on visible inspection alone.
+</Callout>
+
+## Temperature and the material envelope
+
+Material choice is often set by temperature rather than strength:
+
+- **Aluminum** — airframe and subsonic structure, up to about 150 °C.
+- **Titanium** — engine compressor and hot airframe, up to about 350–600 °C depending on alloy.
+- **Nickel superalloys** — turbine hot section, 700–1,000 °C with cooling.
+- **Ceramic matrix composites** — higher temperature, limited toughness and experience.
+- **Carbon-carbon** — nose cones and re-entry surfaces, above 1,500 °C in inert atmosphere.
+
+A material that is strong at room temperature may lose most of its strength at 300 °C. Design charts always show strength against temperature, not a single number.
+
+## Manufacturing and cost
+
+The best material is useless if it cannot be made into the part at an acceptable cost:
+
+- **Aluminum** — rolled, extruded, machined, riveted. Mature supply chain, low cost.
+- **Titanium** — machined and forged; slow cutting speeds, high tool wear, high cost.
+- **Composites** — laid up by hand or automated fiber placement, cured in autoclaves. High labor and capital cost, but fewer parts and fasteners.
+- **Superalloys** — cast and machined; single-crystal turbine blades are expensive and process-sensitive.
+
+<Callout type="note">
+Cost per kilogram is a mission constraint, not an afterthought. A fighter may accept titanium's cost for performance; a high-volume airliner needs manufacturing rates and repair infrastructure that favor aluminum and composites.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A wing skin panel must carry a tensile load of 120 kN per meter of width. Compare a 2 mm aluminum panel and a 2 mm carbon-fiber panel on mass per unit area and on stress. Aluminum: density 2,810 kg/m³, strength 570 MPa. CFRP: density 1,600 kg/m³, strength 600 MPa.
+
+<Solution>
+
+Cross-sectional area per meter of width for a 2 mm panel:
+
+$$
+A = 0.002 \times 1 = 2 \times 10^{-3}\ \text{m}^2\ \text{per meter}
+$$
+
+Stress in both cases:
+
+$$
+\sigma = \frac{120{,}000}{2 \times 10^{-3}} = 60\ \text{MPa}
+$$
+
+Both materials carry the load with a large margin (60 MPa against 570–600 MPa). The difference is mass:
+
+$$
+m_{\text{Al}} = 2{,}810 \times 0.002 = 5.62\ \text{kg/m}^2
+$$
+
+$$
+m_{\text{CFRP}} = 1{,}600 \times 0.002 = 3.20\ \text{kg/m}^2
+$$
+
+The composite panel is 43% lighter for the same thickness and load. But the comparison is incomplete: the composite's strength is directional, so the panel must be laid up with plies oriented to the load path; its impact damage tolerance and repair cost are worse; and it may need more fasteners or bonded joints. The mass saving is real, but it is bought with manufacturing complexity.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Why is specific strength a better figure of merit than absolute strength for an aircraft?
+
+<Hint>What does an aircraft pay for every kilogram of structure?</Hint>
+
+<Answer>Every kilogram of structure must be accelerated, lifted, and carried for the whole mission. A material that is strong but dense may give a heavier structure than a weaker but lighter one. Specific strength captures the strength you get per kilogram.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A turbine blade must operate at 900 °C. Why is aluminum not an option even though it is light and strong?
+
+<Hint>Consider what happens to aluminum's strength with temperature.</Hint>
+
+<Answer>Aluminum loses strength rapidly above about 150 °C and would creep and soften at 900 °C. Nickel superalloys retain strength at turbine temperatures, so the density penalty is accepted.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Name one advantage and one disadvantage of composites compared with aluminum for a fuselage.
+
+<Hint>Think about fatigue and inspection.</Hint>
+
+<Answer>Advantage: higher specific strength and stiffness, better fatigue resistance, and the ability to form smooth aerodynamic shapes. Disadvantage: impact damage is hard to detect, repair is more complex, and the material is anisotropic, so design and certification are more demanding.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Titanium is better than aluminum because it is stronger.">
+Titanium is stronger and more heat-resistant, but denser and much more expensive. For a subsonic airframe, aluminum's specific strength and cost usually win. Titanium is chosen where temperature, corrosion, or space constraints justify it.
+</Misconception>
+
+<Misconception claim="Composites never corrode, so they need no maintenance.">
+They do not rust, but they absorb moisture, can suffer ultraviolet degradation, and hide impact damage. Inspection and repair are still required, and the inspection methods are different from those for metal.
+</Misconception>
+
+<Misconception claim="Material selection is a single-number decision.">
+It is a multi-objective trade among specific strength, specific stiffness, temperature, fatigue, corrosion, manufacturability, repairability, and cost. The answer depends on the component and the mission.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 4.1** — stress and buckling calculations supply the loads that material choice must satisfy.
+- **Topic 4.3** — material density enters the mass budget directly.
+- **Unit 2** — engine materials set the achievable turbine inlet temperature and therefore efficiency.
+- **Unit 5** — material failure modes are hazard inputs; inspection intervals are risk controls.
+
+## Active recall
+
+<ol>
+<li>
+
+Define specific strength and specific stiffness.
+
+</li>
+<li>
+
+Name the four material families and one application for each.
+
+</li>
+<li>
+
+Why does temperature limit material choice?
+
+</li>
+<li>
+
+What are the main weaknesses of composites?
+
+</li>
+<li>
+
+Why is cost per kilogram a mission constraint?
+
+</li>
+</ol>
+
+## Mastery check
+
+Choose a component — a wing spar, a landing gear strut, a turbine blade, or a fuselage skin. State its loads and temperature, then select a material and defend the choice against two alternatives using specific strength, temperature limit, fatigue, and cost.

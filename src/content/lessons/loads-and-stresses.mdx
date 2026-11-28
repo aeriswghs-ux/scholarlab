@@ -1,0 +1,242 @@
+---
+title: "Loads and Stresses"
+course: aerospace
+unit: "4"
+topics: ["4.1"]
+objectives:
+  - "Compute normal stress and strain in a structural member and apply Hooke's law."
+  - "Distinguish yield strength, ultimate strength, and failure, and apply a safety factor."
+  - "Identify the load cases that size an aircraft structure, including maneuver, gust, and pressurization loads."
+  - "Explain buckling and fatigue as failure modes that a simple stress check misses."
+prerequisites:
+  - "Forces of flight and the standard atmosphere"
+  - "Newton's laws and static equilibrium"
+  - "Basic algebra and unit conversion"
+essentialQuestion: "Why does an aircraft structure need a safety factor, and why can a part fail at a stress far below its ultimate strength?"
+difficulty: core
+order: 11
+masteryCheck: "Compute the stress in a structural member under a stated load, compare it with the material's yield strength using a stated safety factor, and name the failure mode that a static stress check would miss."
+references:
+  - label: "FAA — Pilot's Handbook of Aeronautical Knowledge: aircraft structure"
+    url: "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+  - label: "NASA Glenn — Beginner's Guide to Aeronautics: structures and materials"
+    url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/"
+  - label: "MIT OpenCourseWare — 16.00 Introduction to Aerospace Engineering and Design"
+    url: "https://ocw.mit.edu/courses/16-00-introduction-to-aerospace-engineering-and-design-spring-2003/"
+---
+
+## The idea in one sentence
+
+A structure carries load by spreading force over area, and the design question is not whether it can carry the load once but whether it can do so with margin, repeatedly, and without buckling or cracking.
+
+## Stress and strain
+
+<Def term="Stress (σ)">
+  Force per unit area:
+  $$
+  \sigma = \frac{F}{A}
+  $$
+  measured in pascals (Pa) or megapascals (MPa). Stress is an internal intensity, not a force; the same force produces different stress in different cross-sections.
+</Def>
+
+<Def term="Strain (ε)">
+  The fractional change in length:
+  $$
+  \varepsilon = \frac{\Delta L}{L_0}
+  $$
+  dimensionless. Strain is what you can measure with a strain gauge; stress is inferred from it.
+</Def>
+
+For a linear-elastic material, stress and strain are proportional:
+
+$$
+\sigma = E\varepsilon
+$$
+
+This is **Hooke's law**, and $E$ is Young's modulus. Aluminum has $E \approx 70$ GPa; steel about 200 GPa; carbon-fiber composites 70–150 GPa depending on fiber direction. Stiffness is not strength: a material can be stiff and weak, or flexible and strong.
+
+## Strength, yield, and failure
+
+<Def term="Yield strength">
+  The stress at which a material begins to deform permanently. Below yield, deformation is elastic and reversible; above it, the part is permanently changed.
+</Def>
+
+<Def term="Ultimate strength">
+  The maximum stress the material can carry before it fractures. For ductile metals, the ultimate strength is higher than the yield strength, and the material stretches plastically between the two.
+</Def>
+
+<Def term="Safety factor">
+  The ratio of a material's allowable stress to the maximum expected service stress:
+  $$
+  \text{SF} = \frac{\sigma_{\text{allowable}}}{\sigma_{\text{service}}}
+  $$
+  Aircraft structures commonly use 1.5 on ultimate load; crewed pressure vessels and critical fittings use higher values.
+</Def>
+
+<Callout type="warning">
+A safety factor is not a substitute for understanding the load. It covers uncertainty in loads, material properties, and analysis — not a design error. If the load case is wrong, a factor of 1.5 will not save the part.
+</Callout>
+
+## Load cases
+
+An aircraft structure is sized by its worst credible load, not its average load. The standard cases:
+
+1. **Maneuver load** — the load factor $n$ in a pull-up or turn. A transport aircraft is typically certified to $n = 2.5$ positive and $-1.0$ negative; a fighter to 9 or more. The load factor multiplies weight, so a 2.5-g pull-up puts 2.5 times the aircraft's weight through the wing.
+2. **Gust load** — a sudden upward gust increases the effective angle of attack and therefore lift. Gust loads often size the wing spar even when maneuver loads are lower.
+3. **Pressurization** — a pressurized fuselage is a pressure vessel. Every flight cycle pressurizes and depressurizes it, which is a fatigue problem, not just a static one.
+4. **Ground loads** — landing impact, braking, and taxi loads size the landing gear and the wing attachment.
+5. **Engine loads** — thrust, torque, and rotor burst containment.
+
+<Def term="Limit load and ultimate load">
+  Limit load is the maximum load expected in service. Ultimate load is limit load times the safety factor (usually 1.5). The structure must withstand ultimate load without failure, and limit load without permanent deformation.
+</Def>
+
+## Buckling
+
+A slender column under compression can fail by buckling long before the material reaches its yield stress. The Euler buckling load is
+
+$$
+P_{cr} = \frac{\pi^2 E I}{(K L)^2}
+$$
+
+where $I$ is the area moment of inertia, $L$ is the column length, and $K$ depends on the end conditions (about 1.0 for pinned ends, 0.5 for fixed ends). Buckling is a *geometric* instability: the material is fine, but the shape is not.
+
+This is why aircraft structures are full of stiffeners, stringers, and sandwich panels. They increase $I$ without adding much mass. A thin skin alone would buckle under compression; a stiffened panel carries the same load in a stable shape.
+
+## Fatigue
+
+<Def term="Fatigue">
+  Failure by repeated cyclic loading at stresses below the material's static strength. Cracks initiate at stress concentrations, grow with each cycle, and eventually cause fracture.
+</Def>
+
+Fatigue is the reason aircraft have inspection intervals and why the Comet disasters of the 1950s changed pressurized-fuselage design. A static stress check would have passed those structures; repeated pressurization cycles did not.
+
+Fatigue life depends on:
+
+- **Stress amplitude** — the range between maximum and minimum stress.
+- **Mean stress** — the average stress level.
+- **Stress concentrations** — holes, rivets, and sharp corners amplify local stress.
+- **Material and surface finish** — scratches and corrosion pits start cracks.
+
+<Callout type="insight">
+The safe-life versus damage-tolerance distinction matters. Safe-life design retires a part after a calculated number of cycles. Damage-tolerance design assumes cracks exist and inspects for them, allowing the structure to carry load until the next inspection. Modern airframes use damage tolerance, which is why inspection schedules are part of the type certificate.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A wing spar is a rectangular aluminum beam 80 mm wide and 40 mm tall. It carries a bending load that produces a compressive force of 60 kN. Compute the stress. If the aluminum has a yield strength of 270 MPa and the design uses a safety factor of 1.5 on yield, is the member acceptable?
+
+<Solution>
+
+Cross-sectional area:
+
+$$
+A = 0.080 \times 0.040 = 3.2 \times 10^{-3}\ \text{m}^2
+$$
+
+Stress:
+
+$$
+\sigma = \frac{F}{A} = \frac{60{,}000}{3.2 \times 10^{-3}} = 1.875 \times 10^7\ \text{Pa} = 18.75\ \text{MPa}
+$$
+
+Allowable stress:
+
+$$
+\sigma_{\text{allow}} = \frac{270}{1.5} = 180\ \text{MPa}
+$$
+
+The service stress of 18.75 MPa is far below the 180 MPa allowable, so the member passes the static check with a large margin. But the check is incomplete: a slender 80 mm by 40 mm beam in compression may buckle, and if the load is cyclic, fatigue at the rivet holes may govern. The static calculation is the first question, not the last.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A tie rod of cross-section 200 mm² carries 40 kN. Compute the stress.
+
+<Hint>Convert mm² to m² first.</Hint>
+
+<Answer>$A = 2 \times 10^{-4}$ m². $\sigma = 40{,}000/2 \times 10^{-4} = 2 \times 10^8$ Pa = 200 MPa.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a gust sometimes size a wing more severely than a maneuver?
+
+<Hint>Think about how quickly the load is applied and what it does to the effective angle of attack.</Hint>
+
+<Answer>A gust changes the local airflow direction suddenly, increasing the angle of attack and therefore lift. The load can be applied faster than a pilot can react, and it can combine with maneuver loads. Certification treats gust and maneuver as separate design cases, and either can govern.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A structure passes its static stress check but fails in service after 20,000 flights. What failure mode did the check miss, and what design change would address it?
+
+<Hint>Consider repeated pressurization and the role of holes.</Hint>
+
+<Answer>Fatigue. The cyclic pressurization and flight loads initiated and grew cracks at stress concentrations. Damage-tolerant design would add inspection intervals, reduce stress concentrations, and use fracture-mechanics analysis to set inspection thresholds.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="If the stress is below yield, the part is safe forever.">
+Static strength is only one failure mode. Buckling, fatigue, creep, corrosion, and wear can all cause failure at stresses below yield. Certification addresses each separately.
+</Misconception>
+
+<Misconception claim="A higher safety factor always makes a design better.">
+It adds mass, and mass is the enemy of flight performance. The right factor is the one that covers the actual uncertainty in the load and material; arbitrary conservatism can make a vehicle too heavy to fly.
+</Misconception>
+
+<Misconception claim="Composites are simply stronger aluminum.">
+They are anisotropic: strong and stiff in the fiber direction, weaker in other directions. Design must account for ply orientation, delamination, and impact damage, which behave very differently from metal fatigue.
+</Misconception>
+
+## Applications and connections
+
+- **Unit 1** — load factor connects aerodynamic lift to structural load.
+- **Unit 2** — engine thrust and stage separation produce structural loads.
+- **Topic 4.2** — material choice is a strength-to-weight and fatigue trade.
+- **Topic 5.2** — fatigue and buckling are hazard modes in failure analysis.
+
+## Active recall
+
+<ol>
+<li>
+
+Define stress, strain, and Young's modulus.
+
+</li>
+<li>
+
+Distinguish yield strength from ultimate strength.
+
+</li>
+<li>
+
+What is a safety factor, and what does it cover?
+
+</li>
+<li>
+
+Write the Euler buckling formula and explain what each term does.
+
+</li>
+<li>
+
+Why is fatigue invisible to a static stress check?
+
+</li>
+</ol>
+
+## Mastery check
+
+Select a structural member in an aircraft or launch vehicle. Estimate its service load, compute the stress, and compare it with the material's yield strength at a safety factor of 1.5. Then name one failure mode that your calculation does not cover and explain how you would check it.

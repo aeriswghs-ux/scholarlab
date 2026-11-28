@@ -1,0 +1,229 @@
+---
+title: "Stability and Control Surfaces"
+course: aerospace
+unit: "1"
+topics: ["1.3"]
+objectives:
+  - "Name the three rotational axes and the control surface that commands motion about each."
+  - "Explain static stability in terms of the relative positions of the center of gravity and the aerodynamic center."
+  - "Compute a static margin and predict whether an aircraft will tend to return to trim."
+  - "Describe how dihedral, sweep, and fly-by-wire each contribute to stability or maneuverability."
+prerequisites:
+  - "Forces of flight and the standard atmosphere"
+  - "Airfoils, lift, and drag"
+  - "Torque and rotational equilibrium"
+essentialQuestion: "Why is a stable aircraft easier to fly but harder to maneuver — and what does the designer trade away to get each?"
+difficulty: core
+order: 3
+masteryCheck: "Given an aircraft's center of gravity, aerodynamic center, and mean aerodynamic chord, compute the static margin and explain what it predicts about handling and trim drag."
+references:
+  - label: "FAA — Pilot's Handbook of Aeronautical Knowledge, Chapter 5: Aerodynamics of Flight"
+    url: "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+  - label: "NASA Glenn — Beginner's Guide to Aeronautics: Control surfaces"
+    url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/"
+  - label: "MIT OpenCourseWare — 16.00 Introduction to Aerospace Engineering and Design"
+    url: "https://ocw.mit.edu/courses/16-00-introduction-to-aerospace-engineering-and-design-spring-2003/"
+---
+
+## The idea in one sentence
+
+An aircraft has six degrees of freedom, three of which are rotations, and stability is the property that makes those rotations return to trim on their own — up to the point where the pilot commands otherwise.
+
+## Three axes, three surfaces
+
+<Def term="Pitch axis (lateral axis)">
+  Runs wingtip to wingtip. Rotation about it raises or lowers the nose. Commanded by the elevator, usually on the horizontal tail.
+</Def>
+
+<Def term="Roll axis (longitudinal axis)">
+  Runs nose to tail. Rotation about it banks the wings. Commanded by the ailerons, which move in opposite directions.
+</Def>
+
+<Def term="Yaw axis (vertical axis)">
+  Runs through the aircraft's center of gravity. Rotation about it points the nose left or right. Commanded by the rudder on the vertical tail.
+</Def>
+
+The mnemonic is **pitch, roll, yaw** in that order — elevator, ailerons, rudder. Every conventional aircraft has all three, and every one of them is a moment arm problem: a small force on a tail far from the center of gravity produces a useful torque.
+
+<Callout type="insight">
+A control surface does not "steer" the aircraft the way a car's wheels do. It changes the aircraft's orientation, and the resulting change in lift and drag moves the whole vehicle. The rudder, for example, does not turn the plane directly; it yaws the nose, which creates a sideslip, which creates a roll, which produces the turn.
+</Callout>
+
+## Center of gravity and aerodynamic center
+
+<Def term="Center of gravity (CG)">
+  The mass-weighted average location of the aircraft's weight. It moves as fuel burns and payload shifts.
+</Def>
+
+<Def term="Aerodynamic center (AC)">
+  The point about which the wing's pitching moment is approximately constant as lift changes. For a subsonic wing it sits near 25% of the mean aerodynamic chord.
+</Def>
+
+Static longitudinal stability depends on the order of these two points. If the CG is **ahead** of the AC, a disturbance that raises the nose increases lift at the tail less than at the wing, producing a nose-down restoring moment. If the CG is **behind** the AC, the same disturbance produces a nose-up moment that grows — the aircraft diverges.
+
+<Def term="Static margin">
+  The distance from the CG to the AC, expressed as a fraction of the mean aerodynamic chord (MAC):
+  $$
+  \text{SM} = \frac{x_{AC} - x_{CG}}{\text{MAC}}
+  $$
+  Positive static margin means the CG is ahead of the AC and the aircraft is statically stable.
+</Def>
+
+Typical values are 5% to 15% of MAC. A larger margin is more stable but requires more trim force and produces more trim drag. A margin near zero is neutral; a negative margin is unstable and requires a computer to fly.
+
+## Tail volume and the sizing trade
+
+The horizontal tail's authority is summarized by its **tail volume coefficient**:
+
+$$
+V_H = \frac{S_t \, l_t}{S \, \bar{c}}
+$$
+
+where $S_t$ is tail area, $l_t$ is the tail arm from the CG, $S$ is wing area, and $\bar{c}$ is the mean aerodynamic chord. A larger $V_H$ gives more pitch authority and more stability, at the cost of wetted area and weight. This is the same kind of trade as aspect ratio: the designer is buying handling qualities with mass and drag.
+
+## Dihedral, sweep, and roll stability
+
+Roll stability is not commanded by a surface in normal flight; it is built into the geometry.
+
+- **Dihedral** — wings angled upward. A sideslip puts the lower wing at a higher effective angle of attack, producing more lift and a roll that reduces the sideslip. This is the "Dutch roll" restoring mechanism.
+- **Sweep** — wings swept back. A sideslip presents one wing more edge-on and the other more face-on, changing lift asymmetrically. Sweep also delays transonic drag rise, which is why airliners use it.
+- **Keel effect** — the fuselage and vertical tail provide a weathervane restoring moment in yaw.
+
+<Misconception claim="Dihedral is what makes an aircraft turn.">
+Dihedral makes an aircraft *stable in roll*, not capable of turning. Turning requires a banked lift vector and usually a rudder input to coordinate the turn. Remove dihedral and the aircraft still turns; it just wanders in roll.
+</Misconception>
+
+## Stability versus maneuverability
+
+Stability and maneuverability pull in opposite directions. A stable aircraft resists disturbance, which also means it resists the pilot's command to change attitude. Designers resolve this in three ways:
+
+1. **Accept the trade.** A trainer has a large static margin and is sluggish but forgiving; a fighter has a small or negative margin and is agile but demanding.
+2. **Use trim.** A trim tab or adjustable stabilizer offsets a steady stick force so the pilot can relax without the aircraft changing attitude.
+3. **Relax static stability.** Modern fly-by-wire aircraft are deliberately designed slightly unstable and stabilized by software. The computer makes thousands of corrections per second, and the airframe gains maneuverability and efficiency because it does not carry a large tail.
+
+<Callout type="warning">
+Relaxed static stability is not "no stability." It moves the stabilizing function from aerodynamics into software. If the flight computer fails, the aircraft's natural dynamics are divergent — which is why fly-by-wire systems are quadruplex-redundant and why their failure modes are analyzed as hazards (Unit 5).
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** An aircraft has MAC 2.0 m. Its aerodynamic center is at 25% MAC, and its CG is at 18% MAC. Compute the static margin. Then determine where the CG would be if the designer wanted a 10% static margin.
+
+<Solution>
+
+Positions measured from the leading edge of the MAC:
+
+$$
+x_{AC} = 0.25 \times 2.0 = 0.50\ \text{m}
+\qquad
+x_{CG} = 0.18 \times 2.0 = 0.36\ \text{m}
+$$
+
+Static margin:
+
+$$
+\text{SM} = \frac{0.50 - 0.36}{2.0} = \frac{0.14}{2.0} = 0.07 = 7\%
+$$
+
+For a 10% margin:
+
+$$
+0.10 = \frac{0.50 - x_{CG}}{2.0}
+\quad\Longrightarrow\quad
+x_{CG} = 0.50 - 0.20 = 0.30\ \text{m}
+$$
+
+That is 15% MAC. Moving the CG forward by 0.06 m — about 3% of the chord — increases stability but also increases the nose-down moment the tail must trim out, so trim drag rises. The designer has bought handling margin with fuel burn.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Which control surface commands roll, and what happens if the two ailerons move in the same direction instead of opposite directions?
+
+<Hint>Think about the net moment.</Hint>
+
+<Answer>The ailerons command roll. If both move down together, both wings gain lift and the aircraft pitches or climbs rather than rolling; the net rolling moment cancels. Differential movement is what produces roll.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+An aircraft has a static margin of −4%. What does that predict about its natural response to a gust, and what must the designer add?
+
+<Hint>Negative margin means the CG is behind the AC.</Hint>
+
+<Answer>The aircraft is statically unstable: a gust that raises the nose produces a nose-up moment that grows, so the disturbance diverges. The designer must add a stability augmentation system — fly-by-wire — or move the CG forward.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a larger horizontal tail improve stability but cost fuel?
+
+<Hint>Consider both the moment arm and the wetted area.</Hint>
+
+<Answer>A larger tail increases the restoring moment and the tail volume coefficient, so disturbances are corrected more strongly. But the tail is wetted area and structure: it adds weight and skin-friction drag for the whole flight, so the aircraft burns more fuel to carry and drag it.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The rudder turns the aircraft.">
+The rudder yaws the nose. The turn comes from the banked lift vector. In a coordinated turn the rudder's job is to keep the fuselage aligned with the relative wind, not to generate the turn.
+</Misconception>
+
+<Misconception claim="An aircraft with a large static margin is safer in every situation.">
+It is more resistant to gusts, but it also resists the pilot's inputs, requires more trim force, and produces more trim drag. Very large margins can make an aircraft sluggish and tiring to fly.
+</Misconception>
+
+<Misconception claim="Swept wings are only about looks.">
+Sweep delays the drag rise near the speed of sound by reducing the component of velocity normal to the leading edge. It also changes pitch and roll stability, so it is a coupled aerodynamic-structural decision, not styling.
+</Misconception>
+
+## Applications and connections
+
+- **Unit 4** — tail loads and wing bending moments are structural consequences of the stability design.
+- **Unit 5** — fly-by-wire turns stability into a software requirement, with hazard analysis and redundancy.
+- **Physics** — the restoring moment is a torque problem; the static margin is a lever-arm ratio.
+- **Control theory** — static stability is the sign of the system's pole; dynamic stability is its damping.
+
+## Active recall
+
+<ol>
+<li>
+
+Name the three axes and the surface that controls each.
+
+</li>
+<li>
+
+Define aerodynamic center and static margin.
+
+</li>
+<li>
+
+Why does a positive static margin produce a restoring moment?
+
+</li>
+<li>
+
+What does the horizontal tail volume coefficient measure?
+
+</li>
+<li>
+
+Explain relaxed static stability and why it is used.
+
+</li>
+</ol>
+
+## Mastery check
+
+Choose an aircraft with a published CG range and MAC. Compute the static margin at the forward and aft CG limits. Explain which limit is more stable, which is more efficient, and why the manufacturer publishes both.

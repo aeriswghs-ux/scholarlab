@@ -1,0 +1,244 @@
+---
+title: "Orbits as Conic Sections"
+course: aerospace
+unit: "3"
+topics: ["3.1"]
+objectives:
+  - "Derive the shape of a gravitational orbit from Newton's law of gravitation and conservation of energy and angular momentum."
+  - "Classify orbits by eccentricity: circle, ellipse, parabola, hyperbola."
+  - "Name the six orbital elements and explain what each fixes."
+  - "Use Kepler's third law to compute an orbital period."
+prerequisites:
+  - "Newton's law of universal gravitation"
+  - "Conservation of energy and angular momentum"
+  - "Conic sections from algebra"
+essentialQuestion: "Why does gravity produce only four orbital shapes, and what does each one mean for a spacecraft?"
+difficulty: core
+order: 8
+masteryCheck: "Given an orbit's semi-major axis and eccentricity, classify it, compute its period and perigee and apogee radii, and explain what a mission planner would need to change to reach escape."
+references:
+  - label: "NASA Glenn — Beginner's Guide to Aeronautics: Orbits"
+    url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/"
+  - label: "OpenStax University Physics Volume 1, Chapter 13 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "NASA — Basics of Space Flight"
+    url: "https://science.nasa.gov/learn/basics-of-space-flight/"
+---
+
+## The idea in one sentence
+
+Under an inverse-square gravitational force, a body's path is always a conic section — and the eccentricity of that conic is set by the body's energy and angular momentum.
+
+## The two-body problem
+
+Two bodies attract each other with force
+
+$$
+F = \frac{G M m}{r^2}
+$$
+
+where $G = 6.674 \times 10^{-11}\ \text{N·m}^2/\text{kg}^2$. For a spacecraft much lighter than the central body, the small body's motion is governed by the **standard gravitational parameter**
+
+$$
+\mu = GM
+$$
+
+For Earth, $\mu = 3.986 \times 10^{14}\ \text{m}^3/\text{s}^2$ (398,600 km³/s²). For the Sun, $\mu = 1.327 \times 10^{20}\ \text{m}^3/\text{s}^2$.
+
+The two-body problem is exactly solvable because the force is central: angular momentum is conserved, and the motion stays in a plane. Solving the equations of motion gives a path in polar coordinates:
+
+$$
+r(\theta) = \frac{p}{1 + e\cos\theta}
+$$
+
+where $p$ is the semi-latus rectum and $e$ is the eccentricity. That equation *is* the definition of a conic section with a focus at the central body. This is Kepler's first law, derived rather than assumed.
+
+## The four shapes
+
+<Def term="Eccentricity (e)">
+  The number that fixes the orbit's shape. It is the ratio of the distance between the foci to the length of the major axis, and it ranges from 0 upward.
+</Def>
+
+| Eccentricity | Shape | Meaning for a spacecraft |
+|---|---|---|
+| $e = 0$ | Circle | Constant altitude and speed; a special ellipse |
+| $0 < e < 1$ | Ellipse | Bound orbit; repeats every period |
+| $e = 1$ | Parabola | Exactly escape energy; arrives at infinity with zero speed |
+| $e > 1$ | Hyperbola | Unbound flyby; leaves with excess speed |
+
+The classification is not arbitrary. It follows from the sign of the **specific orbital energy**:
+
+$$
+\varepsilon = \frac{v^2}{2} - \frac{\mu}{r}
+$$
+
+- $\varepsilon < 0$: bound, elliptical (including circular).
+- $\varepsilon = 0$: parabolic, escape at exactly zero excess speed.
+- $\varepsilon > 0$: hyperbolic, escape with speed to spare.
+
+<Callout type="insight">
+A circular orbit is not a different kind of orbit; it is an ellipse with both foci at the same point. This is why the same equations describe every orbit — the mathematics does not care whether the shape looks round.
+</Callout>
+
+## The six orbital elements
+
+A conic in space needs six numbers to pin it down, because a 3-D position and velocity is six numbers. The standard set:
+
+1. **Semi-major axis $a$** — size. Sets the period and the energy.
+2. **Eccentricity $e$** — shape. Sets how elongated the orbit is.
+3. **Inclination $i$** — tilt of the orbital plane relative to the equator (or the ecliptic).
+4. **Right ascension of the ascending node $\Omega$** — where the orbit crosses the equator going north.
+5. **Argument of periapsis $\omega$** — where the closest point sits within the orbital plane.
+6. **True anomaly $\nu$** — where the spacecraft is right now.
+
+The first two fix the orbit's shape and size; the next three fix its orientation in space; the last fixes the spacecraft's position along the path.
+
+<Def term="Perigee and apogee">
+  For an Earth orbit, the closest and farthest points. For an ellipse,
+  $$
+  r_p = a(1-e), \qquad r_a = a(1+e)
+  $$
+  The names change with the central body: perihelion and aphelion for the Sun, perilune and apolune for the Moon.
+</Def>
+
+## Kepler's laws, restated
+
+1. **Orbits are conics with the central body at one focus.** Derived above.
+2. **Equal areas in equal times.** This is conservation of angular momentum: $r^2 \dot{\theta} = \text{constant}$. A spacecraft moves faster near perigee and slower near apogee.
+3. **The square of the period is proportional to the cube of the semi-major axis.** For a circular or elliptical orbit,
+   $$
+   T = 2\pi\sqrt{\frac{a^3}{\mu}}
+   $$
+   This is the single most useful formula in mission design.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A satellite orbits Earth with $a = 7{,}000$ km and $e = 0.05$. Compute its perigee and apogee altitudes, its period, and its speed at perigee using the vis-viva equation $v^2 = \mu(2/r - 1/a)$.
+
+<Solution>
+
+Perigee and apogee radii:
+
+$$
+r_p = 7000(1 - 0.05) = 6{,}650\ \text{km}
+\qquad
+r_a = 7000(1 + 0.05) = 7{,}350\ \text{km}
+$$
+
+Subtract Earth's radius (6,371 km) for altitudes: perigee 279 km, apogee 979 km.
+
+Period:
+
+$$
+T = 2\pi\sqrt{\frac{7000^3}{398{,}600}}
+= 2\pi\sqrt{\frac{3.43 \times 10^{11}}{398{,}600}}
+= 2\pi\sqrt{860{,}500}
+\approx 2\pi(927.6) \approx 5{,}828\ \text{s} \approx 97\ \text{min}
+$$
+
+Speed at perigee:
+
+$$
+v^2 = 398{,}600\left(\frac{2}{6650} - \frac{1}{7000}\right)
+= 398{,}600(3.0075 \times 10^{-4} - 1.4286 \times 10^{-4})
+\approx 398{,}600(1.5789 \times 10^{-4}) \approx 62.94
+$$
+
+$$
+v \approx 7.93\ \text{km/s}
+$$
+
+At apogee the same equation gives about 7.18 km/s. The satellite is fastest where it is closest — Kepler's second law in numbers.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+An object has specific energy exactly zero. What is its orbit's eccentricity, and what happens as $r$ approaches infinity?
+
+<Hint>Energy zero means the parabola.</Hint>
+
+<Answer>$e = 1$, a parabola. The object reaches infinity with zero speed — it just barely escapes, never to return.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A satellite has $e = 1.2$. Is it bound or unbound? What does the mission team know about its future?
+
+<Hint>Compare $e$ with 1.</Hint>
+
+<Answer>Unbound. It is on a hyperbolic trajectory and will leave the central body's vicinity, never returning unless it maneuvers. The excess speed at infinity is set by the positive specific energy.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a satellite in an elliptical orbit move faster at perigee?
+
+<Hint>Which conserved quantity links speed to radius?</Hint>
+
+<Answer>Angular momentum $L = m v r \sin\phi$ is conserved. At smaller $r$, the speed must be larger to keep the product constant. Equivalently, the spacecraft has fallen deeper into the gravity well and converted potential energy into kinetic energy.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Orbits are circular because gravity pulls in a circle.">
+Gravity pulls toward the center, but the velocity is tangential. A circle is only one possible balance between speed and radius; most orbits are ellipses, and all are conics.
+</Misconception>
+
+<Misconception claim="Escape velocity means you stop feeling gravity.">
+Escape velocity is the speed needed to reach infinity with zero excess speed. Gravity acts the whole way; escape is about energy, not about leaving a gravitational field's reach.
+</Misconception>
+
+<Misconception claim="An orbit with higher eccentricity is unstable.">
+Eccentricity changes the shape, not the stability. A bound elliptical orbit is perfectly stable; it simply varies in altitude and speed over each period.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 3.2** — the vis-viva equation turns orbital energy into speed at any point.
+- **Topic 3.3** — transfer orbits are engineered conics that connect two circular orbits.
+- **Physics** — this is central-force motion, the same mathematics as the hydrogen atom's Coulomb problem.
+- **Calculus** — the derivation of the conic from the equations of motion is a differential-equations exercise.
+
+## Active recall
+
+<ol>
+<li>
+
+Write the polar equation of a conic and identify each symbol.
+
+</li>
+<li>
+
+Classify orbits by the sign of specific energy.
+
+</li>
+<li>
+
+Name the six orbital elements and what each fixes.
+
+</li>
+<li>
+
+State Kepler's third law and use it to compute a period.
+
+</li>
+<li>
+
+Why is angular momentum conserved in orbit, and what does it imply about speed?
+
+</li>
+</ol>
+
+## Mastery check
+
+Given $a$ and $e$ for an Earth orbit, compute perigee and apogee altitudes, the period, and the speeds at both apsides. Then state what change in velocity would turn the orbit into a parabolic escape trajectory.

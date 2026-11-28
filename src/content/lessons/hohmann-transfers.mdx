@@ -1,0 +1,301 @@
+---
+title: "Hohmann Transfers and Mission Planning"
+course: aerospace
+unit: "3"
+topics: ["3.3"]
+objectives:
+  - "Compute the two delta-v burns of a Hohmann transfer between circular orbits."
+  - "Compute the transfer time and explain the phasing requirement for rendezvous."
+  - "Compare Hohmann transfers with faster but more expensive trajectories."
+  - "Build a delta-v budget for a simple interplanetary mission and identify its largest terms."
+prerequisites:
+  - "Vis-viva and orbital energy"
+  - "Orbits as conic sections"
+essentialQuestion: "What is the cheapest way to move between two orbits, and what does that cheapness cost you in time?"
+difficulty: advanced
+order: 10
+masteryCheck: "Compute both burns and the transfer time for a Hohmann transfer from low Earth orbit to geostationary orbit, then explain the phasing condition and one reason a mission might choose a faster transfer."
+references:
+  - label: "NASA — Basics of Space Flight: Trajectories and orbital transfers"
+    url: "https://science.nasa.gov/learn/basics-of-space-flight/"
+  - label: "NASA Glenn — Beginner's Guide to Aeronautics: Orbital mechanics"
+    url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/"
+  - label: "OpenStax University Physics Volume 1, Chapter 13 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+---
+
+## The idea in one sentence
+
+A Hohmann transfer is two carefully timed burns — one to stretch a circular orbit into an ellipse that touches the target orbit, and one to circularize at the far end — and it is the cheapest two-impulse transfer between two circular orbits.
+
+## The geometry
+
+Picture two circular orbits around the same body: an inner orbit at radius $r_1$ and an outer orbit at radius $r_2$. A Hohmann transfer uses an ellipse that is tangent to both:
+
+- **Perigee** at $r_1$, where the first burn occurs.
+- **Apogee** at $r_2$, where the second burn occurs.
+
+The transfer ellipse's semi-major axis is the average of the two radii:
+
+$$
+a_t = \frac{r_1 + r_2}{2}
+$$
+
+The spacecraft coasts along this ellipse for half a period. At apogee it performs a second burn to circularize. The whole maneuver is two impulses and one coast — the minimum possible for a two-orbit transfer.
+
+## The two burns
+
+At the inner orbit, the spacecraft is already moving at the circular speed
+
+$$
+v_1 = \sqrt{\frac{\mu}{r_1}}
+$$
+
+The transfer ellipse's perigee speed is, from vis-viva,
+
+$$
+v_{p} = \sqrt{\mu\left(\frac{2}{r_1} - \frac{1}{a_t}\right)}
+$$
+
+The first burn must supply the difference:
+
+$$
+\Delta v_1 = v_p - v_1
+$$
+
+At apogee, the transfer ellipse's speed is
+
+$$
+v_{a} = \sqrt{\mu\left(\frac{2}{r_2} - \frac{1}{a_t}\right)}
+$$
+
+and the target circular speed is
+
+$$
+v_2 = \sqrt{\frac{\mu}{r_2}}
+$$
+
+The second burn supplies
+
+$$
+\Delta v_2 = v_2 - v_a
+$$
+
+Both burns are prograde — the spacecraft speeds up twice. The total is $\Delta v_1 + \Delta v_2$.
+
+## Transfer time
+
+The coast is half an ellipse, so the time is half the period:
+
+$$
+t_{\text{transfer}} = \pi\sqrt{\frac{a_t^3}{\mu}}
+$$
+
+For LEO to GEO, $a_t \approx 24{,}414$ km:
+
+$$
+t = \pi\sqrt{\frac{(24{,}414)^3}{398{,}600}}
+= \pi\sqrt{\frac{1.455 \times 10^{13}}{398{,}600}}
+= \pi\sqrt{3.65 \times 10^7}
+\approx \pi(6{,}041) \approx 18{,}980\ \text{s} \approx 5.3\ \text{h}
+$$
+
+Five hours is the price of the cheapest route. A faster transfer costs more delta-v.
+
+## Phasing: the timing problem
+
+The second burn only works if the target is at the rendezvous point when the spacecraft arrives. For a satellite going to geostationary orbit, the target's position is fixed in the rotating frame; the transfer must be started when the geometry is right. For a rendezvous with a space station, the chaser must arrive at the same place at the same time.
+
+<Def term="Phasing">
+  The timing of the first burn so that the spacecraft and its target arrive at the same point in space at the same moment. Errors in phasing show up as a need for additional correction burns.
+</Def>
+
+Phasing is why launch windows exist. A launch delay of a few minutes shifts the arrival point by thousands of kilometers, so the launch must be timed to the target's position, not just to the weather.
+
+## Worked example: LEO to GEO
+
+<WorkedExample>
+
+**Problem.** Compute the two burns and the transfer time for a Hohmann transfer from a 300 km circular parking orbit to geostationary orbit.
+
+<Solution>
+
+Radii:
+
+$$
+r_1 = 6{,}371 + 300 = 6{,}671\ \text{km}
+\qquad
+r_2 = 42{,}164\ \text{km}
+$$
+
+Transfer semi-major axis:
+
+$$
+a_t = \frac{6671 + 42{,}164}{2} = 24{,}417.5\ \text{km}
+$$
+
+Inner circular speed:
+
+$$
+v_1 = \sqrt{\frac{398{,}600}{6671}} \approx 7.73\ \text{km/s}
+$$
+
+Transfer perigee speed:
+
+$$
+v_p = \sqrt{398{,}600\left(\frac{2}{6671} - \frac{1}{24{,}417.5}\right)}
+\approx \sqrt{398{,}600(2.998 \times 10^{-4} - 4.095 \times 10^{-5})}
+\approx 10.16\ \text{km/s}
+$$
+
+First burn:
+
+$$
+\Delta v_1 = 10.16 - 7.73 = 2.43\ \text{km/s}
+$$
+
+Transfer apogee speed:
+
+$$
+v_a = \sqrt{398{,}600\left(\frac{2}{42{,}164} - \frac{1}{24{,}417.5}\right)}
+\approx \sqrt{398{,}600(4.743 \times 10^{-5} - 4.095 \times 10^{-5})}
+\approx 1.61\ \text{km/s}
+$$
+
+Outer circular speed:
+
+$$
+v_2 = \sqrt{\frac{398{,}600}{42{,}164}} \approx 3.07\ \text{km/s}
+$$
+
+Second burn:
+
+$$
+\Delta v_2 = 3.07 - 1.61 = 1.46\ \text{km/s}
+$$
+
+Total:
+
+$$
+\Delta v = 2.43 + 1.46 = 3.89\ \text{km/s}
+$$
+
+Transfer time:
+
+$$
+t = \pi\sqrt{\frac{(24{,}417.5)^3}{398{,}600}} \approx 19{,}000\ \text{s} \approx 5.3\ \text{h}
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Faster alternatives
+
+The Hohmann transfer is cheapest in delta-v but slow. Mission designers sometimes accept a higher delta-v for a shorter trip:
+
+- **Bi-elliptic transfer** — three burns via a very high apogee. For large radius ratios (above about 11.94), it can be cheaper than Hohmann, but it takes much longer.
+- **Direct transfer** — a single burn to a hyperbolic or highly elliptical trajectory that reaches the target without a circularization burn. Faster, but arrives with excess speed that must be removed.
+- **Low-energy transfers** — use lunar or solar perturbations to reduce delta-v at the cost of months of travel. The Japanese Hiten mission used one to reach the Moon.
+
+<Callout type="insight">
+The Hohmann transfer is optimal only for impulsive burns between circular coplanar orbits. Real missions add plane changes, finite burn times, and gravitational assists — which is why the actual delta-v budget is always larger than the textbook calculation.
+</Callout>
+
+## Interplanetary budgets
+
+For an interplanetary mission, the delta-v budget has four main terms:
+
+1. **Launch to escape** — from the surface to a hyperbolic escape trajectory. This is the largest term, typically 9–12 km/s from Earth's surface.
+2. **Heliocentric transfer** — the deep-space maneuver that changes the heliocentric orbit to intercept the target.
+3. **Capture** — the burn to enter orbit at the destination, or the atmospheric entry if landing.
+4. **Reserves** — margin for navigation errors, missed windows, and contingency.
+
+A Mars mission's budget is roughly 3.6 km/s from LEO to a Mars transfer, plus 2.1 km/s to capture into low Mars orbit, plus margins. The numbers are large because the distances are large and the gravity wells are deep.
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Why does the Hohmann transfer use two burns rather than one?
+
+<Hint>What happens if you only do the first burn?</Hint>
+
+<Answer>One burn puts the spacecraft on an ellipse that crosses the target orbit but does not match its speed. Without the second burn, the spacecraft would fall back toward perigee or fly past the target at the wrong speed. The second burn circularizes the orbit at the target radius.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A transfer from $r_1 = 7{,}000$ km to $r_2 = 10{,}000$ km. Compute $a_t$ and the first burn, given $\mu = 398{,}600$.
+
+<Hint>Compute circular speed at $r_1$ and the perigee speed of the transfer ellipse.</Hint>
+
+<Answer>$a_t = 8{,}500$ km. $v_1 = \sqrt{398{,}600/7000} \approx 7.55$ km/s. $v_p = \sqrt{398{,}600(2/7000 - 1/8500)} \approx \sqrt{398{,}600(1.738 \times 10^{-4})} \approx 8.32$ km/s. $\Delta v_1 \approx 0.77$ km/s.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is a launch window necessary for a Mars mission?
+
+<Hint>Think about where Mars must be when the spacecraft arrives.</Hint>
+
+<Answer>The spacecraft follows a transfer ellipse that must intersect Mars's orbit at the moment Mars is there. Because Earth and Mars move at different rates, the correct geometry occurs only in a narrow window roughly every 26 months. Launching outside the window means the spacecraft arrives at the wrong place.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A Hohmann transfer is always the cheapest option.">
+It is cheapest for impulsive transfers between circular coplanar orbits. For very large radius ratios, a bi-elliptic transfer can be cheaper, and for some missions a direct transfer or a low-energy trajectory is preferable.
+</Misconception>
+
+<Misconception claim="You can transfer to any orbit at any time.">
+Phasing constrains the timing. The target must be in the right place when the spacecraft arrives, so transfers are scheduled around orbital geometry, not convenience.
+</Misconception>
+
+<Misconception claim="The transfer is a straight line to the target.">
+It is a half-ellipse. The spacecraft coasts the entire way, and its path is determined by gravity, not by continuous thrust.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 3.2** — both burns are vis-viva calculations at the apsides.
+- **Unit 2** — the delta-v budget sets the propellant mass through the rocket equation.
+- **Unit 5** — launch windows, reserves, and missed-window contingencies are risk-management problems.
+- **Statistics** — burn dispersion and navigation uncertainty determine how much reserve delta-v is carried.
+
+## Active recall
+
+<ol>
+<li>
+
+Describe the geometry of a Hohmann transfer in one sentence.
+
+</li>
+<li>
+
+Write the formula for the transfer semi-major axis.
+
+</li>
+<li>
+
+Compute the two burns from vis-viva.
+
+</li>
+<li>
+
+Compute the transfer time for a half-ellipse.
+
+</li>
+<li>
+
+Define phasing and explain why it constrains launch windows.
+
+</li>
+</ol>
+
+## Mastery check
+
+Plan a Hohmann transfer from a 400 km circular orbit to a 20,000 km circular orbit. Compute both burns, the transfer time, and the total delta-v. Then explain how a 1% error in the first burn would change the arrival point and what correction it would require.

@@ -1,0 +1,216 @@
+---
+title: "Safety, Risk, and Reliability"
+course: aerospace
+unit: "5"
+topics: ["5.2"]
+objectives:
+  - "Distinguish hazard, risk, and reliability, and use each correctly."
+  - "Perform a failure modes and effects analysis and compute a risk priority number."
+  - "Compute the reliability of series and redundant systems."
+  - "Explain how redundancy, testing, and operational controls reduce risk — and what they cannot fix."
+prerequisites:
+  - "Systems engineering overview"
+  - "Basic probability"
+essentialQuestion: "Why is a launch vehicle with millions of parts and a 99% reliable engine still a risky system?"
+difficulty: core
+order: 15
+masteryCheck: "Perform a failure modes and effects analysis for a subsystem with at least four failure modes, compute series and redundant reliability for a simple architecture, and recommend controls for the highest-risk modes."
+references:
+  - label: "NASA — Systems Engineering Handbook and risk management resources"
+    url: "https://www.nasa.gov/reference/nasa-systems-engineering-handbook/"
+  - label: "NASA Technical Reports Server — reliability and hazard analysis"
+    url: "https://ntrs.nasa.gov/"
+  - label: "FAA — System Safety Handbook"
+    url: "https://www.faa.gov/about/office_org/headquarters_offices/avs"
+---
+
+## The idea in one sentence
+
+Risk is the combination of how likely a failure is and how bad its consequences are, and reliability engineering is how you reduce the first term without pretending the second one does not exist.
+
+## Hazard, risk, reliability
+
+<Def term="Hazard">
+  A condition or state that can cause harm: a pressurized tank, a spinning turbine, a propellant that ignites on contact with air.
+</Def>
+
+<Def term="Risk">
+  The combination of the probability of a hazardous event and the severity of its consequences:
+  $$
+  \text{Risk} = P(\text{event}) \times \text{Severity}
+  $$
+  Risk is not the same as probability. A likely minor nuisance and an unlikely catastrophe can have the same risk number while demanding completely different responses.
+</Def>
+
+<Def term="Reliability">
+  The probability that a system performs its required function for a stated period under stated conditions. It is a property of the system, not a feeling about it.
+</Def>
+
+<Callout type="warning">
+A single risk number can hide a severe consequence. A 1-in-100 chance of a scratch and a 1-in-100 chance of a loss of vehicle are not equivalent, even though the probability is the same. Always report probability and severity separately, and treat high-severity events as unacceptable regardless of probability.
+</Callout>
+
+## Failure modes and effects analysis
+
+**FMEA** is a structured method for finding failure modes before they find you. For each component:
+
+1. **Identify the failure mode** — how it can fail (open circuit, leak, seized bearing, software hang).
+2. **Identify the effect** — what happens at the component, subsystem, and system level.
+3. **Rate severity (S)** on a scale of 1–10.
+4. **Rate occurrence (O)** on a scale of 1–10.
+5. **Rate detection (D)** on a scale of 1–10, where 10 means the failure is undetectable before it causes harm.
+6. **Compute the risk priority number**: $RPN = S \times O \times D$.
+
+The RPN ranks modes for attention. It is not a physical quantity, and it should not be treated as a precise measurement — it is a prioritization tool.
+
+<WorkedExample>
+
+**Problem.** A propellant valve has three failure modes: (a) fails closed, severity 9, occurrence 3, detection 4; (b) fails open, severity 8, occurrence 2, detection 6; (c) external leak, severity 10, occurrence 2, detection 7. Compute the RPNs and recommend a priority.
+
+<Solution>
+
+(a) $9 \times 3 \times 4 = 108$
+
+(b) $8 \times 2 \times 6 = 96$
+
+(c) $10 \times 2 \times 7 = 140$
+
+The external leak has the highest RPN, driven by its severity and poor detectability. It should receive the first attention: add leak detection, improve the seal design, and add a pre-flight pressure check. The fails-closed mode is second and deserves a redundant valve or a backup path, because a stuck-closed valve can lose the mission.
+
+Note that the RPN ordering is not the same as the severity ordering. Severity 10 with low occurrence still ranks high because detection is poor. That is the point of including detection: a failure you cannot see is worse than one you can.
+
+</Solution>
+
+</WorkedExample>
+
+## Series and redundant reliability
+
+For independent components in **series**, the system works only if every component works:
+
+$$
+R_{\text{system}} = R_1 R_2 \cdots R_n
+$$
+
+This is why part count matters. A system with 1,000 components each 99.9% reliable has reliability
+
+$$
+0.999^{1000} \approx 0.368
+$$
+
+— about 37%. The whole is much less reliable than any part. Reducing part count is a reliability strategy, not just a cost strategy.
+
+For **parallel redundancy**, the system works if at least one path works:
+
+$$
+R_{\text{system}} = 1 - (1 - R_1)(1 - R_2)
+$$
+
+Two independent 90% reliable paths give $1 - 0.1 \times 0.1 = 0.99$, or 99%. Redundancy works, but only if the failures are truly independent. If both paths share a power supply, a connector, or a software routine, the failures are correlated and the formula overstates reliability.
+
+<Callout type="insight">
+Common-cause failure is the quiet killer of redundancy. Two computers on the same power bus, running the same software, with the same sensor, are not independent. True redundancy requires diversity in hardware, software, power, and sometimes sensing.
+</Callout>
+
+## Reducing risk
+
+Four levers, in order of preference:
+
+1. **Eliminate the hazard** — remove the dangerous condition entirely. The best control, and the most often skipped.
+2. **Reduce probability** — better materials, more margin, more testing, design simplification.
+3. **Reduce severity** — containment, shielding, abort systems, safe separation distances.
+4. **Improve detection** — inspections, sensors, health monitoring, checklists.
+
+Administrative controls (training, procedures, warnings) are the weakest lever, because they depend on human behavior under stress. They are still necessary, but they should not be the primary control for a high-severity hazard.
+
+## Launch commit criteria
+
+A launch is a risk decision made in real time. **Launch commit criteria** are the predefined conditions that must be satisfied before launch: weather, vehicle health, range safety, payload readiness. If a criterion fails, the launch is scrubbed, even if the mission pressure is high.
+
+The criteria exist because the cost of a delay is small compared with the cost of a failure. That trade — schedule pressure versus risk — is the central human factors problem in aerospace, and it is why independent safety authorities exist.
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A system has four components in series, each with reliability 0.98. What is the system reliability?
+
+<Hint>Multiply the four values.</Hint>
+
+<Answer>$0.98^4 \approx 0.922$, or about 92.2%. Four components at 98% each produce a system below 93%.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Two redundant computers each have reliability 0.95. What is the system reliability if they are independent? What if they share a power supply with reliability 0.99?
+
+<Hint>Treat the shared supply as a series element.</Hint>
+
+<Answer>Independent: $1 - 0.05^2 = 0.9975$, or 99.75%. With a shared supply: the redundant pair is in series with the supply, so $0.9975 \times 0.99 \approx 0.9875$, or 98.75%. The shared supply erases most of the redundancy gain.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is "add a warning light" a weak control for a high-severity hazard?
+
+<Hint>What does the control depend on?</Hint>
+
+<Answer>It depends on a human noticing and responding correctly under time pressure. Warnings are useful as a backup, but they do not eliminate the hazard or reduce its severity. For a high-severity hazard, the design should eliminate or contain the condition first.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Redundancy makes a system safe.">
+Redundancy reduces the probability of independent failures. It does not address common-cause failures, and it can add complexity and new failure modes. Two redundant systems that share a power bus or a software bug are not redundant in the way that matters.
+</Misconception>
+
+<Misconception claim="A low probability means an event is acceptable.">
+Probability is only half of risk. A one-in-a-thousand chance of losing a crew is not acceptable merely because it is unlikely. High-severity events require elimination or containment, not just probability reduction.
+</Misconception>
+
+<Misconception claim="Testing proves reliability.">
+Testing demonstrates performance under the tested conditions. It reduces uncertainty but cannot prove a failure rate, especially for rare events. Reliability is estimated from testing, analysis, and field data together.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 5.1** — requirements and interfaces define where hazards can arise.
+- **Topic 4.1** — fatigue and buckling are failure modes in FMEA.
+- **Unit 2** — engine and propellant hazards drive launch site design.
+- **Statistics** — reliability is a probability statement; confidence intervals matter.
+
+## Active recall
+
+<ol>
+<li>
+
+Distinguish hazard, risk, and reliability.
+
+</li>
+<li>
+
+List the six steps of an FMEA and write the RPN formula.
+
+</li>
+<li>
+
+Compute series reliability for three components at 0.99 each.
+
+</li>
+<li>
+
+Compute parallel reliability for two independent paths at 0.9 each.
+
+</li>
+<li>
+
+Name the four risk-reduction levers in order of preference.
+
+</li>
+</ol>
+
+## Mastery check
+
+Perform an FMEA for a subsystem with at least four failure modes. Compute each RPN, rank the modes, and recommend a control for the top two. Then compute the reliability of a simple architecture with both series and redundant elements, and explain why shared components change the answer.

@@ -1,0 +1,194 @@
+---
+title: "Propellants and Engine Types"
+course: aerospace
+unit: "2"
+topics: ["2.3"]
+objectives:
+  - "Compare solid, liquid, hybrid, and electric propulsion on thrust, specific impulse, and throttleability."
+  - "Explain why propellant choice is a trade among specific impulse, density, storability, and handling risk."
+  - "Describe the main liquid-engine cycles and what each buys in performance and complexity."
+  - "Select a plausible propulsion type for a stated mission and defend the choice."
+prerequisites:
+  - "Conservation of momentum and thrust"
+  - "The rocket equation"
+essentialQuestion: "If liquid hydrogen gives the best exhaust velocity, why do most launch vehicles still burn kerosene or solid propellant?"
+difficulty: core
+order: 6
+masteryCheck: "For a given mission profile, choose a propulsion type and propellant combination, and justify the choice against at least three competing options using specific impulse, density, thrust, and operational risk."
+references:
+  - label: "NASA Glenn — Beginner's Guide to Propulsion (public domain)"
+    url: "https://www1.grc.nasa.gov/beginners-guide-to-propulsion/"
+  - label: "NASA Technical Reports Server — propellant and engine studies"
+    url: "https://ntrs.nasa.gov/"
+  - label: "NASA — Rocket Propulsion Element and electric propulsion overview"
+    url: "https://www.nasa.gov/"
+---
+
+## The idea in one sentence
+
+A propulsion system is a package of propellant, engine cycle, and structure, and the best package is the one whose *mission-level* cost is lowest — not the one with the highest specific impulse.
+
+## The four families
+
+<Def term="Solid propulsion">
+  The fuel and oxidizer are pre-mixed in a solid grain inside the motor case. Once ignited, it burns until the grain is consumed. Thrust is high, cost is low, storage is easy, and throttling is limited.
+</Def>
+
+<Def term="Liquid propulsion">
+  Fuel and oxidizer are stored separately and pumped into a combustion chamber. Thrust is controllable, engines can be restarted, and specific impulse is high — at the cost of turbopumps, plumbing, and cryogenic handling.
+</Def>
+
+<Def term="Hybrid propulsion">
+  A solid fuel grain is burned with a liquid or gaseous oxidizer. Thrust can be throttled and shut down, the fuel is storable, and the oxidizer is kept separate — but the regression rate is low and the mass fraction is often mediocre.
+</Def>
+
+<Def term="Electric propulsion">
+  An electric field or electromagnetic field accelerates a propellant (usually xenon, krypton, or argon) to very high exhaust velocity. Thrust is tiny — millinewtons to a few newtons — but $I_{sp}$ is thousands of seconds.
+</Def>
+
+## Propellant combinations
+
+| Combination | $I_{sp}$ (s, vac) | Density (kg/m³) | Character |
+|---|---|---|---|
+| LOX / LH₂ | 440–455 | ~360 (bulk) | Best $I_{sp}$, bulky tanks, cryogenic |
+| LOX / RP-1 | 300–311 | ~1,030 | Dense, storable-ish, sooty, good first stage |
+| LOX / CH₄ | 350–380 | ~830 | Middle ground, cleaner, reusable-friendly |
+| N₂O₄ / MMH | 315–325 | ~1,180 | Storable at room temperature, toxic, reliable |
+| APCP solid | 250–270 | ~1,750 | Very dense, simple, high thrust, no shutdown |
+| Xenon ion | 2,000–4,000 | — | Tiny thrust, enormous efficiency |
+
+The key insight is **density impulse**: the product of $I_{sp}$ and propellant density. Hydrogen has the best $I_{sp}$ but is so light that the tank is enormous. Kerosene has lower $I_{sp}$ but is dense, so the stage is smaller and lighter. For a first stage, where tank structure and drag matter, density often wins. For an upper stage, where every kilogram of propellant counts and there is no atmosphere, $I_{sp}$ dominates.
+
+<Callout type="insight">
+The Space Shuttle is the classic illustration. Its solid boosters had low $I_{sp}$ but enormous thrust and density; its main engines burned LOX/LH₂ for high $I_{sp}$ in the upper atmosphere. The combination was better than either alone — which is also the logic of staging (topic 2.4).
+</Callout>
+
+## Liquid engine cycles
+
+The turbopump is the hard part of a liquid engine. It must deliver propellant at high pressure without melting, and the way you drive it defines the cycle.
+
+1. **Gas generator** — a small fraction of propellant is burned to drive the turbine, then dumped overboard. Simple and reliable; costs a few percent of $I_{sp}$.
+2. **Staged combustion** — all propellant passes through the turbine and then into the main chamber. Higher chamber pressure and higher $I_{sp}$; the turbine runs in a hot, oxidizing or fuel-rich environment, which is metallurgically demanding.
+3. **Expander cycle** — the propellant is heated in the engine's cooling jacket and used to drive the turbine. No separate gas generator, so no dumped propellant, but the available power limits chamber pressure.
+
+<Callout type="warning">
+"Reusable" is an engine-cycle requirement, not just a marketing word. Engines that run at very high chamber pressure and temperature need more inspection between flights; engines with generous margins and cleaner propellants (methane rather than kerosene) tend to be easier to refurbish. The trade shows up in cost per kilogram to orbit, not in $I_{sp}$.
+</Callout>
+
+## Nozzles and expansion
+
+The nozzle converts thermal energy into directed kinetic energy. The **expansion ratio** $A_e/A_t$ (exit area over throat area) sets how much the exhaust expands. A nozzle optimized for sea level is under-expanded in vacuum; a nozzle optimized for vacuum is over-expanded at sea level and can separate flow. Altitude-compensating nozzles (aerospikes, extendible nozzles) try to have it both ways.
+
+## Choosing a system
+
+Ask four questions:
+
+1. **How much thrust per unit mass?** Launch needs high thrust; station-keeping needs almost none.
+2. **How much delta-v?** Long missions reward high $I_{sp}$; short missions may not repay the complexity.
+3. **How long is the storage?** Cryogens boil off; solids and hypergolics sit for years.
+4. **What risk is acceptable?** Hypergolics are toxic; solids cannot be shut down; electric propulsion takes months to deliver its delta-v.
+
+<WorkedExample>
+
+**Problem.** A small satellite needs 2,000 m/s of delta-v. Compare a hydrazine monopropellant system ($I_{sp} = 220$ s) with an ion thruster ($I_{sp} = 2,500$ s) for a 500 kg spacecraft. Which propellant mass is required, and what is the catch?
+
+<Solution>
+
+Using the rocket equation, $m_0/m_f = e^{\Delta v/v_e}$.
+
+Hydrazine: $v_e = 220 \times 9.81 = 2{,}158$ m/s. Ratio $= e^{2000/2158} = e^{0.927} \approx 2.53$. Propellant fraction $= 1 - 1/2.53 \approx 0.605$, so about 302 kg of propellant.
+
+Ion: $v_e = 2{,}500 \times 9.81 = 24{,}525$ m/s. Ratio $= e^{2000/24525} = e^{0.0816} \approx 1.085$. Propellant fraction $= 1 - 1/1.085 \approx 0.078$, so about 39 kg of propellant.
+
+The ion thruster needs roughly one-eighth the propellant. The catch: at a thrust of 0.1 N, accelerating 500 kg at $2 \times 10^{-4}$ m/s² takes months to deliver 2,000 m/s, and the power and thruster mass must be carried. For a mission with time, electric wins; for a mission with a deadline, chemical wins.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Why can a solid rocket motor not be throttled or shut down?
+
+<Hint>Where are the fuel and oxidizer?</Hint>
+
+<Answer>Fuel and oxidizer are pre-mixed in the grain. Once ignited, the combustion front propagates through the grain and cannot be stopped without extinguishing the whole surface. Thrust can be shaped by the grain's geometry, but not changed in flight.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A launch vehicle uses LOX/LH₂ for its upper stage and LOX/RP-1 for its first stage. Explain the logic.
+
+<Hint>Think about density, gravity losses, and the atmosphere.</Hint>
+
+<Answer>The first stage needs high thrust to fight gravity and drag, and dense propellant keeps tanks small and the vehicle light. The upper stage operates in vacuum, where tank volume and drag matter less, so the higher $I_{sp}$ of hydrogen buys more delta-v per kilogram of propellant.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is "density impulse" a better first-stage figure of merit than specific impulse alone?
+
+<Hint>What else scales with propellant volume?</Hint>
+
+<Answer>Density impulse ($I_{sp} \times$ density) accounts for tank size, structural mass, and drag. A propellant with high $I_{sp}$ but low density needs a large, heavy tank, which reduces the stage's mass ratio and can erase the $I_{sp}$ advantage.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Hydrogen is the best rocket fuel, so everyone should use it.">
+Hydrogen has the highest $I_{sp}$ among chemical propellants, but it is bulky, boils off, and leaks easily. For first stages and boosters, dense propellants often produce a smaller, lighter, cheaper vehicle for the same mission.
+</Misconception>
+
+<Misconception claim="Electric propulsion is weak, so it is useless.">
+It is weak in thrust and strong in efficiency. For station-keeping, interplanetary cruise, and long-duration missions, the propellant savings are decisive. It is the wrong choice only when the mission needs high thrust quickly.
+</Misconception>
+
+<Misconception claim="A higher expansion ratio always means more thrust.">
+Expansion ratio must match ambient pressure. Over-expansion at sea level can cause flow separation and reduced thrust; the nozzle is optimized for a design altitude.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.2** — $I_{sp}$ enters the rocket equation as $v_e$; propellant choice sets the exponent.
+- **Topic 2.4** — staging lets each stage use a different propellant optimized for its job.
+- **Unit 3** — upper-stage $I_{sp}$ dominates the delta-v budget for interplanetary missions.
+- **Unit 5** — propellant toxicity and handling are hazard-analysis inputs, not afterthoughts.
+
+## Active recall
+
+<ol>
+<li>
+
+Name the four propulsion families and one mission each suits.
+
+</li>
+<li>
+
+Compare LOX/LH₂ and LOX/RP-1 on $I_{sp}$ and density.
+
+</li>
+<li>
+
+Explain the three liquid-engine cycles in one sentence each.
+
+</li>
+<li>
+
+Define density impulse and say why it matters for first stages.
+
+</li>
+<li>
+
+What is the catch with electric propulsion?
+
+</li>
+</ol>
+
+## Mastery check
+
+Design a two-stage launch vehicle for a 500 kg payload to low Earth orbit. Choose a propellant and engine type for each stage, justify both choices against at least one alternative, and estimate the propellant mass using the rocket equation with a stated delta-v budget.

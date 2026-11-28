@@ -1,0 +1,233 @@
+---
+title: "Forces of Flight and the Standard Atmosphere"
+course: aerospace
+unit: "1"
+topics: ["1.1"]
+objectives:
+  - "Identify the four forces acting on an aircraft and state the equilibrium conditions for steady, unaccelerated flight."
+  - "Use the International Standard Atmosphere to estimate temperature, pressure, and density at a given altitude."
+  - "Explain why density altitude, not field elevation, governs takeoff, climb, and engine performance."
+  - "Quantify how a change in air density changes the speed or lift coefficient an aircraft needs."
+prerequisites:
+  - "Newton's laws of motion"
+  - "Algebra, ratios, and SI units"
+essentialQuestion: "Why does the same aircraft need a longer runway on a hot day at a mountain airport than on a cold day at sea level?"
+difficulty: introductory
+order: 1
+masteryCheck: "Given an aircraft's weight, wing area, and flight speed, compute the lift coefficient required at two different altitudes, and explain in plain language why the hot-and-high case is the demanding one."
+references:
+  - label: "NASA Glenn — Beginner's Guide to Aeronautics (public domain)"
+    url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/"
+  - label: "FAA — Pilot's Handbook of Aeronautical Knowledge, Chapter 4: Principles of Flight"
+    url: "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+---
+
+## The idea in one sentence
+
+An aircraft in steady flight is a body held in balance by four forces — lift, weight, thrust, and drag — and three of those four depend on the density of the air it is flying through.
+
+That last clause is the practical heart of this lesson. Air density is not a constant. It falls with altitude, falls further on a hot day, and falls when the barometer drops. Every takeoff, climb, and landing is therefore an encounter with a variable medium, and the atmosphere is the first thing an aerospace engineer learns to model.
+
+## The four forces
+
+<Def term="Lift">
+  The aerodynamic force perpendicular to the flight path, generated mostly by the wings. It exists because the wing deflects air downward and because pressure is lower on the upper surface than the lower.
+</Def>
+
+<Def term="Weight">
+  The gravitational force on the aircraft's mass, directed toward Earth's center. For a mass $m$, weight is $W = mg$ with $g \approx 9.81\ \text{m/s}^2$.
+</Def>
+
+<Def term="Thrust">
+  The force produced by the propulsion system along the flight path — propellers, jets, or rockets. Thrust is the subject of Unit 2.
+</Def>
+
+<Def term="Drag">
+  The aerodynamic force opposing motion through the air, arising from skin friction, pressure differences, and the lift the wing must produce.
+</Def>
+
+For **steady, unaccelerated, level flight** the forces balance in pairs:
+
+$$
+L = W \qquad \text{and} \qquad T = D
+$$
+
+Those two equations look trivial and are the most useful lines in this lesson. They say that lift is not a free good: it must equal the aircraft's weight, whatever that weight is. And they say that thrust does not set your speed directly — it only has to match drag at whatever speed you have chosen.
+
+<Callout type="insight">
+Lift equals weight does not mean "the wing holds the plane up." It means the aircraft's vertical acceleration is zero. In a climb, lift is actually slightly *less* than weight, because thrust has a vertical component. In a hard turn, lift can be several times weight — that is where structural loads come from (Unit 4).
+</Callout>
+
+## The standard atmosphere
+
+Engineers cannot test every aircraft in every weather condition, so they compare designs against a single reference: the **International Standard Atmosphere (ISA)**. It is a defined model, not a measurement.
+
+| Property | Sea level value |
+|---|---|
+| Temperature $T_0$ | 288.15 K (15 °C) |
+| Pressure $p_0$ | 101 325 Pa |
+| Density $\rho_0$ | 1.225 kg/m³ |
+| Speed of sound | 340.3 m/s |
+
+In the troposphere — the first 11 km, where almost all aviation happens — temperature falls at a constant **lapse rate** $L = 6.5\ \text{K/km}$:
+
+$$
+T(h) = T_0 - Lh
+$$
+
+Pressure and density follow from the ideal gas law and hydrostatic balance. For the troposphere:
+
+$$
+p(h) = p_0\left(\frac{T(h)}{T_0}\right)^{\frac{g}{R L}}
+\qquad
+\rho(h) = \frac{p(h)}{R\,T(h)}
+$$
+
+with $R = 287\ \text{J/(kg·K)}$ for air. The exponent $g/(RL) \approx 5.26$.
+
+The model is piecewise: above 11 km the temperature stops falling (the tropopause), and above that the stratosphere slowly warms. For aircraft and launch vehicles, the troposphere and lower stratosphere are the working range.
+
+## Density altitude: the number that matters
+
+<Def term="Density altitude">
+  The altitude in the standard atmosphere at which the air has the same density as the air at your actual location and weather. It is the altitude your aircraft *thinks* it is at.
+</Def>
+
+A hot day at a sea-level airport can produce a density altitude of 1,500 m or more. A cold day at a 1,500 m airport can produce a density altitude near 1,000 m. The altimeter reads field elevation; the wing and engine respond to density.
+
+Three consequences follow directly:
+
+1. **Takeoff distance grows.** Thrust falls and the aircraft must accelerate to a higher true airspeed before the wing can produce the lift needed to leave the ground.
+2. **Climb rate falls.** Excess thrust — thrust minus drag — is smaller, and the same power must accelerate a given mass with less force.
+3. **Engine power falls.** Piston engines lose about 3% of power per 300 m of density altitude; turbines lose thrust as mass flow falls.
+
+This is why "hot and high" is a standard phrase in flight training. It is also why launch vehicles are sensitive to pad temperature: a warmer propellant is less dense, so a given tank volume holds less mass.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A light aircraft has mass 1,000 kg and wing area 16 m². It flies at 60 m/s true airspeed. Compute the required lift coefficient at sea level ($\rho = 1.225$) and at 2,000 m ($\rho = 1.007$). If the aircraft cannot change its lift coefficient, what speed does it need at 2,000 m?
+
+<Solution>
+
+Weight: $W = mg = 1000 \times 9.81 = 9810\ \text{N}$.
+
+The lift equation is $L = \tfrac{1}{2}\rho v^2 S C_L$. Setting $L = W$ and solving for $C_L$:
+
+$$
+C_L = \frac{2W}{\rho v^2 S}
+$$
+
+Sea level:
+
+$$
+C_L = \frac{2(9810)}{(1.225)(60^2)(16)} = \frac{19620}{70560} \approx 0.278
+$$
+
+At 2,000 m:
+
+$$
+C_L = \frac{19620}{(1.007)(3600)(16)} = \frac{19620}{58003} \approx 0.338
+$$
+
+The required lift coefficient rises by about 22% — still within the wing's capability, but closer to the stall limit. If the aircraft instead holds $C_L$ at 0.278, the speed must satisfy
+
+$$
+v = \sqrt{\frac{2W}{\rho S C_L}} = \sqrt{\frac{19620}{(1.007)(16)(0.278)}} \approx 66.2\ \text{m/s}
+$$
+
+That is 10% faster true airspeed, which means more runway, more fuel, and a longer climb. The physics is just the density ratio appearing under a square root.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Estimate the temperature and density at 5,000 m in the standard atmosphere. Use $T_0 = 288.15$ K and $L = 6.5$ K/km.
+
+<Hint>Temperature first, then the pressure ratio, then the ideal gas law.</Hint>
+
+<Answer>$T = 288.15 - 32.5 = 255.65$ K. Pressure ratio $(255.65/288.15)^{5.26} \approx (0.8872)^{5.26} \approx 0.533$. So $p \approx 54{,}000$ Pa. Density $\rho = p/(RT) \approx 54{,}000/(287 \times 255.65) \approx 0.736$ kg/m³, about 60% of sea-level density.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+An aircraft is at an airport with field elevation 1,200 m on a day when the temperature is 30 °C. Is its density altitude higher or lower than 1,200 m? Explain in one sentence.
+
+<Hint>Compare the actual temperature at that elevation with the ISA temperature there.</Hint>
+
+<Answer>Higher. ISA temperature at 1,200 m is about $288.15 - 7.8 = 280.35$ K (7.2 °C); the actual 30 °C air is warmer and therefore less dense, so the aircraft behaves as if it were at a higher altitude.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does thrust, not lift, set the maximum speed of an aircraft in level flight?
+
+<Hint>Which force grows faster with speed, and which one is fixed by the engine?</Hint>
+
+<Answer>Both lift and drag grow with $v^2$, but lift is pinned to weight by the equilibrium condition, so the wing adjusts its lift coefficient as speed changes. Drag is not pinned — it grows with speed — so the aircraft accelerates until drag equals the maximum thrust available. That balance point is the top speed.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Lift is caused by air traveling farther over the top of the wing, so it must travel faster.">
+The equal-transit-time story is a myth: air over the upper surface does not arrive at the trailing edge at the same time as air below. Lift comes from the net pressure distribution, which is set by the wing's shape, angle of attack, and the flow's circulation. The pressure difference is real; the "equal time" explanation is not.
+</Misconception>
+
+<Misconception claim="Density altitude only matters in mountains.">
+It matters wherever the air is less dense than standard — hot sea-level airports included. A 35 °C day at sea level can produce a density altitude above 1,500 m. The airport's elevation is only one input.
+</Misconception>
+
+<Misconception claim="An aircraft climbs because lift is greater than weight.">
+In a steady climb, the vertical forces still balance when thrust's vertical component is counted. Lift is typically slightly less than weight. What sustains a climb is excess thrust, not excess lift.
+</Misconception>
+
+## Applications and connections
+
+- **Unit 2 (propulsion)** — thrust is the force that must overcome drag; the thrust lapse with altitude is an atmosphere problem.
+- **Unit 3 (orbits)** — launch vehicles pass through the same atmosphere, and drag losses depend on the density profile you just modeled.
+- **Unit 4 (structures)** — the load factor $n = L/W$ in maneuvers is the bridge from aerodynamics to stress.
+- **Statistics** — density altitude calculations carry uncertainty from temperature and pressure measurement; performance charts are statistical envelopes, not guarantees.
+
+## Active recall
+
+<ol>
+<li>
+
+State the four forces and the two equilibrium equations for steady level flight.
+
+</li>
+<li>
+
+Write the tropospheric temperature lapse law and the sea-level ISA constants.
+
+</li>
+<li>
+
+Define density altitude in one sentence.
+
+</li>
+<li>
+
+Why does required lift coefficient rise as density falls?
+
+</li>
+<li>
+
+Name three performance quantities that degrade on a hot-and-high day.
+
+</li>
+</ol>
+
+## Mastery check
+
+For an aircraft of your choice, find its mass and wing area. Compute the lift coefficient required at sea level and at 3,000 m for the same true airspeed. Then explain, in plain language and with the numbers, why the higher-altitude case is closer to the stall limit and why the pilot would need a longer runway.

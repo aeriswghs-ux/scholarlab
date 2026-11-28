@@ -1,0 +1,217 @@
+---
+title: "Mass Budgeting and Trade Studies"
+course: aerospace
+unit: "4"
+topics: ["4.3"]
+objectives:
+  - "Build a mass budget with line items, margins, and a growth allowance."
+  - "Use a weighted trade-study matrix to compare design options."
+  - "Explain why mass growth is the dominant risk in vehicle development."
+  - "Apply the mass-estimating relationship between vehicle size and dry mass."
+prerequisites:
+  - "Loads and stresses"
+  - "Materials for flight"
+  - "The rocket equation"
+essentialQuestion: "Why does every aerospace project run out of mass before it runs out of ideas?"
+difficulty: advanced
+order: 13
+masteryCheck: "Build a mass budget for a small launch vehicle or aircraft, assign margins by subsystem, and use a weighted trade study to choose between two design options."
+references:
+  - label: "NASA — Mass estimating and systems engineering resources"
+    url: "https://www.nasa.gov/"
+  - label: "NASA Technical Reports Server — mass estimating relationships and design studies"
+    url: "https://ntrs.nasa.gov/"
+  - label: "MIT OpenCourseWare — 16.00 Introduction to Aerospace Engineering and Design"
+    url: "https://ocw.mit.edu/courses/16-00-introduction-to-aerospace-engineering-and-design-spring-2003/"
+---
+
+## The idea in one sentence
+
+Mass is the currency every aerospace design spends, and a mass budget is how you keep from going bankrupt before the design is finished.
+
+## Why mass dominates
+
+Every kilogram of structure must be accelerated, lifted, and carried. Through the rocket equation, mass compounds: a kilogram added to a stage's dry mass reduces payload by more than a kilogram, because the propellant needed to carry it also has to be carried. This is the **mass growth factor**, and it is why a small change late in a program can erase the payload.
+
+For a launch vehicle, the payload penalty of adding dry mass to an upper stage can be several times the added mass. For an aircraft, the penalty shows up as reduced range, payload, or field performance. Either way, mass is the variable that couples every subsystem.
+
+<Callout type="insight">
+Mass growth is not a failure of discipline; it is a predictable property of development. Components grow as requirements are understood, interfaces are added, and safety factors are applied. The budget's job is to anticipate growth, not to pretend it will not happen.
+</Callout>
+
+## Building a mass budget
+
+A mass budget is a table of every mass in the vehicle, organized by subsystem, with a stated basis and a margin. A typical structure:
+
+| Line item | Basis | Mass (kg) | Margin (%) | Growth (kg) |
+|---|---|---|---|---|
+| Structure | Calculated | 1,200 | 15 | 180 |
+| Propulsion | Vendor data | 800 | 10 | 80 |
+| Power | Estimated | 300 | 20 | 60 |
+| Avionics | Vendor data | 120 | 10 | 12 |
+| Thermal | Estimated | 180 | 20 | 36 |
+| Payload | Requirement | 500 | 0 | 0 |
+| **Total** | | **3,100** | | **368** |
+
+<Def term="Mass margin">
+  A reserve added to an estimated mass to cover uncertainty and growth. NASA's convention is roughly 30% at the concept stage, 20% at preliminary design, 15% at critical design, and 5% at flight. The margin shrinks as knowledge improves.
+</Def>
+
+<Def term="Mass growth allowance">
+  A separate reserve for growth after the budget is baselined. It is tracked and spent deliberately, not absorbed silently.
+</Def>
+
+Two rules make a budget useful:
+
+1. **Every line has a basis.** "Estimated" without a method is not a budget; it is a guess. Cite a calculation, a vendor datum, or a historical relationship.
+2. **Margins are assigned by uncertainty, not uniformly.** A mature vendor component needs less margin than a new structure with an unproven manufacturing process.
+
+## Mass-estimating relationships
+
+Early in design, there is not enough detail to calculate mass. Engineers use **mass-estimating relationships (MERs)** — empirical formulas that relate mass to size, thrust, or payload. A simple example for a launch vehicle's dry mass:
+
+$$
+m_{\text{dry}} \approx k\, m_{\text{prop}}^{0.85}
+$$
+
+where $k$ depends on the vehicle class. The exponent below 1 captures economy of scale: a vehicle twice as large does not need twice the structure. MERs are only as good as their database, and they carry large uncertainty — which is why early mass budgets carry large margins.
+
+## Trade studies
+
+A trade study compares design options against weighted criteria. The steps:
+
+1. **Define the criteria.** Cost, mass, performance, risk, schedule, and manufacturability are typical.
+2. **Assign weights.** The weights encode the mission's priorities. They should sum to 1.
+3. **Score each option** on each criterion, on a consistent scale.
+4. **Multiply and sum** to get a weighted score.
+5. **Check for sensitivity.** If a small change in weights flips the winner, the decision is fragile and needs more analysis.
+
+<WorkedExample>
+
+**Problem.** Compare two wing designs for a small unmanned aircraft. Criteria: mass (weight 0.4), manufacturing cost (0.3), and stiffness (0.3). Design A scores 8, 4, 6. Design B scores 6, 8, 7. Which wins, and how sensitive is the result?
+
+<Solution>
+
+Weighted scores:
+
+$$
+\text{A} = 0.4(8) + 0.3(4) + 0.3(6) = 3.2 + 1.2 + 1.8 = 6.2
+$$
+
+$$
+\text{B} = 0.4(6) + 0.3(8) + 0.3(7) = 2.4 + 2.4 + 2.1 = 6.9
+$$
+
+Design B wins. Sensitivity check: if mass weight rises to 0.6 and cost falls to 0.2 (stiffness stays 0.2), then
+
+$$
+\text{A} = 0.6(8) + 0.2(4) + 0.2(6) = 4.8 + 0.8 + 1.2 = 6.8
+$$
+
+$$
+\text{B} = 0.6(6) + 0.2(8) + 0.2(7) = 3.6 + 1.6 + 1.4 = 6.6
+$$
+
+The winner flips. The decision is sensitive to the priority placed on mass, so the team should resolve that priority before committing. A trade study that does not test its own weights is a justification, not an analysis.
+
+</Solution>
+
+</WorkedExample>
+
+## The cost of mass
+
+Mass reduction is not free. It usually requires:
+
+- **Expensive materials** — composites instead of aluminum.
+- **More analysis** — optimization and testing to shave structure.
+- **More manufacturing steps** — machining pockets, bonded joints, tight tolerances.
+- **Longer schedule** — iteration and qualification.
+
+The right question is not "how light can we make it?" but "what is the marginal cost per kilogram saved, and is that worth the performance gained?" A kilogram saved on an upper stage may be worth far more than a kilogram saved on a ground support cart.
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A subsystem is estimated at 400 kg with 20% margin. What mass should be budgeted?
+
+<Hint>Margin applies to the estimate.</Hint>
+
+<Answer>$400 \times 1.20 = 480$ kg.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a mass-estimating relationship use an exponent below 1?
+
+<Hint>Think about surface area versus volume as size grows.</Hint>
+
+<Answer>Structure mass tends to scale with surface area (roughly size squared) while propellant mass scales with volume (roughly size cubed). As the vehicle grows, structure mass grows more slowly than propellant mass, so the exponent on propellant is below 1.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A trade study's winner flips when one weight changes by 0.1. What should the team do?
+
+<Hint>Is the decision robust?</Hint>
+
+<Answer>The decision is fragile. The team should resolve the priority that drives the flip — for example, by deciding whether mass or cost is truly dominant — and gather better data on the criteria that matter most. Otherwise the trade study is not supporting a real decision.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Margins are padding and should be minimized.">
+Margins are how a program survives predictable growth. Removing them does not eliminate uncertainty; it hides it until it appears as a schedule slip or a performance shortfall.
+</Misconception>
+
+<Misconception claim="A trade study produces the objectively best design.">
+It produces the best design under the chosen criteria and weights. Change the weights and the answer changes. The value of the study is in making the priorities explicit and testable.
+</Misconception>
+
+<Misconception claim="Mass reduction always improves the mission.">
+It improves performance but costs money, time, and risk. Beyond a point, the marginal cost per kilogram saved exceeds the value of the performance gained.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.4** — mass fractions are the bridge between a mass budget and delta-v.
+- **Topic 4.1** — structural mass is set by loads and safety factors.
+- **Topic 4.2** — material choice is a mass-versus-cost trade.
+- **Unit 5** — mass growth is a program risk and a systems-engineering concern.
+
+## Active recall
+
+<ol>
+<li>
+
+Why does mass compound through the rocket equation?
+
+</li>
+<li>
+
+List the columns of a useful mass budget.
+
+</li>
+<li>
+
+What margins are typical at concept, preliminary, and critical design?
+
+</li>
+<li>
+
+What is a mass-estimating relationship, and why does it carry uncertainty?
+
+</li>
+<li>
+
+How do you test whether a trade study's winner is robust?
+
+</li>
+</ol>
+
+## Mastery check
+
+Build a mass budget for a small launch vehicle or an aircraft with at least six line items. Assign margins by uncertainty and compute the total with growth. Then run a weighted trade study between two structural design options and state whether the winner is robust to a plausible change in weights.

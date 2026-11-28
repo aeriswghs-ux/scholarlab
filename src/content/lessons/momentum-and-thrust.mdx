@@ -1,0 +1,250 @@
+---
+title: "Conservation of Momentum and Thrust"
+course: aerospace
+unit: "2"
+topics: ["2.1"]
+objectives:
+  - "Derive thrust from the momentum flux of expelled mass."
+  - "Compute thrust, mass flow rate, and specific impulse for a rocket or jet."
+  - "Explain why a rocket works in vacuum while an air-breathing engine does not."
+  - "Distinguish thrust from power and use thrust-to-weight ratio to judge launch feasibility."
+prerequisites:
+  - "Conservation of momentum"
+  - "Forces of flight and the standard atmosphere"
+essentialQuestion: "How can a vehicle accelerate by pushing on nothing but its own exhaust?"
+difficulty: core
+order: 4
+masteryCheck: "Given a propellant mass flow rate and exhaust velocity, compute thrust and specific impulse, then judge whether the resulting thrust-to-weight ratio can lift a given mass off the ground."
+references:
+  - label: "NASA Glenn — Beginner's Guide to Propulsion (public domain)"
+    url: "https://www1.grc.nasa.gov/beginners-guide-to-propulsion/"
+  - label: "OpenStax University Physics Volume 1, Chapter 9: Linear Momentum and Collisions (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "NASA Technical Reports Server — propulsion technical reports"
+    url: "https://ntrs.nasa.gov/"
+---
+
+## The idea in one sentence
+
+Thrust is the reaction force that appears when a vehicle throws mass backward, and its size is set by how much mass leaves per second and how fast it leaves.
+
+## The control-volume derivation
+
+Consider a rocket in empty space. In a short time $\Delta t$, it expels mass $\Delta m$ at exhaust speed $v_e$ relative to the vehicle. The expelled mass carries momentum $\Delta m \, v_e$ backward. Because total momentum is conserved, the vehicle must gain the same momentum forward:
+
+$$
+M \Delta v = \Delta m \, v_e
+$$
+
+Divide by $\Delta t$ and take the limit:
+
+$$
+M \frac{dv}{dt} = \dot{m} v_e
+$$
+
+The left side is mass times acceleration — a force. The right side is the **momentum flux** of the exhaust. So the thrust is
+
+$$
+F = \dot{m} v_e
+$$
+
+This is the simplest form. It already shows the two levers: mass flow rate and exhaust velocity. It also shows why the rocket does not need anything to push against. The exhaust *is* the thing being pushed, and momentum conservation does the rest.
+
+## The pressure term
+
+Real nozzles exhaust into an ambient pressure $p_a$ that may differ from the exit pressure $p_e$. The full thrust equation is
+
+$$
+F = \dot{m} v_e + (p_e - p_a) A_e
+$$
+
+where $A_e$ is the nozzle exit area. The second term is the pressure thrust.
+
+- In vacuum, $p_a = 0$, so the pressure term is positive and thrust is *higher* than at sea level. This is why rocket engines are rated at two values: sea-level thrust and vacuum thrust.
+- If the nozzle is over-expanded at sea level, $p_e < p_a$ and the pressure term is negative, reducing thrust.
+- A perfectly expanded nozzle has $p_e = p_a$ and the pressure term vanishes.
+
+<Callout type="insight">
+"Rockets work better in space" is not a myth, but the reason is subtle. The momentum term is unchanged; the pressure term improves because there is no atmosphere pushing back on the nozzle exit. The gain is typically 10% to 20% of sea-level thrust for a first-stage engine.
+</Callout>
+
+## Specific impulse
+
+<Def term="Specific impulse (I_sp)">
+  Thrust per unit weight flow of propellant:
+  $$
+  I_{sp} = \frac{F}{\dot{m} g_0} = \frac{v_e}{g_0}
+  $$
+  measured in seconds. It is the standard efficiency figure of merit for a propulsion system, because it lets you compare engines of very different sizes.
+</Def>
+
+The units deserve a note. $I_{sp}$ in seconds is $v_e$ divided by $g_0$; it is a convenient way to write "effective exhaust velocity" without carrying units of velocity. An engine with $I_{sp} = 300$ s has an effective exhaust velocity of about 2,940 m/s.
+
+Typical values:
+
+| System | $I_{sp}$ (s, vacuum) | Notes |
+|---|---|---|
+| Solid rocket | 250–270 | Simple, storable, high thrust |
+| LOX/RP-1 | 300–311 | Dense propellant, good first stage |
+| LOX/LH2 | 440–455 | High $I_{sp}$, low density |
+| Hypergolic (N₂O₄/MMH) | 315–325 | Storable, reliable, toxic |
+| Ion thruster | 2,000–4,000 | Tiny thrust, enormous efficiency |
+
+## Thrust is not power
+
+For an aircraft moving at speed $v$, the propulsive power delivered to the vehicle is
+
+$$
+P = T v
+$$
+
+For a rocket, the kinetic power carried away by the exhaust is
+
+$$
+P_{\text{jet}} = \tfrac{1}{2}\dot{m} v_e^2
+$$
+
+These are different quantities and they behave differently with speed. A propeller or jet engine produces roughly constant thrust at low speed, so its delivered power rises with speed. A rocket produces roughly constant thrust regardless of speed, so its delivered power also rises with speed — but its *propulsive efficiency* (useful power divided by jet power) is best when the vehicle speed is close to the exhaust speed.
+
+<Callout type="warning">
+Do not compare engines by thrust alone. A turbofan with 300 kN of thrust and a rocket with 300 kN of thrust are doing very different things: the turbofan is moving a large mass of air slowly, the rocket a small mass of gas very fast. Thrust tells you the force; $I_{sp}$ tells you the fuel cost of maintaining it.
+</Callout>
+
+## Thrust-to-weight ratio
+
+<Def term="Thrust-to-weight ratio (T/W)">
+  Total thrust divided by vehicle weight. For vertical launch, $T/W > 1$ is required to leave the pad; real launch vehicles typically start between 1.2 and 1.5 so that acceleration builds gradually and the structure is not shocked.
+</Def>
+
+For a 500,000 kg vehicle to lift off with $T/W = 1.3$:
+
+$$
+T = 1.3 \times 500{,}000 \times 9.81 \approx 6.38\ \text{MN}
+$$
+
+That is why launch vehicles cluster engines. A single engine of that thrust would be enormous; nine smaller engines give redundancy and throttleability.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A rocket engine burns propellant at 300 kg/s with an exhaust velocity of 3,000 m/s. The nozzle is perfectly expanded at sea level. Compute the thrust, the specific impulse, and the thrust-to-weight ratio of a 40,000 kg stage using this engine.
+
+<Solution>
+
+Thrust from the momentum term:
+
+$$
+F = \dot{m} v_e = 300 \times 3000 = 900{,}000\ \text{N} = 900\ \text{kN}
+$$
+
+Specific impulse:
+
+$$
+I_{sp} = \frac{v_e}{g_0} = \frac{3000}{9.81} \approx 306\ \text{s}
+$$
+
+Weight of the stage:
+
+$$
+W = 40{,}000 \times 9.81 \approx 392{,}400\ \text{N}
+$$
+
+Thrust-to-weight ratio:
+
+$$
+\frac{T}{W} = \frac{900{,}000}{392{,}400} \approx 2.29
+$$
+
+The stage can lift off with margin. Note that the propellant is 300 kg/s, so in 10 seconds it burns 3,000 kg — 7.5% of the stage's mass. The mass ratio and the rocket equation (topic 2.2) determine how much velocity that buys.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+An engine has $I_{sp} = 450$ s. What is its effective exhaust velocity?
+
+<Hint>Multiply by $g_0$.</Hint>
+
+<Answer>$v_e = I_{sp} g_0 = 450 \times 9.81 \approx 4{,}415$ m/s.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a jet engine's thrust fall as altitude increases, while a rocket's thrust rises?
+
+<Hint>Think about mass flow and ambient pressure.</Hint>
+
+<Answer>A jet's mass flow depends on the density of the air it breathes, which falls with altitude. A rocket carries its own oxidizer, so its mass flow is independent of the atmosphere, and the pressure term improves as ambient pressure falls.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A launch vehicle has a thrust-to-weight ratio of 1.05 at ignition. What is the practical problem with such a low value?
+
+<Hint>Consider gravity losses and the time spent near the pad.</Hint>
+
+<Answer>With only 5% excess thrust, acceleration is slow. The vehicle spends a long time moving slowly through the thick lower atmosphere, so gravity losses and drag losses grow, and any wind or thrust misalignment has more time to push it off course. Most vehicles aim for 1.2 to 1.5.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A rocket pushes against the air.">
+It pushes against its own exhaust. Momentum conservation needs no external medium, which is why rockets work in vacuum. If a rocket needed air, spaceflight would be impossible.
+</Misconception>
+
+<Misconception claim="Higher thrust means better fuel efficiency.">
+Thrust is force; efficiency is $I_{sp}$. A high-thrust solid booster has mediocre $I_{sp}$; an ion thruster has tiny thrust and enormous $I_{sp}$. Which one you want depends on the mission.
+</Misconception>
+
+<Misconception claim="Specific impulse is measured in meters per second.">
+It is conventionally measured in seconds, because it is thrust divided by weight flow. Its numerical value equals $v_e/g_0$. The underlying physical quantity is effective exhaust velocity, which is in m/s.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.2** — thrust and mass flow feed directly into the rocket equation.
+- **Topic 2.3** — propellant choice sets $v_e$ and therefore $I_{sp}$.
+- **Unit 3** — thrust must overcome gravity and drag losses during ascent; the delta-v budget accounts for both.
+- **Physics** — this is momentum conservation with a variable-mass system, the same idea as the rocket equation derivation.
+
+## Active recall
+
+<ol>
+<li>
+
+Derive $F = \dot{m} v_e$ from momentum conservation in three steps.
+
+</li>
+<li>
+
+Write the full thrust equation including the pressure term.
+
+</li>
+<li>
+
+Define specific impulse and convert it to exhaust velocity.
+
+</li>
+<li>
+
+Why does thrust rise in vacuum?
+
+</li>
+<li>
+
+What thrust-to-weight ratio is needed for vertical launch, and why do real vehicles use more?
+
+</li>
+</ol>
+
+## Mastery check
+
+For a rocket engine of your choice, find its sea-level thrust and mass flow rate. Compute its effective exhaust velocity and specific impulse. Then compute the thrust-to-weight ratio for a stage of known mass and judge whether it can lift off.

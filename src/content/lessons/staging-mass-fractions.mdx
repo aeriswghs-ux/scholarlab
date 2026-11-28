@@ -1,0 +1,249 @@
+---
+title: "Staging and Mass Fractions"
+course: aerospace
+unit: "2"
+topics: ["2.4"]
+objectives:
+  - "Compute structural coefficient, propellant mass fraction, and payload fraction for a stage."
+  - "Explain why dropping spent structure increases delta-v at fixed propellant."
+  - "Estimate the payload penalty of adding a stage and the benefit of staging."
+  - "Compare serial staging, parallel staging, and reusable first stages on mission cost."
+prerequisites:
+  - "The rocket equation"
+  - "Propellants and engine types"
+essentialQuestion: "Why does throwing away a perfectly good tank make a rocket more capable?"
+difficulty: advanced
+order: 7
+masteryCheck: "For a two-stage vehicle, compute each stage's mass ratio and total delta-v, then compare it with a single-stage vehicle of the same liftoff mass and propellant. Explain the difference using mass fractions."
+references:
+  - label: "NASA Glenn — Beginner's Guide to Rockets: Staging"
+    url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/"
+  - label: "NASA Technical Reports Server — launch vehicle sizing studies"
+    url: "https://ntrs.nasa.gov/"
+  - label: "MIT OpenCourseWare — 16.00 Introduction to Aerospace Engineering and Design"
+    url: "https://ocw.mit.edu/courses/16-00-introduction-to-aerospace-engineering-and-design-spring-2003/"
+---
+
+## The idea in one sentence
+
+Every kilogram of tank and engine that is still attached when the propellant runs out is a kilogram the rocket must accelerate for no further benefit — so staging throws it away and restarts the mass ratio.
+
+## The mass ledger
+
+A stage's mass divides into three parts:
+
+$$
+m_0 = m_{\text{prop}} + m_{\text{struct}} + m_{\text{payload}}
+$$
+
+where $m_{\text{struct}}$ includes tanks, engines, thrust structure, and insulation. Two ratios summarize the design:
+
+<Def term="Structural coefficient (ε)">
+  $$
+  \varepsilon = \frac{m_{\text{struct}}}{m_{\text{struct}} + m_{\text{prop}}}
+  $$
+  The fraction of the stage's non-payload mass that is structure. Lower is better. Typical values: 0.05–0.10 for well-designed stages, 0.15–0.25 for small or pressure-fed stages.
+</Def>
+
+<Def term="Propellant mass fraction">
+  $$
+  \frac{m_{\text{prop}}}{m_0}
+  $$
+  The share of the stage's mass that is propellant. Its maximum is $1 - \varepsilon$ when payload is ignored.
+</Def>
+
+<Def term="Payload fraction">
+  $$
+  \frac{m_{\text{payload}}}{m_0}
+  $$
+  The share of liftoff mass delivered as payload. For orbital launch vehicles this is small — often 2% to 5% — and it is the number that determines cost per kilogram.
+</Def>
+
+## Why staging works
+
+Take a 125,000 kg vehicle with a 5,000 kg payload and a single stage at $\varepsilon = 0.10$. Its non-payload mass is 120,000 kg, so structure is 12,000 kg and propellant is 108,000 kg. At burnout only structure and payload remain:
+
+$$
+\frac{m_0}{m_f} = \frac{125{,}000}{12{,}000 + 5{,}000} = \frac{125{,}000}{17{,}000} \approx 7.35
+$$
+
+With $v_e = 3{,}000$ m/s that is $3000 \ln 7.35 \approx 5{,}970$ m/s — well short of orbit.
+
+Now split the same 125,000 kg into two stages at $\varepsilon = 0.10$: a 10,000 kg dry first stage with 90,000 kg of propellant, and a 2,000 kg dry second stage with 18,000 kg of propellant. The first stage's ratio is 125,000 / 25,000 = 5.0, and the second stage's ratio is 25,000 / 7,000 = 3.57. The two logs add to about 10.4 km/s. The first stage no longer has to carry the second stage's structure through its entire burn — it drops it. Each stage's logarithm starts with a smaller denominator, so the sum of two logarithms exceeds the logarithm of the combined mass.
+
+<Callout type="insight">
+Staging is not about having more engines. It is about **removing mass from the denominator at the moment it stops being useful**. A parallel-staged vehicle (side boosters) does the same thing in a different geometry: the boosters are dropped when empty, and the core stage continues with a smaller mass.
+</Callout>
+
+## The optimal staging problem
+
+For a fixed total delta-v and a fixed number of stages, the payload is maximized when each stage contributes the same delta-v — provided the stages have the same $\varepsilon$ and the same $I_{sp}$. The proof is a Lagrange-multiplier exercise on the product of mass ratios, and the intuition is that the logarithm is concave: equal increments of delta-v cost proportionally less mass when spread across stages.
+
+When stages differ — a dense first stage and a hydrogen upper stage — the optimum shifts. The general rule is to give more delta-v to the stage with the better mass ratio, and to let the last stage carry the payload.
+
+## Serial versus parallel
+
+| Configuration | How it works | Strengths | Weaknesses |
+|---|---|---|---|
+| Serial | Stages stacked; each fires after the previous is dropped | Clean aerodynamics; each stage optimized for its altitude | Long, slender, bending loads; no engine redundancy at liftoff |
+| Parallel | Side boosters fire with the core | High thrust at liftoff; booster recovery possible | Asymmetric loads; complex separation; core must throttle |
+| Reusable | First stage returns and lands | Cost per flight can fall sharply | Mass penalty for landing hardware and propellant reserve |
+
+<Callout type="warning">
+Reusability is a mass-fraction trade. A reusable first stage carries grid fins, landing legs, and reserve propellant, all of which reduce payload. It is worth it only if the stage flies enough times to amortize the hardware — which is a cost question, not a physics question.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A two-stage vehicle has a 5,000 kg payload. Stage 1: dry mass 10,000 kg, propellant 90,000 kg, $v_e = 3,000$ m/s. Stage 2: dry mass 2,000 kg, propellant 18,000 kg, $v_e = 4,400$ m/s. Compute each stage's mass ratio and delta-v, and the total delta-v. Then compute the structural coefficient of each stage.
+
+<Solution>
+
+Stage 1 ignition mass includes everything above it:
+
+$$
+m_{0,1} = 10{,}000 + 90{,}000 + 2{,}000 + 18{,}000 + 5{,}000 = 125{,}000\ \text{kg}
+$$
+
+Stage 1 burnout mass (stage 2 plus payload):
+
+$$
+m_{f,1} = 2{,}000 + 18{,}000 + 5{,}000 = 25{,}000\ \text{kg}
+$$
+
+Ratio and delta-v:
+
+$$
+\frac{m_{0,1}}{m_{f,1}} = 5.0
+\qquad
+\Delta v_1 = 3000 \ln 5 = 3000 \times 1.609 = 4{,}828\ \text{m/s}
+$$
+
+Stage 2 ignition mass:
+
+$$
+m_{0,2} = 2{,}000 + 18{,}000 + 5{,}000 = 25{,}000\ \text{kg}
+$$
+
+Stage 2 burnout mass:
+
+$$
+m_{f,2} = 2{,}000 + 5{,}000 = 7{,}000\ \text{kg}
+$$
+
+Ratio and delta-v:
+
+$$
+\frac{m_{0,2}}{m_{f,2}} = 3.571
+\qquad
+\Delta v_2 = 4400 \ln 3.571 = 4400 \times 1.273 = 5{,}601\ \text{m/s}
+$$
+
+Total delta-v:
+
+$$
+\Delta v_{\text{total}} = 4{,}828 + 5{,}601 = 10{,}429\ \text{m/s}
+$$
+
+Structural coefficients:
+
+$$
+\varepsilon_1 = \frac{10{,}000}{10{,}000 + 90{,}000} = 0.10
+\qquad
+\varepsilon_2 = \frac{2{,}000}{2{,}000 + 18{,}000} = 0.10
+$$
+
+Both stages are 10% structure. The total delta-v of about 10.4 km/s is enough for low Earth orbit with margin for gravity and drag losses — and the same 125,000 kg as a single stage would have produced far less, because the single stage would have to accelerate the second stage's 20,000 kg of dry mass and propellant all the way to orbit.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A stage has dry mass 4,000 kg and propellant 36,000 kg. What is its structural coefficient?
+
+<Hint>Divide dry mass by dry plus propellant.</Hint>
+
+<Answer>$4{,}000/(4{,}000+36{,}000) = 0.10$, or 10%.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a lower structural coefficient increase payload?
+
+<Hint>Follow the effect through the mass ratio.</Hint>
+
+<Answer>Lower $\varepsilon$ means less dry mass for the same propellant, so the burnout mass is smaller and the mass ratio is larger. A larger ratio gives more delta-v from the same propellant, so either the payload can grow or the propellant can shrink.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A reusable first stage returns to the launch site. Name two mass penalties it pays and one operational benefit it gains.
+
+<Hint>Think about landing hardware and propellant reserve.</Hint>
+
+<Answer>Penalties: landing legs, fins, and heat shielding add dry mass; the booster must reserve propellant for the boostback and landing burns. Benefit: the stage can be flown many times, so the fixed hardware cost is spread across flights and cost per kilogram can fall.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Staging is just stacking rockets.">
+It is a mass-shedding strategy. The point is to drop structure as soon as it is no longer needed, so the remaining propellant works against a smaller denominator.
+</Misconception>
+
+<Misconception claim="More stages always mean more payload.">
+Each stage adds dry mass, separation hardware, and complexity. Beyond two or three stages, the mass penalties usually outweigh the logarithm gains for a given mission.
+</Misconception>
+
+<Misconception claim="A structural coefficient of 10% means 10% of the rocket is metal.">
+It means 10% of the *stage's non-payload mass* is structure. The payload is separate, and the overall vehicle's metal fraction is lower because propellant dominates.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 2.2** — the rocket equation is applied stage by stage, and the total is the sum of the logs.
+- **Topic 2.3** — each stage can use a different propellant, so staging is also a propulsion-choice problem.
+- **Unit 4** — structural coefficient is set by materials and loads; mass budgeting is where the two meet.
+- **Unit 5** — stage separation, recovery, and reusability are systems-engineering and risk problems.
+
+## Active recall
+
+<ol>
+<li>
+
+Define structural coefficient and payload fraction.
+
+</li>
+<li>
+
+Why does dropping a spent stage increase total delta-v?
+
+</li>
+<li>
+
+State the equal-delta-v rule for optimal staging and its assumptions.
+
+</li>
+<li>
+
+Compare serial and parallel staging.
+
+</li>
+<li>
+
+Name two mass penalties of reusable first stages.
+
+</li>
+</ol>
+
+## Mastery check
+
+Design a two-stage vehicle for a 1,000 kg payload. Choose dry masses and propellant masses so that each stage has a structural coefficient near 0.10. Compute the total delta-v and the payload fraction. Then propose one change that would raise the payload fraction and quantify its effect.

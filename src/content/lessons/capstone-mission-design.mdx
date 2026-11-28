@@ -1,0 +1,261 @@
+---
+title: "Capstone Mission Design Project"
+course: aerospace
+unit: "5"
+topics: ["5.3"]
+objectives:
+  - "Translate a mission need into a set of verifiable requirements and a concept of operations."
+  - "Close a design by iterating between delta-v, mass, propulsion, and structure."
+  - "Build a delta-v and mass budget and identify the driving constraints."
+  - "Present a design review with assumptions, risks, and margins stated explicitly."
+prerequisites:
+  - "All previous Aerospace units"
+  - "Mass budgeting and trade studies"
+  - "Systems engineering overview"
+essentialQuestion: "What does it take to turn a mission idea into a design that closes — and how do you know when it does not?"
+difficulty: advanced
+order: 16
+masteryCheck: "Produce a complete mission design package: requirements, concept of operations, delta-v budget, mass budget with margins, propulsion choice, risk assessment, and a stated decision on whether the design closes."
+references:
+  - label: "NASA — Systems Engineering Handbook"
+    url: "https://www.nasa.gov/reference/nasa-systems-engineering-handbook/"
+  - label: "NASA — Basics of Space Flight"
+    url: "https://science.nasa.gov/learn/basics-of-space-flight/"
+  - label: "NASA Technical Reports Server — mission design case studies"
+    url: "https://ntrs.nasa.gov/"
+---
+
+## The idea in one sentence
+
+A mission design closes when the vehicle can deliver the payload to the required orbit with positive margin in every budget — and the engineer's job is to find the constraint that closes first.
+
+## The design loop
+
+Mission design is not a straight line. It is a loop:
+
+1. **Mission need** — what the customer wants to accomplish.
+2. **Requirements** — measurable statements derived from the need.
+3. **Concept of operations** — how the mission unfolds in time: launch, ascent, orbit, operations, end of life.
+4. **Architecture** — the vehicle, payload, and ground segment.
+5. **Sizing** — delta-v, propellant, mass, thrust, structure.
+6. **Check closure** — does the design meet every requirement with margin?
+7. **Iterate** — if not, change the architecture and go back to step 3.
+
+The loop usually runs several times. Each pass tightens the design and exposes a new constraint. The first constraint to bind is often mass; later it may be power, thermal, schedule, or cost.
+
+<Callout type="insight">
+"Closure" is the key word. A design closes when every budget balances with margin. A design that "almost closes" does not close. The discipline is to state the margin explicitly and to know which requirement is driving the design.
+</Callout>
+
+## Step 1: requirements and concept of operations
+
+Start with the mission need, not the vehicle. A need might be: "Place a 500 kg Earth-observation payload in a 500 km sun-synchronous orbit for three years."
+
+From that, derive requirements:
+
+- **Orbit**: 500 km altitude, 97.4° inclination, maintained within ± 10 km.
+- **Payload mass**: 500 kg.
+- **Mission duration**: 3 years.
+- **Availability**: 95% of the time.
+- **Launch**: compatible with a specified launch vehicle or a dedicated small launcher.
+
+The **concept of operations** describes the mission timeline: launch and ascent, separation, orbit insertion, commissioning, nominal operations, and disposal. Each phase has its own requirements and its own delta-v and power needs.
+
+## Step 2: the delta-v budget
+
+The delta-v budget is the mission's energy ledger. For a small satellite mission, the major terms are:
+
+| Phase | Delta-v (m/s) | Notes |
+|---|---|---|
+| Launch to parking orbit | 9,400 | Provided by the launch vehicle |
+| Orbit adjustment | 150 | Launch dispersion and fine-tuning |
+| Orbit maintenance | 50 per year | Drag and perturbation compensation |
+| Deorbit or disposal | 100 | End-of-life compliance |
+| **Reserve** | 10% | Margin |
+
+Add the terms, apply the reserve, and you have the delta-v the spacecraft's propulsion system must deliver. The launch vehicle provides the large term; the spacecraft provides the rest. This is why small satellites often need only a few hundred meters per second of onboard delta-v.
+
+<Callout type="warning">
+Do not confuse the launch vehicle's delta-v with the spacecraft's. The launch vehicle does the heavy lifting to orbit; the spacecraft's propulsion handles adjustments, maintenance, and disposal. Mixing them in one budget hides which system is responsible for which requirement.
+</Callout>
+
+## Step 3: the mass budget
+
+With delta-v known, the rocket equation gives the propellant mass. Start from the dry mass:
+
+$$
+m_{\text{dry}} = m_{\text{payload}} + m_{\text{structure}} + m_{\text{propulsion}} + m_{\text{power}} + m_{\text{avionics}} + m_{\text{thermal}}
+$$
+
+Then compute the propellant for the required delta-v:
+
+$$
+m_{\text{prop}} = m_{\text{dry}}\left(e^{\Delta v/v_e} - 1\right)
+$$
+
+and the wet mass:
+
+$$
+m_0 = m_{\text{dry}} + m_{\text{prop}}
+$$
+
+If $m_0$ exceeds the launch vehicle's capacity, the design does not close. The options are: reduce dry mass, reduce delta-v, improve $I_{sp}$, or choose a larger launch vehicle. Each option has a cost.
+
+## Step 4: propulsion and structure
+
+The propulsion choice follows from the delta-v and the mission duration. A short mission with a few hundred meters per second can use a monopropellant or a small bipropellant system. A long mission with tight mass margins may use electric propulsion, accepting months of thrusting.
+
+The structure must carry the launch loads and the propulsion loads. Its mass fraction is a design variable: a lighter structure means more payload, but it must survive the load cases from Unit 4. The structural mass is not independent of the propulsion choice — a pressurized tank can be part of the structure, and a solid motor case is the structure.
+
+## Step 5: risk and margins
+
+Every budget needs a margin, and every design needs a risk assessment. The standard questions:
+
+- **What is the driving constraint?** Mass, delta-v, power, thermal, schedule, or cost?
+- **What is the largest uncertainty?** Usually the launch environment, the propulsion performance, or the payload mass.
+- **What happens if it is worse than expected?** Is there a reserve, a backup mode, or a design change?
+- **What failure modes could lose the mission?** Run an FMEA on the critical subsystems.
+
+## Worked example: closing a small satellite design
+
+<WorkedExample>
+
+**Problem.** A 500 kg payload needs 300 m/s of onboard delta-v. The spacecraft dry mass before propulsion is 350 kg (structure, power, avionics, thermal). The propulsion system uses a monopropellant with $I_{sp} = 220$ s. The launch vehicle can deliver 1,200 kg to the target orbit. Does the design close?
+
+<Solution>
+
+Exhaust velocity:
+
+$$
+v_e = 220 \times 9.81 = 2{,}158\ \text{m/s}
+$$
+
+Mass ratio for 300 m/s:
+
+$$
+\frac{m_0}{m_f} = e^{300/2158} = e^{0.139} \approx 1.149
+$$
+
+The dry mass at burnout includes the payload and the propulsion hardware. Suppose the propulsion system's dry mass is 40 kg, so the burnout mass is
+
+$$
+m_f = 350 + 40 + 500 = 890\ \text{kg}
+$$
+
+Propellant mass:
+
+$$
+m_{\text{prop}} = m_f\left(e^{\Delta v/v_e} - 1\right) = 890(0.149) \approx 133\ \text{kg}
+$$
+
+Wet mass:
+
+$$
+m_0 = 890 + 133 = 1{,}023\ \text{kg}
+$$
+
+The launch vehicle can deliver 1,200 kg, so the design closes with 177 kg of margin — about 15%. That margin covers mass growth and launch dispersion. If the payload grows to 600 kg, the wet mass becomes about 1,135 kg, still within capacity; if it grows to 700 kg, the design no longer closes and the team must reduce dry mass or choose a larger launch vehicle.
+
+</Solution>
+
+</WorkedExample>
+
+## The design review
+
+A design review is where the design is challenged. A good review package states:
+
+- **Requirements and concept of operations** — what the mission must do.
+- **Architecture** — the chosen design and the alternatives considered.
+- **Budgets** — delta-v, mass, power, and thermal, with margins.
+- **Analyses** — the calculations and their assumptions.
+- **Risks** — the top failure modes and their controls.
+- **Closure statement** — does the design meet every requirement, and with what margin?
+
+The review is not a presentation; it is a test. The questions that matter are the ones the team cannot answer: what happens if the mass grows, what happens if the engine underperforms, what happens if the launch is delayed. A design that survives those questions is closer to closing.
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+A mission needs 400 m/s of delta-v with $I_{sp} = 300$ s. The burnout mass is 1,000 kg. Compute the propellant mass.
+
+<Hint>Convert $I_{sp}$ to $v_e$ first, then use the rocket equation.</Hint>
+
+<Answer>$v_e = 300 \times 9.81 = 2{,}943$ m/s. Ratio $= e^{400/2943} = e^{0.136} \approx 1.146$. Propellant $= 1{,}000(0.146) \approx 146$ kg.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A design's wet mass is 1,050 kg and the launch vehicle can deliver 1,000 kg. What are the options, and which would you try first?
+
+<Hint>Think about the levers: dry mass, delta-v, $I_{sp}$, launch vehicle.</Hint>
+
+<Answer>The design does not close. Options: reduce dry mass (lighter structure, fewer components), reduce delta-v (less orbit maintenance or a different orbit), improve $I_{sp}$ (different propulsion), or choose a larger launch vehicle. The first move is usually to reduce dry mass, because it is within the team's control and does not change the mission requirements; a larger launch vehicle is a cost and schedule decision.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is the delta-v budget separated into launch vehicle and spacecraft terms?
+
+<Hint>Who is responsible for each requirement?</Hint>
+
+<Answer>The launch vehicle is responsible for delivering the spacecraft to the parking orbit; the spacecraft is responsible for orbit adjustment, maintenance, and disposal. Separating the terms makes the responsibility clear and prevents the spacecraft's propulsion from being sized for a job the launch vehicle already does.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A design that meets its requirements is finished.">
+It is finished only if it also has margin and a risk assessment. Requirements are a floor, not a ceiling; the design must survive growth, uncertainty, and failure modes.
+</Misconception>
+
+<Misconception claim="The launch vehicle's delta-v belongs in the spacecraft's budget.">
+They are separate responsibilities. The launch vehicle delivers to orbit; the spacecraft handles its own maneuvers. Combining them hides which system must be sized for which requirement.
+</Misconception>
+
+<Misconception claim="Mass margin is optional if the design is efficient.">
+Every design grows. Margin is how the program survives that growth. A design without margin is a design that will miss its performance target when the first component comes in heavy.
+</Misconception>
+
+## Applications and connections
+
+- **All prior units** — this capstone integrates atmosphere, aerodynamics, propulsion, orbits, structures, and systems engineering.
+- **Statistics** — margins and dispersions are probabilistic statements.
+- **Research methods** — the design review is a structured argument with evidence and stated assumptions.
+- **Engineering practice** — the same loop appears in every complex system, from satellites to aircraft to software.
+
+## Active recall
+
+<ol>
+<li>
+
+List the seven steps of the design loop.
+
+</li>
+<li>
+
+What are the major terms in a delta-v budget for a small satellite?
+
+</li>
+<li>
+
+Write the rocket equation in the form that gives propellant mass from dry mass.
+
+</li>
+<li>
+
+What does "closure" mean, and what does it require?
+
+</li>
+<li>
+
+What should a design review state about risk and margin?
+
+</li>
+</ol>
+
+## Mastery check
+
+Produce a complete mission design package for a small satellite or a suborbital vehicle: requirements, concept of operations, delta-v budget, mass budget with margins, propulsion choice, top risks with controls, and a clear statement of whether the design closes. If it does not close, state the binding constraint and the change you would make.

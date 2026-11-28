@@ -1,0 +1,226 @@
+---
+title: "Vis-Viva and Orbital Energy"
+course: aerospace
+unit: "3"
+topics: ["3.2"]
+objectives:
+  - "Use the vis-viva equation to compute speed at any point on an orbit."
+  - "Compute specific orbital energy and relate it to the semi-major axis."
+  - "Calculate circular and escape speeds at a given radius."
+  - "Explain why a small change in speed near perigee produces a large change in apogee."
+prerequisites:
+  - "Orbits as conic sections"
+  - "Conservation of energy"
+  - "Square roots and unit conversion"
+essentialQuestion: "Why does speeding up at the right moment raise your orbit so dramatically, while speeding up at the wrong moment barely changes it?"
+difficulty: core
+order: 9
+masteryCheck: "Compute the speed at perigee and apogee of an elliptical orbit using vis-viva, then compute the delta-v needed to raise apogee to a specified altitude."
+references:
+  - label: "NASA Glenn — Beginner's Guide to Aeronautics: Orbital mechanics"
+    url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/"
+  - label: "OpenStax University Physics Volume 1, Chapter 13 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+  - label: "NASA — Basics of Space Flight: Orbits and Trajectories"
+    url: "https://science.nasa.gov/learn/basics-of-space-flight/"
+---
+
+## The idea in one sentence
+
+An orbit's speed at every point is fixed by its energy and its distance from the central body, and the vis-viva equation is that statement written as algebra.
+
+## Energy in a gravity well
+
+A spacecraft of mass $m$ at distance $r$ with speed $v$ has specific mechanical energy
+
+$$
+\varepsilon = \frac{v^2}{2} - \frac{\mu}{r}
+$$
+
+The first term is kinetic energy per kilogram; the second is gravitational potential energy per kilogram (zero at infinity, negative everywhere finite). For a bound orbit, $\varepsilon$ is negative and constant — the spacecraft trades kinetic for potential energy as it climbs and back again as it falls.
+
+<Def term="Vis-viva equation">
+  $$
+  v^2 = \mu\left(\frac{2}{r} - \frac{1}{a}\right)
+  $$
+  The speed at any point on an orbit, given the semi-major axis $a$ and the current radius $r$. The name is Latin for "living force," an old term for kinetic energy.
+</Def>
+
+The vis-viva equation follows directly from setting $\varepsilon = -\mu/(2a)$, which is the energy of a bound orbit. Rearranging gives the speed formula. It is the workhorse of orbital mechanics: one equation, two inputs, speed out.
+
+## Circular and escape speeds
+
+For a circular orbit, $a = r$, so vis-viva collapses to
+
+$$
+v_{\text{circ}} = \sqrt{\frac{\mu}{r}}
+$$
+
+For escape, set $\varepsilon = 0$:
+
+$$
+v_{\text{esc}} = \sqrt{\frac{2\mu}{r}} = \sqrt{2}\, v_{\text{circ}}
+$$
+
+The escape speed is exactly $\sqrt{2}$ times the circular speed at the same radius. At low Earth orbit ($r = 6{,}771$ km):
+
+$$
+v_{\text{circ}} = \sqrt{\frac{398{,}600}{6771}} \approx 7.67\ \text{km/s}
+\qquad
+v_{\text{esc}} \approx 10.85\ \text{km/s}
+$$
+
+<Callout type="insight">
+The factor $\sqrt{2}$ is why leaving Earth orbit is hard but not impossible. A spacecraft already in LEO is 71% of the way to escape speed in energy terms — but the remaining 29% of speed still costs about 3.2 km/s of delta-v, which is more than most upper stages can deliver in one burn.
+</Callout>
+
+## The leverage of the apsides
+
+Consider an orbit with perigee radius $r_p$ and apogee radius $r_a$. The semi-major axis is the average:
+
+$$
+a = \frac{r_p + r_a}{2}
+$$
+
+At perigee, vis-viva gives
+
+$$
+v_p^2 = \mu\left(\frac{2}{r_p} - \frac{1}{a}\right)
+= \mu\left(\frac{2}{r_p} - \frac{2}{r_p + r_a}\right)
+= \frac{2\mu}{r_p}\cdot\frac{r_a}{r_p + r_a}
+$$
+
+Now the key observation: raising apogee while keeping perigee fixed increases $a$, which *decreases* the $\mu/a$ term and therefore *increases* the required speed at perigee. The sensitivity is strong. A small burn at perigee moves apogee a long way, because the spacecraft's energy change is applied at the point where kinetic energy is largest.
+
+This is the Oberth effect in its simplest form: a burn is most effective when the spacecraft is moving fastest. Burning at perigee beats burning at apogee for changing the orbit's size.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A spacecraft is in a circular orbit at 300 km altitude ($r = 6{,}671$ km). It performs a burn at perigee to raise apogee to 35,786 km altitude (geostationary radius, $r_a = 42{,}157$ km). Compute the speed before and after the burn, and the delta-v.
+
+<Solution>
+
+Circular speed before the burn:
+
+$$
+v_{\text{circ}} = \sqrt{\frac{398{,}600}{6671}} \approx 7.73\ \text{km/s}
+$$
+
+Semi-major axis of the transfer ellipse:
+
+$$
+a = \frac{6671 + 42{,}157}{2} = 24{,}414\ \text{km}
+$$
+
+Speed at perigee after the burn:
+
+$$
+v_p^2 = 398{,}600\left(\frac{2}{6671} - \frac{1}{24{,}414}\right)
+= 398{,}600(2.998 \times 10^{-4} - 4.096 \times 10^{-5})
+\approx 398{,}600(2.588 \times 10^{-4}) \approx 103.2
+$$
+
+$$
+v_p \approx 10.16\ \text{km/s}
+$$
+
+Delta-v:
+
+$$
+\Delta v = 10.16 - 7.73 = 2.43\ \text{km/s}
+$$
+
+That single burn raises apogee by more than 35,000 km. The corresponding burn at apogee to circularize is about 1.47 km/s, giving a total of roughly 3.9 km/s — the classic geostationary transfer budget.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Compute the circular speed at the International Space Station's altitude of 420 km.
+
+<Hint>$r = 6{,}371 + 420 = 6{,}791$ km.</Hint>
+
+<Answer>$v = \sqrt{398{,}600/6791} \approx 7.66$ km/s.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+An orbit has $r_p = 7{,}000$ km and $r_a = 14{,}000$ km. Compute $a$ and the speed at perigee.
+
+<Hint>$a = (r_p + r_a)/2$.</Hint>
+
+<Answer>$a = 10{,}500$ km. $v_p^2 = 398{,}600(2/7000 - 1/10500) = 398{,}600(2.857 \times 10^{-4} - 9.524 \times 10^{-5}) = 398{,}600(1.905 \times 10^{-4}) \approx 75.9$, so $v_p \approx 8.71$ km/s.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is a burn at perigee more efficient for raising apogee than a burn at apogee?
+
+<Hint>Think about the speed at the two points and the Oberth effect.</Hint>
+
+<Answer>The spacecraft is moving fastest at perigee. A given impulse changes velocity by the same amount, but the energy change is $v \Delta v$ in the direction of motion, so the same delta-v adds more energy when $v$ is large. Burning at perigee therefore raises apogee more efficiently.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="You need to keep thrusting to stay in orbit.">
+In a vacuum with no drag, an orbit is a free-fall trajectory. No thrust is needed. Atmospheric drag at low altitudes is the exception, which is why the ISS periodically reboosts.
+</Misconception>
+
+<Misconception claim="Escape velocity depends on the direction you launch.">
+Escape speed is a scalar energy condition. Direction affects the trajectory and the atmospheric losses, but the speed required at a given radius is the same.
+</Misconception>
+
+<Misconception claim="A higher orbit always means a faster orbit.">
+Higher circular orbits are slower. The ISS at 420 km moves at 7.66 km/s; a geostationary satellite at 35,786 km moves at 3.07 km/s. Higher orbits have longer periods and lower speeds.
+</Misconception>
+
+## Applications and connections
+
+- **Topic 3.1** — the vis-viva equation is the energy form of the conic solution.
+- **Topic 3.3** — Hohmann transfers are two vis-viva burns at the apsides.
+- **Calculus** — the Oberth effect is an integration of power over time; the energy gain is $v \Delta v$.
+- **Statistics** — real burns have dispersion; mission design carries reserves for execution errors.
+
+## Active recall
+
+<ol>
+<li>
+
+Write the vis-viva equation and define each symbol.
+
+</li>
+<li>
+
+Derive circular speed from vis-viva.
+
+</li>
+<li>
+
+Show that escape speed is $\sqrt{2}$ times circular speed.
+
+</li>
+<li>
+
+Compute the semi-major axis from perigee and apogee radii.
+
+</li>
+<li>
+
+State the Oberth effect in one sentence.
+
+</li>
+</ol>
+
+## Mastery check
+
+For an orbit with perigee altitude 300 km and apogee altitude 2,000 km, compute the speed at both apsides. Then compute the delta-v required at perigee to raise apogee to 10,000 km altitude, and explain why the burn is performed at perigee.

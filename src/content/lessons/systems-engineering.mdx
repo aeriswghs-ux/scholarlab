@@ -1,0 +1,218 @@
+---
+title: "Systems Engineering Overview"
+course: aerospace
+unit: "5"
+topics: ["5.1"]
+objectives:
+  - "Explain what systems engineering does and why complex vehicles need it."
+  - "Write a verifiable requirement and distinguish it from a goal or a desire."
+  - "Describe the V-model and the difference between verification and validation."
+  - "Identify interfaces and explain why interface control documents prevent integration failures."
+prerequisites:
+  - "Mass budgeting and trade studies"
+  - "Basic project planning"
+essentialQuestion: "Why do most aerospace failures come from interfaces and requirements rather than from any single component?"
+difficulty: introductory
+order: 14
+masteryCheck: "Write three verifiable requirements for a small spacecraft subsystem, identify two interfaces, and explain how each requirement would be verified."
+references:
+  - label: "NASA — Systems Engineering Handbook (public domain)"
+    url: "https://www.nasa.gov/reference/nasa-systems-engineering-handbook/"
+  - label: "NASA Technical Reports Server — systems engineering case studies"
+    url: "https://ntrs.nasa.gov/"
+  - label: "MIT OpenCourseWare — 16.00 Introduction to Aerospace Engineering and Design"
+    url: "https://ocw.mit.edu/courses/16-00-introduction-to-aerospace-engineering-and-design-spring-2003/"
+---
+
+## The idea in one sentence
+
+Systems engineering is the discipline of making a complex vehicle behave as one system rather than as a collection of well-engineered parts.
+
+## Why it exists
+
+A modern launch vehicle has hundreds of thousands of parts, dozens of suppliers, and interfaces between structures, propulsion, avionics, software, and ground systems. Each subsystem can be individually excellent and the vehicle still fail — because the parts disagree about interfaces, requirements, or assumptions.
+
+Systems engineering addresses that gap. It does four things:
+
+1. **Elicits and manages requirements** — what the system must do, and how well.
+2. **Allocates requirements to subsystems** — who is responsible for each function.
+3. **Defines and controls interfaces** — the physical, electrical, and data connections between parts.
+4. **Verifies and validates** — proving the system does what was required and that the requirement was right.
+
+<Callout type="insight">
+The two most expensive words in aerospace are "assumed interface." Most integration failures are not component failures; they are mismatches between what one team assumed and what another team built.
+</Callout>
+
+## Requirements that can be verified
+
+<Def term="Requirement">
+  A statement of what the system shall do or shall be, with a measurable condition and a verification method. A requirement that cannot be tested is a wish.
+</Def>
+
+A good requirement has five parts:
+
+1. **Subject** — the system or component.
+2. **Shall** — mandatory language, not "should" or "will try to."
+3. **Function or property** — what it does or is.
+4. **Condition** — the operating condition or environment.
+5. **Quantified criterion** — how well, with units and tolerance.
+
+Weak: "The battery shall have adequate capacity."
+Verifiable: "The battery shall deliver 28 V ± 0.5 V at 40 A for 45 minutes at temperatures from −20 °C to +50 °C."
+
+The second version can be tested. The first cannot, so it will be interpreted differently by every team that reads it.
+
+<Callout type="warning">
+Watch for unverifiable words: adequate, sufficient, robust, fast, lightweight, reliable, user-friendly. Each one hides a number. Replace it with a criterion or delete the requirement.
+</Callout>
+
+## The V-model
+
+The V-model is the standard picture of the development lifecycle:
+
+- **Left side (decomposition):** concept → requirements → architecture → detailed design → implementation.
+- **Bottom:** integration and test of components.
+- **Right side (integration and verification):** component test → subsystem integration → system verification → validation.
+
+Each level on the left has a matching test on the right. Requirements written at the top are verified at the bottom. The model is a V rather than a line because the work goes down into detail and then back up into an integrated system.
+
+<Def term="Verification">
+  "Did we build the system right?" — proof that the system meets its specified requirements. Methods: test, analysis, inspection, demonstration.
+</Def>
+
+<Def term="Validation">
+  "Did we build the right system?" — proof that the system meets the user's actual need. A system can pass every requirement and still be useless if the requirements were wrong.
+</Def>
+
+The distinction matters. Verification is against the specification; validation is against the mission. A rocket that meets every requirement but cannot reach orbit has been verified and not validated.
+
+## Interfaces
+
+<Def term="Interface Control Document (ICD)">
+  A controlled document that defines a physical, electrical, or data interface between two systems: dimensions, connectors, voltages, protocols, timing, and responsibilities.
+</Def>
+
+Interfaces are where systems engineering earns its keep. A typical launch vehicle has:
+
+- **Structural interfaces** — bolt patterns, load paths, separation planes.
+- **Fluid interfaces** — propellant lines, pressures, flow rates, disconnects.
+- **Electrical interfaces** — power buses, connectors, grounding.
+- **Data interfaces** — protocols, message formats, timing.
+- **Human interfaces** — procedures, displays, controls.
+
+Each interface needs an owner, a document, and a test. When an interface is informal, the two sides drift, and the failure appears at integration — the most expensive possible moment.
+
+## Configuration management
+
+<Def term="Configuration management">
+  The discipline of controlling changes to requirements, designs, and interfaces so that everyone is building the same system. It includes baselines, change control, and status accounting.
+</Def>
+
+Without configuration management, two teams can be building to different versions of the same drawing. The cost is rework, and the risk is a vehicle that cannot be assembled. A change board that reviews and approves changes is not bureaucracy; it is how the system stays coherent.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A student team is building a small spacecraft. Write a requirement for the power subsystem, identify one interface, and state how the requirement would be verified.
+
+<Solution>
+
+Requirement: "The power subsystem shall provide 28 V ± 0.5 V to the payload bus at a continuous load of 15 W for 60 minutes after release, with the battery at a state of charge of at least 80% at release."
+
+Interface: the payload-to-bus electrical connector, including pin assignment, voltage range, maximum current, and grounding scheme. The ICD must state which side supplies the connector and which side supplies the harness.
+
+Verification: a bench test that discharges the battery to 80% state of charge, applies the 15 W load, and records bus voltage for 60 minutes across the specified temperature range. The test passes if the voltage stays within ± 0.5 V. This is a test-based verification; analysis alone would not capture the battery's actual behavior.
+
+Validation question: does 15 W for 60 minutes actually meet the mission's needs? If the payload needs 20 W, the requirement is verified but the system is not validated. That is why validation must involve the mission owner, not just the engineering team.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Rewrite this as a verifiable requirement: "The antenna shall have good gain."
+
+<Hint>Gain at what frequency, in what direction, with what tolerance?</Hint>
+
+<Answer>Sample: "The antenna shall provide at least 12 dBi gain at 437 MHz within ± 5° of boresight, measured in an anechoic chamber." The numbers are illustrative; the point is that gain, frequency, direction, and tolerance are all specified.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What is the difference between verification and validation?
+
+<Hint>One is about the specification, the other about the need.</Hint>
+
+<Answer>Verification asks whether the system meets its specified requirements. Validation asks whether the requirements and the system meet the user's actual need. A system can be fully verified and still fail validation.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why are interfaces a common source of integration failure?
+
+<Hint>What happens when two teams make different assumptions?</Hint>
+
+<Answer>Each team optimizes its own side and may assume a connector, voltage, load path, or protocol that the other team did not. Without a controlled ICD and interface tests, the mismatch is discovered only at integration, when fixing it is most expensive.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Systems engineering is paperwork.">
+It is the engineering of the connections between parts. The paperwork — requirements, ICDs, change records — is how those connections are made explicit and kept consistent. The failures it prevents are real and expensive.
+</Misconception>
+
+<Misconception claim="If every subsystem passes its tests, the system will work.">
+Only if the interfaces and the system-level requirements are correct. Subsystem tests verify subsystem requirements; they do not prove that the integrated system meets the mission.
+</Misconception>
+
+<Misconception claim="Verification is enough.">
+Verification proves you built the specified system. Validation proves the specification was right. Both are necessary, and validation is the one that connects engineering to the mission.
+</Misconception>
+
+## Applications and connections
+
+- **Unit 4** — mass and structural requirements are allocated through the systems-engineering process.
+- **Topic 5.2** — hazard analysis and reliability are systems-level disciplines.
+- **Topic 5.3** — the capstone project is a systems-engineering exercise end to end.
+- **Every engineering field** — the V-model and interface control generalize to software, civil, and mechanical systems.
+
+## Active recall
+
+<ol>
+<li>
+
+Name the four core activities of systems engineering.
+
+</li>
+<li>
+
+Write the five parts of a verifiable requirement.
+
+</li>
+<li>
+
+Sketch the V-model and label both sides.
+
+</li>
+<li>
+
+Distinguish verification from validation.
+
+</li>
+<li>
+
+What is an ICD, and why does it exist?
+
+</li>
+</ol>
+
+## Mastery check
+
+Write three verifiable requirements for a subsystem of a small spacecraft or aircraft. For each, state the verification method. Identify two interfaces the subsystem has with other systems and list the information each ICD must contain.

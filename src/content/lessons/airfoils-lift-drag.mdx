@@ -1,0 +1,251 @@
+---
+title: "Airfoils, Lift, and Drag"
+course: aerospace
+unit: "1"
+topics: ["1.2"]
+objectives:
+  - "Read an airfoil's geometry — camber, chord, thickness, angle of attack — and predict how each changes lift."
+  - "Use the lift and drag equations to compute lift, drag, and lift-to-drag ratio for a wing."
+  - "Distinguish parasite drag from induced drag and locate the speed that maximizes L/D."
+  - "Explain stall as a flow-separation limit on the lift coefficient, not a failure of the engine."
+prerequisites:
+  - "Forces of flight and the standard atmosphere"
+  - "Proportional reasoning and square roots"
+essentialQuestion: "Why can a wing generate more lift at a higher angle of attack only up to a point — and why does the best glide speed sit where two kinds of drag cross?"
+difficulty: core
+order: 2
+masteryCheck: "Compute the lift coefficient and lift-to-drag ratio for a wing at a given speed and altitude, then explain why exceeding the critical angle of attack causes a stall even though the engine is still running."
+references:
+  - label: "NASA Glenn — Beginner's Guide to Aeronautics: Airfoils and lift"
+    url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/"
+  - label: "FAA — Pilot's Handbook of Aeronautical Knowledge, Chapter 4"
+    url: "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+  - label: "OpenStax University Physics Volume 1 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1"
+---
+
+## The idea in one sentence
+
+A wing produces lift by turning air downward, and the price of that turning is drag — so every wing design is a negotiation between how much lift it makes and how much drag it pays.
+
+## Anatomy of an airfoil
+
+<Def term="Chord line">
+  The straight line from the leading edge to the trailing edge of an airfoil. Its length, the chord $c$, is the reference dimension for every aerodynamic coefficient.
+</Def>
+
+<Def term="Camber">
+  The curvature of the airfoil's mean line. A cambered wing generates lift even at zero angle of attack, which is why most wings are not symmetric.
+</Def>
+
+<Def term="Angle of attack (α)">
+  The angle between the chord line and the oncoming relative wind. It is the pilot's primary control over lift, and it is measured relative to the *air*, not the horizon.
+</Def>
+
+<Def term="Stall">
+  The condition in which the flow separates from the upper surface at large angle of attack, causing lift to drop sharply and drag to rise. Stall is an angle-of-attack phenomenon, not a speed.
+</Def>
+
+## Two explanations that are both partly right
+
+The classic textbook explanation says faster air over the curved upper surface has lower pressure (Bernoulli). The Newtonian explanation says the wing deflects air downward and the reaction pushes the wing up. Both describe real effects, and neither alone is a complete theory.
+
+The modern account is **circulation**: the wing's shape and angle of attack create a rotating flow pattern around the wing, and that circulation sets the pressure distribution. The **Kutta condition** — flow leaves the trailing edge smoothly — fixes the circulation's strength. Lift then follows from the pressure difference integrated over the surface. The practical upshot for a student is this: camber and angle of attack set the pressure field, and the pressure field is what lifts the wing.
+
+<Callout type="insight">
+The "equal transit time" explanation is wrong. Air over the top of a wing typically reaches the trailing edge *sooner* than air below, not at the same time. If equal transit time were true, a flat plate at zero angle of attack would produce no lift — but it does, once circulation is established.
+</Callout>
+
+## The lift equation
+
+For a wing of planform area $S$ in air of density $\rho$ at speed $v$:
+
+$$
+L = \tfrac{1}{2}\rho v^2 S C_L
+$$
+
+The quantity $\tfrac{1}{2}\rho v^2$ is the **dynamic pressure** $q$. It is the kinetic energy per unit volume of the moving air, and it appears in every aerodynamic force equation. The dimensionless coefficient $C_L$ packs all the shape and angle-of-attack information.
+
+For thin airfoils at moderate angles, $C_L$ rises almost linearly with angle of attack:
+
+$$
+C_L \approx C_{L0} + a\alpha
+$$
+
+where $a$ is the lift-curve slope (about $2\pi$ per radian for a thin 2-D airfoil, less for a finite wing) and $C_{L0}$ is the lift coefficient at zero angle of attack. The linear region ends at the **critical angle of attack** — typically 15° to 18° for a simple wing — where the flow separates and $C_L$ peaks and then falls.
+
+## The drag equation and the drag polar
+
+Drag uses the same dynamic pressure and area:
+
+$$
+D = \tfrac{1}{2}\rho v^2 S C_D
+$$
+
+Total drag is the sum of two physically different terms:
+
+- **Parasite drag** $C_{D0}$ — skin friction, form drag, interference. Roughly constant with angle of attack, and it grows with $v^2$.
+- **Induced drag** — the unavoidable cost of generating lift. A wing generates lift by leaving a trailing vortex system, and the energy left in those vortices appears as drag. It falls as speed rises because a faster wing needs a smaller $C_L$ for the same lift.
+
+The standard model is the **drag polar**:
+
+$$
+C_D = C_{D0} + \frac{C_L^2}{\pi e AR}
+$$
+
+where $AR = b^2/S$ is the aspect ratio (span squared over area) and $e$ is the Oswald efficiency factor, typically 0.7 to 0.9. A glider with a long, narrow wing has a large $AR$ and therefore small induced drag.
+
+## Lift-to-drag ratio: the figure of merit
+
+$$
+\frac{L}{D} = \frac{C_L}{C_D}
+$$
+
+$L/D$ is the single best summary of a wing's efficiency. It tells you how many newtons of lift you get per newton of drag, and for a glider it is literally the glide ratio: an $L/D$ of 40 means 40 meters forward for every meter of descent.
+
+$L/D$ is maximized when the two drag terms are equal:
+
+$$
+C_{D0} = \frac{C_L^2}{\pi e AR}
+\quad\Longrightarrow\quad
+C_{L,\text{best}} = \sqrt{\pi e AR\, C_{D0}}
+$$
+
+That is why the best glide speed is a specific number, not "as slow as possible." Too slow and induced drag dominates; too fast and parasite drag dominates. The minimum total drag sits in between.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A wing has area $S = 17\ \text{m}^2$, aspect ratio $AR = 7$, Oswald efficiency $e = 0.80$, zero-lift drag coefficient $C_{D0} = 0.030$. The aircraft weighs 12,000 N and flies at 55 m/s at sea level ($\rho = 1.225$). Compute $C_L$, $C_D$, the drag, and $L/D$.
+
+<Solution>
+
+Dynamic pressure:
+
+$$
+q = \tfrac{1}{2}(1.225)(55^2) = 0.6125 \times 3025 \approx 1853\ \text{Pa}
+$$
+
+Lift coefficient:
+
+$$
+C_L = \frac{W}{qS} = \frac{12000}{1853 \times 17} = \frac{12000}{31501} \approx 0.381
+$$
+
+Induced drag term:
+
+$$
+\frac{C_L^2}{\pi e AR} = \frac{0.145}{3.1416 \times 0.8 \times 7} = \frac{0.145}{17.59} \approx 0.00825
+$$
+
+Total drag coefficient:
+
+$$
+C_D = 0.030 + 0.00825 = 0.03825
+$$
+
+Drag force:
+
+$$
+D = q S C_D = 1853 \times 17 \times 0.03825 \approx 1205\ \text{N}
+$$
+
+Lift-to-drag ratio:
+
+$$
+\frac{L}{D} = \frac{12000}{1205} \approx 9.96
+$$
+
+So this aircraft glides about 10 meters forward per meter of descent with the engine off. Note that induced drag is only about 22% of total drag at this speed; at a slower speed, the lift coefficient would rise and induced drag would dominate.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+An aircraft at 80 m/s has $C_{D0} = 0.025$ and an induced term of 0.006. What is its $L/D$ if $C_L = 0.25$?
+
+<Hint>Add the drag terms, then divide.</Hint>
+
+<Answer>$C_D = 0.031$, so $L/D = 0.25/0.031 \approx 8.1$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does extending a wing's span (increasing aspect ratio) reduce induced drag at the same lift?
+
+<Hint>Look at where $AR$ appears in the drag polar.</Hint>
+
+<Answer>The induced term is $C_L^2/(\pi e AR)$. At fixed lift, $C_L$ is fixed, so increasing $AR$ shrinks the denominator and reduces the induced term. Physically, a longer wing accelerates a larger mass of air to a smaller downward velocity, which costs less energy for the same lift.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A pilot pulls back harder at a fixed throttle setting. Angle of attack increases, then the aircraft stalls. Explain why the stall is not caused by the engine losing power.
+
+<Hint>What happens to the flow over the upper surface past the critical angle?</Hint>
+
+<Answer>Increasing angle of attack increases $C_L$ only until the flow separates. Past the critical angle, the boundary layer detaches, the pressure difference collapses, $C_L$ falls, and drag rises. The engine is unchanged; the wing's ability to turn air has hit its limit.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A wing stalls because it is going too slow.">
+Stall is set by angle of attack. A fast aircraft can stall in a hard pull, and a slow aircraft can fly without stalling if the angle stays below critical. Speed matters only because slow flight requires a high angle of attack to hold lift.
+</Misconception>
+
+<Misconception claim="Induced drag is a manufacturing defect.">
+It is physics. Any finite wing that generates lift leaves a vortex system, and the kinetic energy in that system is drag. You can reduce it with span, winglets, and shape, but you cannot eliminate it while producing lift.
+</Misconception>
+
+<Misconception claim="More camber always means more lift.">
+Camber increases lift at a given angle, but it also increases pitching moment and can reduce the critical angle. Too much camber moves the stall earlier and makes the wing less forgiving.
+</Misconception>
+
+## Applications and connections
+
+- **Unit 2** — thrust must overcome this drag; the drag polar is the load the propulsion system sees.
+- **Unit 3** — launch vehicles experience the same drag terms, with the added complication of transonic wave drag.
+- **Unit 4** — wing bending moments scale with lift; aspect ratio trades aerodynamic efficiency against structural weight.
+- **Calculus** — maximizing $L/D$ is a minimization problem on the drag polar; the optimum is where the derivative of $C_D$ with respect to $C_L$ vanishes.
+
+## Active recall
+
+<ol>
+<li>
+
+Write the lift and drag equations from memory.
+
+</li>
+<li>
+
+Sketch the drag polar and label the parasite and induced terms.
+
+</li>
+<li>
+
+State the condition for maximum $L/D$.
+
+</li>
+<li>
+
+Define critical angle of attack and explain what happens past it.
+
+</li>
+<li>
+
+Why does a higher aspect ratio reduce induced drag?
+
+</li>
+</ol>
+
+## Mastery check
+
+For a wing of your choosing, compute $C_L$, $C_D$, and $L/D$ at two speeds — one slow and one fast — at the same altitude and weight. Show that induced drag dominates at the slow speed and parasite drag at the fast speed, and estimate the speed where $L/D$ is greatest.
