@@ -1,0 +1,114 @@
+---
+title: "Finding the Area Between Curves Expressed as Functions of y"
+course: ap-calculus-bc
+unit: "8"
+topics: ["8.5"]
+objectives:
+  - "Set up horizontal slices for an area integral in y."
+  - "Convert functions to x as a function of y when needed."
+  - "Choose between dx and dy integration based on the region."
+prerequisites:
+  - "Area between curves as functions of x"
+  - "Inverse functions"
+essentialQuestion: "When is it easier to slice a region horizontally instead of vertically?"
+difficulty: core
+order: 74
+masteryCheck: "I can set up and evaluate an area integral with respect to y for a region naturally bounded left and right."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 8 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §6.1 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+Some regions are better sliced horizontally. If a region is bounded on the left by $x=L(y)$ and on the right by $x=R(y)$ for $y$ between $c$ and $d$, then
+
+$$
+A=\int_c^d\bigl[R(y)-L(y)\bigr]\,dy.
+$$
+
+Each horizontal strip has width "right minus left" and height $dy$. The roles of $x$ and $y$ swap.
+
+## Choosing the variable
+
+Use $dy$ when:
+
+- the boundary curves are naturally given as $x$ in terms of $y$;
+- a single horizontal slice spans the region but vertical slices would need splitting;
+- the region is bounded by a parabola opening sideways and a line.
+
+Use $dx$ when vertical slices are simpler. The area is the same either way; the better choice is the one with fewer integrals.
+
+<Callout type="insight">
+The limits in a $dy$ integral are $y$-values, and the integrand is a difference of $x$-values. Mixing up the roles — using $x$-limits with a $dy$ differential — is the most common setup error.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the area bounded by $x=y^2$ and $x=y+2$.
+
+<Solution>
+
+Find intersections: $y^2=y+2$ gives $y^2-y-2=0$, so $(y-2)(y+1)=0$ and $y=-1,2$.
+
+On $(-1,2)$, the line $x=y+2$ is to the right of the parabola $x=y^2$. Check $y=0$: line gives $2$, parabola gives $0$.
+
+$$
+A=\int_{-1}^2\bigl[(y+2)-y^2\bigr]\,dy
+=\left[\frac{y^2}{2}+2y-\frac{y^3}{3}\right]_{-1}^2.
+$$
+
+At $2$: $2+4-\frac83=\frac{10}{3}$. At $-1$: $\frac12-2+\frac13=-\frac76$. Subtracting:
+
+$$
+A=\frac{10}{3}+\frac76=\frac{20}{6}+\frac76=\frac{27}{6}=\frac92.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Find the area between $x=y^2$ and $x=4$ for $-2\le y\le2$.
+
+<Hint>The right boundary is $x=4$.</Hint>
+
+<Answer>$\int_{-2}^2(4-y^2)\,dy=\left[4y-\frac{y^3}{3}\right]_{-2}^2=\frac{32}{3}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+When would a $dy$ integral require fewer pieces than a $dx$ integral?
+
+<Hint>Think about a sideways parabola cut by a horizontal line.</Hint>
+
+<Answer>When the region is bounded left and right by single curves but top and bottom would require splitting — for example, a region whose vertical slices change top boundary at an interior point.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The area integral in y uses x-limits.">
+The limits must be $y$-values when the differential is $dy$. The integrand gives horizontal widths.
+</Misconception>
+
+<Misconception claim="dy integrals are always harder.">
+They can be much simpler for sideways regions. Choose the orientation that matches the boundaries.
+</Misconception>
+
+<Misconception claim="The area value depends on the slicing direction.">
+Both orientations compute the same area. Only the setup difficulty differs.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar sideways region, decide that $dy$ is appropriate, find the $y$-limits and left/right functions, and compute the area.

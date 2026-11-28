@@ -1,0 +1,120 @@
+---
+title: "Defining Convergent and Divergent Infinite Series"
+course: ap-calculus-bc
+unit: "10"
+topics: ["10.1"]
+objectives:
+  - "Define an infinite series as a limit of partial sums."
+  - "Determine convergence or divergence from the partial-sum sequence."
+  - "Recognize telescoping series and evaluate them."
+prerequisites:
+  - "Sequences and limits"
+  - "Partial fractions"
+essentialQuestion: "What does it mean to add infinitely many numbers and get a finite total?"
+difficulty: core
+order: 91
+masteryCheck: "I can define convergence through partial sums, compute partial sums for a telescoping series, and decide its convergence."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 10 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §5.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## Partial sums
+
+An infinite series is written
+
+$$
+\sum_{n=1}^{\infty}a_n.
+$$
+
+Its **partial sums** are
+
+$$
+S_N=\sum_{n=1}^{N}a_n.
+$$
+
+The series **converges** to $S$ if the sequence $S_N$ has a finite limit:
+
+$$
+\sum_{n=1}^{\infty}a_n=\lim_{N\to\infty}S_N=S.
+$$
+
+If the partial sums do not approach a finite limit, the series **diverges**. Convergence is a statement about the *sequence of partial sums*, not about the individual terms.
+
+## Telescoping series
+
+A telescoping series collapses because consecutive terms cancel:
+
+$$
+\sum_{n=1}^{\infty}\left(\frac{1}{n}-\frac{1}{n+1}\right).
+$$
+
+The $N$th partial sum is
+
+$$
+S_N=1-\frac{1}{N+1}.
+$$
+
+As $N\to\infty$, $S_N\to1$, so the series converges to $1$.
+
+<Callout type="insight">
+Writing out the first few partial sums is often the fastest way to see the structure of a series. For telescoping series, the cancellation pattern determines the limit.
+</Callout>
+
+## Divergence
+
+A series diverges if its partial sums grow without bound or oscillate without settling. For example, the harmonic series
+
+$$
+\sum_{n=1}^{\infty}\frac1n
+$$
+
+has partial sums that grow like $\ln N$, so it diverges even though its terms tend to zero. This is why the vanishing of terms is necessary but not sufficient for convergence.
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Write the third partial sum of $\sum 1/2^n$.
+
+<Hint>Add the first three terms.</Hint>
+
+<Answer>$S_3=\frac12+\frac14+\frac18=\frac78$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does $\sum_{n=1}^\infty (1-1)$ converge?
+
+<Hint>Every partial sum is zero.</Hint>
+
+<Answer>Yes, it converges to $0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If the partial sums of a series approach 4, what is the sum of the series?
+
+<Hint>Use the definition.</Hint>
+
+<Answer>The series converges to $4$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A series converges if its terms get small.">
+Terms tending to zero is necessary but not sufficient. The harmonic series is the standard counterexample.
+</Misconception>
+
+<Misconception claim="The sum of a series is the limit of its terms.">
+The sum is the limit of the partial sums. The terms themselves may tend to zero while the sum diverges.
+</Misconception>
+
+## Mastery check
+
+Define convergence through partial sums, compute partial sums for an unfamiliar telescoping series, and decide whether it converges with justification.

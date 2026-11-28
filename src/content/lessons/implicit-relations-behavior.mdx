@@ -1,0 +1,108 @@
+---
+title: "Exploring Behaviors of Implicit Relations"
+course: ap-calculus-bc
+unit: "5"
+topics: ["5.12"]
+objectives:
+  - "Find extrema of implicitly defined curves using implicit differentiation."
+  - "Determine where an implicit curve has horizontal or vertical tangents."
+  - "Interpret derivative behavior at points on a curve."
+prerequisites:
+  - "Implicit differentiation"
+  - "First and second derivative tests"
+essentialQuestion: "How do we locate the highest, lowest, and steepest points of a curve that is not a function?"
+difficulty: advanced
+order: 47
+masteryCheck: "I can find the points on an implicit curve with horizontal or vertical tangents and classify the extrema."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §3.8 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+An implicit relation can have horizontal tangents where $\frac{dy}{dx}=0$ and vertical tangents where the denominator of $\frac{dy}{dx}$ is zero. These are the candidates for local extrema and for places where the curve turns vertically.
+
+For a relation $F(x,y)=0$, implicit differentiation gives
+
+$$
+\frac{dy}{dx}=-\frac{F_x}{F_y}.
+$$
+
+So:
+
+- horizontal tangent when $F_x=0$ and $F_y\neq0$;
+- vertical tangent when $F_y=0$ and $F_x\neq0$.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the points on $x^2+4y^2=8$ with horizontal tangents.
+
+<Solution>
+
+Differentiate implicitly:
+
+$$
+2x+8y\frac{dy}{dx}=0
+\quad\Longrightarrow\quad
+\frac{dy}{dx}=-\frac{x}{4y}.
+$$
+
+A horizontal tangent requires $\frac{dy}{dx}=0$, hence $x=0$ (and $y\neq0$). Substitute into the curve:
+
+$$
+0+4y^2=8 \quad\Longrightarrow\quad y=\pm\sqrt2.
+$$
+
+The points are $(0,\sqrt2)$ and $(0,-\sqrt2)$: the top and bottom of the ellipse. At these points the tangent is horizontal, and they are the global maximum and minimum of $y$ on the curve.
+
+Vertical tangents occur where $y=0$: $x^2=8$, giving $(\pm2\sqrt2,0)$.
+
+</Solution>
+
+</WorkedExample>
+
+## Classifying
+
+On the upper branch $y>0$, the derivative is $-\frac{x}{4y}$, which is negative for $x>0$ and positive for $x<0$. The sign change at $x=0$ confirms a maximum of $y$ at the top point. On the lower branch, the same analysis gives a minimum. This is the first derivative test applied branch by branch.
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+For $x^2+y^2=25$, where are the horizontal tangents?
+
+<Hint>$\frac{dy}{dx}=-\frac{x}{y}$.</Hint>
+
+<Answer>$x=0$, so $(0,5)$ and $(0,-5)$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+For $xy=4$, find $\frac{dy}{dx}$ and the vertical tangent locations.
+
+<Hint>Differentiate $xy=4$.</Hint>
+
+<Answer>$y+x\frac{dy}{dx}=0$, so $\frac{dy}{dx}=-\frac{y}{x}=-\frac{4}{x^2}$. There are no vertical tangents on the branches $x\neq0$; the curve has a vertical asymptote at $x=0$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Every point where dy/dx=0 is a maximum or minimum of y.">
+It is a horizontal tangent. Whether it is an extremum depends on the sign change of the derivative along the branch.
+</Misconception>
+
+<Misconception claim="Vertical tangents occur where dy/dx=0.">
+Vertical tangents occur where the derivative is undefined, typically where the denominator vanishes.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar implicit curve, compute the derivative, locate horizontal and vertical tangents, and classify the extrema on each branch.

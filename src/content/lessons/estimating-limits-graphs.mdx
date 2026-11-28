@@ -1,0 +1,105 @@
+---
+title: "Estimating Limit Values from Graphs"
+course: ap-calculus-bc
+unit: "1"
+topics: ["1.3"]
+objectives:
+  - "Estimate one-sided and two-sided limits from a graph."
+  - "Recognize holes, jumps, and vertical asymptotes as limit behavior."
+  - "Decide when a graphical limit does not exist."
+prerequisites:
+  - "Limit notation"
+  - "Reading coordinates and asymptotes on a graph"
+essentialQuestion: "What does a graph let you see about a function's behavior that a single point cannot?"
+difficulty: core
+order: 3
+masteryCheck: "I can trace a graph from both sides of a point and report each one-sided limit, the two-sided limit, and the function value separately."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §2.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+A graph turns a limit into a tracing exercise. Put a finger on the curve just left of $x=c$ and slide toward $c$; the height you approach is the left-hand limit. Repeat from the right. If the two heights agree, that shared height is the two-sided limit.
+
+Graphs are especially good at exposing the ways a limit can fail:
+
+- **Jump** — the left and right heights differ.
+- **Vertical asymptote** — the height grows without bound on at least one side.
+- **Oscillation** — the curve never settles, no matter how far you zoom in.
+
+A **hole** is not a failure. The limit exists at a hole; the function simply has no value there (or has a displaced value elsewhere).
+
+## Reading the three numbers
+
+At each interesting $x$-value, report three separate facts:
+
+1. the left-hand limit,
+2. the right-hand limit,
+3. the actual function value (a filled dot), if any.
+
+The limit exists only when facts 1 and 2 agree. Continuity additionally requires fact 3 to match them, which is the subject of topic 1.11.
+
+<Callout type="insight">
+Exam graphs are drawn to be read at a glance, but estimate honestly: if the curve passes through a grid intersection, say so; otherwise give a value consistent with the nearest markings rather than inventing precision.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A graph rises to a filled point at $(2,5)$, has an open circle at $(2,3)$ approached by both branches, and then continues. Find the left limit, right limit, two-sided limit, and $f(2)$.
+
+<Solution>
+
+Both branches approach height $3$ as $x \to 2$, so
+
+$$
+\lim_{x\to2^-} f(x) = 3, \qquad \lim_{x\to2^+} f(x) = 3, \qquad \lim_{x\to2} f(x) = 3.
+$$
+
+The filled dot sits at height $5$, so $f(2)=5$. The limit exists and differs from the function value; this is a removable discontinuity.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A graph approaches $+\infty$ from the left of $x=1$ and $-\infty$ from the right. What are the one-sided limits and the two-sided limit?
+
+<Hint>Unbounded behavior is not a finite number.</Hint>
+
+<Answer>The one-sided limits are $+\infty$ and $-\infty$; the two-sided limit does not exist.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+At $x=-1$ the graph has a jump from height $2$ on the left to height $-1$ on the right, and $f(-1)=2$. Find all three quantities and classify the discontinuity.
+
+<Hint>Compare the one-sided heights first.</Hint>
+
+<Answer>Left limit $2$, right limit $-1$, two-sided limit does not exist; $f(-1)=2$. This is a jump discontinuity.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A hole means the limit does not exist.">
+At a hole both branches approach the same height, so the two-sided limit exists. Only the function value is missing.
+</Misconception>
+
+<Misconception claim="A filled dot at a different height changes the limit.">
+The dot reports the function value, not the approach. Blacken or ignore it when estimating the limit.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar graph with a hole, a jump, and a vertical asymptote, list the one-sided and two-sided limits at each feature and justify each DNE verdict.

@@ -1,0 +1,123 @@
+---
+title: "Comparison Tests for Convergence"
+course: ap-calculus-bc
+unit: "10"
+topics: ["10.6"]
+objectives:
+  - "Apply the direct comparison test."
+  - "Apply the limit comparison test."
+  - "Choose a suitable comparison series."
+prerequisites:
+  - "p-series and geometric series"
+  - "Limits of ratios"
+essentialQuestion: "How can a series we understand decide the fate of one we do not?"
+difficulty: advanced
+order: 96
+masteryCheck: "I can choose a comparison series and justify convergence or divergence with either comparison test."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 10 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §5.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## Direct comparison
+
+For positive terms:
+
+- if $0\le a_n\le b_n$ and $\sum b_n$ converges, then $\sum a_n$ converges;
+- if $0\le b_n\le a_n$ and $\sum b_n$ diverges, then $\sum a_n$ diverges.
+
+In words: smaller than a convergent series converges; larger than a divergent series diverges. The inequalities must hold eventually, not necessarily from the first term.
+
+## Limit comparison
+
+<Def term="Limit comparison test">
+  For positive $a_n,b_n$, if
+  $$\lim_{n\to\infty}\frac{a_n}{b_n}=c$$
+  with $0<c<\infty$, then $\sum a_n$ and $\sum b_n$ either both converge or both diverge.
+</Def>
+
+Limit comparison is often easier because it avoids proving an inequality. It also handles series whose terms have the same dominant behavior as a familiar series.
+
+If the limit is $0$ and $\sum b_n$ converges, then $\sum a_n$ converges. If the limit is $\infty$ and $\sum b_n$ diverges, then $\sum a_n$ diverges.
+
+## Choosing a comparison
+
+Keep only the dominant terms. For
+
+$$
+\frac{1}{n^2+3n},
+$$
+
+the dominant behavior is $1/n^2$, so compare with the convergent p-series $\sum 1/n^2$.
+
+<Callout type="insight">
+The comparison series need not bound the original term. Limit comparison only requires matching growth rates; this is why it is usually the more flexible tool.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Determine whether $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2+3n}$ converges.
+
+<Solution>
+
+The terms are positive and behave like $1/n^2$. Use limit comparison with $b_n=1/n^2$:
+
+$$
+\frac{a_n}{b_n}=\frac{n^2}{n^2+3n}=\frac{1}{1+3/n}\longrightarrow1.
+$$
+
+Since $0<1<\infty$ and $\sum 1/n^2$ converges, the original series converges.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Does $\sum \frac{1}{n+5}$ converge?
+
+<Hint>Compare with the harmonic series.</Hint>
+
+<Answer>No. Limit comparison with $1/n$ gives a limit of 1, and the harmonic series diverges, so this series diverges.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does $\sum \frac{n}{n^3+1}$ converge?
+
+<Hint>Dominant behavior is $n/n^3=1/n^2$.</Hint>
+
+<Answer>Yes. Limit comparison with $1/n^2$ gives a finite positive limit, and the p-series converges.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why do comparison tests require positive terms?
+
+<Hint>What happens to inequalities with negative terms?</Hint>
+
+<Answer>Negative terms can cause cancellation, so a term-by-term size comparison no longer controls the sum. Positivity keeps the partial sums monotone.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Comparing with a convergent series always proves convergence.">
+Only if the original terms are smaller. A larger series can diverge even when the comparison series converges.
+</Misconception>
+
+<Misconception claim="Limit comparison works with a limit of zero or infinity without adjustment.">
+The basic form requires a finite positive limit. The zero and infinity cases have their own one-directional conclusions.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar positive series, choose a comparison series based on dominant terms and justify the conclusion with the appropriate comparison test.

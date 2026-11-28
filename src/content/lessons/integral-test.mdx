@@ -1,0 +1,117 @@
+---
+title: "Integral Test for Convergence"
+course: ap-calculus-bc
+unit: "10"
+topics: ["10.4"]
+objectives:
+  - "State the hypotheses of the integral test."
+  - "Use an improper integral to determine series convergence."
+  - "Estimate the remainder of a convergent series."
+prerequisites:
+  - "Improper integrals"
+  - "Monotonicity of functions"
+essentialQuestion: "How can the area under a curve decide whether an infinite sum converges?"
+difficulty: advanced
+order: 94
+masteryCheck: "I can verify the integral test hypotheses, evaluate the associated improper integral, and conclude convergence or divergence."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 10 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §5.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The test
+
+<Def term="Integral test">
+  Let $f$ be continuous, positive, and decreasing for $x\ge N$, with $a_n=f(n)$. Then
+  $$\sum_{n=N}^{\infty}a_n \text{ converges} \iff \int_N^{\infty}f(x)\,dx \text{ converges}.$$
+</Def>
+
+All three hypotheses matter. A function that is not decreasing, or not positive, can break the comparison between the sum and the integral.
+
+## The comparison idea
+
+Draw rectangles of width 1 under the curve $y=f(x)$. The left-endpoint rectangles overestimate the integral and the right-endpoint rectangles underestimate it:
+
+$$
+\int_N^{M+1}f(x)\,dx\le\sum_{n=N}^{M}f(n)\le f(N)+\int_N^{M}f(x)\,dx.
+$$
+
+The sum is trapped between two quantities controlled by the integral. If the integral converges, the partial sums are bounded and increasing, hence converge. If the integral diverges, the sum is forced to diverge.
+
+<Callout type="insight">
+The integral test does not give the sum; it gives convergence information. The value of the integral is generally not the value of the series.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Determine whether $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2+1}$ converges.
+
+<Solution>
+
+Let $f(x)=\frac{1}{x^2+1}$. It is continuous and positive for $x\ge1$, and decreasing because the denominator increases. The integral test applies:
+
+$$
+\int_1^{\infty}\frac{dx}{x^2+1}
+=\lim_{b\to\infty}\Bigl[\arctan x\Bigr]_1^b
+=\frac{\pi}{2}-\frac{\pi}{4}=\frac{\pi}{4}.
+$$
+
+The integral converges, so the series converges. The sum is not $\frac{\pi}{4}$; that is only the value of the integral.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Does $\sum \frac{1}{n\ln n}$ converge for $n\ge2$?
+
+<Hint>Integrate $1/(x\ln x)$ with substitution $u=\ln x$.</Hint>
+
+<Answer>$\int_2^\infty \frac{dx}{x\ln x}=\lim[\ln(\ln x)]$, which diverges. So the series diverges.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does $\sum e^{-n}$ converge?
+
+<Hint>Integrate $e^{-x}$.</Hint>
+
+<Answer>Yes. $\int_1^\infty e^{-x}\,dx=e^{-1}$, so the series converges.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is the decreasing hypothesis necessary?
+
+<Hint>Think about a function with tall narrow spikes.</Hint>
+
+<Answer>Without monotonicity, the rectangle comparison can fail. A positive function with spikes can have a convergent integral while the sampled sum diverges, or vice versa.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The sum equals the integral.">
+The integral only decides convergence. Its numerical value is usually unrelated to the series sum.
+</Misconception>
+
+<Misconception claim="Any positive integrand works.">
+The function must be continuous, positive, and decreasing on the tail. All three are hypotheses.
+</Misconception>
+
+<Misconception claim="The test uses a finite integral.">
+It uses an improper integral to infinity. A finite integral over a bounded piece says nothing about the tail.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar positive series, verify the integral test hypotheses, evaluate the improper integral, and state the convergence conclusion.

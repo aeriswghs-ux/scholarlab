@@ -1,0 +1,106 @@
+---
+title: "Defining Limits and Using Limit Notation"
+course: ap-calculus-bc
+unit: "1"
+topics: ["1.2"]
+objectives:
+  - "Read and write limit notation, including one-sided limits."
+  - "State the condition under which a two-sided limit exists."
+  - "Distinguish the value of a limit from the value of the function."
+prerequisites:
+  - "Function notation and piecewise functions"
+  - "Informal idea of approaching a value"
+essentialQuestion: "What exactly are we claiming when we write that a limit equals a number?"
+difficulty: core
+order: 2
+masteryCheck: "I can decide whether a two-sided limit exists from one-sided information and explain why the function value at the point is irrelevant."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §2.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+A limit describes the *destination* of a function's values, not the value at the destination. Writing
+
+$$
+\lim_{x \to c} f(x) = L
+$$
+
+means: as $x$ gets arbitrarily close to $c$ — from both sides, but never equal to $c$ — the outputs $f(x)$ get arbitrarily close to $L$.
+
+<Def term="Two-sided limit">
+  $\lim_{x \to c} f(x) = L$ if and only if both one-sided limits exist and agree:
+  $\lim_{x \to c^-} f(x) = \lim_{x \to c^+} f(x) = L$.
+</Def>
+
+The left-hand limit uses inputs below $c$; the right-hand limit uses inputs above $c$. If they disagree, or if either fails to settle on a number, the two-sided limit does not exist (DNE).
+
+## What the definition does not say
+
+Three things are deliberately absent:
+
+1. $f(c)$ need not exist.
+2. $f(c)$ need not equal $L$ when it does exist.
+3. The function need not be defined on all of an interval around $c$ — only on both sides of it.
+
+A limit is a statement about nearby behavior. This is exactly why calculus can study a rate of change at an instant even though the difference quotient is undefined at that instant.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Let $f(x) = \dfrac{x^2-1}{x-1}$ for $x \neq 1$, and let $f(1) = 7$. Find $\lim_{x \to 1} f(x)$ and compare it with $f(1)$.
+
+<Solution>
+
+Factor the numerator: $x^2 - 1 = (x-1)(x+1)$. For every $x \neq 1$,
+
+$$
+f(x) = \frac{(x-1)(x+1)}{x-1} = x+1.
+$$
+
+As $x \to 1$ from either side, $x+1 \to 2$. So the limit is $2$. The function value is $f(1)=7$, which is irrelevant to the limit. The graph is the line $y=x+1$ with a hole at $(1,2)$ and a single displaced point at $(1,7)$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A function has $\lim_{x \to 3^-} f(x) = 4$ and $\lim_{x \to 3^+} f(x) = 4$, while $f(3)$ is undefined. What is $\lim_{x \to 3} f(x)$?
+
+<Hint>Compare the two one-sided limits.</Hint>
+
+<Answer>The limit is $4$. The function value at $x=3$ does not affect the limit.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+For $g(x) = |x|/x$ with $g(0)=0$, find both one-sided limits at $0$ and the two-sided limit.
+
+<Hint>Evaluate the sign of $x$ on each side.</Hint>
+
+<Answer>$\lim_{x\to0^-} g(x) = -1$ and $\lim_{x\to0^+} g(x) = 1$, so the two-sided limit does not exist.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A limit is the value the function reaches at the point.">
+A limit is the value the function *approaches*. The function may be undefined at the point, may be defined differently, or may even be discontinuous there.
+</Misconception>
+
+<Misconception claim="If a function is undefined at c, its limit at c cannot exist.">
+Undefined at the point is common and irrelevant. The limit only inspects a punctured neighborhood of $c$.
+</Misconception>
+
+## Mastery check
+
+Given a piecewise graph with a jump at $x=2$, state both one-sided limits, decide whether the two-sided limit exists, and explain the decision in one sentence that mentions the function value only if it matters.

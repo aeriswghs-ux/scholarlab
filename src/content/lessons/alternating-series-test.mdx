@@ -1,0 +1,116 @@
+---
+title: "Alternating Series Test for Convergence"
+course: ap-calculus-bc
+unit: "10"
+topics: ["10.7"]
+objectives:
+  - "State the alternating series test."
+  - "Verify the decreasing and vanishing conditions."
+  - "Apply the test to unfamiliar alternating series."
+prerequisites:
+  - "Sequences and limits"
+  - "Monotonicity of sequences"
+essentialQuestion: "Why does alternating signs help a series converge even when the terms shrink slowly?"
+difficulty: core
+order: 97
+masteryCheck: "I can verify both hypotheses of the alternating series test and state whether the series converges."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 10 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §5.5 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The test
+
+<Def term="Alternating series test">
+  An alternating series $\displaystyle\sum(-1)^n b_n$ or $\sum(-1)^{n+1}b_n$ with $b_n>0$ converges if
+  (1) $b_n$ is decreasing eventually, and
+  (2) $\displaystyle\lim_{n\to\infty}b_n=0$.
+</Def>
+
+Both conditions are required. The alternating harmonic series
+
+$$
+\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n}
+$$
+
+converges by this test, even though the harmonic series diverges.
+
+## Why it works
+
+The partial sums bounce back and forth, but each bounce is smaller than the last because the terms decrease. The even partial sums increase, the odd partial sums decrease, and the gap between consecutive sums is $b_{n+1}$, which tends to zero. Both subsequences are squeezed to the same limit.
+
+<Callout type="insight">
+The alternating series test proves convergence of the alternating series, but not absolute convergence. The alternating harmonic series converges while the series of absolute values diverges.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Does $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{\sqrt{n}}$ converge?
+
+<Solution>
+
+Let $b_n=\frac{1}{\sqrt n}$. The terms are positive. The sequence is decreasing because $\sqrt n$ increases. And
+
+$$
+\lim_{n\to\infty}\frac{1}{\sqrt n}=0.
+$$
+
+Both conditions hold, so the series converges by the alternating series test. It does not converge absolutely, since $\sum 1/\sqrt n$ is a divergent p-series with $p=\frac12$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Does $\sum (-1)^n \frac{1}{n^2}$ converge?
+
+<Hint>Check the two conditions.</Hint>
+
+<Answer>Yes. $\frac{1}{n^2}$ decreases to zero, so the alternating series test applies.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does $\sum (-1)^n \frac{n}{n+1}$ converge?
+
+<Hint>What is the limit of the terms?</Hint>
+
+<Answer>No. The terms do not tend to zero — their magnitude tends to 1 — so the series diverges by the nth term test.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is monotonic decrease required?
+
+<Hint>What if the terms shrink but bounce up and down irregularly?</Hint>
+
+<Answer>Without eventual decrease, the partial sums need not squeeze together. The test's proof relies on the shrinking gap between consecutive partial sums.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Every alternating series converges.">
+Only if the magnitudes decrease to zero. An alternating series whose terms do not vanish diverges.
+</Misconception>
+
+<Misconception claim="The alternating series test proves absolute convergence.">
+It proves conditional convergence at best. Absolute convergence needs a separate test on the magnitudes.
+</Misconception>
+
+<Misconception claim="A few increasing initial terms invalidate the test.">
+The decrease is required only eventually. Finitely many exceptions do not affect convergence.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar alternating series, verify positivity, eventual decrease, and the zero limit, then state the convergence conclusion and whether it is absolute.

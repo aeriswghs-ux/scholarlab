@@ -1,0 +1,148 @@
+---
+title: "Volume with Washer Method: Revolving Around Other Axes"
+course: ap-calculus-bc
+unit: "8"
+topics: ["8.12"]
+objectives:
+  - "Apply the washer method about horizontal or vertical lines other than the axes."
+  - "Express outer and inner radii as distances from the shifted axis."
+  - "Choose the correct differential and limits for the orientation."
+prerequisites:
+  - "Washer method about the coordinate axes"
+  - "Disc method about shifted axes"
+essentialQuestion: "How do outer and inner radii change when the axis of revolution moves away from the origin?"
+difficulty: advanced
+order: 81
+masteryCheck: "I can set up and evaluate a washer-method integral about an arbitrary line, keeping the radii as positive distances."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 8 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §6.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+For a horizontal axis $y=k$, a vertical slice at $x$ has radii
+
+$$
+R(x)=\max\bigl|f(x)-k\bigr|,\qquad r(x)=\min\bigl|f(x)-k\bigr|,
+$$
+
+where the max and min are taken over the two boundary curves at that $x$. For a vertical axis $x=h$, use horizontal slices and measure horizontal distances.
+
+The washer volume is still
+
+$$
+V=\pi\int\left(R^2-r^2\right),
+$$
+
+with the differential matching the slice orientation.
+
+## Keeping the radii straight
+
+A reliable method:
+
+1. Draw the axis as a horizontal or vertical line.
+2. At a representative slice, mark the two boundary points.
+3. Measure each perpendicular distance to the axis.
+4. The larger distance is $R$, the smaller is $r$.
+
+If both curves lie on the same side of the axis, both radii are differences in the same direction. If the axis lies between the curves, the solid may self-overlap and the problem usually requires splitting.
+
+<Callout type="insight">
+The washer formula is unchanged by shifting the axis; only the radius expressions change. Do not invent a new formula — translate the geometry into distances.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** The region between $y=x^2$ and $y=x$ on $[0,1]$ is revolved about $y=2$. Find the volume.
+
+<Solution>
+
+The axis $y=2$ is above both curves. Distances:
+
+$$
+R(x)=2-x^2, \qquad r(x)=2-x.
+$$
+
+Then
+
+$$
+V=\pi\int_0^1\left[(2-x^2)^2-(2-x)^2\right]dx.
+$$
+
+Expand:
+
+$$
+(4-4x^2+x^4)-(4-4x+x^2)=x^4-5x^2+4x.
+$$
+
+Integrate:
+
+$$
+V=\pi\left[\frac{x^5}{5}-\frac{5x^3}{3}+2x^2\right]_0^1
+=\pi\left(\frac15-\frac53+2\right).
+$$
+
+Common denominator 15:
+
+$$
+V=\pi\left(\frac{3}{15}-\frac{25}{15}+\frac{30}{15}\right)=\frac{8\pi}{15}.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Region between $y=0$ and $y=x$ on $[0,1]$, revolved about $y=-1$. Write the radii.
+
+<Hint>Both curves are above the axis.</Hint>
+
+<Answer>$R(x)=x+1$ and $r(x)=1$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Region between $x=y^2$ and $x=y$ for $0\le y\le1$, revolved about $x=2$. Which radius is outer?
+
+<Hint>Measure horizontal distances to $x=2$.</Hint>
+
+<Answer>$R(y)=2-y^2$ is outer and $r(y)=2-y$ is inner, since $y^2\le y$ means $2-y^2\ge2-y$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+When is a shifted-axis washer problem better handled by splitting the region?
+
+<Hint>What if the axis passes between the curves?</Hint>
+
+<Answer>When the axis lies between the two boundary curves, the swept solid overlaps itself. Split the region at the axis or reconsider the geometry.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The outer radius is the upper curve.">
+It is the curve farther from the axis. If the axis is above the region, the lower curve is farther away.
+</Misconception>
+
+<Misconception claim="Radii can be signed.">
+Radii are distances and must be nonnegative. Use absolute values or order each difference by the geometry.
+</Misconception>
+
+<Misconception claim="The washer method about a shifted axis needs a new formula.">
+The formula is identical; only $R$ and $r$ are rewritten as distances to the new axis.
+</Misconception>
+
+## Mastery check
+
+Solve an unfamiliar shifted-axis washer problem: draw the slice, write both radii as positive distances, integrate, and check the sign and magnitude of the result.

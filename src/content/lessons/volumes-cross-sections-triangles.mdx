@@ -1,0 +1,120 @@
+---
+title: "Volumes with Cross Sections: Triangles and Semicircles"
+course: ap-calculus-bc
+unit: "8"
+topics: ["8.8"]
+objectives:
+  - "Compute cross-sectional areas for equilateral triangles and semicircles."
+  - "Set up and evaluate volume integrals with these cross sections."
+  - "Use the base length correctly in each area formula."
+prerequisites:
+  - "Volumes with square cross sections"
+  - "Area formulas for triangles and circles"
+essentialQuestion: "How do the area formulas for triangles and semicircles change the volume integral?"
+difficulty: advanced
+order: 77
+masteryCheck: "I can derive the cross-sectional area for an unfamiliar base and integrate it to find the volume."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 8 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §6.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The area formulas
+
+Let $s(x)$ be the base length of a cross section — the vertical distance between the bounding curves.
+
+- **Equilateral triangle** with side $s$:
+
+$$
+A=\frac{\sqrt3}{4}s^2.
+$$
+
+- **Isosceles right triangle** with legs $s$:
+
+$$
+A=\frac12 s^2.
+$$
+
+- **Semicircle** with diameter $s$, so radius $s/2$:
+
+$$
+A=\frac12\pi\left(\frac{s}{2}\right)^2=\frac{\pi}{8}s^2.
+$$
+
+In each case the area is a constant times $s^2$, so the volume integral is a constant times $\int s(x)^2\,dx$.
+
+<Callout type="insight">
+The multiplier is easy to misplace. Write the geometric formula first, substitute $s(x)$ explicitly, and simplify before integrating. A missing factor of $\frac12$ or $\frac{\pi}{8}$ is the most common error.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** The base is the region between $y=x$ and $y=x^2$ on $[0,1]$. Cross sections perpendicular to the $x$-axis are semicircles with diameters spanning the region. Find the volume.
+
+<Solution>
+
+The diameter is $s(x)=x-x^2$, so
+
+$$
+A(x)=\frac{\pi}{8}(x-x^2)^2.
+$$
+
+From the square-cross-section example, $\int_0^1(x-x^2)^2\,dx=\frac{1}{30}$. Therefore
+
+$$
+V=\frac{\pi}{8}\cdot\frac{1}{30}=\frac{\pi}{240}.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+The base gap is $s=4$. What is the area of an equilateral triangle on that base?
+
+<Hint>Use $\frac{\sqrt3}{4}s^2$.</Hint>
+
+<Answer>$\frac{\sqrt3}{4}(16)=4\sqrt3$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+The base is bounded by $y=2x$ and the x-axis on $[0,1]$, with semicircular cross sections. Set up the volume.
+
+<Hint>$s(x)=2x$.</Hint>
+
+<Answer>$V=\int_0^1\frac{\pi}{8}(2x)^2\,dx=\frac{\pi}{2}\int_0^1x^2\,dx=\frac{\pi}{6}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+How does the semicircle formula relate to the circle area formula?
+
+<Hint>Diameter versus radius.</Hint>
+
+<Answer>A semicircle's area is half of $\pi r^2$. With $r=s/2$, this becomes $\frac12\pi(s/2)^2=\frac{\pi}{8}s^2$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A semicircle with diameter s has area πs²/2.">
+That would use $s$ as the radius. The radius is $s/2$, giving $\frac{\pi}{8}s^2$.
+</Misconception>
+
+<Misconception claim="The cross-sectional area is the same for every shape with base s.">
+Different shapes give different multipliers. Only the $s^2$ dependence is shared.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar base and a stated cross-section shape, derive the area function, integrate it, and check the multiplier against the geometric formula.

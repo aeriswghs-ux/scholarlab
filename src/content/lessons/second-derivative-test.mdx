@@ -1,0 +1,117 @@
+---
+title: "Using the Second Derivative Test for Extrema"
+course: ap-calculus-bc
+unit: "5"
+topics: ["5.7"]
+objectives:
+  - "Classify critical points using the sign of the second derivative."
+  - "Recognize when the test is inconclusive."
+  - "Combine the second derivative test with endpoint checks."
+prerequisites:
+  - "Concavity and the second derivative"
+  - "Critical points"
+essentialQuestion: "How does concavity at a critical point reveal whether it is a peak or a valley?"
+difficulty: core
+order: 42
+masteryCheck: "I can classify a critical point with the second derivative test and identify when the first derivative test must be used instead."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §4.5 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The test
+
+<Def term="Second derivative test">
+  Suppose $f'(c)=0$ and $f''$ is continuous near $c$.
+  If $f''(c)>0$, $f$ has a local minimum at $c$ (concave up, like a valley).
+  If $f''(c)<0$, $f$ has a local maximum at $c$ (concave down, like a peak).
+  If $f''(c)=0$, the test is inconclusive.
+</Def>
+
+The intuition is geometric. At a minimum, the curve opens upward and the slope is increasing through zero. At a maximum, the curve opens downward and the slope is decreasing through zero.
+
+## When it is inconclusive
+
+When $f''(c)=0$, anything can happen:
+
+- $f(x)=x^4$ at $0$: minimum.
+- $f(x)=-x^4$ at $0$: maximum.
+- $f(x)=x^3$ at $0$: neither.
+
+In all three cases $f'(0)=f''(0)=0$. The second derivative test says nothing, so fall back to the first derivative sign chart.
+
+<Callout type="insight">
+The second derivative test is convenient but not universal. It also cannot test endpoints or points where $f'$ is undefined. The first derivative test handles those cases.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Classify the critical points of $f(x)=x^3-3x^2+1$.
+
+<Solution>
+
+$$
+f'(x)=3x^2-6x=3x(x-2), \qquad f''(x)=6x-6.
+$$
+
+Critical points: $x=0$ and $x=2$.
+
+At $x=0$: $f''(0)=-6<0$, so $f$ has a local maximum, $f(0)=1$.
+
+At $x=2$: $f''(2)=6>0$, so $f$ has a local minimum, $f(2)=8-12+1=-3$.
+
+The classifications agree with the sign chart of $f'$: positive, then negative, then positive.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+$f'(1)=0$ and $f''(1)=4$. What is at $x=1$?
+
+<Hint>Positive second derivative.</Hint>
+
+<Answer>A local minimum.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+$f'(0)=0$ and $f''(0)=0$. Can you classify $x=0$ from this information?
+
+<Hint>The test is inconclusive.</Hint>
+
+<Answer>No. The second derivative test gives no conclusion; use a sign chart of $f'$ or examine higher derivatives.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+For $f(x)=x^2+2x+5$, classify the critical point.
+
+<Hint>$f'=2x+2$.</Hint>
+
+<Answer>$x=-1$, and $f''=2>0$, so it is a local minimum with value $4$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A positive second derivative means the function is increasing.">
+It means concave up. A function can be decreasing and concave up simultaneously.
+</Misconception>
+
+<Misconception claim="The second derivative test always classifies a critical point.">
+It fails whenever $f''=0$ at the critical point. The first derivative test remains the general tool.
+</Misconception>
+
+## Mastery check
+
+Classify all critical points of an unfamiliar function using the second derivative test, identify any inconclusive cases, and resolve them with a first-derivative sign chart.

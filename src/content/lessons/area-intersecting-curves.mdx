@@ -1,0 +1,116 @@
+---
+title: "Finding the Area Between Curves That Intersect at More Than Two Points"
+course: ap-calculus-bc
+unit: "8"
+topics: ["8.6"]
+objectives:
+  - "Find all intersection points of two or more curves."
+  - "Split the region at each crossing and integrate by parts."
+  - "Combine multiple enclosed regions into one total area."
+prerequisites:
+  - "Area between curves"
+  - "Solving polynomial and trigonometric equations"
+essentialQuestion: "How do we handle a region whose top and bottom curves swap roles several times?"
+difficulty: advanced
+order: 75
+masteryCheck: "I can identify every intersection, split the interval correctly, and compute the total area of a multiply-crossing region."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 8 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §6.1 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+When curves cross several times, the region between them breaks into pieces, and the upper curve changes from piece to piece. The total area is the sum of the areas of the pieces:
+
+$$
+A=\sum_i\int_{x_i}^{x_{i+1}}\bigl|\text{top}_i(x)-\text{bottom}_i(x)\bigr|\,dx.
+$$
+
+The absolute value is a reminder that the order matters, but in practice you determine the top curve on each piece and integrate the positive difference.
+
+## Procedure
+
+1. Solve for all intersections in the interval of interest.
+2. Order the intersection $x$-values.
+3. On each subinterval, test one point to see which curve is higher.
+4. Integrate the difference on each piece.
+5. Add the results.
+
+<Callout type="insight">
+A single integral of $|f-g|$ also works, but splitting is usually clearer and avoids absolute values inside an antiderivative. Splitting also makes sign errors easier to spot.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the total area enclosed by $y=x^3$ and $y=x$ on $[-1,1]$.
+
+<Solution>
+
+Intersections: $x^3=x$ gives $x(x-1)(x+1)=0$, so $x=-1,0,1$.
+
+On $(-1,0)$, test $x=-\frac12$: $x^3=-\frac18$ and $x=-\frac12$, so the line is above the cubic.
+
+On $(0,1)$, test $x=\frac12$: $x^3=\frac18$ and $x=\frac12$, so the line is again above.
+
+By symmetry the two pieces have equal area:
+
+$$
+A=2\int_0^1(x-x^3)\,dx
+=2\left[\frac{x^2}{2}-\frac{x^4}{4}\right]_0^1
+=2\left(\frac12-\frac14\right)=\frac12.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Find all intersections of $y=\sin x$ and $y=0$ on $[0,2\pi]$.
+
+<Hint>Solve $\sin x=0$.</Hint>
+
+<Answer>$x=0,\pi,2\pi$. The curves cross at $\pi$, so the interval splits into two pieces with opposite signed areas.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+For $y=x^2$ and $y=2-x^2$, where do they intersect?
+
+<Hint>Set the expressions equal.</Hint>
+
+<Answer>$2x^2=2$, so $x=\pm1$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is it wrong to integrate $x-x^3$ over $[-1,1]$ and take the absolute value of the result?
+
+<Hint>What happens to the signs on each piece?</Hint>
+
+<Answer>The two pieces have equal and opposite signed areas, so the integral cancels to zero. The absolute value of zero is zero, not the total area. The pieces must be handled separately.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The total area is the absolute value of one integral over the whole interval.">
+Signed areas can cancel before you take the absolute value. Split at each crossing first.
+</Misconception>
+
+<Misconception claim="Two curves can intersect at most twice.">
+Polynomials of degree $n$ can intersect many times, and trigonometric curves can intersect infinitely often.
+</Misconception>
+
+## Mastery check
+
+Find every intersection of an unfamiliar pair of curves, determine the top curve on each subinterval, and compute the total enclosed area.

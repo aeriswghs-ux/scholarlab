@@ -1,0 +1,110 @@
+---
+title: "Introduction to Related Rates"
+course: ap-calculus-bc
+unit: "4"
+topics: ["4.4"]
+objectives:
+  - "Recognize quantities whose rates are linked by an equation."
+  - "Differentiate a relation with respect to time."
+  - "Set up a related-rates problem from a geometric description."
+prerequisites:
+  - "Chain rule and implicit differentiation"
+  - "Geometry formulas for area and volume"
+essentialQuestion: "If one quantity changes, how do we find how fast a related quantity changes?"
+difficulty: core
+order: 33
+masteryCheck: "I can write an equation linking two changing quantities, differentiate it with respect to time, and solve for an unknown rate."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 4 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §4.1 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+When two quantities satisfy an equation, their rates are linked. If $A=\pi r^2$ and the radius grows, the area grows too, at a rate determined by the radius and the rate of the radius. Differentiating with respect to **time** converts a relation between quantities into a relation between rates.
+
+Because every variable depends on $t$, each derivative carries a chain factor:
+
+$$
+\frac{dA}{dt}=2\pi r\frac{dr}{dt}.
+$$
+
+This is implicit differentiation with $t$ as the underlying variable.
+
+## A reliable procedure
+
+1. Draw and label a diagram.
+2. Name each changing quantity with a variable.
+3. Write an equation relating the variables.
+4. Differentiate both sides with respect to $t$.
+5. Substitute the instant's known values — *after* differentiating, never before.
+6. Solve for the requested rate and attach units.
+
+<Callout type="insight">
+Substituting a snapshot value before differentiating freezes a changing quantity and produces a wrong rate. The derivative must be taken while the variables are still variables.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A balloon's radius increases at $2$ cm/s. How fast is its volume increasing when the radius is $5$ cm?
+
+<Solution>
+
+Volume: $V=\frac43\pi r^3$. Differentiate with respect to $t$:
+
+$$
+\frac{dV}{dt}=4\pi r^2\frac{dr}{dt}.
+$$
+
+At $r=5$ and $\frac{dr}{dt}=2$:
+
+$$
+\frac{dV}{dt}=4\pi(25)(2)=200\pi \approx 628\ \text{cm}^3/\text{s}.
+$$
+
+The volume grows quickly because the surface area through which the balloon expands is already large.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A square's side length grows at $3$ cm/s. How fast is the area growing when the side is $10$ cm?
+
+<Hint>$A=s^2$.</Hint>
+
+<Answer>$\frac{dA}{dt}=2s\frac{ds}{dt}=2(10)(3)=60\ \text{cm}^2/\text{s}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+For $x^2+y^2=100$, if $\frac{dx}{dt}=4$ when $x=6$ and $y>0$, find $\frac{dy}{dt}$.
+
+<Hint>Differentiate implicitly with respect to time.</Hint>
+
+<Answer>$2x\frac{dx}{dt}+2y\frac{dy}{dt}=0$. With $y=8$: $2(6)(4)+2(8)\frac{dy}{dt}=0$, so $\frac{dy}{dt}=-3$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="You can plug in the instantaneous values first.">
+Doing so turns a changing quantity into a constant and destroys the relationship between rates. Substitute only after differentiating.
+</Misconception>
+
+<Misconception claim="Related rates only apply to geometry.">
+Any equation linking changing quantities works: concentration, cost, electrical power, pressure-volume relations.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar geometric setup, write the linking equation, differentiate with respect to time, and compute the unknown rate at a specified instant with units.

@@ -1,0 +1,128 @@
+---
+title: "Constant, Sum, Difference, and Constant-Multiple Rules"
+course: ap-calculus-bc
+unit: "2"
+topics: ["2.6"]
+objectives:
+  - "Differentiate constant functions and constant multiples."
+  - "Differentiate sums and differences term by term."
+  - "Combine the rules with the power rule to differentiate polynomials."
+prerequisites:
+  - "Power rule"
+  - "Limit laws"
+essentialQuestion: "Why can a derivative be computed one term at a time?"
+difficulty: core
+order: 22
+masteryCheck: "I can differentiate any polynomial and justify each step with a stated rule."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §3.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The rules
+
+<Def term="Basic differentiation rules">
+  If $c$ is a constant and $f,g$ are differentiable, then
+  $\dfrac{d}{dx}c=0$,
+  $\dfrac{d}{dx}\bigl[c\,f(x)\bigr]=c\,f'(x)$,
+  $\dfrac{d}{dx}\bigl[f(x)\pm g(x)\bigr]=f'(x)\pm g'(x)$.
+</Def>
+
+Each rule follows from the limit definition and the limit laws:
+
+$$
+\frac{c-c}{h}=0, \qquad
+\frac{cf(x+h)-cf(x)}{h}=c\,\frac{f(x+h)-f(x)}{h},
+$$
+
+and for the sum, split the difference quotient into two quotients before taking the limit.
+
+## Differentiating polynomials
+
+A polynomial is a sum of constant multiples of powers. Apply the sum rule, then the constant-multiple rule, then the power rule to each term. Constants have derivative zero, so they disappear.
+
+$$
+\frac{d}{dx}\left(4x^3-7x^2+2x-9\right)=12x^2-14x+2.
+$$
+
+<Callout type="insight">
+The derivative of a polynomial has degree one lower, matching the intuition that the slope of a degree-$n$ curve varies as a degree-$(n-1)$ quantity. The constant term encodes vertical position, which does not affect slope.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the equation of the tangent line to $f(x)=2x^4-3x+5$ at $x=1$.
+
+<Solution>
+
+Differentiate:
+
+$$
+f'(x)=8x^3-3.
+$$
+
+At $x=1$: $f(1)=2-3+5=4$ and $f'(1)=8-3=5$. The tangent line is
+
+$$
+y-4=5(x-1), \qquad y=5x-1.
+$$
+
+The slope is positive and fairly steep, consistent with the graph rising at $x=1$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Differentiate $f(x)=7x^3-2x+11$.
+
+<Hint>Differentiate term by term.</Hint>
+
+<Answer>$f'(x)=21x^2-2$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Differentiate $g(x)=\frac{x^4}{2}-5\sqrt{x}$.
+
+<Hint>Rewrite the root as a power.</Hint>
+
+<Answer>$g'(x)=2x^3-\dfrac{5}{2\sqrt{x}}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If $f'(x)=3x^2$ and $g(x)=f(x)+8$, what is $g'(x)$?
+
+<Hint>The added constant does not affect slope.</Hint>
+
+<Answer>$g'(x)=3x^2$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The derivative of a constant is the constant.">
+The derivative measures change. A constant does not change, so its derivative is $0$.
+</Misconception>
+
+<Misconception claim="The derivative of a product is the product of derivatives.">
+That is false in general; topic 2.8 gives the product rule. Only constant multiples pass through the derivative unchanged.
+</Misconception>
+
+<Misconception claim="A vertical shift changes the derivative.">
+Adding a constant moves the graph up or down without changing any slope, so the derivative is unchanged.
+</Misconception>
+
+## Mastery check
+
+Differentiate an unfamiliar polynomial after expanding or rewriting it, name each rule used at each step, and use the result to write a tangent-line equation.

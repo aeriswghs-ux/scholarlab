@@ -1,0 +1,131 @@
+---
+title: "Integrating Using Substitution"
+course: ap-calculus-bc
+unit: "6"
+topics: ["6.9"]
+objectives:
+  - "Use u-substitution to reverse the chain rule."
+  - "Change limits of integration when substituting in a definite integral."
+  - "Recognize the pattern of an inner function and its derivative."
+prerequisites:
+  - "Antiderivatives"
+  - "Chain rule"
+essentialQuestion: "How do we integrate a composition whose inner derivative is present?"
+difficulty: core
+order: 56
+masteryCheck: "I can carry out a substitution in both indefinite and definite integrals, including changing the limits correctly."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §5.5 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+Substitution is the chain rule run backward. If an integrand contains a composite $f(g(x))$ multiplied by $g'(x)$, then
+
+$$
+\int f\bigl(g(x)\bigr)g'(x)\,dx=\int f(u)\,du=F(u)+C=F\bigl(g(x)\bigr)+C.
+$$
+
+The substitution $u=g(x)$ converts a difficult integral into a simpler one, provided $du=g'(x)\,dx$ appears — at least up to a constant factor.
+
+## Procedure
+
+1. Choose $u$ to be the inner function.
+2. Compute $du=g'(x)\,dx$.
+3. Rewrite the entire integral in terms of $u$; no $x$ should remain.
+4. Integrate.
+5. Back-substitute, or change the limits in a definite integral.
+
+For a definite integral, the cleanest route is to change the limits:
+
+$$
+x=a \implies u=g(a), \qquad x=b \implies u=g(b).
+$$
+
+Then evaluate directly in $u$ without returning to $x$.
+
+<Callout type="insight">
+If a constant factor is missing, adjust by multiplying the integral by a constant outside. For example, if $du=2x\,dx$ but the integrand has only $x\,dx$, factor out $\frac12$.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Evaluate $\displaystyle\int_0^1 2x\,e^{x^2}\,dx$.
+
+<Solution>
+
+Let $u=x^2$, so $du=2x\,dx$. When $x=0$, $u=0$; when $x=1$, $u=1$. Then
+
+$$
+\int_0^1 2x e^{x^2}\,dx=\int_0^1 e^u\,du
+=\Bigl[e^u\Bigr]_0^1=e-1.
+$$
+
+Changing the limits avoids back-substitution entirely.
+
+</Solution>
+
+</WorkedExample>
+
+## Another form
+
+For $\displaystyle\int \frac{\ln x}{x}\,dx$, take $u=\ln x$, so $du=\frac{dx}{x}$. The integral becomes
+
+$$
+\int u\,du=\frac{u^2}{2}+C=\frac{(\ln x)^2}{2}+C.
+$$
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Evaluate $\displaystyle\int (2x+1)^5\,dx$.
+
+<Hint>Let $u=2x+1$.</Hint>
+
+<Answer>$\frac12\cdot\frac{(2x+1)^6}{6}+C=\frac{(2x+1)^6}{12}+C$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Evaluate $\displaystyle\int_0^{\pi/2}\sin x\cos x\,dx$.
+
+<Hint>Let $u=\sin x$.</Hint>
+
+<Answer>$u$ runs from $0$ to $1$, so $\int_0^1 u\,du=\frac12$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Evaluate $\displaystyle\int \frac{1}{3x+2}\,dx$.
+
+<Hint>Let $u=3x+2$.</Hint>
+
+<Answer>$\frac13\ln|3x+2|+C$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="You can leave the old limits in place after substituting.">
+The limits refer to $x$. Either change them to $u$-values or back-substitute before evaluating.
+</Misconception>
+
+<Misconception claim="Every integral yields to substitution.">
+Substitution requires an inner derivative to be present up to a constant. Other techniques are needed when it is absent.
+</Misconception>
+
+<Misconception claim="You can move variables in and out of the integral freely.">
+Only constants factor out. A remaining $x$ alongside $u$ means the substitution was incomplete.
+</Misconception>
+
+## Mastery check
+
+Choose a substitution for an unfamiliar composite integrand, convert the differential and limits, and evaluate without leaving a mix of variables.

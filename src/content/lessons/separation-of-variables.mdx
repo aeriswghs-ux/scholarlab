@@ -1,0 +1,148 @@
+---
+title: "General Solutions Using Separation of Variables"
+course: ap-calculus-bc
+unit: "7"
+topics: ["7.6"]
+objectives:
+  - "Separate the variables in a first-order differential equation."
+  - "Integrate both sides to find a general solution."
+  - "Solve for y explicitly when possible."
+prerequisites:
+  - "Antiderivatives and substitution"
+  - "Differential equation notation"
+essentialQuestion: "When can a differential equation be solved by putting each variable on its own side?"
+difficulty: core
+order: 67
+masteryCheck: "I can separate an unfamiliar separable equation, integrate both sides, and express the general solution."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 7 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §4.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The idea
+
+A differential equation is **separable** if it can be written as
+
+$$
+\frac{dy}{dx}=g(x)h(y).
+$$
+
+Then, treating $dy$ and $dx$ as differentials,
+
+$$
+\frac{dy}{h(y)}=g(x)\,dx.
+$$
+
+Integrate both sides:
+
+$$
+\int \frac{dy}{h(y)}=\int g(x)\,dx.
+$$
+
+The result is an implicit relation between $y$ and $x$, which may be solved explicitly for $y$.
+
+## Procedure
+
+1. Factor the right side into a function of $x$ times a function of $y$.
+2. Divide so that only $y$-terms appear with $dy$ and only $x$-terms with $dx$.
+3. Integrate both sides, including one constant $C$.
+4. Solve for $y$ if the algebra permits.
+5. Check for constant solutions lost by division, such as $h(y)=0$.
+
+<Callout type="insight">
+Division by $h(y)$ can discard equilibrium solutions where $h(y)=0$. Always check those separately before dividing.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the general solution of $\dfrac{dy}{dx}=\dfrac{x}{y}$.
+
+<Solution>
+
+Separate:
+
+$$
+y\,dy=x\,dx.
+$$
+
+Integrate:
+
+$$
+\frac{y^2}{2}=\frac{x^2}{2}+C.
+$$
+
+Multiply by 2 and rename the constant:
+
+$$
+y^2=x^2+K.
+$$
+
+Thus $y=\pm\sqrt{x^2+K}$ on intervals where the expression is defined. The solution family consists of hyperbolas (and the special cases through the origin).
+
+</Solution>
+
+</WorkedExample>
+
+## Another example
+
+For $\dfrac{dy}{dx}=xy$, separate as $\dfrac{dy}{y}=x\,dx$. Integrating gives
+
+$$
+\ln|y|=\frac{x^2}{2}+C,
+$$
+
+so $y=Ke^{x^2/2}$, where $K$ absorbs the sign and the exponential of $C$. The constant solution $y=0$ is included when $K=0$.
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Solve $\dfrac{dy}{dx}=\dfrac{1}{y}$.
+
+<Hint>Separate as $y\,dy=dx$.</Hint>
+
+<Answer>$\frac{y^2}{2}=x+C$, so $y^2=2x+K$ and $y=\pm\sqrt{2x+K}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Solve $\dfrac{dy}{dx}=3x^2y$.
+
+<Hint>Divide by $y$ and integrate.</Hint>
+
+<Answer>$\ln|y|=x^3+C$, so $y=Ke^{x^3}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What solution can be lost when separating $\dfrac{dy}{dx}=y(y-1)$?
+
+<Hint>Which y-values make the divided factor zero?</Hint>
+
+<Answer>$y=0$ and $y=1$ are constant solutions and must be checked separately.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="dy and dx are ordinary fractions to manipulate freely.">
+They are differentials, and the separation step is justified by the chain rule. The shorthand works, but it is shorthand.
+</Misconception>
+
+<Misconception claim="The constant of integration can be ignored.">
+One constant is essential. It represents the family of solutions and is fixed by an initial condition.
+</Misconception>
+
+<Misconception claim="Every first-order equation is separable.">
+Many are not, including $\frac{dy}{dx}=x+y$. Separability is a special structure, not a general property.
+</Misconception>
+
+## Mastery check
+
+Separate and solve an unfamiliar equation, include the integration constant, recover any lost equilibrium solutions, and solve explicitly where possible.

@@ -1,0 +1,108 @@
+---
+title: "Reasoning Using Slope Fields"
+course: ap-calculus-bc
+unit: "7"
+topics: ["7.4"]
+objectives:
+  - "Sketch a solution curve through a given initial condition."
+  - "Predict long-term behavior from a slope field."
+  - "Identify equilibrium solutions and their stability."
+prerequisites:
+  - "Sketching slope fields"
+  - "Qualitative graph analysis"
+essentialQuestion: "What can a slope field tell us about a solution we cannot solve for?"
+difficulty: core
+order: 65
+masteryCheck: "I can trace a solution curve from an initial condition and describe its long-term behavior using the field's structure."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 7 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §4.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The idea
+
+A slope field supports qualitative reasoning. Without solving the equation, you can:
+
+- trace the solution through an initial point,
+- see whether it rises or falls,
+- predict where it levels off,
+- identify equilibrium solutions,
+- judge whether nearby solutions move toward or away from an equilibrium.
+
+## Equilibria and stability
+
+An **equilibrium solution** is a constant solution $y=c$. It occurs where $\frac{dy}{dx}=0$ for all points on the line $y=c$. In a slope field, that line consists entirely of horizontal segments.
+
+Stability is read from nearby segments:
+
+- **stable** — solutions on both sides move toward the equilibrium;
+- **unstable** — solutions move away;
+- **semistable** — one side approaches while the other departs.
+
+<Callout type="insight">
+The slope field shows direction, not speed. A long flat region of shallow segments means slow change, but the arrows still indicate whether the solution is rising or falling.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A slope field for $\frac{dy}{dx}=y(3-y)$ has horizontal segments along $y=0$ and $y=3$. Describe the solution starting at $y(0)=1$.
+
+<Solution>
+
+For $0<y<3$, the product $y(3-y)$ is positive, so the solution increases. It cannot cross $y=3$ because that line is an equilibrium solution, so it rises toward $3$ asymptotically.
+
+At $y=0$, $y'=0$. For $y<0$, $y(3-y)<0$, so solutions below zero decrease away from zero. For $0<y<3$, they increase toward $3$. Thus $y=0$ is unstable and $y=3$ is stable. The solution from $y(0)=1$ approaches $3$ from below.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+In a slope field, all segments along $y=2$ are horizontal, and solutions just above $y=2$ rise while those just below rise toward it. Classify the equilibrium.
+
+<Hint>Do nearby solutions approach or leave?</Hint>
+
+<Answer>Stable: solutions on both sides move toward $y=2$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A solution curve passes through $(0,1)$ where the field has slope $3$. What does the curve do initially?
+
+<Hint>Interpret the tangent slope.</Hint>
+
+<Answer>It rises to the right at an initial rate of about 3 units of $y$ per unit of $x$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Can two equilibrium solutions of the same equation cross?
+
+<Hint>Think about uniqueness of solutions.</Hint>
+
+<Answer>No. Distinct equilibrium solutions are horizontal lines at different heights and never intersect.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="An equilibrium solution is any point where the slope is zero.">
+An equilibrium is a constant solution: the slope must be zero along an entire horizontal line, not at an isolated point.
+</Misconception>
+
+<Misconception claim="Stable means the solution stops moving.">
+Stable means nearby solutions approach the equilibrium over time; the equilibrium itself is constant.
+</Misconception>
+
+## Mastery check
+
+Given a slope field and an initial condition, sketch the solution, identify all equilibria, and classify each as stable or unstable with evidence from nearby segments.

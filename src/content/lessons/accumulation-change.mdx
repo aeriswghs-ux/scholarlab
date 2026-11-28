@@ -1,0 +1,108 @@
+---
+title: "Exploring Accumulations of Change"
+course: ap-calculus-bc
+unit: "6"
+topics: ["6.1"]
+objectives:
+  - "Interpret an accumulated change as the product of a rate and a small time interval, summed."
+  - "Recognize accumulation problems in applied contexts."
+  - "Explain why the definite integral measures net accumulated change."
+prerequisites:
+  - "Rates of change and derivatives"
+  - "Area of rectangles"
+essentialQuestion: "If we know only how fast something changes, how much total change occurred?"
+difficulty: core
+order: 48
+masteryCheck: "I can set up an accumulation integral for an unfamiliar rate and explain what its value represents in context."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §5.1 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+Differentiation goes from an accumulated amount to its rate. Integration goes back: from a rate to the total accumulated change.
+
+If a rate $r(t)$ is constant over a time interval of length $\Delta t$, the accumulation is simply $r\,\Delta t$ — a rectangle. When the rate varies, slice time into small intervals and pretend the rate is constant on each. The total is a sum of rectangle areas, and the limit of that sum is the definite integral:
+
+$$
+\text{accumulated change}=\int_a^b r(t)\,dt.
+$$
+
+## What counts as accumulation
+
+- distance from speed,
+- volume from flow rate,
+- revenue from marginal revenue,
+- population change from a growth rate,
+- charge from current,
+- net change of any quantity from its derivative.
+
+The pattern is always the same: an output amount equals the integral of its rate.
+
+<Callout type="insight">
+The integral gives **net** change. A rate that is sometimes negative subtracts during those intervals. Total distance, total volume pumped, and total rainfall require integrating the absolute value of the rate, or separating the intervals by sign.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Water flows into a tank at $r(t)=4+0.5t$ liters per minute for $0\le t\le6$. Estimate the total volume added, then write the exact accumulation as an integral.
+
+<Solution>
+
+The rate is linear: $4$ L/min at $t=0$ and $7$ L/min at $t=6$. Its average value over the interval is $\frac{4+7}{2}=5.5$ L/min, so the accumulated volume is approximately
+
+$$
+5.5\times6=33\ \text{liters}.
+$$
+
+Exactly,
+
+$$
+\int_0^6(4+0.5t)\,dt=\left[4t+0.25t^2\right]_0^6=24+9=33\ \text{liters}.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A car's velocity is $v(t)=60$ mph for 2 hours. What is the accumulated distance?
+
+<Hint>Constant rate times time.</Hint>
+
+<Answer>$120$ miles, which is also $\int_0^2 60\,dt$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A rate $r(t)$ is negative on $(0,2)$ and positive on $(2,4)$. What does $\int_0^4 r\,dt$ represent?
+
+<Hint>Net versus total.</Hint>
+
+<Answer>The net accumulated change: positive accumulation on $(2,4)$ minus the loss on $(0,2)$. It is not the total amount of change in magnitude.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The integral of a rate is the total of the rate values.">
+It is the accumulation rate × time, not the sum of the rates. Units must multiply to the output quantity.
+</Misconception>
+
+<Misconception claim="Accumulation is always positive.">
+A signed rate can produce negative net accumulation. Context decides whether net or total magnitude is wanted.
+</Misconception>
+
+## Mastery check
+
+Given an unfamiliar rate function and units, set up the accumulation integral, estimate its value geometrically, and interpret the result in a sentence.

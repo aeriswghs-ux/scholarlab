@@ -1,0 +1,98 @@
+---
+title: "Confirming Continuity over an Interval"
+course: ap-calculus-bc
+unit: "1"
+topics: ["1.12"]
+objectives:
+  - "Test continuity at a point using the three-part definition."
+  - "Determine whether a function is continuous on an open or closed interval."
+  - "Handle endpoints and piecewise definitions correctly."
+prerequisites:
+  - "Continuity at a point"
+  - "One-sided limits"
+essentialQuestion: "What extra care do endpoints require when we claim a function is continuous on a closed interval?"
+difficulty: core
+order: 12
+masteryCheck: "I can prove continuity on a closed interval by checking interior points and the appropriate one-sided limits at each endpoint."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §2.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+Continuity at an interior point $c$ requires three facts:
+
+1. $f(c)$ is defined,
+2. $\lim_{x\to c}f(x)$ exists,
+3. $\lim_{x\to c}f(x)=f(c)$.
+
+On an **open interval** $(a,b)$, a function is continuous if it is continuous at every point of the interval. On a **closed interval** $[a,b]$, the endpoints cannot be approached from both sides, so we use one-sided continuity:
+
+- continuous from the right at $a$: $\lim_{x\to a^+}f(x)=f(a)$,
+- continuous from the left at $b$: $\lim_{x\to b^-}f(x)=f(b)$.
+
+## Piecewise functions
+
+For a piecewise function, the only candidates for discontinuity are the join points and points outside the domain of a piece. At each join, compute the one-sided limits and the assigned value, then compare all three. A function built from continuous pieces can still jump at a join.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Let
+
+$$
+f(x)=\begin{cases} x^2 & x<1 \\ 2x-1 & x\ge1 \end{cases}
+$$
+
+Is $f$ continuous at $x=1$? On $[0,2]$?
+
+<Solution>
+
+Left limit: $\lim_{x\to1^-}x^2=1$. Right limit and value: $\lim_{x\to1^+}(2x-1)=1=f(1)$. All three agree, so $f$ is continuous at $1$.
+
+Each piece is a polynomial, hence continuous on its side, so $f$ is continuous at every other interior point. At the endpoints, $\lim_{x\to0^+}f(x)=0=f(0)$ and $\lim_{x\to2^-}f(x)=3=f(2)$. Therefore $f$ is continuous on $[0,2]$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+For $g(x)=\frac{1}{x-3}$ on $[1,2]$, is $g$ continuous on the closed interval?
+
+<Hint>Check whether the denominator vanishes inside the interval.</Hint>
+
+<Answer>Yes. $x=3$ lies outside $[1,2]$, and $g$ is continuous at every point of the interval, including the endpoints from the appropriate side.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Find $k$ so that $f(x)=x^2$ for $x<2$ and $f(x)=kx$ for $x\ge2$ is continuous at $2$.
+
+<Hint>Set the left limit equal to the right value.</Hint>
+
+<Answer>$4=2k$, so $k=2$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A function continuous on (a,b) is automatically continuous on [a,b].">
+Endpoints add conditions. The function must be defined at $a$ and $b$ and match the appropriate one-sided limit there.
+</Misconception>
+
+<Misconception claim="If both pieces are continuous, the piecewise function is continuous.">
+Each piece is continuous on its own domain, but the join can still be a jump. Always check the join points.
+</Misconception>
+
+## Mastery check
+
+Given a piecewise function with an unknown constant, determine the constant that makes it continuous on a stated closed interval and justify each endpoint check.

@@ -1,0 +1,112 @@
+---
+title: "Limits at Infinity and Horizontal Asymptotes"
+course: ap-calculus-bc
+unit: "1"
+topics: ["1.15"]
+objectives:
+  - "Evaluate limits of rational functions as x tends to plus or minus infinity."
+  - "Identify horizontal asymptotes from end behavior."
+  - "Use dominant terms to compare growth rates."
+prerequisites:
+  - "Rational functions and polynomial degree"
+  - "Limit notation"
+essentialQuestion: "What happens to a function's values when the input grows without bound?"
+difficulty: core
+order: 15
+masteryCheck: "I can compute both end-behavior limits of a rational function by comparing degrees and state the horizontal asymptote."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §4.6 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+A limit at infinity asks what happens to $f(x)$ as $x$ grows arbitrarily large in the positive or negative direction. The answer describes **end behavior** and can produce a **horizontal asymptote** $y=L$ when $\lim_{x\to\pm\infty}f(x)=L$.
+
+For rational functions, compare the degrees of numerator and denominator.
+
+| Degrees | End behavior |
+|---|---|
+| numerator degree smaller | limit $0$ |
+| degrees equal | ratio of leading coefficients |
+| numerator degree larger | limit is infinite (no horizontal asymptote) |
+
+## The dominant-term method
+
+Divide numerator and denominator by the highest power of $x$ appearing in the denominator. Every term of the form $c/x^k$ tends to $0$, leaving only the dominant terms. This is not a trick: it is a legal algebraic rewrite for $x\neq0$.
+
+<Callout type="insight">
+Horizontal asymptotes describe the *far* behavior. A graph may cross its horizontal asymptote near the origin and still approach it at infinity.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Evaluate $\displaystyle\lim_{x\to\infty}\frac{4x^2-3x+1}{2x^2+5}$ and $\displaystyle\lim_{x\to-\infty}\frac{4x^2-3x+1}{2x^2+5}$.
+
+<Solution>
+
+Divide every term by $x^2$:
+
+$$
+\frac{4-\frac{3}{x}+\frac{1}{x^2}}{2+\frac{5}{x^2}} \longrightarrow \frac{4-0+0}{2+0}=2.
+$$
+
+The same computation holds as $x\to-\infty$, because $1/x$ and $1/x^2$ still tend to $0$. Both end-behavior limits equal $2$, so $y=2$ is a horizontal asymptote.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Evaluate $\displaystyle\lim_{x\to\infty}\frac{3x+7}{x^2-1}$.
+
+<Hint>The denominator's degree is higher.</Hint>
+
+<Answer>$0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Find the horizontal asymptote of $f(x)=\dfrac{5x^3-2}{x^3+x}$.
+
+<Hint>Degrees are equal.</Hint>
+
+<Answer>$y=5$, the ratio of leading coefficients.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Evaluate $\displaystyle\lim_{x\to-\infty}\frac{\sqrt{x^2+1}}{x}$.
+
+<Hint>For negative $x$, $\sqrt{x^2}=|x|=-x$.</Hint>
+
+<Answer>The limit is $-1$, since the denominator is negative while the numerator is positive.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A function can have at most one horizontal asymptote.">
+It can have two, one for each end. For example, $\arctan x$ tends to $\pi/2$ on the right and $-\pi/2$ on the left.
+</Misconception>
+
+<Misconception claim="A graph never crosses its horizontal asymptote.">
+Crossing is allowed. The asymptote constrains only the limit at infinity, not the graph everywhere.
+</Misconception>
+
+<Misconception claim="A larger numerator degree means the limit is plus infinity.">
+The sign depends on the dominant terms and the direction of approach. Compute rather than assume.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar rational function, compute both limits at infinity by dominant terms and state the horizontal asymptote or explain why none exists.

@@ -1,0 +1,118 @@
+---
+title: "Modeling Situations with Differential Equations"
+course: ap-calculus-bc
+unit: "7"
+topics: ["7.1"]
+objectives:
+  - "Translate a verbal rate statement into a differential equation."
+  - "Identify the dependent and independent variables."
+  - "State the domain and initial condition for a model."
+prerequisites:
+  - "Derivative notation and contextual interpretation"
+  - "Exponential growth and decay"
+essentialQuestion: "How does a statement about how fast something changes become an equation?"
+difficulty: core
+order: 62
+masteryCheck: "I can write a differential equation with an initial condition from an unfamiliar verbal description."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 7 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §4.1 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The idea
+
+A differential equation states a relationship involving a derivative. Applied problems usually give it in words: "the rate of change of $P$ is proportional to $P$" becomes
+
+$$
+\frac{dP}{dt}=kP.
+$$
+
+The dependent variable is the quantity changing; the independent variable is what it changes with. An **initial condition** $P(0)=P_0$ selects one solution from the family.
+
+## Phrases and their equations
+
+| Words | Equation |
+|---|---|
+| rate proportional to the amount | $\frac{dP}{dt}=kP$ |
+| rate proportional to the difference from a limit | $\frac{dT}{dt}=k(T-T_s)$ |
+| rate proportional to the product of two amounts | $\frac{dP}{dt}=kP(1-P/M)$ |
+| rate is the difference between inflow and outflow | $\frac{dQ}{dt}=r_{\text{in}}-r_{\text{out}}$ |
+| rate inversely proportional to a quantity | $\frac{dP}{dt}=\frac{k}{P}$ |
+
+The constant $k$ may be positive (growth) or negative (decay); its sign encodes the direction.
+
+<Callout type="insight">
+Every differential-equation model needs three things: the equation, an initial condition, and a domain. Without the initial condition, the solution family has an arbitrary constant; without a domain, the model may predict values that make no physical sense.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A cup of coffee at $90^\circ$C cools in a room at $20^\circ$C. The rate of cooling is proportional to the difference between the coffee's temperature and room temperature. Write a differential equation and initial condition.
+
+<Solution>
+
+Let $T(t)$ be the coffee's temperature in degrees Celsius after $t$ minutes. The difference from room temperature is $T-20$. Newton's law of cooling gives
+
+$$
+\frac{dT}{dt}=k(T-20),
+$$
+
+with $T(0)=90$. Since the coffee is cooling, $T>20$ and $\frac{dT}{dt}<0$, so $k<0$. The model is valid while the coffee remains warmer than the room.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A population grows at a rate proportional to its size. Write the model with initial population 500.
+
+<Hint>Use $P(t)$.</Hint>
+
+<Answer>$\dfrac{dP}{dt}=kP$, $P(0)=500$, with $k>0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A radioactive sample decays at a rate proportional to its mass. Write the equation.
+
+<Hint>Decay means a negative constant.</Hint>
+
+<Answer>$\dfrac{dM}{dt}=-kM$ with $k>0$, or $\dfrac{dM}{dt}=kM$ with $k<0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Water enters a tank at 5 L/min and leaves at a rate proportional to the volume. Write the equation.
+
+<Hint>Net rate is inflow minus outflow.</Hint>
+
+<Answer>$\dfrac{dV}{dt}=5-kV$ for some positive constant $k$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A differential equation alone determines a unique solution.">
+It determines a family. An initial condition selects the particular solution.
+</Misconception>
+
+<Misconception claim="The constant of proportionality is always positive.">
+The sign encodes growth or decay. Cooling and decay use negative constants.
+</Misconception>
+
+<Misconception claim="The independent variable is always time.">
+It can be position, temperature, or any other quantity. Identify what the rate is taken with respect to.
+</Misconception>
+
+## Mastery check
+
+Translate an unfamiliar verbal rate description into a differential equation with an initial condition, identify the sign of the constant, and state the model's valid domain.

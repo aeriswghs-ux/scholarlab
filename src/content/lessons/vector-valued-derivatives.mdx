@@ -1,0 +1,130 @@
+---
+title: "Defining and Differentiating Vector-Valued Functions"
+course: ap-calculus-bc
+unit: "9"
+topics: ["9.4"]
+objectives:
+  - "Differentiate a vector-valued function componentwise."
+  - "Interpret the derivative as a velocity vector."
+  - "Compute speed from a velocity vector."
+prerequisites:
+  - "Parametric equations"
+  - "Vector components"
+essentialQuestion: "What does the derivative of a position vector tell us about motion in the plane?"
+difficulty: core
+order: 85
+masteryCheck: "I can differentiate a vector-valued position function, interpret the result as velocity, and compute speed."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 3, §3.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-3"
+---
+
+## The idea
+
+A vector-valued function packages the coordinates of a moving point:
+
+$$
+\vec r(t)=\langle x(t),\,y(t)\rangle.
+$$
+
+Differentiation is componentwise:
+
+$$
+\vec r'(t)=\langle x'(t),\,y'(t)\rangle.
+$$
+
+The derivative is the **velocity vector**. It points in the direction of motion, and its magnitude is the speed:
+
+$$
+\bigl|\vec r'(t)\bigr|=\sqrt{\bigl[x'(t)\bigr]^2+\bigl[y'(t)\bigr]^2}.
+$$
+
+The slope of the path is the ratio of the components, $\frac{y'(t)}{x'(t)}$, exactly as in parametric differentiation.
+
+## Reading the vectors
+
+- Velocity vector: direction of motion and rate of change of position.
+- Speed: a scalar, the magnitude of velocity.
+- Acceleration vector: $\vec r''(t)=\langle x''(t),y''(t)\rangle$, the rate of change of velocity.
+
+The velocity vector is tangent to the path. A change in the velocity's direction indicates turning; a change in its magnitude indicates speeding up or slowing down.
+
+<Callout type="insight">
+Speed is not the same as the magnitude of acceleration, and neither is the derivative of speed in general. Speed is $|\vec r'|$; its rate of change involves the component of acceleration along the velocity.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A particle has position $\vec r(t)=\langle t^2,\,3t\rangle$. Find the velocity vector, speed, and acceleration at $t=2$.
+
+<Solution>
+
+$$
+\vec r'(t)=\langle 2t,\,3\rangle, \qquad \vec r''(t)=\langle 2,\,0\rangle.
+$$
+
+At $t=2$:
+
+$$
+\vec v(2)=\langle4,3\rangle, \qquad \bigl|\vec v(2)\bigr|=\sqrt{16+9}=5,
+$$
+
+$$
+\vec a(2)=\langle2,0\rangle.
+$$
+
+The particle is moving to the right and upward with speed 5, while its acceleration points horizontally to the right.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Differentiate $\vec r(t)=\langle \sin t,\,\cos t\rangle$.
+
+<Hint>Differentiate each component.</Hint>
+
+<Answer>$\vec r'(t)=\langle\cos t,\,-\sin t\rangle$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Find the speed for $\vec r'(t)=\langle3,4\rangle$.
+
+<Hint>Use the Pythagorean theorem.</Hint>
+
+<Answer>$\sqrt{9+16}=5$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What is the geometric relationship between the velocity vector and the path?
+
+<Hint>Think tangent lines.</Hint>
+
+<Answer>The velocity vector is tangent to the path at the particle's position, pointing in the direction of motion.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The derivative of a vector is its magnitude.">
+The derivative is a vector. Its magnitude is the speed, a separate scalar quantity.
+</Misconception>
+
+<Misconception claim="Speed equals the slope of the path.">
+Speed is the magnitude of velocity; slope is the ratio of the components. They coincide only in special cases, such as motion along a line at unit horizontal rate.
+</Misconception>
+
+## Mastery check
+
+Given an unfamiliar vector-valued position, compute velocity, speed, and acceleration at a point, and describe the direction of motion.

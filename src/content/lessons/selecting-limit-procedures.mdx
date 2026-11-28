@@ -1,0 +1,111 @@
+---
+title: "Selecting Procedures for Determining Limits"
+course: ap-calculus-bc
+unit: "1"
+topics: ["1.7"]
+objectives:
+  - "Choose among substitution, algebraic rewriting, special limits, and the Squeeze Theorem."
+  - "Recognize the signature of each indeterminacy and match it to a method."
+  - "Combine several techniques in one problem."
+prerequisites:
+  - "Limit laws"
+  - "Factoring and rationalizing"
+essentialQuestion: "How do you decide which limit technique to try first?"
+difficulty: core
+order: 7
+masteryCheck: "I can classify a limit by form, choose a justified method, and fall back to another method when the first fails."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §2.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+Limit problems are pattern recognition. Classify first, then compute.
+
+| What you see | What to do |
+|---|---|
+| Continuous function at the point | Substitute |
+| $0/0$ with polynomials | Factor and cancel |
+| $0/0$ with a radical | Rationalize (conjugate) |
+| $0/0$ with fractions | Combine over a common denominator |
+| $\sin(kx)/x$ as $x\to0$ | Use $\lim_{x\to0}\frac{\sin x}{x}=1$ |
+| Bounded times something tending to $0$ | Squeeze Theorem |
+| Nonzero over zero | Check one-sided signs; likely infinite |
+| Oscillation | Squeeze or conclude DNE |
+
+<Callout type="insight">
+Never simplify blindly. Name the form first — "$0/0$", "nonzero/0", "$1^\infty$" — because the form tells you which move is available. Guessing a method costs more time than classifying.
+</Callout>
+
+## Combining methods
+
+Many exam limits need two moves. For example, a complex fraction may need combining *and* a trig identity; a piecewise function may need one-sided limits evaluated by different methods. Decide the procedure separately on each side, then compare.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Evaluate $\displaystyle\lim_{x\to0}\frac{\tan x}{x}$.
+
+<Solution>
+
+Substitution gives $0/0$. Rewrite in terms of sine and cosine:
+
+$$
+\frac{\tan x}{x} = \frac{\sin x}{x}\cdot\frac{1}{\cos x}.
+$$
+
+The first factor tends to $1$ by the special limit; the second tends to $1$ because cosine is continuous at $0$. Therefore the product tends to $1$. This is a legitimate use of the product law since both factors have finite limits.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Evaluate $\displaystyle\lim_{x\to0}\frac{\sin(3x)}{x}$.
+
+<Hint>Multiply and divide by $3$.</Hint>
+
+<Answer>$3\cdot\dfrac{\sin(3x)}{3x}\to3$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Evaluate $\displaystyle\lim_{x\to2}\frac{x^2-4}{x^2-3x+2}$.
+
+<Hint>Both numerator and denominator factor.</Hint>
+
+<Answer>$\dfrac{(x-2)(x+2)}{(x-2)(x-1)}=\dfrac{x+2}{x-1}\to4$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Evaluate $\displaystyle\lim_{x\to0}x\cos\!\left(\frac1x\right)$.
+
+<Hint>The cosine factor is bounded; the $x$ factor vanishes.</Hint>
+
+<Answer>By the Squeeze Theorem, since $-|x|\le x\cos(1/x)\le |x|$, the limit is $0$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The first method you try must be the right one.">
+A failed attempt is information, not failure. If a rewrite does not remove the indeterminacy, reclassify the form and switch techniques.
+</Misconception>
+
+<Misconception claim="All limits with sine need the special limit.">
+Only limits built from $\sin(kx)/(kx)$ as the argument tends to zero. A continuous sine expression elsewhere is handled by substitution.
+</Misconception>
+
+## Mastery check
+
+Given a mixed set of limits, label the form of each, name the procedure you would use, and justify the choice in one sentence before computing.

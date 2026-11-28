@@ -1,0 +1,116 @@
+---
+title: "Determining Intervals of Increase and Decrease"
+course: ap-calculus-bc
+unit: "5"
+topics: ["5.3"]
+objectives:
+  - "Use the sign of the first derivative to determine monotonicity."
+  - "Build a sign chart from critical points."
+  - "Express intervals of increase and decrease in interval notation."
+prerequisites:
+  - "Critical points"
+  - "Sign analysis of factored expressions"
+essentialQuestion: "How does the sign of a derivative describe the direction of a graph?"
+difficulty: core
+order: 38
+masteryCheck: "I can produce a complete sign chart for a derivative and state every interval on which the function increases or decreases."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §4.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The test
+
+On an interval where $f$ is differentiable:
+
+- $f'(x)>0$ throughout implies $f$ is increasing;
+- $f'(x)<0$ throughout implies $f$ is decreasing;
+- $f'(x)=0$ throughout implies $f$ is constant.
+
+The proof is the Mean Value Theorem: for $x_1<x_2$ in the interval, there is a $c$ between them with
+
+$$
+f(x_2)-f(x_1)=f'(c)(x_2-x_1).
+$$
+
+The sign of $f'$ therefore determines the sign of the change.
+
+## Building a sign chart
+
+1. Find all critical points in the domain.
+2. Mark them on a number line.
+3. Test one value in each resulting interval to determine the sign of $f'$.
+4. Record increase where the sign is positive, decrease where it is negative.
+
+Use open intervals in the answer. A function that is continuous at a critical point is still increasing *up to* that point; the standard AP convention reports intervals between critical points.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the intervals of increase and decrease for $f(x)=x^3-3x^2-9x+5$.
+
+<Solution>
+
+Differentiate:
+
+$$
+f'(x)=3x^2-6x-9=3(x^2-2x-3)=3(x-3)(x+1).
+$$
+
+Critical points: $x=-1$ and $x=3$. Test intervals:
+
+| Interval | Test value | Sign of $f'$ | Behavior |
+|---|---|---|---|
+| $(-\infty,-1)$ | $-2$ | positive | increasing |
+| $(-1,3)$ | $0$ | negative | decreasing |
+| $(3,\infty)$ | $4$ | positive | increasing |
+
+So $f$ increases on $(-\infty,-1)$ and $(3,\infty)$, and decreases on $(-1,3)$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Find the intervals of increase for $f(x)=x^2-4x+1$.
+
+<Hint>$f'=2x-4$.</Hint>
+
+<Answer>$f'<0$ for $x<2$ and $f'>0$ for $x>2$, so $f$ increases on $(2,\infty)$ and decreases on $(-\infty,2)$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If $f'(x)>0$ on $(0,5)$ and $f'(5)=0$, is $f$ increasing on $(0,5]$?
+
+<Hint>Continuity at the endpoint matters.</Hint>
+
+<Answer>Yes, $f$ is increasing on $(0,5]$ because it is increasing on $(0,5)$ and continuous at $5$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A function increases wherever it is positive.">
+Monotonicity is about the sign of the *derivative*, not the sign of the function. A positive function can be decreasing.
+</Misconception>
+
+<Misconception claim="Increasing and decreasing intervals include their endpoints as closed intervals always.">
+The open-interval convention is standard on AP exams. Endpoints may be included only when continuity justifies it.
+</Misconception>
+
+<Misconception claim="A zero derivative at one point means the function is flat on an interval.">
+One zero affects one point. Flatness over an interval requires $f'=0$ throughout that interval.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar factored derivative, construct the full sign chart, state all monotonicity intervals, and justify one interval using the Mean Value Theorem.

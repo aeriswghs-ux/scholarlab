@@ -1,0 +1,142 @@
+---
+title: "Applying Properties of Definite Integrals"
+course: ap-calculus-bc
+unit: "6"
+topics: ["6.6"]
+objectives:
+  - "Use linearity, additivity, and reversal properties of definite integrals."
+  - "Combine given integral values to evaluate a new integral."
+  - "Use symmetry to simplify integrals over symmetric intervals."
+prerequisites:
+  - "Definite integral notation"
+  - "Area interpretation of the integral"
+essentialQuestion: "Which algebraic manipulations preserve the value of a definite integral?"
+difficulty: core
+order: 53
+masteryCheck: "I can decompose an unfamiliar integral into given pieces using the standard properties and evaluate it."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §5.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The properties
+
+For integrable functions on the intervals involved:
+
+$$
+\int_a^a f=0, \qquad
+\int_a^b f=-\int_b^a f,
+$$
+
+$$
+\int_a^b c\,f=c\int_a^b f, \qquad
+\int_a^b(f\pm g)=\int_a^b f\pm\int_a^b g,
+$$
+
+$$
+\int_a^b f=\int_a^c f+\int_c^b f.
+$$
+
+The additivity property holds regardless of the order of $a,b,c$, which is why the reversal sign convention is useful.
+
+## Symmetry
+
+On $[-a,a]$:
+
+- if $f$ is even, $f(-x)=f(x)$, then $\displaystyle\int_{-a}^a f=2\int_0^a f$;
+- if $f$ is odd, $f(-x)=-f(x)$, then $\displaystyle\int_{-a}^a f=0$.
+
+Symmetry can eliminate work, but verify the parity before using it.
+
+## Combining given values
+
+Exam problems often supply several integrals and ask for a combination. Rewrite the target using additivity and linearity until only known pieces remain.
+
+<Callout type="insight">
+The definite integral is a signed area, so the additivity property is just "the area from a to b plus the area from b to c equals the area from a to c," with signs handling direction.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Given $\displaystyle\int_0^2 f=5$, $\displaystyle\int_2^5 f=-3$, and $\displaystyle\int_0^5 g=4$, evaluate $\displaystyle\int_0^5(2f+3g)$.
+
+<Solution>
+
+First combine the $f$ pieces:
+
+$$
+\int_0^5 f=\int_0^2 f+\int_2^5 f=5-3=2.
+$$
+
+Then use linearity:
+
+$$
+\int_0^5(2f+3g)=2\int_0^5 f+3\int_0^5 g=2(2)+3(4)=4+12=16.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Evaluate $\displaystyle\int_3^3 (x^2+1)\,dx$.
+
+<Hint>Equal limits.</Hint>
+
+<Answer>$0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If $\displaystyle\int_0^4 f=10$, find $\displaystyle\int_4^0 f$.
+
+<Hint>Reversal changes the sign.</Hint>
+
+<Answer>$-10$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Evaluate $\displaystyle\int_{-2}^{2} x^3\,dx$.
+
+<Hint>Check parity.</Hint>
+
+<Answer>$0$, because $x^3$ is odd and the interval is symmetric about zero.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If $\displaystyle\int_1^3 f=7$ and $\displaystyle\int_3^8 f=2$, find $\displaystyle\int_1^8 f$.
+
+<Hint>Additivity.</Hint>
+
+<Answer>$9$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Reversing limits leaves the integral unchanged.">
+Reversing the limits multiplies the value by $-1$ because the signed direction of accumulation flips.
+</Misconception>
+
+<Misconception claim="Integration is multiplicative over products.">
+In general, $\int fg\neq\int f\int g$. Only linear combinations obey the simple splitting rules.
+</Misconception>
+
+<Misconception claim="Symmetry works for any function on a symmetric interval.">
+It requires even or odd parity. A function with neither symmetry gets no shortcut.
+</Misconception>
+
+## Mastery check
+
+Given a set of integral values, decompose an unfamiliar target integral using reversal, additivity, and linearity, and justify each step.

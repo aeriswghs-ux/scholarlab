@@ -1,0 +1,104 @@
+---
+title: "Infinite Limits and Vertical Asymptotes"
+course: ap-calculus-bc
+unit: "1"
+topics: ["1.14"]
+objectives:
+  - "Use one-sided infinite limits to describe unbounded behavior."
+  - "Locate vertical asymptotes from a formula or graph."
+  - "Distinguish an infinite limit from a limit that does not exist."
+prerequisites:
+  - "One-sided limits"
+  - "Sign analysis of rational expressions"
+essentialQuestion: "What does it mean to say a limit is infinity, and why is that not a number?"
+difficulty: core
+order: 14
+masteryCheck: "I can determine the sign of each one-sided infinite limit at a vertical asymptote and justify it with a sign analysis."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §2.2 and §4.6 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+Writing
+
+$$
+\lim_{x\to c^+}f(x)=+\infty
+$$
+
+is shorthand for: the values of $f$ eventually exceed every positive bound as $x$ approaches $c$ from the right. Infinity is a description of unbounded growth, not a real number. Consequently, a two-sided limit that is infinite **does not exist** as a finite limit; the infinite notation records *how* it fails.
+
+<Def term="Vertical asymptote">
+  The line $x=c$ is a vertical asymptote of $f$ if at least one one-sided limit of $f$ at $c$ is $+\infty$ or $-\infty$.
+</Def>
+
+## Finding vertical asymptotes
+
+For a rational function, candidate locations are zeros of the denominator after canceling common factors. Canceled factors produce holes, not asymptotes. At a remaining zero, compare the numerator:
+
+- numerator nonzero at $c$: vertical asymptote;
+- numerator also zero: further analysis is needed.
+
+## Sign analysis
+
+To decide between $+\infty$ and $-\infty$, test the sign of the numerator and denominator just to the left and right of $c$. A factor $(x-c)$ changes sign across $c$; a squared factor does not.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Describe the behavior of $f(x)=\dfrac{x+1}{(x-2)^2}$ at $x=2$.
+
+<Solution>
+
+The numerator tends to $3>0$. The denominator $(x-2)^2$ is positive on both sides and tends to $0^+$. Therefore
+
+$$
+\lim_{x\to2^-}f(x)=+\infty, \qquad \lim_{x\to2^+}f(x)=+\infty.
+$$
+
+The line $x=2$ is a vertical asymptote, and both branches rise without bound. The two-sided limit does not exist finitely, though the extended description is $+\infty$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Find the vertical asymptotes of $f(x)=\dfrac{x}{x^2-9}$.
+
+<Hint>Factor the denominator; check whether factors cancel.</Hint>
+
+<Answer>$x=3$ and $x=-3$; no factors cancel with the numerator.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+For $g(x)=\dfrac{1}{x-1}$, determine each one-sided limit at $1$.
+
+<Hint>Test $x=0.9$ and $x=1.1$.</Hint>
+
+<Answer>$\lim_{x\to1^-}g(x)=-\infty$ and $\lim_{x\to1^+}g(x)=+\infty$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="If the limit is infinity, the limit exists.">
+A finite limit does not exist. The infinity notation describes the manner of divergence, not a limiting value.
+</Misconception>
+
+<Misconception claim="Every zero of the denominator is a vertical asymptote.">
+Canceled factors create holes. Only uncanceled zeros of the denominator produce vertical asymptotes.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar rational function, locate all candidate asymptotes, distinguish holes from asymptotes, and give the sign of each one-sided infinite limit.

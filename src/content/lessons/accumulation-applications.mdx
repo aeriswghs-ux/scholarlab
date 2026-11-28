@@ -1,0 +1,123 @@
+---
+title: "Using Accumulation Functions in Applied Contexts"
+course: ap-calculus-bc
+unit: "8"
+topics: ["8.3"]
+objectives:
+  - "Apply the net change theorem to applied rate problems."
+  - "Interpret an integral with units in context."
+  - "Compute a future amount from an initial amount plus accumulated change."
+prerequisites:
+  - "Accumulation functions and the FTC"
+  - "Average value and rates"
+essentialQuestion: "How do we turn a rate history into a total amount at a later time?"
+difficulty: core
+order: 72
+masteryCheck: "I can model an applied quantity with an initial value plus an integral of its rate and interpret the result with units."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 8 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §5.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The net change theorem
+
+<Def term="Net change theorem">
+  If $Q$ is a differentiable function of $t$ with continuous derivative, then
+  $$Q(b)=Q(a)+\int_a^b Q'(t)\,dt.$$
+</Def>
+
+The theorem is the FTC restated in applied language: the ending amount equals the starting amount plus everything accumulated in between. It applies to any quantity with a known rate.
+
+## Setting up applied problems
+
+1. Identify the quantity $Q$ and its rate $Q'$.
+2. Identify the initial amount $Q(a)$ and the time interval.
+3. Write $Q(b)=Q(a)+\int_a^b Q'(t)\,dt$.
+4. Evaluate the integral.
+5. State units and interpret.
+
+If the rate is given as inflow minus outflow, integrate the net rate. If the question asks for total inflow, integrate only the inflow rate.
+
+<Callout type="insight">
+Units are the fastest correctness check. A rate in liters per minute integrated over minutes must produce liters. If the result carries different units, the setup is wrong.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A tank starts with 50 liters of water. Water enters at $r(t)=6+2t$ L/min and leaves at $3$ L/min. How much water is in the tank after 5 minutes?
+
+<Solution>
+
+Net rate:
+
+$$
+Q'(t)=(6+2t)-3=3+2t\ \text{L/min}.
+$$
+
+Then
+
+$$
+Q(5)=50+\int_0^5(3+2t)\,dt
+=50+\left[3t+t^2\right]_0^5
+=50+(15+25)=90\ \text{liters}.
+$$
+
+The tank gains 40 liters net over the five minutes.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A population starts at 1200 and grows at $P'(t)=80e^{0.1t}$ per year. Find the population at $t=10$.
+
+<Hint>Integrate the rate and add the initial value.</Hint>
+
+<Answer>$1200+\int_0^{10}80e^{0.1t}\,dt=1200+800(e-1)\approx1200+1374=2574$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A faucet runs at 4 L/min for 3 minutes. How much water flows?
+
+<Hint>Constant rate.</Hint>
+
+<Answer>$12$ liters.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If a quantity's net rate is negative over an interval, what happens to the total?
+
+<Hint>Use the net change theorem.</Hint>
+
+<Answer>The quantity decreases by the magnitude of the integral over that interval.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The integral alone gives the final amount.">
+It gives the change. The initial amount must be added.
+</Misconception>
+
+<Misconception claim="Net rate and total inflow are interchangeable.">
+They differ whenever there is an outflow. Net rate determines the change in the tank; inflow determines the total delivered.
+</Misconception>
+
+<Misconception claim="A positive rate guarantees a positive final amount.">
+The final amount depends on the starting value and the accumulated change. A negative starting value plus positive change can remain negative.
+</Misconception>
+
+## Mastery check
+
+Model an unfamiliar tank, population, or cost scenario with an initial value plus an integral, compute the final amount, and interpret the answer with units.

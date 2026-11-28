@@ -1,0 +1,122 @@
+---
+title: "Lagrange Error Bound"
+course: ap-calculus-bc
+unit: "10"
+topics: ["10.12"]
+objectives:
+  - "State the Lagrange remainder formula."
+  - "Bound the error of a Taylor polynomial approximation."
+  - "Determine a sufficient polynomial degree for a target accuracy."
+prerequisites:
+  - "Taylor polynomials"
+  - "Bounding derivatives on an interval"
+essentialQuestion: "How large can the error be when a Taylor polynomial replaces a function?"
+difficulty: advanced
+order: 102
+masteryCheck: "I can bound a Taylor polynomial's error using the Lagrange remainder and choose a degree that meets a stated tolerance."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 10 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §6.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The remainder
+
+For the Taylor polynomial $P_n$ of $f$ centered at $a$, the remainder is
+
+$$
+R_n(x)=f(x)-P_n(x).
+$$
+
+<Def term="Lagrange error bound">
+  If $\bigl|f^{(n+1)}(t)\bigr|\le M$ for all $t$ between $a$ and $x$, then
+  $$\bigl|R_n(x)\bigr|\le\frac{M}{(n+1)!}|x-a|^{n+1}.$$
+</Def>
+
+The bound replaces the unknown derivative by its maximum possible magnitude on the interval. It is the practical version of Taylor's theorem.
+
+## Using the bound
+
+1. Identify $n$, $a$, and the evaluation point $x$.
+2. Find a bound $M$ for the $(n+1)$st derivative on the interval between $a$ and $x$.
+3. Substitute into the formula.
+4. Compare with the required tolerance.
+
+Choosing $M$ is often the only hard part. For $\sin$ and $\cos$, every derivative is bounded by $1$, so $M=1$ always works. For $e^x$, use the largest value on the interval.
+
+<Callout type="insight">
+The bound is not the actual error. It is a guarantee. A crude $M$ gives a valid but loose bound, which may demand more terms than are truly necessary.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Approximate $e^{0.2}$ with the third-degree Maclaurin polynomial and bound the error.
+
+<Solution>
+
+For $f(x)=e^x$, $f^{(4)}(t)=e^t\le e^{0.2}<2$ on $[0,0.2]$. Take $M=2$. Then
+
+$$
+|R_3(0.2)|\le\frac{2}{4!}(0.2)^4
+=\frac{2}{24}(0.0016)
+\approx0.000133.
+$$
+
+The approximation $P_3(0.2)=1+0.2+0.02+0.001333=1.221333$ is within about $0.00013$ of the true value $1.221403$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Bound the error in approximating $\sin(0.1)$ with $P_3(x)=x-x^3/6$.
+
+<Hint>All derivatives of sine are bounded by 1.</Hint>
+
+<Answer>$|R_3(0.1)|\le\frac{1}{4!}(0.1)^4\approx4.2\times10^{-6}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What is $M$ for $e^x$ on $[0,1]$ when bounding the fourth remainder?
+
+<Hint>Exponential is increasing.</Hint>
+
+<Answer>$M=e\approx2.718$, the maximum on the interval.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+How would you choose $n$ to guarantee an error below $10^{-4}$ for $\sin x$ near $0$?
+
+<Hint>Solve $|x|^{n+1}/(n+1)!\le10^{-4}$ with $M=1$.</Hint>
+
+<Answer>Test successive degrees with the stated $x$; the first degree for which the bound is below $10^{-4}$ is sufficient.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The error bound is the exact error.">
+It is an upper bound. The true error can be much smaller.
+</Misconception>
+
+<Misconception claim="M can be any convenient number.">
+$M$ must genuinely bound the derivative on the interval. Choosing too small a value invalidates the guarantee.
+</Misconception>
+
+<Misconception claim="The remainder uses the nth derivative.">
+The remainder after degree $n$ involves the $(n+1)$st derivative.
+</Misconception>
+
+## Mastery check
+
+Bound the error of an unfamiliar Taylor approximation by identifying $M$, applying the Lagrange formula, and deciding whether a target tolerance is met.

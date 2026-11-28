@@ -1,0 +1,114 @@
+---
+title: "Using the Candidates Test for Absolute Extrema"
+course: ap-calculus-bc
+unit: "5"
+topics: ["5.5"]
+objectives:
+  - "Find absolute extrema of a continuous function on a closed interval."
+  - "Compare values at critical points and endpoints."
+  - "Explain why the candidate list is complete."
+prerequisites:
+  - "Critical points and the Extreme Value Theorem"
+  - "Function evaluation"
+essentialQuestion: "How do we prove that a value is the highest or lowest on an entire interval?"
+difficulty: core
+order: 40
+masteryCheck: "I can find and justify the absolute maximum and minimum of a continuous function on a closed interval by evaluating every candidate."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §4.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The candidates test
+
+For a function continuous on $[a,b]$, the absolute extrema must occur at one of:
+
+1. a critical point inside $(a,b)$,
+2. an endpoint $a$ or $b$.
+
+So evaluate $f$ at every candidate and compare the numbers. The largest value is the absolute maximum; the smallest is the absolute minimum. This is the **candidates test** (also called the closed-interval method).
+
+## Why the list is complete
+
+Suppose an absolute maximum occurs at an interior point $c$. If $f'(c)$ exists and is nonzero, the function is strictly increasing or decreasing through $c$, so nearby values exceed $f(c)$ — a contradiction. Hence either $f'(c)=0$ or $f'(c)$ does not exist. If the maximum is not interior, it is at an endpoint. Every possibility is on the list.
+
+<Callout type="insight">
+The candidates test answers "where is the absolute winner?" A first-derivative sign chart answers "what kind of turning point is this?" Use both: sign charts for shape, candidates for global comparison.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the absolute maximum and minimum of $f(x)=x^3-3x^2+1$ on $[-1,4]$.
+
+<Solution>
+
+Critical points:
+
+$$
+f'(x)=3x^2-6x=3x(x-2),
+$$
+
+so $x=0$ and $x=2$, both in $(-1,4)$.
+
+Evaluate all candidates:
+
+$$
+f(-1)=-1-3+1=-3,
+$$
+$$
+f(0)=1, \qquad f(2)=8-12+1=-3,
+$$
+$$
+f(4)=64-48+1=17.
+$$
+
+The absolute maximum is $17$ at $x=4$; the absolute minimum is $-3$, attained at both $x=-1$ and $x=2$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Find the absolute extrema of $f(x)=x^2$ on $[-3,2]$.
+
+<Hint>Include the endpoint $x=-3$.</Hint>
+
+<Answer>The maximum is $9$ at $x=-3$; the minimum is $0$ at $x=0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Find the absolute extrema of $f(x)=2x^3-3x^2-12x+1$ on $[0,3]$.
+
+<Hint>$f'=6(x-2)(x+1)$.</Hint>
+
+<Answer>Critical point $x=2$. $f(0)=1$, $f(2)=-19$, $f(3)=-8$. Maximum $1$ at $0$; minimum $-19$ at $2$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The absolute maximum is always at a critical point.">
+Endpoints frequently win. On a closed interval, always evaluate them.
+</Misconception>
+
+<Misconception claim="A local maximum is automatically the absolute maximum.">
+Local status compares only nearby values. Another part of the interval may rise higher.
+</Misconception>
+
+<Misconception claim="The largest critical value is the absolute maximum.">
+You must compare critical values with endpoint values. Omitting endpoints is the most common candidates-test error.
+</Misconception>
+
+## Mastery check
+
+Find the absolute extrema of an unfamiliar function on a closed interval, list every candidate with its value, and justify why no other point could win.

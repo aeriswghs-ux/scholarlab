@@ -1,0 +1,124 @@
+---
+title: "Working with Geometric Series"
+course: ap-calculus-bc
+unit: "10"
+topics: ["10.2"]
+objectives:
+  - "Identify a geometric series and its common ratio."
+  - "Determine convergence from the ratio."
+  - "Evaluate a convergent geometric series."
+prerequisites:
+  - "Infinite series and partial sums"
+  - "Exponential expressions"
+essentialQuestion: "Why does an infinite geometric series sometimes have a finite sum?"
+difficulty: core
+order: 92
+masteryCheck: "I can identify the ratio, state the convergence condition, and compute the sum of a convergent geometric series."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 10 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §5.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The form
+
+A geometric series has a constant ratio between consecutive terms:
+
+$$
+\sum_{n=0}^{\infty}ar^n=a+ar+ar^2+\cdots
+$$
+
+The $N$th partial sum is
+
+$$
+S_N=a\frac{1-r^{N+1}}{1-r} \quad (r\neq1).
+$$
+
+<Def term="Geometric series test">
+  A geometric series converges if and only if $|r|<1$. When it converges,
+  $$\sum_{n=0}^{\infty}ar^n=\frac{a}{1-r}.$$
+  If $|r|\ge1$, the series diverges.
+</Def>
+
+## Why the condition is sharp
+
+When $|r|<1$, the powers $r^{N+1}$ shrink to zero, so the partial sums settle at $\frac{a}{1-r}$. When $|r|>1$, the terms grow and the partial sums diverge. When $r=1$, every term equals $a$ and the sum diverges (unless $a=0$). When $r=-1$, the partial sums oscillate between $a$ and $0$.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Evaluate $\displaystyle\sum_{n=0}^{\infty}3\left(\frac14\right)^n$.
+
+<Solution>
+
+Here $a=3$ and $r=\frac14$. Since $|r|<1$, the series converges:
+
+$$
+S=\frac{3}{1-\frac14}=\frac{3}{\frac34}=4.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Reindexing
+
+A series may start at $n=1$ or have a shifted exponent. Reindex to standard form before applying the formula:
+
+$$
+\sum_{n=1}^{\infty}2\left(\frac13\right)^n
+=2\cdot\frac13\cdot\frac{1}{1-\frac13}
+=\frac{2}{3}\cdot\frac32=1.
+$$
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Does $\sum (5/4)^n$ converge?
+
+<Hint>Compare the ratio to 1.</Hint>
+
+<Answer>No. $|r|=\frac54>1$, so the series diverges.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Evaluate $\sum_{n=0}^\infty 2(0.1)^n$.
+
+<Hint>Use $a/(1-r)$.</Hint>
+
+<Answer>$\frac{2}{1-0.1}=\frac{2}{0.9}=\frac{20}{9}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What is the sum of $1+\frac12+\frac14+\cdots$?
+
+<Hint>$a=1$, $r=\frac12$.</Hint>
+
+<Answer>$\frac{1}{1-\frac12}=2$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Every geometric series converges.">
+Only when $|r|<1$. A ratio of 2 or more makes the terms grow and the sum diverge.
+</Misconception>
+
+<Misconception claim="The sum formula is a/(1-r) regardless of where the index starts.">
+The numerator must be the *first term* of the series as written. Reindex or adjust $a$.
+</Misconception>
+
+<Misconception claim="r can be negative only if the series diverges.">
+A negative ratio with $|r|<1$ converges; the terms alternate in sign while shrinking.
+</Misconception>
+
+## Mastery check
+
+Identify the first term and ratio of an unfamiliar geometric series, decide convergence, and compute its sum when it converges.

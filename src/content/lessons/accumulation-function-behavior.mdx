@@ -1,0 +1,119 @@
+---
+title: "Interpreting the Behavior of Accumulation Functions"
+course: ap-calculus-bc
+unit: "6"
+topics: ["6.5"]
+objectives:
+  - "Determine where an accumulation function increases or decreases."
+  - "Locate extrema and concavity of an accumulation function."
+  - "Relate the graph of the integrand to the graph of the accumulation function."
+prerequisites:
+  - "Fundamental Theorem of Calculus, part 1"
+  - "First and second derivative tests"
+essentialQuestion: "How does the integrand's graph control the shape of the accumulated total?"
+difficulty: core
+order: 52
+masteryCheck: "I can analyze an accumulation function's monotonicity, extrema, and concavity directly from the integrand's graph."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §5.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The key relationship
+
+For
+
+$$
+F(x)=\int_a^x f(t)\,dt,
+$$
+
+the FTC gives $F'(x)=f(x)$ and $F''(x)=f'(x)$. So the accumulation function inherits its shape directly from the integrand:
+
+- $F$ increases where $f>0$;
+- $F$ decreases where $f<0$;
+- $F$ has a local extremum where $f$ changes sign;
+- $F$ is concave up where $f$ is increasing;
+- $F$ has an inflection point where $f$ has a local extremum.
+
+Notice the shift in interpretation: a zero of $f$ is an extremum of $F$, and an extremum of $f$ is an inflection point of $F$.
+
+## Reading a graph
+
+If you are shown the graph of $f$ and asked about $F$:
+
+1. Mark the zeros of $f$ — these are turning points of $F$.
+2. Mark where $f$ is positive or negative — these give rise and fall.
+3. Mark the peaks and valleys of $f$ — these give inflection points of $F$.
+4. The *value* of $F$ is signed area, not the height of $f$.
+
+<Callout type="insight">
+$F(a)=0$ always, regardless of $f(a)$. The starting point anchors the accumulation; the graph of $f$ controls only how $F$ changes.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Let $\displaystyle F(x)=\int_0^x f(t)\,dt$, where $f$ is positive on $(0,2)$, zero at $2$, and negative on $(2,5)$. Describe $F$ on $[0,5]$.
+
+<Solution>
+
+$F'(x)=f(x)$. Since $f>0$ on $(0,2)$, $F$ increases there. At $x=2$, $f$ changes from positive to negative, so $F$ has a local maximum at $2$. On $(2,5)$, $f<0$, so $F$ decreases.
+
+The maximum value is the area accumulated from $0$ to $2$: $F(2)=\int_0^2 f$. On $(2,5)$, $F$ loses area, so $F(5)$ is less than $F(2)$ and may be below zero if the negative area exceeds the positive area.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+If $f$ is increasing on an interval, what is true of $F$ there?
+
+<Hint>$F''=f'$.</Hint>
+
+<Answer>$F$ is concave up, since $F''=f'>0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+$F(x)=\int_1^x f(t)\,dt$ and $f(3)=0$ with $f$ changing from negative to positive at $3$. What is at $x=3$?
+
+<Hint>Use the first derivative test on $F$.</Hint>
+
+<Answer>A local minimum of $F$ at $x=3$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What is $F(1)$ for the $F$ just defined?
+
+<Hint>An integral with equal limits.</Hint>
+
+<Answer>$F(1)=0$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="F is largest where f is largest.">
+$F$ accumulates area. Its largest value occurs after all positive area has been added, typically where $f$ changes from positive to negative.
+</Misconception>
+
+<Misconception claim="F is positive wherever f is positive.">
+$F$ starts at zero and accumulates signed area. It can be negative even while $f>0$ if earlier negative area dominates.
+</Misconception>
+
+<Misconception claim="A zero of f is a zero of F.">
+A zero of $f$ is a horizontal tangent of $F$, not a zero of $F$.
+</Misconception>
+
+## Mastery check
+
+Given the graph of an integrand, sketch the accumulation function, marking its extrema and inflection points, and explain each feature in terms of $f$.

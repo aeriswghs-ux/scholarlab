@@ -1,0 +1,112 @@
+---
+title: "Determining Concavity of Functions"
+course: ap-calculus-bc
+unit: "5"
+topics: ["5.6"]
+objectives:
+  - "Determine concavity from the sign of the second derivative."
+  - "Locate inflection points where concavity changes."
+  - "Relate concavity to the shape of a graph and the behavior of slopes."
+prerequisites:
+  - "First and second derivatives"
+  - "Sign charts"
+essentialQuestion: "What does the second derivative say about a curve that the first derivative cannot?"
+difficulty: core
+order: 41
+masteryCheck: "I can classify concavity on every interval from a second-derivative sign chart and identify genuine inflection points."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §4.5 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+The first derivative describes whether the graph rises or falls. The second derivative describes how the graph *bends*.
+
+- $f''(x)>0$ on an interval: $f$ is **concave up** there. Slopes are increasing; the curve bends upward like a cup.
+- $f''(x)<0$: **concave down**. Slopes are decreasing; the curve bends downward like a cap.
+
+<Def term="Inflection point">
+  A point on the graph where concavity changes. At an inflection point, $f''$ changes sign (or is undefined), and the tangent line crosses the curve.
+</Def>
+
+## Why the second derivative works
+
+$f''$ is the derivative of $f'$, so the sign of $f''$ tells whether $f'$ is increasing or decreasing. Increasing slopes mean the tangent line is rotating counterclockwise — the curve bends upward. That is exactly concavity.
+
+## Finding inflection points
+
+1. Find where $f''=0$ or $f''$ is undefined.
+2. Check whether $f''$ changes sign across each candidate.
+3. Confirm the point lies on the graph of $f$ and in its domain.
+
+A zero of $f''$ without a sign change is not an inflection point. For $f(x)=x^4$, $f''(0)=0$ but $f''>0$ on both sides, so the graph is concave up throughout and has no inflection point.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Determine the concavity of $f(x)=x^3-6x^2+5$ and locate its inflection point.
+
+<Solution>
+
+$$
+f'(x)=3x^2-12x, \qquad f''(x)=6x-12=6(x-2).
+$$
+
+The second derivative is zero at $x=2$. For $x<2$, $f''<0$ (concave down); for $x>2$, $f''>0$ (concave up). The sign changes, so $(2,f(2))=(2,-11)$ is an inflection point.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Where is $f(x)=x^2$ concave up?
+
+<Hint>$f''=2$.</Hint>
+
+<Answer>Everywhere, since $f''=2>0$ for all real $x$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Find the inflection point of $f(x)=\sin x$ on $(0,2\pi)$.
+
+<Hint>$f''=-\sin x$.</Hint>
+
+<Answer>$f''=0$ at $x=\pi$, and concavity changes there, so $(\pi,0)$ is an inflection point.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does $f(x)=x^4$ have an inflection point at $0$?
+
+<Hint>Check the sign of $f''$ on both sides.</Hint>
+
+<Answer>No. $f''(0)=0$ but $f''>0$ on both sides, so concavity does not change.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A zero second derivative always means an inflection point.">
+A sign change is required. A double root of $f''$ often leaves concavity unchanged.
+</Misconception>
+
+<Misconception claim="Concave up means increasing.">
+Concavity and monotonicity are independent. A function can be decreasing and concave up, as with $e^{-x}$.
+</Misconception>
+
+<Misconception claim="Inflection points occur where f'=0.">
+Inflection points are about $f''$. A curve can inflect while still rising steeply.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar function, compute $f''$, build its sign chart, state concavity on each interval, and identify every inflection point with justification.

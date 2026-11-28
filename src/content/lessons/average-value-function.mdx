@@ -1,0 +1,119 @@
+---
+title: "Finding the Average Value of a Function on an Interval"
+course: ap-calculus-bc
+unit: "8"
+topics: ["8.1"]
+objectives:
+  - "Compute the average value of a function using a definite integral."
+  - "Interpret the average value geometrically as a height."
+  - "Apply the Mean Value Theorem for Integrals."
+prerequisites:
+  - "Definite integrals and the FTC"
+  - "Average of finitely many numbers"
+essentialQuestion: "How do you average infinitely many values of a continuously changing quantity?"
+difficulty: core
+order: 70
+masteryCheck: "I can compute an average value on an interval and explain why it equals the height of a rectangle with the same area."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 8 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §5.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The definition
+
+The average value of a continuous function $f$ on $[a,b]$ is
+
+$$
+f_{\text{avg}}=\frac{1}{b-a}\int_a^b f(x)\,dx.
+$$
+
+The integral gives the total accumulated value; dividing by the interval length averages it over the input.
+
+## Geometric meaning
+
+A rectangle of width $b-a$ and height $f_{\text{avg}}$ has area
+
+$$
+(b-a)f_{\text{avg}}=\int_a^b f(x)\,dx.
+$$
+
+So the average value is the height of a rectangle with the same area as the region under the curve. Regions above and below the axis contribute with sign, so the average can be zero even when the function is not identically zero.
+
+<Def term="Mean Value Theorem for Integrals">
+  If $f$ is continuous on $[a,b]$, there exists a $c$ in $(a,b)$ such that
+  $$f(c)=\frac{1}{b-a}\int_a^b f(x)\,dx.$$
+</Def>
+
+The theorem guarantees that a continuous function actually attains its average value somewhere on the interval.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the average value of $f(x)=x^2$ on $[0,3]$, and find where $f$ attains it.
+
+<Solution>
+
+$$
+f_{\text{avg}}=\frac{1}{3-0}\int_0^3 x^2\,dx
+=\frac13\left[\frac{x^3}{3}\right]_0^3
+=\frac13\cdot9=3.
+$$
+
+Solve $x^2=3$ on $[0,3]$: $x=\sqrt3\approx1.732$, which lies in the interval. The Mean Value Theorem for Integrals guarantees such a point, and here it is explicit.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Find the average value of $f(x)=2x$ on $[0,4]$.
+
+<Hint>Integrate and divide by the length.</Hint>
+
+<Answer>$\frac14\int_0^4 2x\,dx=\frac14(16)=4$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Find the average value of $\sin x$ on $[0,\pi]$.
+
+<Hint>$\int_0^\pi\sin x\,dx=2$.</Hint>
+
+<Answer>$\frac{2}{\pi}\approx0.637$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Can the average value of a positive function be zero?
+
+<Hint>What would the integral have to be?</Hint>
+
+<Answer>No. If $f>0$ throughout, the integral is positive, so the average is positive.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The average value is the average of the endpoint values.">
+That is true only for linear functions. For a general function, the integral accounts for the entire shape.
+</Misconception>
+
+<Misconception claim="The average value is always between the minimum and maximum.">
+It is for continuous functions, by the Mean Value Theorem for Integrals. For discontinuous functions, the statement can fail.
+</Misconception>
+
+<Misconception claim="Average value and average rate of change are the same.">
+Average value averages the function's outputs; average rate of change averages its slope. They are different quantities.
+</Misconception>
+
+## Mastery check
+
+Compute an unfamiliar function's average value on an interval, interpret it as an equivalent rectangle height, and locate a point where the function attains it.

@@ -1,0 +1,115 @@
+---
+title: "Determining Absolute or Conditional Convergence"
+course: ap-calculus-bc
+unit: "10"
+topics: ["10.9"]
+objectives:
+  - "Distinguish absolute from conditional convergence."
+  - "Test the series of absolute values."
+  - "Classify an alternating series correctly."
+prerequisites:
+  - "Alternating series test"
+  - "Comparison and p-series tests"
+essentialQuestion: "Does convergence depend on the signs, or would the series converge even without them?"
+difficulty: advanced
+order: 99
+masteryCheck: "I can test absolute convergence and, when it fails, decide whether the original series converges conditionally."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 10 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §5.5 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The definitions
+
+<Def term="Absolute convergence">
+  $\sum a_n$ converges absolutely if $\sum|a_n|$ converges.
+</Def>
+
+<Def term="Conditional convergence">
+  $\sum a_n$ converges conditionally if $\sum a_n$ converges but $\sum|a_n|$ diverges.
+</Def>
+
+Absolute convergence is stronger. A series that converges absolutely also converges, and its terms can be rearranged without changing the sum. Conditionally convergent series are delicate: rearrangement can change the sum.
+
+## The decision procedure
+
+1. Test $\sum|a_n|$ with a suitable test (p-series, comparison, ratio, integral).
+2. If it converges, the original series converges absolutely. Done.
+3. If it diverges, test the original series for convergence (often with the alternating series test).
+4. If the original converges, it is conditionally convergent. If not, it diverges.
+
+<Callout type="insight">
+The order matters. Never conclude that a series diverges because its absolute-value series diverges. The alternating harmonic series is the standard example: the absolute series diverges, but the original converges.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Classify $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n}$.
+
+<Solution>
+
+Test absolute values:
+
+$$
+\sum_{n=1}^{\infty}\left|\frac{(-1)^{n+1}}{n}\right|=\sum_{n=1}^{\infty}\frac1n,
+$$
+
+the harmonic series, which diverges.
+
+Now test the original alternating series. The magnitudes $1/n$ decrease to zero, so the alternating series test gives convergence.
+
+Therefore the series converges conditionally, not absolutely.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Classify $\sum (-1)^n/n^2$.
+
+<Hint>Test the absolute series first.</Hint>
+
+<Answer>The absolute series is a convergent p-series with $p=2$, so the original converges absolutely.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Classify $\sum (-1)^n/\sqrt n$.
+
+<Hint>Compare with the p-series $p=\frac12$.</Hint>
+
+<Answer>The absolute series diverges, but the alternating series converges by the alternating series test. It is conditionally convergent.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If a series converges absolutely, must it converge?
+
+<Hint>Absolute convergence is stronger.</Hint>
+
+<Answer>Yes. Absolute convergence implies convergence.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="If the absolute series diverges, the original diverges.">
+Not necessarily. It may converge conditionally. Test the original separately.
+</Misconception>
+
+<Misconception claim="Conditional convergence is just a weaker label with no consequences.">
+Rearranging a conditionally convergent series can change its sum, so the distinction matters for both theory and computation.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar signed series, test absolute convergence, then conditional convergence if needed, and state the classification with justification.

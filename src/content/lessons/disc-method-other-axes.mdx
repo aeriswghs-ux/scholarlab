@@ -1,0 +1,135 @@
+---
+title: "Volume with Disc Method: Revolving Around Other Axes"
+course: ap-calculus-bc
+unit: "8"
+topics: ["8.10"]
+objectives:
+  - "Compute disc-method volumes about horizontal or vertical lines other than the coordinate axes."
+  - "Express the radius as a distance from the shifted axis."
+  - "Handle regions that touch or cross the axis correctly."
+prerequisites:
+  - "Disc method about the coordinate axes"
+  - "Distance between a point and a line"
+essentialQuestion: "How does moving the axis of revolution change the radius of each disc?"
+difficulty: advanced
+order: 79
+masteryCheck: "I can set up a disc-method integral about an arbitrary horizontal or vertical line and evaluate it."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 8 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §6.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+The disc method does not care whether the axis is $y=0$ or $y=-2$. It cares about the **distance** from the curve to the axis. If the axis is the horizontal line $y=k$, then a vertical slice at $x$ has radius
+
+$$
+r(x)=\bigl|f(x)-k\bigr|.
+$$
+
+If the axis is the vertical line $x=h$, then a horizontal slice has radius
+
+$$
+r(y)=\bigl|g(y)-h\bigr|.
+$$
+
+The absolute value can usually be dropped once you know which side of the axis the region lies on.
+
+## Procedure
+
+1. Sketch the region and the axis.
+2. Decide the orientation of slices: perpendicular to the axis.
+3. Write the radius as a distance from the axis.
+4. Square it and integrate with the matching differential.
+
+<Callout type="insight">
+A region revolved about a line it touches produces a solid with no hole. If the region straddles the axis, the two sides sweep overlapping solids and the disc method double-counts; such problems are usually avoided or require washer reasoning.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** The region bounded by $y=x^2$, $y=0$, $x=0$, and $x=1$ is revolved about the line $y=-2$. Find the volume.
+
+<Solution>
+
+The axis is horizontal, so slices are vertical with thickness $dx$. The distance from $y=x^2$ to $y=-2$ is
+
+$$
+r(x)=x^2-(-2)=x^2+2.
+$$
+
+Then
+
+$$
+V=\pi\int_0^1(x^2+2)^2\,dx
+=\pi\int_0^1(x^4+4x^2+4)\,dx.
+$$
+
+$$
+V=\pi\left[\frac{x^5}{5}+\frac{4x^3}{3}+4x\right]_0^1
+=\pi\left(\frac15+\frac43+4\right).
+$$
+
+Common denominator 15:
+
+$$
+V=\pi\left(\frac{3}{15}+\frac{20}{15}+\frac{60}{15}\right)=\frac{83\pi}{15}.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+The region under $y=x$ on $[0,1]$ is revolved about $y=3$. Write the radius.
+
+<Hint>The curve lies below the axis.</Hint>
+
+<Answer>$r(x)=3-x$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+The region between $x=0$ and $x=y^2$ for $0\le y\le2$ is revolved about $x=4$. Write the radius.
+
+<Hint>The curve lies left of the axis.</Hint>
+
+<Answer>$r(y)=4-y^2$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is the radius a difference rather than the function value?
+
+<Hint>Distance from a line.</Hint>
+
+<Answer>The radius is the perpendicular distance from the curve to the axis. When the axis is not $y=0$ or $x=0$, that distance is the difference between the curve's coordinate and the axis's coordinate.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A shifted axis only changes the limits.">
+It changes the radius function. The limits remain the same interval of the region.
+</Misconception>
+
+<Misconception claim="The radius can be negative.">
+Distance is nonnegative. Use absolute value or order the subtraction so the result is positive.
+</Misconception>
+
+<Misconception claim="Disc method works even when the region crosses the axis.">
+Crossing causes overlapping swept solids. The method then needs washers or a split at the axis.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar region revolved about a shifted horizontal or vertical line, write the radius as a distance, integrate, and check that the radius is positive throughout.

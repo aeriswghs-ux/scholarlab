@@ -1,0 +1,114 @@
+---
+title: "Connecting Differentiability and Continuity"
+course: ap-calculus-bc
+unit: "2"
+topics: ["2.4"]
+objectives:
+  - "Explain why differentiability implies continuity."
+  - "Identify points where a continuous function is not differentiable."
+  - "Relate graphical features such as corners, cusps, and vertical tangents to differentiability."
+prerequisites:
+  - "Limit definition of the derivative"
+  - "Continuity at a point"
+essentialQuestion: "Can a curve be unbroken yet still fail to have a tangent line at a point?"
+difficulty: core
+order: 20
+masteryCheck: "I can prove differentiability implies continuity and classify the three standard ways a continuous function can fail to be differentiable."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §3.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The implication
+
+<Def term="Differentiability implies continuity">
+  If $f$ is differentiable at $a$, then $f$ is continuous at $a$.
+</Def>
+
+Why? Differentiability gives a finite limit
+
+$$
+f'(a)=\lim_{x\to a}\frac{f(x)-f(a)}{x-a}.
+$$
+
+Then
+
+$$
+f(x)-f(a)=\frac{f(x)-f(a)}{x-a}(x-a)\longrightarrow f'(a)\cdot0=0,
+$$
+
+so $f(x)\to f(a)$. That is continuity at $a$.
+
+The converse fails. Continuity does not guarantee a tangent line.
+
+## Three ways to be continuous but not differentiable
+
+1. **Corner** — the left and right slopes are finite but different, as with $|x|$ at $0$.
+2. **Cusp** — the slopes become infinite with opposite signs, as with $x^{2/3}$ at $0$.
+3. **Vertical tangent** — the slopes become infinite with the same sign, as with $\sqrt[3]{x}$ at $0$.
+
+A function that is discontinuous at a point is automatically not differentiable there, so jumps and holes are also failures of differentiability.
+
+<Callout type="insight">
+On a graph, differentiability means "locally straight": zoom in far enough and the curve looks like a nonvertical line. Corners stay pointy no matter how far you zoom; vertical tangents stay vertical.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Is $f(x)=|x-2|$ differentiable at $x=2$?
+
+<Solution>
+
+Compute one-sided difference quotients at $2$:
+
+$$
+\lim_{h\to0^+}\frac{|h|-0}{h}=1, \qquad
+\lim_{h\to0^-}\frac{|h|-0}{h}=-1.
+$$
+
+The one-sided limits differ, so the two-sided limit does not exist. The function is continuous at $2$ but not differentiable there. The graph has a corner at $(2,0)$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Is $f(x)=x^{1/3}$ differentiable at $0$?
+
+<Hint>Examine the difference quotient $h^{1/3}/h$.</Hint>
+
+<Answer>No. The quotient equals $h^{-2/3}$, which grows without bound, so there is a vertical tangent at $0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Can a function be differentiable at a point where it is discontinuous?
+
+<Hint>Use the implication above.</Hint>
+
+<Answer>No. Differentiability implies continuity, so discontinuity rules out differentiability.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Continuous functions are differentiable.">
+Continuity is necessary but not sufficient. Corners, cusps, and vertical tangents are counterexamples.
+</Misconception>
+
+<Misconception claim="A sharp corner on a graph is just a drawing artifact.">
+A corner is a genuine failure of differentiability: the left and right slopes disagree in the limit.
+</Misconception>
+
+## Mastery check
+
+Given a graph with a corner, a cusp, and a vertical tangent, explain at each point why the derivative fails to exist, citing the one-sided behavior.

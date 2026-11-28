@@ -1,0 +1,126 @@
+---
+title: "Solving Motion Problems Using Parametric and Vector-Valued Functions"
+course: ap-calculus-bc
+unit: "9"
+topics: ["9.6"]
+objectives:
+  - "Analyze two-dimensional motion using position, velocity, and acceleration vectors."
+  - "Determine when a particle is at rest or moving in a given direction."
+  - "Compute displacement, distance traveled, and speed for planar motion."
+prerequisites:
+  - "Vector-valued derivatives and integrals"
+  - "Arc length of parametric curves"
+essentialQuestion: "How do the components of velocity and acceleration combine to describe motion in a plane?"
+difficulty: advanced
+order: 87
+masteryCheck: "I can solve a planar motion problem involving rest points, direction, speed, and total distance traveled."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 3, §3.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-3"
+---
+
+## The framework
+
+For a particle with position $\vec r(t)=\langle x(t),y(t)\rangle$:
+
+$$
+\vec v(t)=\vec r'(t)=\langle x'(t),y'(t)\rangle,
+$$
+
+$$
+\vec a(t)=\vec v'(t)=\langle x''(t),y''(t)\rangle.
+$$
+
+- **At rest:** $\vec v(t)=\langle0,0\rangle$, so both components vanish.
+- **Moving right:** $x'(t)>0$; moving left: $x'(t)<0$.
+- **Moving up:** $y'(t)>0$; moving down: $y'(t)<0$.
+- **Speed:** $|\vec v(t)|=\sqrt{[x'(t)]^2+[y'(t)]^2}$.
+- **Distance traveled:** $\int_a^b|\vec v(t)|\,dt$.
+
+## One component at rest is not enough
+
+A particle is at rest only when *both* velocity components are zero. If $x'=0$ but $y'\neq0$, the particle is moving vertically. Confusing one component with the full vector is a standard error.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A particle has $\vec v(t)=\langle 2t-4,\ 3t^2-12\rangle$. Find all times when it is at rest and its speed at $t=0$.
+
+<Solution>
+
+Set both components to zero:
+
+$$
+2t-4=0 \implies t=2,
+$$
+
+$$
+3t^2-12=0 \implies t=\pm2.
+$$
+
+Only $t=2$ satisfies both. At $t=2$ the particle is at rest.
+
+At $t=0$:
+
+$$
+\vec v(0)=\langle-4,-12\rangle, \qquad |\vec v(0)|=\sqrt{16+144}=\sqrt{160}=4\sqrt{10}.
+$$
+
+The particle is moving left and down with speed $4\sqrt{10}$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+If $\vec v(t)=\langle0,5\rangle$, describe the motion.
+
+<Hint>Only the vertical component is nonzero.</Hint>
+
+<Answer>The particle moves straight up at constant speed 5.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+How do you compute total distance traveled from $t=0$ to $t=3$?
+
+<Hint>Integrate speed.</Hint>
+
+<Answer>$\int_0^3\sqrt{[x'(t)]^2+[y'(t)]^2}\,dt$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A particle has $x'(2)=0$ and $y'(2)=-3$. Is it at rest?
+
+<Hint>Check the whole velocity vector.</Hint>
+
+<Answer>No. It is moving vertically downward at speed 3; the horizontal component is zero but the vertical one is not.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A particle is at rest when its x-velocity is zero.">
+Both components must vanish. A zero horizontal component alone means vertical motion.
+</Misconception>
+
+<Misconception claim="Distance traveled is the magnitude of displacement.">
+Distance is the integral of speed and counts all motion; displacement is the net vector change.
+</Misconception>
+
+<Misconception claim="Acceleration points in the direction of motion.">
+Acceleration points in the direction of the *change* in velocity, which can differ from the velocity direction during turning.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar planar motion, find rest times, describe directions, compute speed at a point, and set up the total distance integral.

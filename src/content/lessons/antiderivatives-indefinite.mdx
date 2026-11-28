@@ -1,0 +1,138 @@
+---
+title: "Finding Antiderivatives and Indefinite Integrals"
+course: ap-calculus-bc
+unit: "6"
+topics: ["6.8"]
+objectives:
+  - "Find antiderivatives of power, trigonometric, exponential, and reciprocal functions."
+  - "Include the constant of integration correctly."
+  - "Use an initial condition to determine a particular antiderivative."
+prerequisites:
+  - "Derivative rules for elementary functions"
+  - "FTC part 2"
+essentialQuestion: "Why does every antiderivative family contain an arbitrary constant?"
+difficulty: core
+order: 55
+masteryCheck: "I can find an indefinite integral from the standard antiderivative table and determine the constant from an initial value."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §4.9 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+An antiderivative of $f$ is a function whose derivative is $f$. Every antiderivative differs from every other by a constant, so we write the **indefinite integral** as a family:
+
+$$
+\int f(x)\,dx=F(x)+C.
+$$
+
+The constant records the vertical position that differentiation erases.
+
+## Standard antiderivatives
+
+$$
+\int x^n\,dx=\frac{x^{n+1}}{n+1}+C \quad (n\neq-1),
+$$
+
+$$
+\int \frac1x\,dx=\ln|x|+C, \qquad
+\int e^x\,dx=e^x+C,
+$$
+
+$$
+\int \cos x\,dx=\sin x+C, \qquad
+\int \sin x\,dx=-\cos x+C,
+$$
+
+$$
+\int \sec^2 x\,dx=\tan x+C.
+$$
+
+The power rule reverses the power rule for derivatives; the exception $n=-1$ produces the logarithm.
+
+## Finding a particular antiderivative
+
+An initial condition pins down $C$. If $F(2)=5$ and $F$ is an antiderivative of $f$, first compute the general family, then substitute the point and solve for $C$.
+
+<Callout type="insight">
+Omitting $+C$ is not a formatting slip. Without it, an initial-value problem cannot be solved, and a definite integral computed from an indefinite one loses the freedom that makes the answer general.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find $f$ if $f'(x)=6x^2-4x+1$ and $f(1)=3$.
+
+<Solution>
+
+Integrate term by term:
+
+$$
+f(x)=\int(6x^2-4x+1)\,dx=2x^3-2x^2+x+C.
+$$
+
+Apply the condition:
+
+$$
+f(1)=2-2+1+C=1+C=3 \quad\Longrightarrow\quad C=2.
+$$
+
+Therefore $f(x)=2x^3-2x^2+x+2$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Find $\displaystyle\int (3x^2+2)\,dx$.
+
+<Hint>Reverse the power rule term by term.</Hint>
+
+<Answer>$x^3+2x+C$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Find $\displaystyle\int \frac{1}{x^2}\,dx$ for $x\neq0$.
+
+<Hint>Rewrite as $x^{-2}$.</Hint>
+
+<Answer>$-x^{-1}+C=-\dfrac1x+C$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Find $f$ if $f'(x)=\cos x$ and $f(0)=2$.
+
+<Hint>$\int\cos x\,dx=\sin x+C$.</Hint>
+
+<Answer>$f(x)=\sin x+C$ and $f(0)=C=2$, so $f(x)=\sin x+2$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The antiderivative is unique.">
+It is unique only up to an additive constant. Graphs of the family are vertical translates.
+</Misconception>
+
+<Misconception claim="The integral of x^-1 follows the power rule.">
+The power rule fails at $n=-1$ because it would divide by zero. The correct antiderivative is $\ln|x|+C$.
+</Misconception>
+
+<Misconception claim="The absolute value in ln|x| is optional.">
+It handles negative inputs, where $\ln x$ is undefined but $1/x$ is perfectly integrable.
+</Misconception>
+
+## Mastery check
+
+Find a general antiderivative of an unfamiliar polynomial-trig combination, apply an initial condition, and verify the result by differentiating.

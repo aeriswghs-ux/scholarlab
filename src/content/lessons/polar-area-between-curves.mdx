@@ -1,0 +1,124 @@
+---
+title: "Finding the Area of the Region Bounded by Two Polar Curves"
+course: ap-calculus-bc
+unit: "9"
+topics: ["9.9"]
+objectives:
+  - "Set up an area integral between two polar curves."
+  - "Find the intersection angles that bound the region."
+  - "Subtract the inner radial area from the outer."
+prerequisites:
+  - "Area bounded by a single polar curve"
+  - "Solving trigonometric equations"
+essentialQuestion: "How do we subtract one polar region from another when both are swept from the origin?"
+difficulty: advanced
+order: 90
+masteryCheck: "I can find the intersection angles, identify the outer and inner curves, and evaluate the area between two polar curves."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §7.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The formula
+
+When one polar curve lies outside another between angles $\alpha$ and $\beta$, the area between them is
+
+$$
+A=\frac12\int_\alpha^\beta\left(\bigl[r_{\text{outer}}(\theta)\bigr]^2-\bigl[r_{\text{inner}}(\theta)\bigr]^2\right)d\theta.
+$$
+
+Both curves are swept from the origin, so the region is the difference of two sector fans. The intersection angles supply the limits.
+
+## Procedure
+
+1. Solve $r_1(\theta)=r_2(\theta)$ for the angles where the curves meet.
+2. Sketch to identify which curve is farther from the origin on the interval.
+3. Integrate outer squared minus inner squared, with the factor $\frac12$.
+4. If the curves alternate, split the interval at each intersection.
+
+<Callout type="insight">
+Polar curves can intersect at angles that are not solutions of the equation because the same point has multiple polar representations. A sketch catches intersections that algebra misses, such as the pole.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the area inside $r=2$ and outside $r=1$ for $0\le\theta\le2\pi$.
+
+<Solution>
+
+The circle $r=2$ is outer and $r=1$ is inner. The region is an annulus, but polar integration handles it directly:
+
+$$
+A=\frac12\int_0^{2\pi}(4-1)\,d\theta
+=\frac12\cdot3\cdot2\pi=3\pi.
+$$
+
+This matches the difference of the two circle areas: $4\pi-\pi=3\pi$.
+
+</Solution>
+
+</WorkedExample>
+
+## A bounded-region example
+
+For the region inside $r=2\cos\theta$ and outside $r=1$, solve $2\cos\theta=1$, so $\cos\theta=\frac12$ and $\theta=\pm\frac{\pi}{3}$. Between these angles the circle $r=2\cos\theta$ is outside $r=1$. Then
+
+$$
+A=\frac12\int_{-\pi/3}^{\pi/3}\left(4\cos^2\theta-1\right)d\theta.
+$$
+
+Using $4\cos^2\theta-1=1+2\cos2\theta$ and symmetry, the integral evaluates to $\frac{2\pi}{3}+\frac{\sqrt3}{2}$.
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Set up the area inside $r=3$ and outside $r=2$.
+
+<Hint>Both are circles centered at the origin.</Hint>
+
+<Answer>$A=\frac12\int_0^{2\pi}(9-4)\,d\theta=5\pi$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why must you square each radius before subtracting?
+
+<Hint>Think about sector areas.</Hint>
+
+<Answer>Each infinitesimal sector has area $\frac12r^2\,d\theta$. The difference of areas is the difference of the squared radii, not the square of the difference.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What should you do if the curves cross at an interior angle of the interval?
+
+<Hint>The outer curve may change.</Hint>
+
+<Answer>Split the integral at that angle and integrate with the correct outer curve on each piece.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The area between polar curves is the integral of the difference of the radii.">
+It is the integral of $\frac12(r_{\text{out}}^2-r_{\text{in}}^2)$. Both the square and the factor of one half are required.
+</Misconception>
+
+<Misconception claim="All intersections appear as solutions of r1=r2.">
+The pole can be shared even when the equations do not produce the same angle. Use a sketch as well as algebra.
+</Misconception>
+
+<Misconception claim="The outer curve is the one with the larger equation.">
+The outer curve is the one farther from the origin at each angle, which may vary across the interval.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar pair of polar curves, find all relevant intersections, identify the outer curve on each interval, and compute the enclosed area.

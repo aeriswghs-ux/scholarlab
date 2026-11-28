@@ -1,0 +1,109 @@
+---
+title: "Defining the Derivative and Using Derivative Notation"
+course: ap-calculus-bc
+unit: "2"
+topics: ["2.2"]
+objectives:
+  - "State the derivative as the limit of a difference quotient."
+  - "Use Lagrange and Leibniz notation correctly."
+  - "Interpret the derivative as a slope and as a rate of change."
+prerequisites:
+  - "Limit definition of instantaneous rate of change"
+  - "Tangent lines"
+essentialQuestion: "Why do we need several notations for the same derivative?"
+difficulty: core
+order: 18
+masteryCheck: "I can compute a derivative from the limit definition and translate between prime and Leibniz notation in context."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §3.1–3.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The definition
+
+The derivative of $f$ at $a$ is
+
+$$
+f'(a)=\lim_{h\to0}\frac{f(a+h)-f(a)}{h},
+$$
+
+provided the limit exists. An equivalent form uses $x\to a$:
+
+$$
+f'(a)=\lim_{x\to a}\frac{f(x)-f(a)}{x-a}.
+$$
+
+The quotient is the slope of a secant line between $(a,f(a))$ and a nearby point. The limit is the slope of the tangent line at $a$.
+
+## Notation
+
+<Def term="Derivative notations">
+  $f'(a)$ and $\left.\dfrac{df}{dx}\right|_{x=a}$ both denote the derivative at $a$. When $y=f(x)$, we also write $\dfrac{dy}{dx}$ or $y'$. The Leibniz form records the variable with respect to which we differentiate.
+</Def>
+
+Leibniz notation is especially useful when units matter: if $s$ is meters and $t$ is seconds, $\frac{ds}{dt}$ is meters per second. Prime notation is compact when the variable is understood.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Use the limit definition to find $f'(4)$ for $f(x)=\sqrt{x}$.
+
+<Solution>
+
+$$
+f'(4)=\lim_{h\to0}\frac{\sqrt{4+h}-2}{h}.
+$$
+
+Multiply by the conjugate:
+
+$$
+\frac{\sqrt{4+h}-2}{h}\cdot\frac{\sqrt{4+h}+2}{\sqrt{4+h}+2}
+=\frac{4+h-4}{h(\sqrt{4+h}+2)}
+=\frac{1}{\sqrt{4+h}+2}.
+$$
+
+As $h\to0$ this tends to $\frac{1}{2+2}=\frac14$. So $f'(4)=\frac14$, meaning the tangent line to $y=\sqrt{x}$ at $(4,2)$ has slope $\frac14$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Write the definition of $f'(3)$ using the $x\to a$ form.
+
+<Hint>Replace $a$ with $3$.</Hint>
+
+<Answer>$\displaystyle f'(3)=\lim_{x\to3}\frac{f(x)-f(3)}{x-3}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If $C(q)$ is cost in dollars for $q$ items, what does $C'(20)$ mean, including units?
+
+<Hint>Differentiate with respect to quantity.</Hint>
+
+<Answer>It is the marginal cost at $20$ items: the approximate dollar cost of producing one additional item, in dollars per item.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="dy/dx is a fraction that can be split freely.">
+It is a notation for a limit, not a ratio of two independent quantities. It behaves like a fraction in the chain rule only because of a theorem, not by algebra.
+</Misconception>
+
+<Misconception claim="f'(a) is the value of the function at a.">
+The derivative is a rate of change. It equals the slope of the tangent line, not the height of the curve.
+</Misconception>
+
+## Mastery check
+
+Derive $f'(a)$ from the limit definition for an unfamiliar function, then rewrite the result in Leibniz notation with units appropriate to a stated context.

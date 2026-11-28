@@ -1,0 +1,109 @@
+---
+title: "Rates of Change in Applied Contexts Other Than Motion"
+course: ap-calculus-bc
+unit: "4"
+topics: ["4.3"]
+objectives:
+  - "Translate an applied rate question into a derivative."
+  - "Compute and interpret average versus instantaneous rates."
+  - "Use units to keep a multi-step rate problem consistent."
+prerequisites:
+  - "Derivative rules and contextual interpretation"
+  - "Unit conversion"
+essentialQuestion: "How do we answer how fast questions about quantities that are not moving objects?"
+difficulty: core
+order: 32
+masteryCheck: "I can set up and evaluate a derivative for an applied rate problem and report the answer with correct units and direction."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 4 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §3.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+Anything that changes has a rate. Cost changes with production level, temperature with time, concentration with volume, profit with price. The same derivative machinery applies; only the interpretation changes.
+
+Two rates must be kept distinct:
+
+- **Average rate** over $[a,b]$ is $\dfrac{f(b)-f(a)}{b-a}$, a secant slope.
+- **Instantaneous rate** at $a$ is $f'(a)$, a tangent slope.
+
+Most applied questions ask for the instantaneous rate at a stated moment or level, but some ask for an average over an interval. Read carefully.
+
+## A translation checklist
+
+1. Identify the output quantity and its units.
+2. Identify the input variable and its units.
+3. Decide whether the question asks for an average or an instantaneous rate.
+4. Differentiate if instantaneous; subtract and divide if average.
+5. Attach units as output units per input unit.
+6. State the direction of change if the sign matters.
+
+<Callout type="insight">
+Chain units catch errors. If profit is in dollars and price is in dollars per unit, then the derivative has units of units — a strange result that signals a modeling mistake.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** The temperature of a cooling object is $T(t)=20+80e^{-0.05t}$ degrees Celsius after $t$ minutes. Find and interpret $T'(10)$.
+
+<Solution>
+
+Differentiate:
+
+$$
+T'(t)=80(-0.05)e^{-0.05t}=-4e^{-0.05t}.
+$$
+
+At $t=10$:
+
+$$
+T'(10)=-4e^{-0.5}\approx-4(0.6065)\approx-2.43.
+$$
+
+At 10 minutes, the object is cooling at about 2.43 degrees Celsius per minute. The negative sign confirms the direction.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Revenue is $R(q)=50q-0.1q^2$ dollars for $q$ units. Find the marginal revenue at $q=100$ and interpret it.
+
+<Hint>Differentiate and substitute.</Hint>
+
+<Answer>$R'(q)=50-0.2q$, so $R'(100)=30$ dollars per unit. Selling one more unit near 100 adds about 30 dollars of revenue.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A population is $P(t)=1000e^{0.02t}$. Find its average rate of change from $t=0$ to $t=10$ and compare with $P'(0)$.
+
+<Hint>Compute both quantities.</Hint>
+
+<Answer>Average: $(1000e^{0.2}-1000)/10\approx22.1$ per year. Instantaneous at $0$: $20$ per year. The average exceeds the initial rate because the growth is exponential.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The derivative is always the answer to a rate question.">
+Average-rate questions require a difference quotient. Identify which rate is requested before differentiating.
+</Misconception>
+
+<Misconception claim="Units can be sorted out after the calculation.">
+Units determine the setup. A unit mismatch usually means the wrong variable was differentiated.
+</Misconception>
+
+## Mastery check
+
+Given an unfamiliar applied formula, distinguish an average-rate question from an instantaneous one, compute both, and interpret each in a complete sentence with units.

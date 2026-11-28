@@ -1,0 +1,102 @@
+---
+title: "Removing Discontinuities"
+course: ap-calculus-bc
+unit: "1"
+topics: ["1.13"]
+objectives:
+  - "Decide whether a discontinuity is removable."
+  - "Define or redefine a function value to make it continuous."
+  - "Extend a function continuously to a point outside its original domain."
+prerequisites:
+  - "Factoring and rationalizing limits"
+  - "Three-part definition of continuity"
+essentialQuestion: "When can a single missing value make a broken function whole?"
+difficulty: core
+order: 13
+masteryCheck: "I can compute the continuous extension of a function at a removable discontinuity and prove the repaired function is continuous there."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §2.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+A discontinuity at $c$ is **removable** when $\lim_{x\to c}f(x)$ exists. If the limit is $L$, the repair is simple: assign $f(c)=L$. Then the function is defined at $c$, its limit exists, and the two agree.
+
+Repairing a hole is not cosmetic. Continuous extensions matter whenever a model should have a value at a natural boundary point — average cost as quantity approaches zero, density at a center, a ratio at a limiting rate.
+
+## How to do it
+
+1. Confirm the two-sided limit exists. If it does not, stop: the break is not removable.
+2. Compute the limit $L$ by algebra.
+3. Define $f(c)=L$, either by filling a hole or by replacing a displaced value.
+4. State the repaired function piecewise if needed.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Let $f(x)=\dfrac{x^2-5x+6}{x-2}$ for $x\neq2$. Find the continuous extension of $f$ at $x=2$.
+
+<Solution>
+
+Factor the numerator:
+
+$$
+x^2-5x+6=(x-2)(x-3), \qquad f(x)=x-3 \quad (x\neq2).
+$$
+
+Therefore
+
+$$
+\lim_{x\to2}f(x)=2-3=-1.
+$$
+
+The hole is at $(2,-1)$. Define $f(2)=-1$; the resulting function $F(x)=x-3$ for all $x$ is a polynomial and is continuous everywhere, including at $2$.
+
+</Solution>
+
+</WorkedExample>
+
+## When repair is impossible
+
+If the one-sided limits differ, no single value can match both. If a limit is infinite, no real value can equal it. In both cases the discontinuity is essential and the function cannot be made continuous at that point by redefining one value.
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+$f(x)=\dfrac{\sin x}{x}$ for $x\neq0$. What value at $0$ makes $f$ continuous?
+
+<Hint>Use the special trig limit.</Hint>
+
+<Answer>$f(0)=1$, since $\lim_{x\to0}\frac{\sin x}{x}=1$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+$g(x)=\dfrac{x+1}{x^2-1}$ at $x=-1$. Is the discontinuity removable?
+
+<Hint>Factor the denominator and check both sides.</Hint>
+
+<Answer>No. $g(x)=\frac{1}{x-1}$ for $x\neq-1$, and as $x\to-1$ the values approach $-\frac12$, so the limit does exist. The singularity is removable despite the cancellation; define $g(-1)=-\frac12$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Any hole can be filled by plugging the point into the simplified expression.">
+Only if the two-sided limit exists. A jump has two different simplified one-sided values and cannot be repaired by one number.
+</Misconception>
+
+<Misconception claim="Canceling a factor removes the discontinuity automatically.">
+Canceling shows the limit, but the original function is still undefined at the canceled point until you explicitly define the value.
+</Misconception>
+
+## Mastery check
+
+Given a rational function with a hole at an unfamiliar point, compute the continuous extension, state the repaired piecewise definition, and verify the three continuity conditions at the join.

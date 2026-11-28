@@ -1,0 +1,131 @@
+---
+title: "Ratio Test for Convergence"
+course: ap-calculus-bc
+unit: "10"
+topics: ["10.8"]
+objectives:
+  - "Apply the ratio test to a series."
+  - "Interpret the limiting ratio."
+  - "Recognize when the ratio test is inconclusive."
+prerequisites:
+  - "Limits of sequences"
+  - "Factorials and exponentials"
+essentialQuestion: "How does the growth rate of consecutive terms decide convergence?"
+difficulty: advanced
+order: 98
+masteryCheck: "I can compute the limiting ratio for an unfamiliar series and draw the correct convergence conclusion, including the inconclusive case."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 10 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §5.6 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The test
+
+For a series $\sum a_n$ with nonzero terms, let
+
+$$
+L=\lim_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|.
+$$
+
+<Def term="Ratio test">
+  If $L<1$, the series converges absolutely.
+  If $L>1$ (or $L=\infty$), the series diverges.
+  If $L=1$, the test is inconclusive.
+</Def>
+
+The ratio measures how fast the terms shrink relative to the previous term. If each term is eventually a fixed fraction less than 1 of its predecessor, the series behaves like a convergent geometric series. If the ratio exceeds 1, the terms eventually grow.
+
+## Practical computation
+
+Factor and cancel carefully, especially with factorials:
+
+$$
+\frac{(n+1)!}{n!}=n+1.
+$$
+
+With exponentials:
+
+$$
+\frac{2^{n+1}}{2^n}=2.
+$$
+
+Most ratio-test problems reduce to these two cancellations plus a limit.
+
+<Callout type="insight">
+The ratio test is strongest for factorials, exponentials, and $n$th powers. It is weak for rational functions of $n$, where the limit is typically 1 and a p-series comparison is needed.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Determine whether $\displaystyle\sum_{n=1}^{\infty}\frac{n}{3^n}$ converges.
+
+<Solution>
+
+Compute the ratio:
+
+$$
+\left|\frac{a_{n+1}}{a_n}\right|
+=\frac{(n+1)/3^{n+1}}{n/3^n}
+=\frac{n+1}{n}\cdot\frac{3^n}{3^{n+1}}
+=\frac{n+1}{3n}.
+$$
+
+The limit is $\frac13<1$, so the series converges absolutely by the ratio test.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Apply the ratio test to $\sum 1/n!$.
+
+<Hint>$(n+1)!/n!=n+1$.</Hint>
+
+<Answer>The ratio is $\frac{1}{n+1}\to0<1$, so the series converges absolutely.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Apply the ratio test to $\sum n!$.
+
+<Hint>The ratio is $n+1$.</Hint>
+
+<Answer>The limit is $\infty>1$, so the series diverges.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What does a ratio limit of 1 tell you?
+
+<Hint>The test's conclusion.</Hint>
+
+<Answer>Nothing. The test is inconclusive; another test such as comparison, integral, or p-series must be used.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A ratio limit of 1 means convergence.">
+It means the test fails. The harmonic series has ratio limit 1 and diverges; the sum of $1/n^2$ has ratio limit 1 and converges.
+</Misconception>
+
+<Misconception claim="The ratio test gives the sum.">
+It gives convergence information only. The sum requires other methods or numerical approximation.
+</Misconception>
+
+<Misconception claim="Absolute values are optional.">
+They are essential for series with negative terms. Without them, the test does not establish absolute convergence.
+</Misconception>
+
+## Mastery check
+
+Compute the limiting ratio for an unfamiliar series with factorials or exponentials, state the conclusion, and identify any case where the test is inconclusive.

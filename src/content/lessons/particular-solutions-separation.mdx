@@ -1,0 +1,139 @@
+---
+title: "Particular Solutions Using Separation of Variables"
+course: ap-calculus-bc
+unit: "7"
+topics: ["7.7"]
+objectives:
+  - "Apply an initial condition to a separated general solution."
+  - "Find the constant of integration from given data."
+  - "State the solution's interval of validity."
+prerequisites:
+  - "General solutions by separation of variables"
+  - "Solving equations for a constant"
+essentialQuestion: "How does one data point select a single solution from an infinite family?"
+difficulty: core
+order: 68
+masteryCheck: "I can solve an initial value problem by separation, determine the constant, and give the solution with its valid interval."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 7 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §4.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The idea
+
+A general solution contains an arbitrary constant. An initial condition $y(x_0)=y_0$ pins it down. The result is a **particular solution**: one curve from the family, passing through the given point.
+
+## Procedure
+
+1. Separate and integrate to get the general solution.
+2. Substitute the initial condition into the *integrated* form, before or after solving for $y$.
+3. Solve for $C$.
+4. Write the particular solution.
+5. Determine the interval on which it is valid, respecting division by zero, logarithms, and square roots.
+
+Substituting early, in the implicit form, often avoids algebraic tangles.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Solve $\dfrac{dy}{dx}=2xy$ with $y(0)=3$.
+
+<Solution>
+
+Separate:
+
+$$
+\frac{dy}{y}=2x\,dx.
+$$
+
+Integrate:
+
+$$
+\ln|y|=x^2+C.
+$$
+
+Apply $y(0)=3$:
+
+$$
+\ln3=0+C \quad\Longrightarrow\quad C=\ln3.
+$$
+
+Then
+
+$$
+\ln|y|=x^2+\ln3
+\quad\Longrightarrow\quad
+|y|=3e^{x^2}.
+$$
+
+Since $y(0)=3>0$, the solution is $y=3e^{x^2}$, valid for all real $x$. It never crosses zero, so the sign stays positive.
+
+</Solution>
+
+</WorkedExample>
+
+## Interval of validity
+
+The solution's domain can be smaller than the domain of the formula's ingredients. For $\frac{dy}{dx}=y^2$ with $y(0)=1$,
+
+$$
+-\frac1y=x+C,\qquad C=-1,
+$$
+
+so $y=\frac{1}{1-x}$. The formula is undefined at $x=1$, and the solution through the initial point is valid only on $(-\infty,1)$. The other branch is a different solution.
+
+<Callout type="insight">
+The initial condition determines both the constant and the branch. Do not extend a solution across a point where it blows up.
+</Callout>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Solve $\dfrac{dy}{dx}=x$ with $y(1)=2$.
+
+<Hint>Integrate and substitute.</Hint>
+
+<Answer>$y=\frac{x^2}{2}+C$ and $2=\frac12+C$, so $C=\frac32$ and $y=\frac{x^2+3}{2}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Solve $\dfrac{dy}{dx}=ky$ with $y(0)=5$.
+
+<Hint>The general solution is exponential.</Hint>
+
+<Answer>$y=5e^{kx}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+For $y'=y^2$ with $y(0)=2$, what is the interval of validity?
+
+<Hint>Solve and locate the vertical asymptote.</Hint>
+
+<Answer>$-\frac1y=x-\frac12$, so $y=\frac{2}{1-2x}$. The solution blows up at $x=\frac12$ and is valid on $(-\infty,\frac12)$.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The constant is always determined at x=0.">
+It is determined wherever the initial condition is given. Adapt the substitution accordingly.
+</Misconception>
+
+<Misconception claim="A formula is valid wherever it is algebraically defined.">
+The solution's interval is limited by the initial condition and by any singularity. Crossing a blow-up point leaves the solution branch.
+</Misconception>
+
+<Misconception claim="Absolute values can always be dropped.">
+They matter until the sign is fixed by the initial condition. Once fixed, the absolute value can be resolved.
+</Misconception>
+
+## Mastery check
+
+Solve an unfamiliar initial value problem by separation, determine the constant, resolve any absolute value from the initial sign, and state the interval of validity.

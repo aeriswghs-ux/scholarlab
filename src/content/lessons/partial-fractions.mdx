@@ -1,0 +1,125 @@
+---
+title: "Using Linear Partial Fractions"
+course: ap-calculus-bc
+unit: "6"
+topics: ["6.12"]
+objectives:
+  - "Decompose a proper rational function with distinct linear factors."
+  - "Solve for the unknown constants in a partial-fraction decomposition."
+  - "Integrate the resulting simple fractions."
+prerequisites:
+  - "Polynomial long division"
+  - "Antiderivatives of reciprocal functions"
+essentialQuestion: "How can a complicated rational integrand be split into pieces we already know how to integrate?"
+difficulty: advanced
+order: 59
+masteryCheck: "I can decompose a rational integrand with distinct linear factors and integrate each resulting term."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §3.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The idea
+
+A proper rational function whose denominator factors into distinct linear terms can be written as a sum of simple fractions:
+
+$$
+\frac{P(x)}{(x-r_1)(x-r_2)}=\frac{A}{x-r_1}+\frac{B}{x-r_2}.
+$$
+
+Each piece integrates to a logarithm. The decomposition turns one hard integral into two easy ones.
+
+If the numerator's degree is not lower than the denominator's, divide first (topic 6.10). If a factor repeats, the decomposition needs additional terms, but the AP Calculus BC scope emphasizes **distinct linear factors**.
+
+## Finding the constants
+
+Two reliable methods:
+
+- **Cover-up:** multiply both sides by one factor and evaluate at its root; the other terms vanish.
+- **Equating coefficients:** expand and match powers of $x$.
+
+Cover-up is faster for distinct linear factors.
+
+<Callout type="insight">
+The decomposition is an identity, valid for all $x$ except the poles. That is why substituting the roots is legitimate even though the original fraction is undefined there.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Evaluate $\displaystyle\int \frac{1}{x^2-1}\,dx$.
+
+<Solution>
+
+Factor: $x^2-1=(x-1)(x+1)$, so write
+
+$$
+\frac{1}{(x-1)(x+1)}=\frac{A}{x-1}+\frac{B}{x+1}.
+$$
+
+Cover up $x-1$: $A=\frac{1}{1+1}=\frac12$. Cover up $x+1$: $B=\frac{1}{-1-1}=-\frac12$.
+
+Integrate:
+
+$$
+\int\left(\frac{1/2}{x-1}-\frac{1/2}{x+1}\right)dx
+=\frac12\ln|x-1|-\frac12\ln|x+1|+C
+=\frac12\ln\left|\frac{x-1}{x+1}\right|+C.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Decompose $\dfrac{3x}{(x-2)(x+1)}$.
+
+<Hint>Write $A/(x-2)+B/(x+1)$ and cover up.</Hint>
+
+<Answer>$A=2$, $B=1$, so $\dfrac{2}{x-2}+\dfrac{1}{x+1}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Evaluate $\displaystyle\int \frac{1}{x^2-4}\,dx$.
+
+<Hint>Factors are $x-2$ and $x+2$.</Hint>
+
+<Answer>$\frac14\ln\left|\frac{x-2}{x+2}\right|+C$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why must the numerator's degree be lower than the denominator's before decomposing?
+
+<Hint>What happens to the polynomial part?</Hint>
+
+<Answer>The polynomial part does not fit the $A/(x-r)$ form. Divide it out first and integrate that part separately.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The numerator constants are always 1.">
+The constants depend on the specific numerator and must be solved for.
+</Misconception>
+
+<Misconception claim="Partial fractions work for any rational function without preparation.">
+The fraction must be proper, and the denominator must be factored. Improper fractions and irreducible quadratics require other steps.
+</Misconception>
+
+<Misconception claim="The logarithm signs can be dropped.">
+Absolute values are needed because the logarithm is defined only for positive arguments. They also handle intervals on either side of the poles.
+</Misconception>
+
+## Mastery check
+
+Decompose an unfamiliar proper rational function with distinct linear factors, integrate each term, and combine the logarithms into a single expression.

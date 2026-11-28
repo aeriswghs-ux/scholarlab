@@ -1,0 +1,130 @@
+---
+title: "The Fundamental Theorem of Calculus and Accumulation Functions"
+course: ap-calculus-bc
+unit: "6"
+topics: ["6.4"]
+objectives:
+  - "Define an accumulation function and differentiate it."
+  - "Apply the first Fundamental Theorem of Calculus."
+  - "Use the chain rule with variable upper limits."
+prerequisites:
+  - "Definite integrals as limits of sums"
+  - "Chain rule"
+essentialQuestion: "What happens when you differentiate a function defined by an integral?"
+difficulty: core
+order: 51
+masteryCheck: "I can differentiate an accumulation function, including one with a variable or composite upper limit."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §5.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## Accumulation functions
+
+Fix a starting point $a$ and define
+
+$$
+F(x)=\int_a^x f(t)\,dt.
+$$
+
+$F(x)$ is the signed area accumulated from $a$ to $x$. It is a function of the upper limit, and it is exactly the kind of object that arises when a rate is integrated over a varying window.
+
+## The first Fundamental Theorem
+
+<Def term="Fundamental Theorem of Calculus, part 1">
+  If $f$ is continuous on an interval containing $a$ and $x$, then
+  $$\frac{d}{dx}\int_a^x f(t)\,dt=f(x).$$
+</Def>
+
+In words: differentiation undoes integration with a variable upper limit. The rate of accumulation at $x$ is the value of the integrand at $x$.
+
+## The chain-rule version
+
+If the upper limit is a function $u(x)$,
+
+$$
+\frac{d}{dx}\int_a^{u(x)}f(t)\,dt=f\bigl(u(x)\bigr)\,u'(x).
+$$
+
+For a variable lower limit, reverse the interval:
+
+$$
+\frac{d}{dx}\int_{v(x)}^a f(t)\,dt=-f\bigl(v(x)\bigr)\,v'(x).
+$$
+
+<Callout type="insight">
+The variable of integration is a dummy. Writing $t$ inside and $x$ in the limit keeps the two roles distinct; confusing them is the usual source of errors.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find $F'(x)$ for $\displaystyle F(x)=\int_2^{x^2}\sqrt{1+t^3}\,dt$.
+
+<Solution>
+
+The integrand is continuous, so the FTC applies with $u(x)=x^2$:
+
+$$
+F'(x)=\sqrt{1+(x^2)^3}\cdot\frac{d}{dx}(x^2)
+=\sqrt{1+x^6}\cdot 2x.
+$$
+
+The derivative is zero at $x=0$ because the upper limit has a stationary point there.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Differentiate $\displaystyle F(x)=\int_0^x e^{t^2}\,dt$.
+
+<Hint>Direct FTC.</Hint>
+
+<Answer>$F'(x)=e^{x^2}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Differentiate $\displaystyle G(x)=\int_x^5 \cos t\,dt$.
+
+<Hint>Reverse the limits first.</Hint>
+
+<Answer>$G(x)=-\int_5^x\cos t\,dt$, so $G'(x)=-\cos x$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If $\displaystyle H(x)=\int_1^{3x} f(t)\,dt$ and $f(3)=7$, find $H'(1)$.
+
+<Hint>Use the chain rule with $u=3x$.</Hint>
+
+<Answer>$H'(x)=f(3x)\cdot3$, so $H'(1)=3f(3)=21$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The derivative of an integral is always the integrand.">
+Only when the upper limit is $x$ itself and the lower limit is constant. Variable limits require the chain rule.
+</Misconception>
+
+<Misconception claim="The constant lower limit affects the derivative.">
+It shifts the accumulation function by a constant, which disappears on differentiation.
+</Misconception>
+
+<Misconception claim="FTC part 1 requires an antiderivative.">
+It requires only continuity of the integrand. The theorem constructs the antiderivative.
+</Misconception>
+
+## Mastery check
+
+Differentiate accumulation functions with constant, variable, and composite limits, and explain why the lower limit does not affect the derivative.

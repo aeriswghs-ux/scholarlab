@@ -1,0 +1,127 @@
+---
+title: "Integrating Functions Using Long Division"
+course: ap-calculus-bc
+unit: "6"
+topics: ["6.10"]
+objectives:
+  - "Rewrite an improper rational function by polynomial division."
+  - "Integrate the resulting polynomial plus proper remainder."
+  - "Recognize when division is preferable to substitution."
+prerequisites:
+  - "Polynomial long division"
+  - "Antiderivatives of powers and reciprocals"
+essentialQuestion: "What do we do when the numerator's degree is at least the denominator's?"
+difficulty: core
+order: 57
+masteryCheck: "I can divide an improper rational integrand into a polynomial and a proper remainder and integrate each part."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §3.5 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+A rational function is **improper** when the numerator's degree is at least the denominator's. Improper rational functions can be written as
+
+$$
+\frac{P(x)}{D(x)}=Q(x)+\frac{R(x)}{D(x)},
+$$
+
+where $Q$ is a polynomial and the remainder $R$ has lower degree than $D$. The polynomial part integrates immediately by the power rule; the proper remainder is handled by substitution or partial fractions.
+
+Long division is the standard way to perform the split when the denominator is not a monomial.
+
+## Monomial shortcuts
+
+When the denominator is a single term, divide term by term instead of using long division:
+
+$$
+\frac{x^3+2x^2-5}{x}=\ x^2+2x-\frac5x.
+$$
+
+This is faster and less error-prone.
+
+<Callout type="insight">
+Always check degrees before choosing a technique. An improper rational integrand is a signal to divide first; substitution or partial fractions applied immediately often leads to a dead end.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Evaluate $\displaystyle\int \frac{x^2+1}{x-1}\,dx$.
+
+<Solution>
+
+Divide $x^2+1$ by $x-1$:
+
+$$
+\frac{x^2+1}{x-1}=x+1+\frac{2}{x-1}.
+$$
+
+Verify by multiplying: $(x+1)(x-1)+2=x^2-1+2=x^2+1$.
+
+Integrate:
+
+$$
+\int\left(x+1+\frac{2}{x-1}\right)dx
+=\frac{x^2}{2}+x+2\ln|x-1|+C.
+$$
+
+The absolute value keeps the logarithm defined on both sides of the vertical asymptote at $x=1$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Rewrite $\dfrac{x^2+3x+5}{x+1}$ by division.
+
+<Hint>Divide $x^2+3x+5$ by $x+1$.</Hint>
+
+<Answer>$x+2+\dfrac{3}{x+1}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Evaluate $\displaystyle\int \frac{x^3}{x}\,dx$ for $x\neq0$.
+
+<Hint>Simplify first.</Hint>
+
+<Answer>$\int x^2\,dx=\frac{x^3}{3}+C$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Integrate $\displaystyle\int \frac{x^2}{x+2}\,dx$.
+
+<Hint>Divide first.</Hint>
+
+<Answer>$\frac{x^2}{x+2}=x-2+\frac{4}{x+2}$, so the integral is $\frac{x^2}{2}-2x+4\ln|x+2|+C$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="You can split a fraction term by term even when the denominator has several terms.">
+$\frac{a+b}{c+d}\neq\frac ac+\frac bd$. Only a common monomial denominator permits term-by-term division.
+</Misconception>
+
+<Misconception claim="Long division is only for numbers.">
+Polynomial long division is the same algorithm with powers of $x$ replacing place values.
+</Misconception>
+
+<Misconception claim="The remainder disappears after division.">
+It remains as a proper fraction; only the polynomial part integrates trivially.
+</Misconception>
+
+## Mastery check
+
+Identify an improper rational integrand, perform the division, integrate the polynomial and remainder, and verify the decomposition by multiplication.

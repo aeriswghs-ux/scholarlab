@@ -1,0 +1,138 @@
+---
+title: "Exponential Models with Differential Equations"
+course: ap-calculus-bc
+unit: "7"
+topics: ["7.8"]
+objectives:
+  - "Solve the differential equation dy/dt = ky."
+  - "Use doubling time and half-life to determine the rate constant."
+  - "Model exponential growth and decay in applied contexts."
+prerequisites:
+  - "Separation of variables"
+  - "Exponential and logarithmic functions"
+essentialQuestion: "Why does a constant proportional growth rate produce exponential behavior?"
+difficulty: core
+order: 69
+masteryCheck: "I can derive y = Ce^(kt), determine k from a doubling time or half-life, and answer a growth or decay question."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 7 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §4.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The model
+
+The equation
+
+$$
+\frac{dy}{dt}=ky
+$$
+
+says the rate of change is proportional to the current amount. Separating and integrating:
+
+$$
+\int\frac{dy}{y}=\int k\,dt
+\quad\Longrightarrow\quad
+\ln|y|=kt+C
+\quad\Longrightarrow\quad
+y=Ce^{kt}.
+$$
+
+The initial value is $y(0)=C$. If $k>0$ the quantity grows; if $k<0$ it decays.
+
+## Doubling time and half-life
+
+For growth, the doubling time $T_d$ satisfies $e^{kT_d}=2$, so
+
+$$
+T_d=\frac{\ln2}{k}.
+$$
+
+For decay, the half-life $T_{1/2}$ satisfies $e^{kT_{1/2}}=\frac12$, so
+
+$$
+T_{1/2}=\frac{\ln2}{-k}.
+$$
+
+Doubling time and half-life are independent of the initial amount. That scale-free property is the signature of exponential behavior.
+
+<Callout type="insight">
+A constant *absolute* growth rate gives linear growth. A constant *relative* growth rate gives exponential growth. The differential equation records which one is assumed.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A bacteria culture doubles every 3 hours. It starts with 200 cells. Find the population after 10 hours.
+
+<Solution>
+
+The doubling time gives
+
+$$
+k=\frac{\ln2}{3}\approx0.2310\ \text{per hour}.
+$$
+
+The model is $P(t)=200e^{kt}$. At $t=10$:
+
+$$
+P(10)=200e^{10\ln2/3}=200\cdot2^{10/3}\approx200(10.079)=2016.
+$$
+
+There are about 2016 cells after 10 hours.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A sample has half-life 5 years. Find $k$.
+
+<Hint>Use $e^{5k}=1/2$.</Hint>
+
+<Answer>$k=\dfrac{\ln(1/2)}{5}=-\dfrac{\ln2}{5}\approx-0.1386$ per year.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A population grows from 100 to 300 in 8 years. Find the annual growth constant.
+
+<Hint>$300=100e^{8k}$.</Hint>
+
+<Answer>$e^{8k}=3$, so $k=\dfrac{\ln3}{8}\approx0.1373$ per year.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does the model require $y>0$?
+
+<Hint>What happens in the separation step?</Hint>
+
+<Answer>Separation divides by $y$, and the logarithm requires a positive argument. The constant solution $y=0$ is a separate equilibrium.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Doubling time depends on the starting population.">
+It does not. Exponential growth has a constant doubling time regardless of scale.
+</Misconception>
+
+<Misconception claim="k is the doubling time.">
+$k$ is a rate constant with units of inverse time. Doubling time is $\ln2/k$.
+</Misconception>
+
+<Misconception claim="Any quantity that increases is exponential.">
+Exponential growth requires a rate proportional to the amount. Linear and logistic growth have different equations and different behavior.
+</Misconception>
+
+## Mastery check
+
+Derive the exponential solution, determine $k$ from a stated doubling time or half-life, and use the model to predict a future value with units.

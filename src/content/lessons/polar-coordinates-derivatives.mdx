@@ -1,0 +1,134 @@
+---
+title: "Defining Polar Coordinates and Differentiating in Polar Form"
+course: ap-calculus-bc
+unit: "9"
+topics: ["9.7"]
+objectives:
+  - "Convert between polar and rectangular coordinates."
+  - "Find the slope of a polar curve."
+  - "Identify points where a polar curve has horizontal or vertical tangents."
+prerequisites:
+  - "Parametric derivatives"
+  - "Trigonometric identities"
+essentialQuestion: "How do we differentiate a curve described by a radius that depends on an angle?"
+difficulty: advanced
+order: 88
+masteryCheck: "I can convert a polar equation to parametric form, compute its slope, and locate horizontal and vertical tangents."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §7.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## Polar coordinates
+
+A point is described by a distance $r$ from the origin and an angle $\theta$ from the positive $x$-axis:
+
+$$
+x=r\cos\theta, \qquad y=r\sin\theta.
+$$
+
+A polar curve gives $r$ as a function of $\theta$. Substituting produces parametric equations with parameter $\theta$:
+
+$$
+x(\theta)=r(\theta)\cos\theta, \qquad y(\theta)=r(\theta)\sin\theta.
+$$
+
+## The slope
+
+Using the parametric formula,
+
+$$
+\frac{dy}{dx}=\frac{dy/d\theta}{dx/d\theta}.
+$$
+
+Differentiate with the product rule:
+
+$$
+\frac{dx}{d\theta}=r'\cos\theta-r\sin\theta,
+$$
+
+$$
+\frac{dy}{d\theta}=r'\sin\theta+r\cos\theta.
+$$
+
+Horizontal tangents occur when $\frac{dy}{d\theta}=0$ and $\frac{dx}{d\theta}\neq0$; vertical tangents when $\frac{dx}{d\theta}=0$ and $\frac{dy}{d\theta}\neq0$.
+
+<Callout type="insight">
+Polar curves can pass through the same point at several angles. When finding tangents at the pole, check whether $r(\theta)=0$ and analyze the limiting slope rather than substituting blindly.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the slope of the circle $r=2\cos\theta$ at $\theta=\pi/4$.
+
+<Solution>
+
+Here $r'=-2\sin\theta$. Then
+
+$$
+\frac{dx}{d\theta}=-2\sin\theta\cos\theta-2\cos\theta\sin\theta=-4\sin\theta\cos\theta,
+$$
+
+$$
+\frac{dy}{d\theta}=-2\sin^2\theta+2\cos^2\theta=2\cos2\theta.
+$$
+
+At $\theta=\pi/4$: $\frac{dx}{d\theta}=-2$ and $\frac{dy}{d\theta}=0$. The slope is $0$, so the tangent is horizontal. The point is $(x,y)=(1,1)$ on the circle centered at $(1,0)$ with radius 1; the top of the circle indeed has a horizontal tangent.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Convert $r=3$ to rectangular form.
+
+<Hint>Square both sides.</Hint>
+
+<Answer>$x^2+y^2=9$, a circle of radius 3.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+For $r=\theta$, write $x$ and $y$ in terms of $\theta$.
+
+<Hint>Use the conversion formulas.</Hint>
+
+<Answer>$x=\theta\cos\theta$ and $y=\theta\sin\theta$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What condition signals a vertical tangent for a polar curve?
+
+<Hint>Use the parametric derivative.</Hint>
+
+<Answer>$\frac{dx}{d\theta}=0$ while $\frac{dy}{d\theta}\neq0$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="dy/dx equals dr/dθ.">
+The slope involves both $r$ and $r'$ through the parametric formulas. The radial rate alone is not the tangent slope.
+</Misconception>
+
+<Misconception claim="A polar curve is a function of x.">
+It may fail the vertical-line test and can loop. Polar curves are handled parametrically.
+</Misconception>
+
+<Misconception claim="r must be positive.">
+Negative $r$ is allowed and places the point in the opposite direction. The conversion formulas still hold.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar polar curve, convert to parametric form, compute the slope at a given angle, and identify horizontal and vertical tangents.

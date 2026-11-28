@@ -1,0 +1,112 @@
+---
+title: "Connecting a Function, Its First Derivative, and Its Second Derivative"
+course: ap-calculus-bc
+unit: "5"
+topics: ["5.9"]
+objectives:
+  - "Translate information between a function and its first two derivatives."
+  - "Reason about extrema, monotonicity, and concavity from any one representation."
+  - "Avoid confusing the value, slope, and curvature of a graph."
+prerequisites:
+  - "First and second derivative tests"
+  - "Graph sketching"
+essentialQuestion: "How do value, slope, and curvature each tell a different part of a function's story?"
+difficulty: core
+order: 44
+masteryCheck: "I can move between f, f', and f'' and state what each one says about the others at a given point."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §4.5 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## Three layers of information
+
+At a point $x=a$:
+
+- $f(a)$ — the **value**: where the graph is.
+- $f'(a)$ — the **slope**: which way and how steeply it moves.
+- $f''(a)$ — the **curvature**: how the slope is changing, hence concavity.
+
+Each layer answers a different question. A statement about one does not determine the others.
+
+## Reading across representations
+
+| Feature of $f$ | $f'$ | $f''$ |
+|---|---|---|
+| increasing | positive | — |
+| decreasing | negative | — |
+| local max | zero, $+\to-$ | negative |
+| local min | zero, $-\to+$ | positive |
+| concave up | increasing | positive |
+| concave down | decreasing | negative |
+| inflection | extremum of $f'$ | zero with sign change |
+
+The dash means "no conclusion." An increasing function can be concave up or down.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** The graph of $f'$ is positive and decreasing on $(1,4)$, crosses zero at $4$, and is negative on $(4,6)$. Describe $f$ on $(1,6)$.
+
+<Solution>
+
+$f'>0$ on $(1,4)$ means $f$ is increasing there; $f'<0$ on $(4,6)$ means $f$ is decreasing. At $x=4$, $f'$ changes from positive to negative, so $f$ has a local maximum.
+
+Because $f'$ is decreasing on $(1,4)$, $f''<0$ there, so $f$ is concave down. If $f'$ continues decreasing through $4$, concavity remains down on the whole interval. The graph rises to a peak at $x=4$ and then falls, bending downward throughout.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+If $f''(2)<0$ and $f'(2)=0$, what is at $x=2$?
+
+<Hint>Concave down at a critical point.</Hint>
+
+<Answer>A local maximum.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If $f$ is concave up on an interval, what is $f'$ doing there?
+
+<Hint>Concavity is about the derivative's slope.</Hint>
+
+<Answer>$f'$ is increasing on that interval.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Can $f$ be positive while $f'$ is negative?
+
+<Hint>Value and slope are independent.</Hint>
+
+<Answer>Yes. A function above the axis can be decreasing, for example $f(x)=e^{-x}$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="If f' is positive, f is positive.">
+The sign of the derivative concerns direction of change, not the sign of the function value.
+</Misconception>
+
+<Misconception claim="A zero of f' tells you the value of f.">
+It locates a possible turning point. The height at that point is $f(c)$, which the derivative does not supply.
+</Misconception>
+
+<Misconception claim="Concave up means f' is positive.">
+Concave up means $f'$ is *increasing*, which can happen while $f'$ is still negative.
+</Misconception>
+
+## Mastery check
+
+Given a graph of $f'$, describe the monotonicity, extrema, and concavity of $f$, and sketch a plausible $f$ consistent with all of it.

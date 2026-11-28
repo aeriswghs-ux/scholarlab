@@ -1,0 +1,122 @@
+---
+title: "Volume with Disc Method: Revolving Around the x- or y-Axis"
+course: ap-calculus-bc
+unit: "8"
+topics: ["8.9"]
+objectives:
+  - "Set up a disc-method volume integral for a region revolved about an axis."
+  - "Identify the radius as a distance from the axis of revolution."
+  - "Evaluate volumes of revolution about the x-axis and y-axis."
+prerequisites:
+  - "Volumes by cross sections"
+  - "Area between curves"
+essentialQuestion: "What shape does a thin rectangle sweep out when revolved around an axis?"
+difficulty: core
+order: 78
+masteryCheck: "I can choose the correct radius and differential for a region revolved about a coordinate axis and compute the volume."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 8 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §6.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+Revolving a region about an axis sweeps out a solid. A thin slice perpendicular to the axis becomes a **disc**: a circle of radius equal to the distance from the curve to the axis, with thickness $dx$ or $dy$.
+
+For revolution about the $x$-axis, vertical slices of height $f(x)$ become discs of radius $f(x)$:
+
+$$
+V=\pi\int_a^b\bigl[f(x)\bigr]^2\,dx.
+$$
+
+For revolution about the $y$-axis, horizontal slices of length $x=g(y)$ become discs of radius $g(y)$:
+
+$$
+V=\pi\int_c^d\bigl[g(y)\bigr]^2\,dy.
+$$
+
+## Choosing the differential
+
+The differential matches the axis of revolution:
+
+- revolve about a **horizontal** axis: slices are vertical, integrate with $dx$;
+- revolve about a **vertical** axis: slices are horizontal, integrate with $dy$.
+
+The radius is always measured perpendicular to the axis.
+
+<Callout type="insight">
+Square the radius before integrating. Writing $\int f(x)\,dx$ and then squaring the result gives a completely different, wrong answer. The square belongs inside the integral.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** The region under $y=\sqrt{x}$ from $x=0$ to $x=4$ is revolved about the x-axis. Find the volume.
+
+<Solution>
+
+The radius is $r(x)=\sqrt{x}$, so
+
+$$
+V=\pi\int_0^4(\sqrt{x})^2\,dx
+=\pi\int_0^4 x\,dx
+=\pi\left[\frac{x^2}{2}\right]_0^4
+=8\pi.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Revolve $y=x$ on $[0,2]$ about the x-axis. Find the volume.
+
+<Hint>Radius is $x$.</Hint>
+
+<Answer>$V=\pi\int_0^2x^2\,dx=\frac{8\pi}{3}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+For revolution about the y-axis, what is the radius if the right boundary is $x=y^2$?
+
+<Hint>Radius is horizontal distance.</Hint>
+
+<Answer>$r(y)=y^2$, giving $V=\pi\int y^4\,dy$ over the relevant $y$-interval.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is the disc method a special case of cross-sectional volume?
+
+<Hint>What is the cross-sectional area?</Hint>
+
+<Answer>Each cross section is a circle of area $\pi r^2$, so $A(x)=\pi[f(x)]^2$ and $V=\int A(x)\,dx$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The radius is the function value regardless of the axis.">
+The radius is the perpendicular distance from the curve to the axis. For a shifted axis, it is a difference.
+</Misconception>
+
+<Misconception claim="You integrate the radius, then square.">
+The square is part of the integrand: $\int \pi r^2\,dx$, not $\left(\int r\,dx\right)^2$.
+</Misconception>
+
+<Misconception claim="The differential is always dx.">
+It matches the axis of revolution and the orientation of the slices.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar region and axis, identify slices, write the radius, and compute the disc-method volume.

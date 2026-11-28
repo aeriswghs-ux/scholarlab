@@ -1,0 +1,119 @@
+---
+title: "Euler's Method"
+course: ap-calculus-bc
+unit: "7"
+topics: ["7.5"]
+objectives:
+  - "Use Euler's method to approximate a solution numerically."
+  - "Perform several steps with a given step size."
+  - "Explain how step size affects the approximation."
+prerequisites:
+  - "Slope fields"
+  - "Local linear approximation"
+essentialQuestion: "How can repeated tangent-line steps approximate a curve?"
+difficulty: core
+order: 66
+masteryCheck: "I can carry out Euler's method for several steps and explain the direction of its error for a convex solution."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 7 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §4.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The idea
+
+Euler's method walks along a solution using tangent lines. Start at a known point $(x_0,y_0)$. The differential equation gives the slope there. Take a small step of width $h$ along that tangent, land at a new point, recompute the slope, and repeat.
+
+The update rule is
+
+$$
+x_{n+1}=x_n+h, \qquad
+y_{n+1}=y_n+h\,f(x_n,y_n).
+$$
+
+Each step is a local linear approximation. Many small steps trace an approximate solution curve.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Use Euler's method with $h=0.5$ to approximate $y(1)$ for $\dfrac{dy}{dx}=x+y$ with $y(0)=1$.
+
+<Solution>
+
+Step 1: at $(0,1)$, slope $=0+1=1$. Then
+
+$$
+y_1=1+0.5(1)=1.5, \qquad x_1=0.5.
+$$
+
+Step 2: at $(0.5,1.5)$, slope $=0.5+1.5=2$. Then
+
+$$
+y_2=1.5+0.5(2)=2.5, \qquad x_2=1.
+$$
+
+So $y(1)\approx2.5$. The exact solution is $y=2e^x-x-1$, giving $y(1)\approx2.4366$. The Euler estimate is about $0.06$ too high. Error signs can change as steps accumulate: the first step undershot the true value, which then made the second step's slope larger than the true slope along that interval. This is why Euler's method is judged by its overall convergence as $h\to0$, not by a single step's sign.
+
+</Solution>
+
+</WorkedExample>
+
+## Step size and error
+
+Smaller $h$ generally improves accuracy but requires more steps. Euler's method is first-order: halving the step size roughly halves the error. It is simple and transparent, but not competitive with modern numerical solvers for precision work.
+
+<Callout type="insight">
+Euler's method is the numerical version of a slope field: instead of drawing many short segments, you follow one segment at a time and record the endpoints.
+</Callout>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+For $\dfrac{dy}{dx}=2x$ with $y(0)=1$ and $h=1$, estimate $y(2)$.
+
+<Hint>Two steps.</Hint>
+
+<Answer>At $(0,1)$, slope $0$, so $y_1=1$. At $(1,1)$, slope $2$, so $y_2=1+2=3$. Estimate $3$; the exact value is $5$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+For $\dfrac{dy}{dx}=y$ with $y(0)=1$ and $h=0.1$, what is $y_1$?
+
+<Hint>Slope equals the current value.</Hint>
+
+<Answer>$y_1=1+0.1(1)=1.1$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a smaller step size usually improve the approximation?
+
+<Hint>Think about how often the slope is updated.</Hint>
+
+<Answer>The tangent is recomputed more often, so the polygonal path tracks the changing slope more closely.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Euler's method gives the exact solution.">
+It gives a numerical approximation. The error accumulates over steps and depends on step size and curvature.
+</Misconception>
+
+<Misconception claim="You update y before computing the slope.">
+The slope is computed at the current point, then used to update $y$. Reversing the order changes the method.
+</Misconception>
+
+<Misconception claim="A large step size is always less accurate in a predictable direction.">
+Accuracy generally worsens, but the sign of the error depends on concavity and the slope's behavior along the step.
+</Misconception>
+
+## Mastery check
+
+Perform Euler's method for three steps on an unfamiliar equation, tabulate each point, and explain how halving the step size would change the approximation.

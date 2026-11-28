@@ -1,0 +1,108 @@
+---
+title: "The Intermediate Value Theorem"
+course: ap-calculus-bc
+unit: "1"
+topics: ["1.16"]
+objectives:
+  - "State the hypotheses and conclusion of the Intermediate Value Theorem."
+  - "Use the theorem to prove that an equation has a solution."
+  - "Explain why continuity is essential to the conclusion."
+prerequisites:
+  - "Continuity on a closed interval"
+  - "Function evaluation"
+essentialQuestion: "If a continuous function starts below a value and ends above it, must it pass through that value?"
+difficulty: core
+order: 16
+masteryCheck: "I can set up an IVT argument for an unfamiliar equation, verify both hypotheses, and state the guaranteed solution interval."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §2.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The statement
+
+<Def term="Intermediate Value Theorem">
+  If $f$ is continuous on the closed interval $[a,b]$ and $N$ is any number between $f(a)$ and $f(b)$, then there exists at least one $c$ in $(a,b)$ with $f(c)=N$.
+</Def>
+
+In words: a continuous function cannot get from one height to another without passing through every intermediate height. The theorem is an **existence** result. It guarantees that a solution exists; it does not locate it, and it does not claim uniqueness.
+
+## Setting up a root argument
+
+To show that an equation $f(x)=0$ has a solution on $[a,b]$:
+
+1. Verify $f$ is continuous on $[a,b]$ — usually because it is a polynomial or a sum of familiar continuous functions.
+2. Evaluate $f(a)$ and $f(b)$ and show they have opposite signs.
+3. Conclude that $0$ lies between them, so some $c$ in $(a,b)$ satisfies $f(c)=0$.
+
+<Callout type="insight">
+IVT needs the *closed* interval for the endpoints and continuity on the whole interval. A single jump can skip over the target value entirely.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Show that $x^3+x-3=0$ has a solution between $1$ and $2$.
+
+<Solution>
+
+Let $f(x)=x^3+x-3$. It is a polynomial, hence continuous on $[1,2]$.
+
+$$
+f(1)=1+1-3=-1<0, \qquad f(2)=8+2-3=7>0.
+$$
+
+Since $0$ lies between $-1$ and $7$, the Intermediate Value Theorem guarantees a $c\in(1,2)$ with $f(c)=0$. The theorem does not tell us the value of $c$, only that one exists.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Does $g(x)=\frac{1}{x}$ on $[-1,1]$ satisfy the IVT hypotheses? Why or why not?
+
+<Hint>Where is $g$ undefined?</Hint>
+
+<Answer>No. $g$ is not continuous on $[-1,1]$ because it is undefined at $0$. Indeed $g(-1)=-1$ and $g(1)=1$, yet $g$ never equals $0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Use IVT to argue that $f(x)=\cos x-x$ has a root in $(0,1)$.
+
+<Hint>Evaluate at the endpoints and note continuity.</Hint>
+
+<Answer>$f$ is continuous, $f(0)=1>0$, and $f(1)=\cos1-1<0$, so a root exists in $(0,1)$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does IVT guarantee exactly one root? Explain.
+
+<Hint>Consider a function that crosses zero several times.</Hint>
+
+<Answer>No. IVT guarantees at least one. Uniqueness needs an additional argument, such as monotonicity.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="IVT finds the exact value of c.">
+It proves existence only. Numerical methods such as bisection use IVT repeatedly to approximate $c$.
+</Misconception>
+
+<Misconception claim="The conclusion holds without continuity.">
+Continuity is the hypothesis doing all the work. A step function can jump over the intermediate value.
+</Misconception>
+
+## Mastery check
+
+Given an unfamiliar equation, verify continuity on a stated interval, evaluate the endpoints, invoke IVT correctly, and explain what the theorem does and does not guarantee.

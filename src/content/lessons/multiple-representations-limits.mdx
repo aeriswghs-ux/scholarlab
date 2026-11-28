@@ -1,0 +1,99 @@
+---
+title: "Connecting Multiple Representations of Limits"
+course: ap-calculus-bc
+unit: "1"
+topics: ["1.9"]
+objectives:
+  - "Reconcile limit information given graphically, numerically, and analytically."
+  - "Detect inconsistencies between representations."
+  - "Use one representation to justify a conclusion suggested by another."
+prerequisites:
+  - "Graphical and tabular limit estimation"
+  - "Limit laws and algebraic manipulation"
+essentialQuestion: "When a graph, a table, and a formula disagree, which one should you trust?"
+difficulty: core
+order: 9
+masteryCheck: "I can cross-check a limit across a graph, a table, and a formula, and explain any apparent disagreement."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §2.2–2.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+A limit is one fact that can be reported in three languages:
+
+- **Graphically** — the height a curve approaches.
+- **Numerically** — the trend in a table of values.
+- **Analytically** — the value produced by algebra and limit laws.
+
+Each representation reveals something the others can hide. A graph shows the shape but has finite resolution. A table gives precise-looking numbers but only at sampled inputs. A formula is exact but can obscure behavior near a singularity. Confidence comes from agreement.
+
+## A worked reconciliation
+
+<WorkedExample>
+
+**Problem.** A graph of $f$ appears to pass through $(1,3)$, a table near $x=1$ lists values approaching $3$, and $f(x)=\dfrac{x^2+x-2}{x-1}$ for $x\neq1$. Are these consistent?
+
+<Solution>
+
+Factor the formula:
+
+$$
+\frac{x^2+x-2}{x-1} = \frac{(x-1)(x+2)}{x-1} = x+2 \quad (x\neq1).
+$$
+
+As $x\to1$, $x+2\to3$. The table's trend and the graph's hole at height $3$ agree with the algebra. All three representations describe the same limit, $\lim_{x\to1}f(x)=3$, even if $f(1)$ is undefined or defined elsewhere.
+
+</Solution>
+
+</WorkedExample>
+
+## When representations disagree
+
+Disagreement usually means one representation is incomplete:
+
+- A graph drawn with a coarse scale can make a jump look like a continuous steep rise.
+- A table may sample only one side of the point.
+- A formula may be entered incorrectly, or use degrees where radians are required.
+
+The analytic result, derived with valid laws, settles the question. Representations are evidence; the derivation is the verdict.
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A table shows $f$ approaching $2$ from the left and $5$ from the right at $x=0$. A graph shows a jump. What is the two-sided limit?
+
+<Hint>Two representations now agree on the disagreement.</Hint>
+
+<Answer>The two-sided limit does not exist; the one-sided limits are $2$ and $5$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A graph seems to show $f(0)=1$, but the formula is $f(x)=\frac{\sin x}{x}$ with $f(0)$ undefined. What is the limit at $0$?
+
+<Hint>Use the special trig limit.</Hint>
+
+<Answer>The limit is $1$. The graph's filled appearance near $0$ reflects the limiting height, not a defined value.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="If the graph looks continuous, the formula must be continuous.">
+Resolution hides holes. A graph is a drawing; the formula and limit laws decide existence and values.
+</Misconception>
+
+<Misconception claim="A table that approaches a value proves the limit.">
+Tables sample finitely many points. They suggest a limit; algebra or a theorem proves it.
+</Misconception>
+
+## Mastery check
+
+Given a function in two representations with one deliberate inconsistency, identify the inconsistency, resolve it analytically, and state the correct limit with justification.

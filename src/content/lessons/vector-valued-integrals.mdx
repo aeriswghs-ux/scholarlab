@@ -1,0 +1,141 @@
+---
+title: "Integrating Vector-Valued Functions"
+course: ap-calculus-bc
+unit: "9"
+topics: ["9.5"]
+objectives:
+  - "Integrate vector-valued functions componentwise."
+  - "Use initial conditions to find a position vector from a velocity vector."
+  - "Compute displacement vectors using definite integrals."
+prerequisites:
+  - "Vector-valued derivatives"
+  - "Antiderivatives and definite integrals"
+essentialQuestion: "How does integrating a velocity vector reconstruct the path of a particle?"
+difficulty: core
+order: 86
+masteryCheck: "I can integrate a vector-valued rate and apply an initial position to recover the position vector."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 3, §3.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-3"
+---
+
+## The idea
+
+Integration of vector-valued functions is also componentwise:
+
+$$
+\int \vec r(t)\,dt=\left\langle\int x(t)\,dt,\ \int y(t)\,dt\right\rangle.
+$$
+
+Each component carries its own constant of integration, collected into a constant vector $\vec C$.
+
+For a velocity vector $\vec v(t)$, the position is
+
+$$
+\vec r(t)=\vec r(0)+\int_0^t \vec v(\tau)\,d\tau.
+$$
+
+Displacement over $[a,b]$ is the definite integral
+
+$$
+\vec r(b)-\vec r(a)=\int_a^b \vec v(t)\,dt.
+$$
+
+## Procedure
+
+1. Integrate each component.
+2. Include a constant vector.
+3. Apply the initial position componentwise.
+4. For displacement, use a definite integral and skip the constant.
+
+<Callout type="insight">
+The two constants are independent. An initial position gives one number for $x$ and one for $y$; do not assume the same constant applies to both.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A particle has velocity $\vec v(t)=\langle 2t,\,6t^2\rangle$ and initial position $\vec r(0)=\langle1,-2\rangle$. Find $\vec r(t)$.
+
+<Solution>
+
+Integrate componentwise:
+
+$$
+\int 2t\,dt=t^2+C_1, \qquad \int 6t^2\,dt=2t^3+C_2.
+$$
+
+So
+
+$$
+\vec r(t)=\langle t^2+C_1,\ 2t^3+C_2\rangle.
+$$
+
+Apply the initial condition:
+
+$$
+\langle C_1,\,C_2\rangle=\langle1,-2\rangle.
+$$
+
+Therefore
+
+$$
+\vec r(t)=\langle t^2+1,\ 2t^3-2\rangle.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Integrate $\vec v(t)=\langle 3,\,4t\rangle$.
+
+<Hint>Each component separately.</Hint>
+
+<Answer>$\langle 3t+C_1,\ 2t^2+C_2\rangle$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Find the displacement from $t=0$ to $t=2$ for $\vec v(t)=\langle 1,\,2t\rangle$.
+
+<Hint>Use a definite integral.</Hint>
+
+<Answer>$\langle 2,\,4\rangle$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If $\vec r(0)=\langle0,0\rangle$ and $\vec v(t)=\langle\cos t,\sin t\rangle$, find $\vec r(t)$.
+
+<Hint>Integrate and apply the initial position.</Hint>
+
+<Answer>$\vec r(t)=\langle\sin t,\,1-\cos t\rangle$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="There is only one constant of integration.">
+Each component has its own constant. They form a constant vector determined by the initial position.
+</Misconception>
+
+<Misconception claim="The integral of velocity gives speed.">
+It gives displacement, a vector. Speed is a scalar computed from the velocity's magnitude.
+</Misconception>
+
+<Misconception claim="Initial velocity determines position uniquely.">
+Velocity determines position up to the initial position. Both pieces of data are needed.
+</Misconception>
+
+## Mastery check
+
+Integrate an unfamiliar velocity vector, apply an initial position, and verify by differentiating the result.

@@ -1,0 +1,128 @@
+---
+title: "Volumes with Cross Sections: Squares and Rectangles"
+course: ap-calculus-bc
+unit: "8"
+topics: ["8.7"]
+objectives:
+  - "Set up a volume integral from known cross-sectional areas."
+  - "Compute side lengths from the distance between bounding curves."
+  - "Evaluate volumes for square and rectangular cross sections."
+prerequisites:
+  - "Area between curves"
+  - "Definite integrals"
+essentialQuestion: "How does integrating cross-sectional area build a three-dimensional volume?"
+difficulty: core
+order: 76
+masteryCheck: "I can express a cross-sectional area in terms of x and integrate it to find the volume of an unfamiliar solid."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 8 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §6.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+If a solid has cross sections perpendicular to the $x$-axis with area $A(x)$, then slicing the solid into thin slabs of thickness $dx$ gives
+
+$$
+V=\int_a^b A(x)\,dx.
+$$
+
+Each slab is approximately a prism of base area $A(x)$ and thickness $dx$. The integral sums the slab volumes.
+
+## Building A(x)
+
+The base region lies in the $xy$-plane. A cross section perpendicular to the $x$-axis has one side whose length is the vertical distance between the base curves:
+
+$$
+s(x)=\text{top}(x)-\text{bottom}(x).
+$$
+
+Then:
+
+- **square** cross section: $A(x)=s(x)^2$;
+- **rectangle** with height twice the base: $A(x)=2s(x)^2$;
+- a rectangle with fixed height $h$: $A(x)=h\,s(x)$.
+
+<Callout type="insight">
+The hardest part is almost never the integral; it is translating the geometry into $A(x)$. Draw one representative cross section and label its dimensions in terms of the base curves before integrating.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** The base of a solid is the region between $y=x$ and $y=x^2$ on $[0,1]$. Cross sections perpendicular to the $x$-axis are squares. Find the volume.
+
+<Solution>
+
+The side length is the vertical gap:
+
+$$
+s(x)=x-x^2.
+$$
+
+The cross-sectional area is $A(x)=(x-x^2)^2=x^2-2x^3+x^4$. Then
+
+$$
+V=\int_0^1(x^2-2x^3+x^4)\,dx
+=\left[\frac{x^3}{3}-\frac{x^4}{2}+\frac{x^5}{5}\right]_0^1
+=\frac13-\frac12+\frac15.
+$$
+
+Common denominator 30:
+
+$$
+V=\frac{10}{30}-\frac{15}{30}+\frac{6}{30}=\frac{1}{30}.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+The base is bounded by $y=\sqrt{x}$ and the x-axis on $[0,4]$. Cross sections perpendicular to the x-axis are squares. Set up the volume integral.
+
+<Hint>The side length is $\sqrt{x}$.</Hint>
+
+<Answer>$V=\int_0^4(\sqrt{x})^2\,dx=\int_0^4 x\,dx=8$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If the cross sections are rectangles of height 3 with base equal to the gap $s(x)$, what is $A(x)$?
+
+<Hint>Area of a rectangle.</Hint>
+
+<Answer>$A(x)=3s(x)$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does the volume integral use $dx$ rather than the gap itself?
+
+<Hint>What does the thickness of a slab represent?</Hint>
+
+<Answer>$dx$ is the slab thickness along the axis of slicing. The gap determines the cross-sectional dimensions, not the thickness.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The cross-sectional area is the gap between the curves.">
+The gap is a length. The area is that length squared (or multiplied by a height), depending on the shape.
+</Misconception>
+
+<Misconception claim="The volume is the integral of the top curve minus the bottom curve.">
+That integral gives the base area, not the volume. The cross-sectional area must be integrated.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar base region and square or rectangular cross sections, write $s(x)$, form $A(x)$, and evaluate the volume integral.

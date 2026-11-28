@@ -1,0 +1,134 @@
+---
+title: "Evaluating Improper Integrals"
+course: ap-calculus-bc
+unit: "6"
+topics: ["6.13"]
+objectives:
+  - "Recognize improper integrals with infinite limits or unbounded integrands."
+  - "Evaluate improper integrals using limits."
+  - "Determine whether an improper integral converges or diverges."
+prerequisites:
+  - "Definite integrals and the FTC"
+  - "Limits at infinity"
+essentialQuestion: "What does it mean for an infinite region to have a finite area?"
+difficulty: advanced
+order: 60
+masteryCheck: "I can set up an improper integral as a limit, evaluate it, and state whether it converges or diverges."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §3.7 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## Two kinds of improper integral
+
+1. **Infinite limit of integration** — for example $\int_1^\infty \frac{1}{x^2}\,dx$.
+2. **Unbounded integrand** — the function blows up at a point in or at the edge of the interval, as with $\int_0^1 \frac{1}{\sqrt{x}}\,dx$.
+
+Both are defined by limits:
+
+$$
+\int_a^\infty f(x)\,dx=\lim_{b\to\infty}\int_a^b f(x)\,dx,
+$$
+
+$$
+\int_a^b f(x)\,dx=\lim_{c\to b^-}\int_a^c f(x)\,dx
+$$
+
+when the singularity is at $b$.
+
+If the limit is a finite number, the integral **converges**; otherwise it **diverges**.
+
+## A benchmark pair
+
+$$
+\int_1^\infty \frac{1}{x^2}\,dx
+=\lim_{b\to\infty}\left[-\frac1x\right]_1^b
+=\lim_{b\to\infty}\left(1-\frac1b\right)=1,
+$$
+
+so the tail converges. But
+
+$$
+\int_1^\infty \frac1x\,dx
+=\lim_{b\to\infty}\ln b=\infty,
+$$
+
+so the harmonic tail diverges. Shrinking the integrand is not enough; the rate of decay matters.
+
+<Callout type="insight">
+An improper integral is not a new operation. It is a definite integral followed by a limit, and every convergence question is a limit question.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Evaluate $\displaystyle\int_0^1 \frac{1}{\sqrt{x}}\,dx$.
+
+<Solution>
+
+The integrand is unbounded at $0$, so use a right-hand limit:
+
+$$
+\int_0^1 x^{-1/2}\,dx
+=\lim_{c\to0^+}\Bigl[2\sqrt{x}\Bigr]_c^1
+=\lim_{c\to0^+}\left(2-2\sqrt{c}\right)=2.
+$$
+
+The region is unbounded in height but has finite area 2. The integral converges.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Evaluate $\displaystyle\int_1^\infty \frac{1}{x^3}\,dx$.
+
+<Hint>Integrate and take a limit.</Hint>
+
+<Answer>$\lim_{b\to\infty}\left[-\frac{1}{2x^2}\right]_1^b=\frac12$, so it converges.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does $\displaystyle\int_0^1 \frac1x\,dx$ converge?
+
+<Hint>Integrate to a logarithm.</Hint>
+
+<Answer>No. $\lim_{c\to0^+}(\ln1-\ln c)=+\infty$, so the integral diverges.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If an integrand is unbounded at an interior point $c$, how do you set up the integral?
+
+<Hint>Split at the singularity.</Hint>
+
+<Answer>Split into $\int_a^c$ and $\int_c^b$, each as a one-sided limit, and require both to converge.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="An infinite region always has infinite area.">
+Some infinite regions have finite area, as $\int_1^\infty x^{-2}\,dx$ shows. Convergence depends on how fast the integrand decays.
+</Misconception>
+
+<Misconception claim="You can apply the FTC directly across a singularity.">
+The FTC requires continuity on the closed interval. Across an infinite discontinuity, you must use a limit.
+</Misconception>
+
+<Misconception claim="If the integrand tends to zero, the integral converges.">
+$\frac1x\to0$ but its tail diverges. The decay rate, not the limit alone, decides convergence.
+</Misconception>
+
+## Mastery check
+
+Identify the type of impropriety, rewrite the integral as a limit, evaluate it, and state convergence or divergence with justification.

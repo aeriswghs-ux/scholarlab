@@ -1,0 +1,125 @@
+---
+title: "Finding Taylor or Maclaurin Series for a Function"
+course: ap-calculus-bc
+unit: "10"
+topics: ["10.14"]
+objectives:
+  - "Write the Taylor series of a function from its derivatives."
+  - "Recall the standard Maclaurin series for common functions."
+  - "Determine the interval where a Taylor series represents its function."
+prerequisites:
+  - "Taylor polynomials"
+  - "Power series and intervals of convergence"
+essentialQuestion: "When does the infinite Taylor series equal the original function rather than just approximating it?"
+difficulty: advanced
+order: 104
+masteryCheck: "I can produce a Taylor or Maclaurin series for an unfamiliar function and state its interval of convergence."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 10 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §6.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The series
+
+The Taylor series of $f$ centered at $a$ is the limit of its Taylor polynomials:
+
+$$
+\sum_{n=0}^{\infty}\frac{f^{(n)}(a)}{n!}(x-a)^n.
+$$
+
+When $a=0$, it is called the Maclaurin series. The series represents $f$ on the interior of its interval of convergence, provided the remainder tends to zero.
+
+## Standard series to know
+
+$$
+e^x=\sum_{n=0}^{\infty}\frac{x^n}{n!}, \qquad (-\infty,\infty),
+$$
+
+$$
+\sin x=\sum_{n=1}^{\infty}\frac{(-1)^{n-1}x^{2n-1}}{(2n-1)!}, \qquad (-\infty,\infty),
+$$
+
+$$
+\cos x=\sum_{n=0}^{\infty}\frac{(-1)^n x^{2n}}{(2n)!}, \qquad (-\infty,\infty),
+$$
+
+$$
+\frac{1}{1-x}=\sum_{n=0}^{\infty}x^n, \qquad |x|<1,
+$$
+
+$$
+\ln(1+x)=\sum_{n=1}^{\infty}\frac{(-1)^{n-1}x^n}{n}, \qquad -1<x\le1.
+$$
+
+<Callout type="insight">
+Most exam series are built from these five by substitution, multiplication, differentiation, or integration. Deriving a new series from a known one is usually faster and less error-prone than computing many derivatives.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the Maclaurin series for $f(x)=e^{-x^2}$ and its interval of convergence.
+
+<Solution>
+
+Start with $e^u=\sum u^n/n!$ and substitute $u=-x^2$:
+
+$$
+e^{-x^2}=\sum_{n=0}^{\infty}\frac{(-x^2)^n}{n!}
+=\sum_{n=0}^{\infty}\frac{(-1)^n x^{2n}}{n!}.
+$$
+
+Because the exponential series converges for all $u$, this series converges for all real $x$. The interval is $(-\infty,\infty)$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Write the Maclaurin series for $\cos x$ through the $x^4$ term.
+
+<Hint>Cosine is even; only even powers appear.</Hint>
+
+<Answer>$1-\frac{x^2}{2!}+\frac{x^4}{4!}-\cdots$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Find the Maclaurin series for $x e^x$.
+
+<Hint>Multiply the exponential series by $x$.</Hint>
+
+<Answer>$\sum_{n=0}^\infty \frac{x^{n+1}}{n!}=x+x^2+\frac{x^3}{2}+\cdots$, valid for all $x$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What is the interval of convergence of the geometric series $\sum x^n$?
+
+<Hint>Geometric ratio $x$.</Hint>
+
+<Answer>$|x|<1$, or $(-1,1)$. The endpoints diverge.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Every Taylor series equals its function wherever the series converges.">
+Convergence alone is not enough; the remainder must tend to zero. Functions with all derivatives zero at a point can have a series that converges to the wrong value.
+</Misconception>
+
+<Misconception claim="The interval of convergence is always the same as the function's domain.">
+It can be smaller. $\ln(1+x)$ is defined for $x>-1$, but its series converges only on $(-1,1]$.
+</Misconception>
+
+## Mastery check
+
+Derive a Maclaurin series for an unfamiliar function from a standard series, write several terms, and state the interval of convergence with justification.

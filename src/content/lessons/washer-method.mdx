@@ -1,0 +1,120 @@
+---
+title: "Volume with Washer Method: Revolving Around the x- or y-Axis"
+course: ap-calculus-bc
+unit: "8"
+topics: ["8.11"]
+objectives:
+  - "Set up a washer-method integral for a region with a hole."
+  - "Identify the outer and inner radii."
+  - "Evaluate volumes of revolution for regions between two curves."
+prerequisites:
+  - "Disc method"
+  - "Area between curves"
+essentialQuestion: "How does subtracting an inner disc from an outer disc account for a hollow solid?"
+difficulty: core
+order: 80
+masteryCheck: "I can identify outer and inner radii for a revolved region and compute the volume with the washer method."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 8 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §6.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+When the region between two curves is revolved, each slice sweeps out a **washer**: a disc with a hole. Its area is the area of the outer circle minus the area of the inner circle:
+
+$$
+A(x)=\pi\left(\bigl[R(x)\bigr]^2-\bigl[r(x)\bigr]^2\right).
+$$
+
+The volume is
+
+$$
+V=\pi\int_a^b\left(\bigl[R(x)\bigr]^2-\bigl[r(x)\bigr]^2\right)dx.
+$$
+
+The outer radius is the distance from the axis to the farther curve; the inner radius is the distance to the nearer curve. Both are measured perpendicular to the axis.
+
+## Procedure
+
+1. Sketch the region and the axis.
+2. For a vertical slice, identify the farther and nearer curves from the axis.
+3. Write $R(x)$ and $r(x)$.
+4. Integrate $\pi(R^2-r^2)$.
+5. For a horizontal axis of revolution with horizontal slices, swap to $y$ and $dy$.
+
+<Callout type="insight">
+Subtract the squares, not the radii. $\pi(R-r)^2$ is the area of a disc of radius $R-r$, which is a different shape entirely. The hole is removed from the middle, not scaled down.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** The region between $y=x$ and $y=x^2$ on $[0,1]$ is revolved about the x-axis. Find the volume.
+
+<Solution>
+
+On $(0,1)$, $x>x^2$, so the outer radius is $R(x)=x$ and the inner radius is $r(x)=x^2$. Then
+
+$$
+V=\pi\int_0^1\left(x^2-x^4\right)dx
+=\pi\left[\frac{x^3}{3}-\frac{x^5}{5}\right]_0^1
+=\pi\left(\frac13-\frac15\right)=\frac{2\pi}{15}.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Region between $y=4$ and $y=x^2$ on $[-2,2]$, revolved about the x-axis. Identify the radii.
+
+<Hint>Which curve is farther from the axis?</Hint>
+
+<Answer>$R(x)=4$ and $r(x)=x^2$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Region between $y=\sqrt{x}$ and $y=x$ on $[0,1]$, revolved about the x-axis. Which is the outer radius?
+
+<Hint>Compare the curves on the interval.</Hint>
+
+<Answer>$\sqrt{x}\ge x$ on $[0,1]$, so $R(x)=\sqrt{x}$ and $r(x)=x$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is the washer formula $\pi(R^2-r^2)$ rather than $\pi(R-r)^2$?
+
+<Hint>Think about the area of the hole.</Hint>
+
+<Answer>The washer is a full disc of radius $R$ with a circular hole of radius $r$ removed. Its area is $\pi R^2-\pi r^2$. The expression $\pi(R-r)^2$ would be the area of a smaller solid disc.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The inner radius is always the lower curve.">
+The inner radius is the curve *closer to the axis*, which depends on the axis, not on which curve is lower in the plane.
+</Misconception>
+
+<Misconception claim="Washers are only for revolution about the x-axis.">
+The method applies to any axis. The differential and radius expressions change with orientation.
+</Misconception>
+
+<Misconception claim="The order of R and r does not matter because both are squared.">
+Each is squared separately, but $R^2-r^2$ is positive only when $R$ is the larger radius. Swapping changes the sign.
+</Misconception>
+
+## Mastery check
+
+For a region between two curves revolved about a coordinate axis, identify outer and inner radii, set up the washer integral, and evaluate the volume.

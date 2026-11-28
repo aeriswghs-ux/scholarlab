@@ -1,0 +1,135 @@
+---
+title: "Connecting Position, Velocity, and Acceleration Using Integrals"
+course: ap-calculus-bc
+unit: "8"
+topics: ["8.2"]
+objectives:
+  - "Recover displacement from a velocity function."
+  - "Compute total distance traveled using the absolute value of velocity."
+  - "Recover position from velocity and velocity from acceleration with initial conditions."
+prerequisites:
+  - "Definite integrals and the FTC"
+  - "Motion along a line"
+essentialQuestion: "How does integrating a rate reconstruct the motion it describes?"
+difficulty: core
+order: 71
+masteryCheck: "I can compute displacement and total distance from a velocity function and reconstruct position using an initial condition."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 8 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §5.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The integral relationships
+
+For motion on a line:
+
+$$
+\text{displacement}=\int_a^b v(t)\,dt,
+$$
+
+$$
+\text{total distance}=\int_a^b |v(t)|\,dt,
+$$
+
+$$
+s(b)=s(a)+\int_a^b v(t)\,dt,
+$$
+
+$$
+v(b)=v(a)+\int_a^b a(t)\,dt.
+$$
+
+Displacement is a signed net change. Total distance counts every movement as positive, so it requires splitting the interval wherever velocity changes sign.
+
+## Computing total distance
+
+1. Find where $v(t)=0$ inside the interval.
+2. Split the integral at those points.
+3. Integrate $|v|$ on each piece, or integrate $v$ and flip the sign on intervals where $v<0$.
+4. Add the positive quantities.
+
+<Callout type="insight">
+A particle can return to its starting point with zero displacement but positive total distance. The two quantities answer different questions: net change versus ground covered.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A particle has $v(t)=t^2-4$ m/s. Find its displacement and total distance on $[0,3]$.
+
+<Solution>
+
+Displacement:
+
+$$
+\int_0^3(t^2-4)\,dt=\left[\frac{t^3}{3}-4t\right]_0^3=9-12=-3\ \text{m}.
+$$
+
+For distance, find the sign change: $t^2-4=0$ at $t=2$. Then $v<0$ on $(0,2)$ and $v>0$ on $(2,3)$.
+
+$$
+\int_0^2(4-t^2)\,dt=\left[4t-\frac{t^3}{3}\right]_0^2=8-\frac83=\frac{16}{3},
+$$
+
+$$
+\int_2^3(t^2-4)\,dt=\left[\frac{t^3}{3}-4t\right]_2^3=(9-12)-\left(\frac83-8\right)=-3+\frac{16}{3}=\frac73.
+$$
+
+Total distance: $\frac{16}{3}+\frac73=\frac{23}{3}\approx7.67$ m. The particle moved backward farther than it moved forward, which is why the displacement is negative and smaller in magnitude.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Given $v(t)=3t^2$ and $s(0)=5$, find $s(2)$.
+
+<Hint>Integrate velocity and add the initial position.</Hint>
+
+<Answer>$s(2)=5+\int_0^2 3t^2\,dt=5+8=13$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A particle moves with $v(t)=2t-6$ on $[0,5]$. Where does it reverse?
+
+<Hint>Set velocity to zero.</Hint>
+
+<Answer>$t=3$. Velocity is negative before and positive after.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If displacement on an interval is zero, must the total distance be zero?
+
+<Hint>Think about a round trip.</Hint>
+
+<Answer>No. A particle can travel away and return, giving positive total distance with zero net displacement.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The integral of velocity always gives distance traveled.">
+It gives displacement. Distance requires integrating the absolute value or splitting at sign changes.
+</Misconception>
+
+<Misconception claim="Initial conditions are optional when integrating.">
+Every integration introduces a constant. Position and velocity must be anchored by initial values.
+</Misconception>
+
+<Misconception claim="Negative displacement means the particle traveled backward the whole time.">
+It is a net result. The particle may have moved forward and backward with the backward motion dominating.
+</Misconception>
+
+## Mastery check
+
+From an unfamiliar velocity function, compute displacement, find all reversals, compute total distance, and reconstruct position from an initial condition.

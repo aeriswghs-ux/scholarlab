@@ -1,0 +1,103 @@
+---
+title: "Estimating Limit Values from Tables"
+course: ap-calculus-bc
+unit: "1"
+topics: ["1.4"]
+objectives:
+  - "Estimate a limit by evaluating a function at inputs approaching a point from both sides."
+  - "Recognize numerical artifacts such as rounding and loss of significance."
+  - "Use tables to support, not replace, an algebraic conclusion."
+prerequisites:
+  - "Function evaluation"
+  - "Limit notation"
+essentialQuestion: "When a table shows numbers converging, how confident should we be that the limit is that number?"
+difficulty: core
+order: 4
+masteryCheck: "I can build a two-sided table, read a plausible limit, and name one reason a table alone cannot prove a limit."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §2.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+A table is a graph sampled at chosen inputs. To estimate $\lim_{x\to c} f(x)$, compute $f$ at inputs that approach $c$ from below and from above — for example $c-0.1$, $c-0.01$, $c-0.001$ and $c+0.001$, $c+0.01$, $c+0.1$.
+
+If both columns head toward the same number, that number is a good estimate. If they head in different directions, the two-sided limit likely does not exist. If the values grow rapidly in magnitude, suspect a vertical asymptote.
+
+## What tables hide
+
+Tables are evidence, not proof. Two cautions:
+
+- **Sampling can miss structure.** A function can agree at every listed input and behave wildly between them.
+- **Floating-point arithmetic distorts tiny differences.** Computed values of a difference quotient like $(f(c+h)-f(c))/h$ lose significant digits as $h$ shrinks, producing noise that looks like divergence.
+
+<Callout type="insight">
+A table answers "what does it look like?" An algebraic simplification answers "what must it be?" Use the table to form a conjecture and the algebra to establish it.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Estimate $\displaystyle\lim_{x\to0}\frac{\sqrt{x+1}-1}{x}$ from a table, then confirm algebraically.
+
+<Solution>
+
+Sampling:
+
+| $x$ | $-0.01$ | $-0.001$ | $0.001$ | $0.01$ |
+|---|---|---|---|---|
+| $f(x)$ | $0.5013$ | $0.5001$ | $0.4999$ | $0.4988$ |
+
+The values approach $0.5$ from both sides. To confirm, multiply by the conjugate:
+
+$$
+\frac{\sqrt{x+1}-1}{x}\cdot\frac{\sqrt{x+1}+1}{\sqrt{x+1}+1}
+= \frac{x}{x(\sqrt{x+1}+1)} = \frac{1}{\sqrt{x+1}+1}.
+$$
+
+As $x\to0$ this tends to $\frac{1}{1+1}=\frac12$, confirming the table.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A table for $f$ near $x=2$ gives $1.9\to4.61$, $1.99\to4.9601$, $2.01\to5.0401$, $2.1\to5.41$. Estimate the limit.
+
+<Hint>The values look like $x^2+1$.</Hint>
+
+<Answer>The limit is approximately $5$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Values of $g$ at inputs approaching $0$ from the right are $10, 100, 1000, 10000$. What behavior does this suggest?
+
+<Hint>Look at the growth pattern rather than a single value.</Hint>
+
+<Answer>The function appears to grow without bound, suggesting $\lim_{x\to0^+} g(x)=+\infty$ and a vertical asymptote at $0$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="If the table values are not exactly equal, the limit does not exist.">
+Limits concern the trend, not exact equality at sampled inputs. Values that get arbitrarily close to one number support that limit.
+</Misconception>
+
+<Misconception claim="A table computed by a calculator is exact.">
+Rounding and cancellation error are real, especially for tiny input differences. Treat the last digits with suspicion.
+</Misconception>
+
+## Mastery check
+
+Given a table with one suspicious outlier, identify the plausible limit, explain why the outlier is likely a numerical artifact, and describe the algebra you would use to settle the question.

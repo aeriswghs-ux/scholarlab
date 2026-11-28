@@ -1,0 +1,110 @@
+---
+title: "Harmonic Series and p-Series"
+course: ap-calculus-bc
+unit: "10"
+topics: ["10.5"]
+objectives:
+  - "Identify a p-series and state its convergence condition."
+  - "Use the p-series test without redoing the integral test."
+  - "Compare unfamiliar series to a p-series."
+prerequisites:
+  - "Integral test"
+  - "Exponent rules"
+essentialQuestion: "Why does the harmonic series diverge while the sum of reciprocal squares converges?"
+difficulty: core
+order: 95
+masteryCheck: "I can classify a series as a p-series, state its convergence, and justify the boundary case p = 1."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 10 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §5.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The family
+
+A **p-series** has the form
+
+$$
+\sum_{n=1}^{\infty}\frac{1}{n^p}, \qquad p>0.
+$$
+
+<Def term="p-series test">
+  $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^p}$ converges if and only if $p>1$.
+</Def>
+
+The case $p=1$ is the **harmonic series**, which diverges. The case $p=2$ converges, as does every larger exponent.
+
+## Why the boundary is at 1
+
+Apply the integral test with $f(x)=x^{-p}$:
+
+$$
+\int_1^\infty x^{-p}\,dx
+=\begin{cases}
+\dfrac{1}{p-1}, & p>1,\\[4pt]
+\infty, & p\le1.
+\end{cases}
+$$
+
+When $p>1$, the antiderivative is a negative power that decays to zero. When $p<1$, the antiderivative grows. At $p=1$, the antiderivative is $\ln x$, which grows without bound. The boundary is exactly where the power rule for antiderivatives changes behavior.
+
+## Using the test
+
+Check that the series is a constant multiple of $1/n^p$ before invoking the p-series test. For example,
+
+$$
+\sum\frac{5}{n^3}=5\sum\frac1{n^3}
+$$
+
+converges because $p=3>1$. But $\sum\frac{1}{n^{0.9}}$ diverges because $0.9\le1$.
+
+<Callout type="insight">
+Adding or subtracting a constant in the denominator destroys the p-series form. $\sum 1/(n+2)^2$ is not literally a p-series, but it converges by comparison or the integral test.
+</Callout>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Does $\sum 1/n^4$ converge?
+
+<Hint>Compare $p$ to 1.</Hint>
+
+<Answer>Yes, since $p=4>1$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does $\sum 1/\sqrt{n}$ converge?
+
+<Hint>Write the exponent as a power.</Hint>
+
+<Answer>No. $p=\frac12\le1$, so the series diverges.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does $\sum 3/n^{3/2}$ converge?
+
+<Hint>The constant multiple does not affect convergence.</Hint>
+
+<Answer>Yes, since $p=\frac32>1$ and the constant factor is irrelevant.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Every series with terms tending to zero converges.">
+The harmonic series has terms tending to zero but diverges. The exponent must exceed 1.
+</Misconception>
+
+<Misconception claim="p-series converge for p greater than or equal to 1.">
+The boundary case $p=1$ diverges. Convergence requires $p>1$ strictly.
+</Misconception>
+
+## Mastery check
+
+Classify unfamiliar series as p-series or constant multiples, state convergence using the exponent, and explain the special status of the harmonic series.

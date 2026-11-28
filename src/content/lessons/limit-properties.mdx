@@ -1,0 +1,117 @@
+---
+title: "Determining Limits Using Algebraic Properties"
+course: ap-calculus-bc
+unit: "1"
+topics: ["1.5"]
+objectives:
+  - "Apply the limit laws for sums, products, quotients, powers, and roots."
+  - "Evaluate limits of polynomials and rational functions by direct substitution."
+  - "Use continuity of familiar functions to justify direct substitution."
+prerequisites:
+  - "Limit notation and one-sided limits"
+  - "Function composition"
+essentialQuestion: "When can a limit be found simply by plugging in the point?"
+difficulty: core
+order: 5
+masteryCheck: "I can evaluate a limit by direct substitution, cite the laws that justify each step, and recognize when substitution fails."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §2.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+Limits behave well under arithmetic. If $\lim_{x\to c} f(x)=L$ and $\lim_{x\to c} g(x)=M$, then
+
+$$
+\lim_{x\to c}\bigl(f(x)\pm g(x)\bigr)=L\pm M,\qquad
+\lim_{x\to c} f(x)g(x)=LM,\qquad
+\lim_{x\to c}\frac{f(x)}{g(x)}=\frac{L}{M}\ (M\neq0).
+$$
+
+Powers, roots, and constant multiples follow the same pattern, and the limit of a constant is that constant. These laws are what make "direct substitution" legitimate.
+
+<Def term="Direct substitution">
+  Evaluating $\lim_{x\to c} f(x)$ by computing $f(c)$. It is valid exactly when $f$ is continuous at $c$.
+</Def>
+
+Polynomials, rational functions where the denominator is nonzero, and the functions $\sin x$, $\cos x$, $e^x$, and $\ln x$ (on their domains) are continuous, so substitution works for them. Composition adds one condition: if $f$ is continuous at $L=\lim_{x\to c}g(x)$, then
+
+$$
+\lim_{x\to c} f(g(x)) = f\!\left(\lim_{x\to c} g(x)\right).
+$$
+
+## When substitution fails
+
+Substitution can fail in two instructive ways:
+
+- **$0/0$** — an indeterminate form. The function may still have a limit; algebra is needed (topic 1.6).
+- **nonzero$/0$** — the limit is unbounded or does not exist; look for a vertical asymptote.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Evaluate $\displaystyle\lim_{x\to2}\frac{3x^2-4x+1}{x+1}$ and justify the steps.
+
+<Solution>
+
+The numerator and denominator are polynomials, hence continuous everywhere, and the denominator at $x=2$ is $3\neq0$. Substitution is therefore justified:
+
+$$
+\frac{3(2)^2-4(2)+1}{2+1} = \frac{12-8+1}{3} = \frac{5}{3}.
+$$
+
+Each arithmetic step uses the sum, product, quotient, and constant laws, with the denominator limit nonzero.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Evaluate $\displaystyle\lim_{x\to1}\left(2x^3-5x+7\right)$.
+
+<Hint>This is a polynomial.</Hint>
+
+<Answer>$2-5+7=4$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Evaluate $\displaystyle\lim_{x\to0}\cos\!\left(\frac{\pi}{2}+x\right)$.
+
+<Hint>Cosine is continuous, so substitute.</Hint>
+
+<Answer>$\cos(\pi/2)=0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why can you not evaluate $\displaystyle\lim_{x\to3}\frac{x-3}{x-3}$ by substitution, and what is the limit?
+
+<Hint>What form appears?</Hint>
+
+<Answer>Substitution gives $0/0$, an indeterminate form. For $x\neq3$ the expression equals $1$, so the limit is $1$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Plugging in always gives the limit.">
+Substitution is valid only when the function is continuous at the point. A $0/0$ result is a signal to do algebra, not an answer.
+</Misconception>
+
+<Misconception claim="The quotient law applies even when the denominator limit is zero.">
+The law requires a nonzero denominator limit. When it is zero, the limit may be infinite, may fail to exist, or may be finite after cancellation.
+</Misconception>
+
+## Mastery check
+
+Evaluate a rational limit by substitution, naming the laws used, then identify a related limit where substitution produces $0/0$ and explain what you would do instead.

@@ -1,0 +1,107 @@
+---
+title: "Introduction to Optimization Problems"
+course: ap-calculus-bc
+unit: "5"
+topics: ["5.10"]
+objectives:
+  - "Identify the quantity to be optimized and the constraint."
+  - "Write a single-variable objective function."
+  - "State the domain imposed by the physical situation."
+prerequisites:
+  - "Candidates test and derivative tests"
+  - "Algebraic modeling"
+essentialQuestion: "How do we turn a word problem into a function whose maximum or minimum we can find?"
+difficulty: core
+order: 45
+masteryCheck: "I can translate an optimization word problem into a one-variable function with a stated domain before differentiating."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §4.7 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+Every optimization problem has two ingredients:
+
+- an **objective** — the quantity to maximize or minimize;
+- a **constraint** — an equation linking the variables.
+
+The constraint is what reduces the problem to one variable. Without it, the objective would have too many degrees of freedom.
+
+## The setup procedure
+
+1. Draw a diagram and name the variables.
+2. Write the objective function in words, then in symbols.
+3. Write the constraint equation.
+4. Solve the constraint for one variable and substitute into the objective.
+5. State the domain. Lengths and quantities are usually nonnegative, and geometry often imposes an upper bound.
+6. Only now differentiate and optimize.
+
+<Callout type="insight">
+The domain is part of the answer. A critical point outside the physically meaningful domain is not a solution, no matter how mathematically valid it looks.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A farmer has 100 meters of fencing to enclose a rectangular field along a straight river, with no fence needed on the river side. Write the area as a function of one variable and state its domain.
+
+<Solution>
+
+Let $x$ be the length perpendicular to the river (two sides) and $y$ the length parallel to the river (one side). The constraint is
+
+$$
+2x+y=100 \quad\Longrightarrow\quad y=100-2x.
+$$
+
+The area is
+
+$$
+A(x)=xy=x(100-2x)=100x-2x^2.
+$$
+
+Both dimensions must be positive: $x>0$ and $100-2x>0$, so the domain is $0<x<50$. The objective is now a single-variable quadratic, ready to differentiate.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A rectangle has perimeter 40. Express its area as a function of width $w$.
+
+<Hint>The length is $20-w$.</Hint>
+
+<Answer>$A(w)=w(20-w)=20w-w^2$, with domain $0<w<20$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A cylinder has volume $100\pi$. Express its surface area in terms of radius $r$.
+
+<Hint>$V=\pi r^2h$ gives $h=100/r^2$.</Hint>
+
+<Answer>$S(r)=2\pi r^2+2\pi r\cdot\frac{100}{r^2}=2\pi r^2+\frac{200\pi}{r}$, for $r>0$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="You can optimize the objective before applying the constraint.">
+The objective must be a function of one variable. Substituting the constraint is what makes the derivative meaningful.
+</Misconception>
+
+<Misconception claim="The domain is all real numbers.">
+Physical quantities impose restrictions. A negative length or a zero radius is not admissible, and boundaries may hold the optimum.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar optimization scenario, identify objective and constraint, reduce to one variable, and state the physically valid domain with reasons for each endpoint.

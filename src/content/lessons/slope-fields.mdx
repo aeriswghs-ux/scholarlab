@@ -1,0 +1,111 @@
+---
+title: "Sketching Slope Fields"
+course: ap-calculus-bc
+unit: "7"
+topics: ["7.3"]
+objectives:
+  - "Construct a slope field for a first-order differential equation."
+  - "Plot short tangent segments at a grid of points."
+  - "Recognize how a slope field encodes solution curves."
+prerequisites:
+  - "Differential equations"
+  - "Slope and tangent lines"
+essentialQuestion: "How can a grid of tiny line segments display every solution of a differential equation at once?"
+difficulty: core
+order: 64
+masteryCheck: "I can sketch a slope field for an unfamiliar equation, including identifying where segments are horizontal, vertical, or steep."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 7 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §4.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The idea
+
+A first-order differential equation $\frac{dy}{dx}=f(x,y)$ assigns a slope to every point in the plane. A **slope field** draws a short segment with that slope at each point of a grid. Solution curves then thread through the field, always tangent to the local segment.
+
+The field is a picture of the equation, independent of any particular initial condition. Every solution is a curve that follows the arrows.
+
+## Drawing a field by hand
+
+1. Choose a small grid of points.
+2. At each point, compute $f(x,y)$.
+3. Draw a short segment with that slope — horizontal for $0$, diagonal for $\pm1$, steep for large magnitudes.
+4. Mark isoclines where useful: curves along which the slope is constant.
+
+For $\frac{dy}{dx}=x$, all points with the same $x$ share a slope, so the segments form vertical bands.
+
+<Callout type="insight">
+Slope fields do not show the value of $y$, only its local direction. Two solution curves can never cross, because a point has only one slope.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Sketch the slope field of $\frac{dy}{dx}=x+y$.
+
+<Solution>
+
+Evaluate the slope at a few grid points:
+
+| Point | Slope $x+y$ |
+|---|---|
+| $(0,0)$ | $0$ |
+| $(1,0)$ | $1$ |
+| $(0,1)$ | $1$ |
+| $(-1,0)$ | $-1$ |
+| $(1,-1)$ | $0$ |
+
+The zero-slope segments lie on the line $y=-x$. Above that line the slopes are positive; below it they are negative. The field looks like a family of curves rising across the diagonal and flattening along $y=-x$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+For $\frac{dy}{dx}=x$, what do the segments look like along the y-axis?
+
+<Hint>Evaluate at $x=0$.</Hint>
+
+<Answer>They are horizontal, because the slope is $0$ for every point with $x=0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+For $\frac{dy}{dx}=y$, where are the segments horizontal?
+
+<Hint>Set the slope to zero.</Hint>
+
+<Answer>Along $y=0$; above it the slopes are positive and below it negative, so solutions grow away from the axis.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why can two solution curves not cross in a slope field?
+
+<Hint>How many slopes does one point have?</Hint>
+
+<Answer>The equation assigns a single slope at each point. Two crossing curves would require two different tangent directions at the intersection.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A slope field is a graph of one solution.">
+It shows the slopes for all points, hence all possible solutions. A single solution is one curve traced through the field.
+</Misconception>
+
+<Misconception claim="Segment length indicates the size of the slope.">
+Segments are usually drawn at a fixed short length; only their *direction* encodes slope. Check the equation, not the segment length.
+</Misconception>
+
+## Mastery check
+
+Sketch a slope field for an unfamiliar equation on a small grid, identify the isocline where slopes vanish, and sketch two solution curves with different initial conditions.

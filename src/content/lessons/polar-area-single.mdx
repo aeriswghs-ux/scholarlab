@@ -1,0 +1,130 @@
+---
+title: "Finding the Area of a Polar Region or Bounded by a Single Polar Curve"
+course: ap-calculus-bc
+unit: "9"
+topics: ["9.8"]
+objectives:
+  - "Set up a polar area integral using sectors."
+  - "Determine the angular limits for one loop or region."
+  - "Evaluate areas bounded by a single polar curve."
+prerequisites:
+  - "Polar coordinates"
+  - "Trigonometric integrals"
+essentialQuestion: "Why does the polar area formula contain a factor of one half?"
+difficulty: advanced
+order: 89
+masteryCheck: "I can choose the correct angular limits and evaluate the area enclosed by an unfamiliar polar curve."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §7.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The formula
+
+A thin sector of a circle has area $\frac12 r^2\Delta\theta$: the fraction $\frac{\Delta\theta}{2\pi}$ of the full circle $\pi r^2$. Summing sectors gives
+
+$$
+A=\frac12\int_\alpha^\beta \bigl[r(\theta)\bigr]^2\,d\theta.
+$$
+
+The limits are angles, not $x$-values. The curve must be traced exactly once over $[\alpha,\beta]$ for the integral to give the intended region.
+
+## Choosing the limits
+
+- A full circle or closed curve: often $0$ to $2\pi$.
+- One petal of $r=\cos(n\theta)$ or $r=\sin(n\theta)$: find where $r=0$ and use consecutive zeros.
+- A region inside a curve and above an axis: use the angles where the boundary meets the axis.
+
+Sketching is not optional. The same equation can trace a curve multiple times over $[0,2\pi]$, and integrating over a repeated traversal double-counts area.
+
+<Callout type="insight">
+The factor $\frac12$ is geometric, not a normalization constant. It comes from the area of a circular sector and is the most commonly forgotten part of the formula.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the area enclosed by the cardioid $r=1+\cos\theta$.
+
+<Solution>
+
+The cardioid is traced once for $0\le\theta\le2\pi$. Then
+
+$$
+A=\frac12\int_0^{2\pi}(1+\cos\theta)^2\,d\theta.
+$$
+
+Expand:
+
+$$
+(1+\cos\theta)^2=1+2\cos\theta+\cos^2\theta.
+$$
+
+Use $\cos^2\theta=\frac{1+\cos2\theta}{2}$:
+
+$$
+A=\frac12\int_0^{2\pi}\left(\frac32+2\cos\theta+\frac12\cos2\theta\right)d\theta.
+$$
+
+The cosine terms integrate to zero over a full period, leaving
+
+$$
+A=\frac12\cdot\frac32\cdot2\pi=\frac{3\pi}{2}.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Set up the area inside $r=2$ for $0\le\theta\le2\pi$.
+
+<Hint>Constant radius.</Hint>
+
+<Answer>$A=\frac12\int_0^{2\pi}4\,d\theta=4\pi$, the area of a circle of radius 2.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+For $r=\sin\theta$, what angular interval traces the full circle once?
+
+<Hint>Find where the curve closes.</Hint>
+
+<Answer>$0\le\theta\le\pi$. The circle is traced once; $0$ to $2\pi$ would trace it twice.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What goes wrong if you integrate a polar area over an interval that traces the curve twice?
+
+<Hint>Think about the sectors.</Hint>
+
+<Answer>The same region is counted twice, doubling the computed area.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The polar area formula is the integral of r.">
+It is the integral of $\frac12 r^2$. Squaring and the factor of one half are both essential.
+</Misconception>
+
+<Misconception claim="The limits are x-values.">
+Polar area integrates over angles. The limits are $\theta$-values.
+</Misconception>
+
+<Misconception claim="Integrating from 0 to 2π always gives the area once.">
+Some curves close earlier or trace multiple times over a full rotation. Determine the correct interval from the curve.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar polar curve, sketch it, determine the angular interval for one traversal, set up the sector-area integral, and evaluate it.

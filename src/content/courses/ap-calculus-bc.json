@@ -12,22 +12,22 @@
       "title": "Limits and Continuity",
       "weighting": "10–15%",
       "topics": [
-        { "id": "1.1", "title": "Introducing Calculus: Can Change Occur at an Instant?" },
-        { "id": "1.2", "title": "Defining Limits and Using Limit Notation" },
-        { "id": "1.3", "title": "Estimating Limit Values from Graphs" },
-        { "id": "1.4", "title": "Estimating Limit Values from Tables" },
-        { "id": "1.5", "title": "Determining Limits Using Algebraic Properties" },
-        { "id": "1.6", "title": "Determining Limits Using Algebraic Manipulation" },
-        { "id": "1.7", "title": "Selecting Procedures for Determining Limits" },
-        { "id": "1.8", "title": "Determining Limits Using the Squeeze Theorem" },
-        { "id": "1.9", "title": "Connecting Multiple Representations of Limits" },
-        { "id": "1.10", "title": "Exploring Continuity" },
-        { "id": "1.11", "title": "Defining Continuity at a Point" },
-        { "id": "1.12", "title": "Confirming Continuity over an Interval" },
-        { "id": "1.13", "title": "Removing Discontinuities" },
-        { "id": "1.14", "title": "Infinite Limits and Vertical Asymptotes" },
-        { "id": "1.15", "title": "Limits at Infinity and Horizontal Asymptotes" },
-        { "id": "1.16", "title": "The Intermediate Value Theorem" }
+        { "id": "1.1", "title": "Introducing Calculus: Can Change Occur at an Instant?", "lesson": "limits-intro" },
+        { "id": "1.2", "title": "Defining Limits and Using Limit Notation", "lesson": "defining-limits" },
+        { "id": "1.3", "title": "Estimating Limit Values from Graphs", "lesson": "estimating-limits-graphs" },
+        { "id": "1.4", "title": "Estimating Limit Values from Tables", "lesson": "estimating-limits-tables" },
+        { "id": "1.5", "title": "Determining Limits Using Algebraic Properties", "lesson": "limit-properties" },
+        { "id": "1.6", "title": "Determining Limits Using Algebraic Manipulation", "lesson": "algebraic-manipulation-limits" },
+        { "id": "1.7", "title": "Selecting Procedures for Determining Limits", "lesson": "selecting-limit-procedures" },
+        { "id": "1.8", "title": "Determining Limits Using the Squeeze Theorem", "lesson": "squeeze-theorem" },
+        { "id": "1.9", "title": "Connecting Multiple Representations of Limits", "lesson": "multiple-representations-limits" },
+        { "id": "1.10", "title": "Exploring Continuity", "lesson": "exploring-continuity" },
+        { "id": "1.11", "title": "Defining Continuity at a Point", "lesson": "continuity" },
+        { "id": "1.12", "title": "Confirming Continuity over an Interval", "lesson": "continuity-interval" },
+        { "id": "1.13", "title": "Removing Discontinuities", "lesson": "removing-discontinuities" },
+        { "id": "1.14", "title": "Infinite Limits and Vertical Asymptotes", "lesson": "infinite-limits-asymptotes" },
+        { "id": "1.15", "title": "Limits at Infinity and Horizontal Asymptotes", "lesson": "limits-at-infinity" },
+        { "id": "1.16", "title": "The Intermediate Value Theorem", "lesson": "intermediate-value-theorem" }
       ]
     },
     {
@@ -35,16 +35,16 @@
       "title": "Differentiation: Definition and Fundamental Properties",
       "weighting": "10–15%",
       "topics": [
-        { "id": "2.1", "title": "Defining Average and Instantaneous Rates of Change at a Point" },
-        { "id": "2.2", "title": "Defining the Derivative of a Function and Using Derivative Notation" },
-        { "id": "2.3", "title": "Estimating Derivatives of a Function at a Point" },
-        { "id": "2.4", "title": "Connecting Differentiability and Continuity" },
-        { "id": "2.5", "title": "Applying the Power Rule" },
-        { "id": "2.6", "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple" },
-        { "id": "2.7", "title": "Derivatives of cos x, sin x, e^x, and ln x" },
-        { "id": "2.8", "title": "The Product Rule" },
-        { "id": "2.9", "title": "The Quotient Rule" },
-        { "id": "2.10", "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and Cosecant" }
+        { "id": "2.1", "title": "Defining Average and Instantaneous Rates of Change at a Point", "lesson": "derivative-intro" },
+        { "id": "2.2", "title": "Defining the Derivative of a Function and Using Derivative Notation", "lesson": "derivative-notation" },
+        { "id": "2.3", "title": "Estimating Derivatives of a Function at a Point", "lesson": "estimating-derivatives" },
+        { "id": "2.4", "title": "Connecting Differentiability and Continuity", "lesson": "differentiability-continuity" },
+        { "id": "2.5", "title": "Applying the Power Rule", "lesson": "power-rule" },
+        { "id": "2.6", "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple", "lesson": "basic-derivative-rules" },
+        { "id": "2.7", "title": "Derivatives of cos x, sin x, e^x, and ln x", "lesson": "derivatives-sin-cos-exp-log" },
+        { "id": "2.8", "title": "The Product Rule", "lesson": "product-rule" },
+        { "id": "2.9", "title": "The Quotient Rule", "lesson": "quotient-rule" },
+        { "id": "2.10", "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and Cosecant", "lesson": "derivatives-other-trig" }
       ]
     },
     {
@@ -52,9 +52,9 @@
       "title": "Differentiation: Composite, Implicit, and Inverse Functions",
       "weighting": "5–10%",
       "topics": [
-        { "id": "3.1", "title": "The Chain Rule" },
-        { "id": "3.2", "title": "Implicit Differentiation" },
-        { "id": "3.3", "title": "Differentiating Inverse Functions" }
+        { "id": "3.1", "title": "The Chain Rule", "lesson": "chain-rule" },
+        { "id": "3.2", "title": "Implicit Differentiation", "lesson": "implicit-differentiation" },
+        { "id": "3.3", "title": "Differentiating Inverse Functions", "lesson": "inverse-function-derivatives" }
       ]
     },
     {
@@ -62,12 +62,12 @@
       "title": "Contextual Applications of Differentiation",
       "weighting": "10–15%",
       "topics": [
-        { "id": "4.1", "title": "Interpreting the Meaning of the Derivative in Context" },
-        { "id": "4.2", "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration" },
-        { "id": "4.3", "title": "Rates of Change in Applied Contexts Other Than Motion" },
-        { "id": "4.4", "title": "Introduction to Related Rates" },
-        { "id": "4.5", "title": "Solving Related Rates Problems" },
-        { "id": "4.6", "title": "Approximating Values of a Function Using Local Linearity" }
+        { "id": "4.1", "title": "Interpreting the Meaning of the Derivative in Context", "lesson": "derivative-context" },
+        { "id": "4.2", "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration", "lesson": "motion-derivatives" },
+        { "id": "4.3", "title": "Rates of Change in Applied Contexts Other Than Motion", "lesson": "rates-of-change-applications" },
+        { "id": "4.4", "title": "Introduction to Related Rates", "lesson": "related-rates-intro" },
+        { "id": "4.5", "title": "Solving Related Rates Problems", "lesson": "related-rates-problems" },
+        { "id": "4.6", "title": "Approximating Values of a Function Using Local Linearity", "lesson": "local-linearity" }
       ]
     },
     {
@@ -75,18 +75,18 @@
       "title": "Analytical Applications of Differentiation",
       "weighting": "15–20%",
       "topics": [
-        { "id": "5.1", "title": "Using the Mean Value Theorem" },
-        { "id": "5.2", "title": "Extreme Value Theorem, Global vs. Local Extrema, and Critical Points" },
-        { "id": "5.3", "title": "Determining Intervals on Which a Function Is Increasing or Decreasing" },
-        { "id": "5.4", "title": "Using the First Derivative Test to Determine Relative Local Extrema" },
-        { "id": "5.5", "title": "Using the Candidates Test to Determine Absolute (Global) Extrema" },
-        { "id": "5.6", "title": "Determining Concavity of Functions over Their Domains" },
-        { "id": "5.7", "title": "Using the Second Derivative Test to Determine Extrema" },
-        { "id": "5.8", "title": "Sketching Graphs of Functions and Their Derivatives" },
-        { "id": "5.9", "title": "Connecting a Function, Its First Derivative, and Its Second Derivative" },
-        { "id": "5.10", "title": "Introduction to Optimization Problems" },
-        { "id": "5.11", "title": "Solving Optimization Problems" },
-        { "id": "5.12", "title": "Exploring Behaviors of Implicit Relations" }
+        { "id": "5.1", "title": "Using the Mean Value Theorem", "lesson": "mean-value-theorem" },
+        { "id": "5.2", "title": "Extreme Value Theorem, Global vs. Local Extrema, and Critical Points", "lesson": "extrema-critical-points" },
+        { "id": "5.3", "title": "Determining Intervals on Which a Function Is Increasing or Decreasing", "lesson": "increasing-decreasing" },
+        { "id": "5.4", "title": "Using the First Derivative Test to Determine Relative Local Extrema", "lesson": "first-derivative-test" },
+        { "id": "5.5", "title": "Using the Candidates Test to Determine Absolute (Global) Extrema", "lesson": "candidates-test" },
+        { "id": "5.6", "title": "Determining Concavity of Functions over Their Domains", "lesson": "concavity" },
+        { "id": "5.7", "title": "Using the Second Derivative Test to Determine Extrema", "lesson": "second-derivative-test" },
+        { "id": "5.8", "title": "Sketching Graphs of Functions and Their Derivatives", "lesson": "sketching-graphs" },
+        { "id": "5.9", "title": "Connecting a Function, Its First Derivative, and Its Second Derivative", "lesson": "function-derivative-relationships" },
+        { "id": "5.10", "title": "Introduction to Optimization Problems", "lesson": "optimization-intro" },
+        { "id": "5.11", "title": "Solving Optimization Problems", "lesson": "optimization-problems" },
+        { "id": "5.12", "title": "Exploring Behaviors of Implicit Relations", "lesson": "implicit-relations-behavior" }
       ]
     },
     {
@@ -94,20 +94,20 @@
       "title": "Integration and Accumulation of Change",
       "weighting": "15–20%",
       "topics": [
-        { "id": "6.1", "title": "Exploring Accumulations of Change" },
+        { "id": "6.1", "title": "Exploring Accumulations of Change", "lesson": "accumulation-change" },
         { "id": "6.2", "title": "Approximating Areas with Riemann Sums", "lesson": "riemann-sums" },
-        { "id": "6.3", "title": "Riemann Sums, Summation Notation, and the Definite Integral" },
-        { "id": "6.4", "title": "The Fundamental Theorem of Calculus and Accumulation Functions" },
-        { "id": "6.5", "title": "Interpreting the Behavior of Accumulation Functions" },
-        { "id": "6.6", "title": "Applying Properties of Definite Integrals" },
-        { "id": "6.7", "title": "The Fundamental Theorem of Calculus and Definite Integrals" },
-        { "id": "6.8", "title": "Finding Antiderivatives and Indefinite Integrals" },
-        { "id": "6.9", "title": "Integrating Using Substitution" },
-        { "id": "6.10", "title": "Integrating Functions Using Long Division" },
-        { "id": "6.11", "title": "Integrating Using Integration by Parts (BC only)" },
-        { "id": "6.12", "title": "Using Linear Partial Fractions (BC only)" },
-        { "id": "6.13", "title": "Evaluating Improper Integrals (BC only)" },
-        { "id": "6.14", "title": "Selecting Techniques for Antidifferentiation" }
+        { "id": "6.3", "title": "Riemann Sums, Summation Notation, and the Definite Integral", "lesson": "riemann-sums-definite-integral" },
+        { "id": "6.4", "title": "The Fundamental Theorem of Calculus and Accumulation Functions", "lesson": "ftc-accumulation-functions" },
+        { "id": "6.5", "title": "Interpreting the Behavior of Accumulation Functions", "lesson": "accumulation-function-behavior" },
+        { "id": "6.6", "title": "Applying Properties of Definite Integrals", "lesson": "definite-integral-properties" },
+        { "id": "6.7", "title": "The Fundamental Theorem of Calculus and Definite Integrals", "lesson": "ftc-definite-integrals" },
+        { "id": "6.8", "title": "Finding Antiderivatives and Indefinite Integrals", "lesson": "antiderivatives-indefinite" },
+        { "id": "6.9", "title": "Integrating Using Substitution", "lesson": "integration-substitution" },
+        { "id": "6.10", "title": "Integrating Functions Using Long Division", "lesson": "integration-long-division" },
+        { "id": "6.11", "title": "Integrating Using Integration by Parts (BC only)", "lesson": "integration-by-parts" },
+        { "id": "6.12", "title": "Using Linear Partial Fractions (BC only)", "lesson": "partial-fractions" },
+        { "id": "6.13", "title": "Evaluating Improper Integrals (BC only)", "lesson": "improper-integrals" },
+        { "id": "6.14", "title": "Selecting Techniques for Antidifferentiation", "lesson": "choosing-integration-techniques" }
       ]
     },
     {
@@ -115,14 +115,14 @@
       "title": "Differential Equations",
       "weighting": "5–10%",
       "topics": [
-        { "id": "7.1", "title": "Modeling Situations with Differential Equations" },
-        { "id": "7.2", "title": "Verifying Solutions for Differential Equations" },
-        { "id": "7.3", "title": "Sketching Slope Fields" },
-        { "id": "7.4", "title": "Reasoning Using Slope Fields" },
-        { "id": "7.5", "title": "Euler's Method" },
-        { "id": "7.6", "title": "General Solutions Using Separation of Variables" },
-        { "id": "7.7", "title": "Particular Solutions Using Separation of Variables" },
-        { "id": "7.8", "title": "Exponential Models with Differential Equations" }
+        { "id": "7.1", "title": "Modeling Situations with Differential Equations", "lesson": "modeling-differential-equations" },
+        { "id": "7.2", "title": "Verifying Solutions for Differential Equations", "lesson": "verifying-solutions" },
+        { "id": "7.3", "title": "Sketching Slope Fields", "lesson": "slope-fields" },
+        { "id": "7.4", "title": "Reasoning Using Slope Fields", "lesson": "reasoning-slope-fields" },
+        { "id": "7.5", "title": "Euler's Method", "lesson": "eulers-method" },
+        { "id": "7.6", "title": "General Solutions Using Separation of Variables", "lesson": "separation-of-variables" },
+        { "id": "7.7", "title": "Particular Solutions Using Separation of Variables", "lesson": "particular-solutions-separation" },
+        { "id": "7.8", "title": "Exponential Models with Differential Equations", "lesson": "exponential-models" }
       ]
     },
     {
@@ -130,18 +130,18 @@
       "title": "Applications of Integration",
       "weighting": "10–15%",
       "topics": [
-        { "id": "8.1", "title": "Finding the Average Value of a Function on an Interval" },
-        { "id": "8.2", "title": "Connecting Position, Velocity, and Acceleration Using Integrals" },
-        { "id": "8.3", "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts" },
-        { "id": "8.4", "title": "Finding the Area Between Curves Expressed as Functions of x" },
-        { "id": "8.5", "title": "Finding the Area Between Curves Expressed as Functions of y" },
-        { "id": "8.6", "title": "Finding the Area Between Curves That Intersect at More Than Two Points" },
-        { "id": "8.7", "title": "Volumes with Cross Sections: Squares and Rectangles" },
-        { "id": "8.8", "title": "Volumes with Cross Sections: Triangles and Semicircles" },
-        { "id": "8.9", "title": "Volume with Disc Method: Revolving Around the x- or y-Axis" },
-        { "id": "8.10", "title": "Volume with Disc Method: Revolving Around Other Axes" },
-        { "id": "8.11", "title": "Volume with Washer Method: Revolving Around the x- or y-Axis" },
-        { "id": "8.12", "title": "Volume with Washer Method: Revolving Around Other Axes" }
+        { "id": "8.1", "title": "Finding the Average Value of a Function on an Interval", "lesson": "average-value-function" },
+        { "id": "8.2", "title": "Connecting Position, Velocity, and Acceleration Using Integrals", "lesson": "motion-integrals" },
+        { "id": "8.3", "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts", "lesson": "accumulation-applications" },
+        { "id": "8.4", "title": "Finding the Area Between Curves Expressed as Functions of x", "lesson": "area-between-curves-x" },
+        { "id": "8.5", "title": "Finding the Area Between Curves Expressed as Functions of y", "lesson": "area-between-curves-y" },
+        { "id": "8.6", "title": "Finding the Area Between Curves That Intersect at More Than Two Points", "lesson": "area-intersecting-curves" },
+        { "id": "8.7", "title": "Volumes with Cross Sections: Squares and Rectangles", "lesson": "volumes-cross-sections-rectangles" },
+        { "id": "8.8", "title": "Volumes with Cross Sections: Triangles and Semicircles", "lesson": "volumes-cross-sections-triangles" },
+        { "id": "8.9", "title": "Volume with Disc Method: Revolving Around the x- or y-Axis", "lesson": "disc-method" },
+        { "id": "8.10", "title": "Volume with Disc Method: Revolving Around Other Axes", "lesson": "disc-method-other-axes" },
+        { "id": "8.11", "title": "Volume with Washer Method: Revolving Around the x- or y-Axis", "lesson": "washer-method" },
+        { "id": "8.12", "title": "Volume with Washer Method: Revolving Around Other Axes", "lesson": "washer-method-other-axes" }
       ]
     },
     {
@@ -149,15 +149,15 @@
       "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions (BC only)",
       "weighting": "10–15%",
       "topics": [
-        { "id": "9.1", "title": "Defining and Differentiating Parametric Equations" },
-        { "id": "9.2", "title": "Second Derivatives of Parametric Equations" },
-        { "id": "9.3", "title": "Arc Lengths of Curves (Parametric Forms)" },
-        { "id": "9.4", "title": "Defining and Differentiating Vector-Valued Functions" },
-        { "id": "9.5", "title": "Integrating Vector-Valued Functions" },
-        { "id": "9.6", "title": "Solving Motion Problems Using Parametric and Vector-Valued Functions" },
-        { "id": "9.7", "title": "Defining Polar Coordinates and Differentiating in Polar Form" },
-        { "id": "9.8", "title": "Finding the Area of a Polar Region or the Area Bounded by a Single Polar Curve" },
-        { "id": "9.9", "title": "Finding the Area of the Region Bounded by Two Polar Curves" }
+        { "id": "9.1", "title": "Defining and Differentiating Parametric Equations", "lesson": "parametric-derivatives" },
+        { "id": "9.2", "title": "Second Derivatives of Parametric Equations", "lesson": "parametric-second-derivatives" },
+        { "id": "9.3", "title": "Arc Lengths of Curves (Parametric Forms)", "lesson": "parametric-arc-length" },
+        { "id": "9.4", "title": "Defining and Differentiating Vector-Valued Functions", "lesson": "vector-valued-derivatives" },
+        { "id": "9.5", "title": "Integrating Vector-Valued Functions", "lesson": "vector-valued-integrals" },
+        { "id": "9.6", "title": "Solving Motion Problems Using Parametric and Vector-Valued Functions", "lesson": "parametric-vector-motion" },
+        { "id": "9.7", "title": "Defining Polar Coordinates and Differentiating in Polar Form", "lesson": "polar-coordinates-derivatives" },
+        { "id": "9.8", "title": "Finding the Area of a Polar Region or the Area Bounded by a Single Polar Curve", "lesson": "polar-area-single" },
+        { "id": "9.9", "title": "Finding the Area of the Region Bounded by Two Polar Curves", "lesson": "polar-area-between-curves" }
       ]
     },
     {
@@ -165,21 +165,21 @@
       "title": "Infinite Sequences and Series (BC only)",
       "weighting": "15–20%",
       "topics": [
-        { "id": "10.1", "title": "Defining Convergent and Divergent Infinite Series" },
-        { "id": "10.2", "title": "Working with Geometric Series" },
-        { "id": "10.3", "title": "The nth Term Test for Divergence" },
-        { "id": "10.4", "title": "Integral Test for Convergence" },
-        { "id": "10.5", "title": "Harmonic Series and p-Series" },
-        { "id": "10.6", "title": "Comparison Tests for Convergence" },
-        { "id": "10.7", "title": "Alternating Series Test for Convergence" },
-        { "id": "10.8", "title": "Ratio Test for Convergence" },
-        { "id": "10.9", "title": "Determining Absolute or Conditional Convergence" },
-        { "id": "10.10", "title": "Alternating Series Error Bound" },
-        { "id": "10.11", "title": "Finding Taylor Polynomial Approximations of Functions" },
-        { "id": "10.12", "title": "Lagrange Error Bound" },
-        { "id": "10.13", "title": "Radius and Interval of Convergence of Power Series" },
-        { "id": "10.14", "title": "Finding Taylor or Maclaurin Series for a Function" },
-        { "id": "10.15", "title": "Representing Functions as Power Series" }
+        { "id": "10.1", "title": "Defining Convergent and Divergent Infinite Series", "lesson": "convergent-divergent-series" },
+        { "id": "10.2", "title": "Working with Geometric Series", "lesson": "geometric-series" },
+        { "id": "10.3", "title": "The nth Term Test for Divergence", "lesson": "nth-term-test" },
+        { "id": "10.4", "title": "Integral Test for Convergence", "lesson": "integral-test" },
+        { "id": "10.5", "title": "Harmonic Series and p-Series", "lesson": "p-series" },
+        { "id": "10.6", "title": "Comparison Tests for Convergence", "lesson": "comparison-tests" },
+        { "id": "10.7", "title": "Alternating Series Test for Convergence", "lesson": "alternating-series-test" },
+        { "id": "10.8", "title": "Ratio Test for Convergence", "lesson": "ratio-test" },
+        { "id": "10.9", "title": "Determining Absolute or Conditional Convergence", "lesson": "absolute-conditional-convergence" },
+        { "id": "10.10", "title": "Alternating Series Error Bound", "lesson": "alternating-series-error" },
+        { "id": "10.11", "title": "Finding Taylor Polynomial Approximations of Functions", "lesson": "taylor-polynomials" },
+        { "id": "10.12", "title": "Lagrange Error Bound", "lesson": "lagrange-error-bound" },
+        { "id": "10.13", "title": "Radius and Interval of Convergence of Power Series", "lesson": "power-series-interval" },
+        { "id": "10.14", "title": "Finding Taylor or Maclaurin Series for a Function", "lesson": "taylor-maclaurin-series" },
+        { "id": "10.15", "title": "Representing Functions as Power Series", "lesson": "functions-as-power-series" }
       ]
     }
   ],

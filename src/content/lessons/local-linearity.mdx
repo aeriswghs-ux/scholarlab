@@ -1,0 +1,115 @@
+---
+title: "Approximating Values Using Local Linearity"
+course: ap-calculus-bc
+unit: "4"
+topics: ["4.6"]
+objectives:
+  - "Write the tangent-line approximation of a function at a point."
+  - "Use linearization to estimate function values near the point."
+  - "Explain why the approximation improves close to the point of tangency."
+prerequisites:
+  - "Tangent lines and derivatives"
+  - "Point-slope form"
+essentialQuestion: "How can one slope at a point predict the value of a function nearby?"
+difficulty: core
+order: 35
+masteryCheck: "I can build a tangent-line approximation, use it to estimate a value, and state why the error grows away from the tangency point."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 4 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §4.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+Zoom in on a differentiable curve near a point and it looks straight. That local straightness is the tangent line, and it gives the **linear approximation** (or **linearization**) of $f$ at $a$:
+
+$$
+L(x)=f(a)+f'(a)(x-a).
+$$
+
+For $x$ close to $a$, $f(x)\approx L(x)$. The approximation is exact at $x=a$ and its error grows as $x$ moves away.
+
+## Using it
+
+1. Choose a point $a$ where $f(a)$ and $f'(a)$ are easy to compute.
+2. Write $L(x)$.
+3. Substitute the nearby value.
+4. Report the estimate with appropriate precision and note that it is an approximation.
+
+<Callout type="insight">
+Linearization is the first Taylor polynomial (topic 10.11). Adding a second-derivative term improves the fit and is exactly what Taylor's theorem formalizes.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Estimate $\sqrt{101}$ using the linearization of $f(x)=\sqrt{x}$ at $a=100$.
+
+<Solution>
+
+$f(100)=10$ and $f'(x)=\frac{1}{2\sqrt{x}}$, so $f'(100)=\frac{1}{20}=0.05$. Thus
+
+$$
+L(x)=10+0.05(x-100).
+$$
+
+At $x=101$:
+
+$$
+\sqrt{101}\approx L(101)=10+0.05(1)=10.05.
+$$
+
+The true value is about $10.0499$, so the estimate is accurate to three decimal places.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Estimate $\sqrt[3]{8.1}$ using $a=8$.
+
+<Hint>$f'(x)=\frac13x^{-2/3}$.</Hint>
+
+<Answer>$f(8)=2$ and $f'(8)=\frac{1}{12}$, so $L(8.1)=2+\frac{0.1}{12}\approx2.0083$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Estimate $\sin(0.1)$ using $a=0$ and compare with the calculator value.
+
+<Hint>$\sin x\approx x$ near zero when $x$ is in radians.</Hint>
+
+<Answer>$L(x)=0+1(x-0)=x$, so the estimate is $0.1$. The true value is about $0.09983$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is the tangent-line estimate poor far from $a$?
+
+<Hint>Think about curvature.</Hint>
+
+<Answer>The tangent line ignores curvature. As the distance from $a$ grows, the curve bends away from the line and the omitted higher-order terms become significant.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The linear approximation gives the exact value.">
+It agrees with the function only at the tangency point. Everywhere else it carries an error unless the function is itself linear.
+</Misconception>
+
+<Misconception claim="Any nearby base point works equally well.">
+Choose $a$ where the function and derivative are known exactly and where the target is close. Accuracy depends on both proximity and curvature.
+</Misconception>
+
+## Mastery check
+
+Estimate an unfamiliar value using a tangent line at a convenient point, then state whether the estimate is an over- or underestimate based on the function's concavity there.

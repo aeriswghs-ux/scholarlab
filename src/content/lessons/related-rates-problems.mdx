@@ -1,0 +1,114 @@
+---
+title: "Solving Related Rates Problems"
+course: ap-calculus-bc
+unit: "4"
+topics: ["4.5"]
+objectives:
+  - "Solve multi-step related-rates problems involving similar triangles and trigonometry."
+  - "Use the chain rule with several linked variables."
+  - "Check the sign and magnitude of a computed rate."
+prerequisites:
+  - "Related rates setup"
+  - "Similar triangles and right-triangle trigonometry"
+essentialQuestion: "How do we handle a rate problem where the linking equation is not given directly?"
+difficulty: advanced
+order: 34
+masteryCheck: "I can build the linking equation for a ladder, shadow, or cone problem, differentiate it, and evaluate the requested rate."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 4 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §4.1 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+Harder related-rates problems hide the linking equation inside a diagram. Two recurring sources:
+
+- **Similar triangles** — a cone's water level, a person's shadow, a streetlight.
+- **Right-triangle relations** — a ladder against a wall, a plane's distance from a radar station.
+
+Once the equation is written, the procedure is identical: differentiate with respect to time, then substitute.
+
+## Worked example: the sliding ladder
+
+<WorkedExample>
+
+**Problem.** A 10-foot ladder leans against a wall. The bottom slides away from the wall at $1$ ft/s. How fast is the top sliding down when the bottom is $6$ ft from the wall?
+
+<Solution>
+
+Let $x$ be the distance from the wall to the bottom and $y$ the height of the top. The ladder is the hypotenuse:
+
+$$
+x^2+y^2=100.
+$$
+
+Differentiate with respect to $t$:
+
+$$
+2x\frac{dx}{dt}+2y\frac{dy}{dt}=0.
+$$
+
+When $x=6$, $y=8$ (a 6-8-10 triangle), and $\frac{dx}{dt}=1$:
+
+$$
+2(6)(1)+2(8)\frac{dy}{dt}=0
+\quad\Longrightarrow\quad
+\frac{dy}{dt}=-\frac{12}{16}=-\frac34.
+$$
+
+The top slides down at $0.75$ ft/s. The negative sign matches the decreasing height.
+
+</Solution>
+
+</WorkedExample>
+
+## Worked example: a conical tank
+
+For a cone with water depth $h$ and surface radius $r$, similar triangles give $r/h = R/H$ for the tank's fixed dimensions, so $r=\frac{R}{H}h$. Then
+
+$$
+V=\frac13\pi r^2h=\frac{\pi R^2}{3H^2}h^3
+\quad\Longrightarrow\quad
+\frac{dV}{dt}=\frac{\pi R^2}{H^2}h^2\frac{dh}{dt}.
+$$
+
+The single remaining variable makes the derivative straightforward.
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A streetlight is 15 ft high. A 6-ft person walks away at 4 ft/s. How fast is the shadow lengthening?
+
+<Hint>Use similar triangles with shadow length $s$ and distance $x$.</Hint>
+
+<Answer>$\frac{s}{6}=\frac{x+s}{15}$, so $s=\frac{2}{3}x$ and $\frac{ds}{dt}=\frac{2}{3}(4)=\frac83$ ft/s.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A circular ripple's radius grows at 2 cm/s. How fast is the enclosed area growing when $r=7$ cm?
+
+<Hint>$A=\pi r^2$.</Hint>
+
+<Answer>$28\pi\approx88\ \text{cm}^2/\text{s}$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Every variable in the diagram is independent.">
+Related-rates variables are constrained by the geometry. Enforce the constraint through the linking equation before differentiating.
+</Misconception>
+
+<Misconception claim="A negative rate is an error.">
+A negative rate usually indicates a decreasing quantity, such as a height or a distance shrinking. Interpret the sign in context.
+</Misconception>
+
+## Mastery check
+
+Solve a cone or shadow problem from a diagram: derive the linking equation, differentiate, substitute the instant's values, and state the rate with units and direction.

@@ -1,0 +1,109 @@
+---
+title: "Solving Optimization Problems"
+course: ap-calculus-bc
+unit: "5"
+topics: ["5.11"]
+objectives:
+  - "Solve optimization problems by differentiating and testing candidates."
+  - "Justify that a critical point gives the requested optimum."
+  - "Interpret the result in the context of the problem."
+prerequisites:
+  - "Setting up optimization problems"
+  - "First and second derivative tests"
+essentialQuestion: "How do we know a critical point is truly the best choice, not just a stationary one?"
+difficulty: advanced
+order: 46
+masteryCheck: "I can solve an optimization problem end to end and justify the optimum using a derivative test and the domain."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §4.7 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The full procedure
+
+1. Set up the one-variable objective and its domain (topic 5.10).
+2. Differentiate and solve for critical points.
+3. Discard critical points outside the domain.
+4. Classify with the first or second derivative test, or compare endpoint values.
+5. Answer the question asked, with units.
+
+On an open domain with a single critical point, a sign change is often enough: if the derivative goes from positive to negative, that point is the global maximum on the domain.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Maximize the area of the fenced field from topic 5.10: $A(x)=100x-2x^2$ on $0<x<50$.
+
+<Solution>
+
+Differentiate:
+
+$$
+A'(x)=100-4x.
+$$
+
+Set $A'=0$: $x=25$. This lies in the domain.
+
+Second derivative: $A''(x)=-4<0$, so the graph is concave down everywhere and $x=25$ is a global maximum on the domain.
+
+The other dimension is $y=100-2(25)=50$. The maximum area is
+
+$$
+A(25)=25\cdot50=1250\ \text{m}^2.
+$$
+
+A square would be impossible here because only three sides are fenced; the optimal rectangle is twice as long as it is deep.
+
+</Solution>
+
+</WorkedExample>
+
+## A second pattern: minimizing material
+
+For a closed cylinder of fixed volume, the surface area $S(r)=2\pi r^2+\frac{200\pi}{r}$ has
+
+$$
+S'(r)=4\pi r-\frac{200\pi}{r^2}.
+$$
+
+Setting $S'=0$ gives $r^3=50$, so $r=\sqrt[3]{50}$. Since $S''=4\pi+\frac{400\pi}{r^3}>0$, this is a minimum. The optimal cylinder has height equal to twice its radius, a result worth remembering but better rederived.
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Minimize $f(x)=x^2+\frac{16}{x}$ for $x>0$.
+
+<Hint>Set $f'=0$.</Hint>
+
+<Answer>$f'=2x-\frac{16}{x^2}=0$ gives $x^3=8$, so $x=2$. Since $f''=2+\frac{32}{x^3}>0$, this is a minimum, with value $4+8=12$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A rectangle has perimeter 40. What dimensions maximize its area?
+
+<Hint>Use $A(w)=20w-w^2$.</Hint>
+
+<Answer>$A'=20-2w=0$ gives $w=10$; the rectangle is a $10\times10$ square with area 100.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Setting the derivative to zero is the whole solution.">
+You must verify the point is in the domain and classify it. A zero derivative can be a maximum, a minimum, or neither.
+</Misconception>
+
+<Misconception claim="The optimal shape is always a square or a circle.">
+That depends on the constraint. Three-sided fencing, fixed surface area, and open tops all change the optimum.
+</Misconception>
+
+## Mastery check
+
+Solve an unfamiliar optimization problem completely: model, differentiate, classify with justification, and report the optimal dimensions and quantity with units.

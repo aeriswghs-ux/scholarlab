@@ -1,0 +1,133 @@
+---
+title: "Finding Taylor Polynomial Approximations of Functions"
+course: ap-calculus-bc
+unit: "10"
+topics: ["10.11"]
+objectives:
+  - "Construct a Taylor polynomial centered at a point."
+  - "Match derivatives at the center to determine coefficients."
+  - "Use a Taylor polynomial to approximate a function value."
+prerequisites:
+  - "Derivatives of elementary functions"
+  - "Factorials"
+essentialQuestion: "How do we build a polynomial that mimics a function's value, slope, curvature, and beyond?"
+difficulty: advanced
+order: 101
+masteryCheck: "I can construct a Taylor polynomial of a stated degree and use it to approximate a function near the center."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 10 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §6.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The construction
+
+The Taylor polynomial of degree $n$ for $f$ centered at $a$ is
+
+$$
+P_n(x)=\sum_{k=0}^{n}\frac{f^{(k)}(a)}{k!}(x-a)^k.
+$$
+
+Written out:
+
+$$
+P_n(x)=f(a)+f'(a)(x-a)+\frac{f''(a)}{2!}(x-a)^2+\cdots+\frac{f^{(n)}(a)}{n!}(x-a)^n.
+$$
+
+The coefficients are chosen so that $P_n$ and $f$ have the same value and the same first $n$ derivatives at $a$.
+
+## Why the factorials
+
+Differentiating $(x-a)^k$ repeatedly produces $k!$ at $x=a$. Dividing by $k!$ cancels that factor, leaving exactly $f^{(k)}(a)$. Without the factorial, the higher derivatives would not match.
+
+<Callout type="insight">
+A Maclaurin polynomial is a Taylor polynomial centered at $0$. The same formula applies; only $a$ changes. Centering at the point of interest usually improves accuracy nearby.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the third-degree Taylor polynomial for $f(x)=\ln x$ centered at $a=1$, and use it to approximate $\ln(1.1)$.
+
+<Solution>
+
+Compute derivatives at $1$:
+
+$$
+f(1)=0,\quad f'(x)=\frac1x \implies f'(1)=1,
+$$
+
+$$
+f''(x)=-\frac1{x^2}\implies f''(1)=-1,\quad f'''(x)=\frac{2}{x^3}\implies f'''(1)=2.
+$$
+
+Then
+
+$$
+P_3(x)=0+1(x-1)-\frac{1}{2}(x-1)^2+\frac{2}{6}(x-1)^3.
+$$
+
+At $x=1.1$:
+
+$$
+P_3(1.1)=0.1-\frac{0.01}{2}+\frac{0.001}{3}
+=0.1-0.005+0.000333\approx0.095333.
+$$
+
+The true value is $\ln(1.1)\approx0.095310$, so the approximation is accurate to about $2\times10^{-5}$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Write the second-degree Maclaurin polynomial for $e^x$.
+
+<Hint>All derivatives equal $e^x$, and $e^0=1$.</Hint>
+
+<Answer>$P_2(x)=1+x+\frac{x^2}{2}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Write the third-degree Maclaurin polynomial for $\sin x$.
+
+<Hint>Derivatives cycle through $\cos$, $-\sin$, $-\cos$, $\sin$.</Hint>
+
+<Answer>$P_3(x)=x-\frac{x^3}{6}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does the Taylor polynomial match derivatives at the center?
+
+<Hint>Substitute $x=a$ into the polynomial and its derivatives.</Hint>
+
+<Answer>Every term with a positive power of $(x-a)$ vanishes at $x=a$, leaving the constant term $f(a)$; differentiating $k$ times and evaluating leaves $f^{(k)}(a)$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The Taylor polynomial equals the function everywhere.">
+It matches at the center and approximates nearby. Equality holds only in special cases or in the limit of infinite series.
+</Misconception>
+
+<Misconception claim="The coefficients are the derivatives.">
+They are the derivatives divided by factorials, with powers of $(x-a)$ attached.
+</Misconception>
+
+<Misconception claim="Centering at zero is always best.">
+Centering near the evaluation point improves accuracy. For $\ln(1.1)$, centering at $1$ is far better than centering at $0$, where $\ln x$ is undefined.
+</Misconception>
+
+## Mastery check
+
+Construct a Taylor polynomial of a specified degree for an unfamiliar function at a given center, then use it to estimate a nearby value and compare with a calculator.

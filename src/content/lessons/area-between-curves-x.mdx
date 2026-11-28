@@ -1,0 +1,111 @@
+---
+title: "Finding the Area Between Curves Expressed as Functions of x"
+course: ap-calculus-bc
+unit: "8"
+topics: ["8.4"]
+objectives:
+  - "Set up an integral for the area between two curves."
+  - "Identify the upper and lower functions on the interval."
+  - "Evaluate the area using the FTC."
+prerequisites:
+  - "Definite integrals and signed area"
+  - "Solving equations for intersection points"
+essentialQuestion: "How does subtracting two functions turn a region between curves into a single integral?"
+difficulty: core
+order: 73
+masteryCheck: "I can identify upper and lower curves, set up the difference integral, and compute the enclosed area."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 8 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §6.1 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+If $f(x)\ge g(x)$ on $[a,b]$, the vertical distance between the curves is $f(x)-g(x)$. Stacking those heights across the interval gives the area:
+
+$$
+A=\int_a^b\bigl[f(x)-g(x)\bigr]\,dx.
+$$
+
+The integral is a sum of thin rectangles of height "top minus bottom" and width $dx$. Because the integrand is a difference, regions below the axis cause no problem: the common offset cancels, leaving the genuine separation.
+
+## Procedure
+
+1. Find the intersection points to determine the limits, or read them from the problem.
+2. Decide which curve is on top on each subinterval.
+3. Integrate top minus bottom.
+4. If the curves cross, split the integral at each crossing and add the absolute areas.
+
+<Callout type="insight">
+Do not integrate "the upper curve" and "the lower curve" separately and subtract the results. If both curves dip below the axis, each integral is negative and the individual values are not areas. Subtract the functions first, then integrate.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the area between $y=x$ and $y=x^2$ from $x=0$ to $x=1$.
+
+<Solution>
+
+On $(0,1)$, $x>x^2$, so the top curve is $y=x$. Then
+
+$$
+A=\int_0^1(x-x^2)\,dx
+=\left[\frac{x^2}{2}-\frac{x^3}{3}\right]_0^1
+=\frac12-\frac13=\frac16.
+$$
+
+The result is positive as an area must be.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Find the area between $y=4-x^2$ and the x-axis on $[-2,2]$.
+
+<Hint>The curve is above the axis on the whole interval.</Hint>
+
+<Answer>$\int_{-2}^2(4-x^2)\,dx=\left[4x-\frac{x^3}{3}\right]_{-2}^2=\frac{32}{3}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Set up the area between $y=e^x$ and $y=x$ on $[0,1]$.
+
+<Hint>Which is larger?</Hint>
+
+<Answer>$e^x\ge x$, so $A=\int_0^1(e^x-x)\,dx=e-\frac32$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is it wrong to compute $\int_0^1 x\,dx-\int_0^1 x^2\,dx$ for a region below the axis?
+
+<Hint>Think about signed area.</Hint>
+
+<Answer>Each integral is signed. Subtracting them works only if both are nonnegative; otherwise the cancellation of signs does not represent separation between the curves. Subtract the functions first.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Area between curves is always the integral of the upper curve minus the lower curve over the whole interval.">
+If the curves cross, the top changes. Split the interval at each intersection.
+</Misconception>
+
+<Misconception claim="A negative answer means the area is negative.">
+Area is nonnegative. A negative result signals reversed order or a sign error.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar pair of curves, find intersections, determine which is on top on each piece, set up the difference integrals, and compute the total area.

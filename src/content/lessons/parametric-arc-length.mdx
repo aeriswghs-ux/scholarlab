@@ -1,0 +1,125 @@
+---
+title: "Arc Lengths of Curves (Parametric Forms)"
+course: ap-calculus-bc
+unit: "9"
+topics: ["9.3"]
+objectives:
+  - "Compute arc length for a parametrically defined curve."
+  - "Derive the arc-length integrand from the distance formula."
+  - "Apply the formula to a smooth curve over a parameter interval."
+prerequisites:
+  - "Parametric derivatives"
+  - "Pythagorean theorem and integrals"
+essentialQuestion: "How do we measure the length of a curve that is not a straight line?"
+difficulty: advanced
+order: 84
+masteryCheck: "I can set up and evaluate an arc-length integral for a parametric curve."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §7.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The formula
+
+A small change in the parameter produces small changes $dx$ and $dy$. The length of the tiny chord is
+
+$$
+ds=\sqrt{dx^2+dy^2}
+=\sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2}\,dt.
+$$
+
+Integrating from $t=a$ to $t=b$ gives the arc length:
+
+$$
+L=\int_a^b\sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2}\,dt.
+$$
+
+## Why it works
+
+Partition the parameter interval. Each subinterval contributes a nearly straight segment whose length is given by the distance formula. As the partition refines, the polygonal path approaches the curve, and the sum approaches the integral.
+
+For a curve $y=f(x)$, the same idea with $x$ as the parameter gives
+
+$$
+L=\int_a^b\sqrt{1+\bigl[f'(x)\bigr]^2}\,dx.
+$$
+
+<Callout type="insight">
+Arc length integrands are often impossible to antidifferentiate in elementary terms. On the AP exam, they are usually designed to simplify, or the answer is left as a definite integral evaluated numerically.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the arc length of $x=3t$, $y=4t$ for $0\le t\le2$.
+
+<Solution>
+
+$$
+\frac{dx}{dt}=3, \qquad \frac{dy}{dt}=4.
+$$
+
+Then
+
+$$
+L=\int_0^2\sqrt{3^2+4^2}\,dt=\int_0^2 5\,dt=10.
+$$
+
+This is a straight segment of slope $4/3$; the parameter runs twice, so the length is twice the speed, exactly as expected.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+For $x=t^2$, $y=2t$ on $[0,1]$, set up the arc-length integral.
+
+<Hint>Compute both derivatives.</Hint>
+
+<Answer>$L=\int_0^1\sqrt{(2t)^2+2^2}\,dt=\int_0^1 2\sqrt{t^2+1}\,dt$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What is the speed interpretation of the arc-length integrand?
+
+<Hint>What does $\sqrt{(dx/dt)^2+(dy/dt)^2}$ represent?</Hint>
+
+<Answer>It is the speed of a particle whose position is $(x(t),y(t))$. Arc length is the integral of speed over time.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why must the curve be traced exactly once over the parameter interval?
+
+<Hint>What happens if the parameter interval repeats part of the curve?</Hint>
+
+<Answer>Repeated tracing counts the same length multiple times. The interval must correspond to one traversal of the desired arc.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Arc length is the integral of dy/dx.">
+The slope is not a length. The integrand combines both coordinate rates through the Pythagorean theorem.
+</Misconception>
+
+<Misconception claim="Arc length can be negative.">
+The integrand is a square root, hence nonnegative. A negative result signals a setup error.
+</Misconception>
+
+<Misconception claim="The formula requires y as a function of x.">
+The parametric form works for curves that fail the vertical-line test, including loops and circles.
+</Misconception>
+
+## Mastery check
+
+Set up an arc-length integral for an unfamiliar parametric curve, simplify the integrand where possible, and interpret the result as distance traveled.

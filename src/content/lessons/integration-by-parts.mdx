@@ -1,0 +1,123 @@
+---
+title: "Integrating Using Integration by Parts"
+course: ap-calculus-bc
+unit: "6"
+topics: ["6.11"]
+objectives:
+  - "Apply the integration-by-parts formula."
+  - "Choose u and dv strategically using LIATE."
+  - "Handle repeated application and definite integrals."
+prerequisites:
+  - "Product rule"
+  - "Antiderivatives and substitution"
+essentialQuestion: "How do we reverse the product rule to integrate a product?"
+difficulty: advanced
+order: 58
+masteryCheck: "I can choose u and dv for an unfamiliar product, apply the formula, and evaluate a definite integral by parts."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §3.1 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The formula
+
+From the product rule $(uv)'=u'v+uv'$, integrate both sides:
+
+$$
+\int u\,dv=uv-\int v\,du.
+$$
+
+Integration by parts trades one integral for another. Success means the new integral is easier than the original.
+
+<Def term="LIATE">
+  A heuristic for choosing $u$: **L**ogarithmic, **I**nverse trigonometric, **A**lgebraic, **T**rigonometric, **E**xponential. Choose $u$ as the type appearing earliest; then $dv$ is the rest.
+</Def>
+
+## Why LIATE works
+
+We want $u$ to be something that gets simpler when differentiated and $dv$ something that is easy to integrate. Logarithms and inverse trig simplify dramatically; exponentials and trig are easy to integrate. Algebraic terms sit in the middle.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Evaluate $\displaystyle\int x e^x\,dx$.
+
+<Solution>
+
+Choose $u=x$ and $dv=e^x\,dx$. Then $du=dx$ and $v=e^x$:
+
+$$
+\int x e^x\,dx=x e^x-\int e^x\,dx=x e^x-e^x+C.
+$$
+
+Check by differentiating: $(xe^x-e^x)'=e^x+xe^x-e^x=xe^x$. Correct.
+
+</Solution>
+
+</WorkedExample>
+
+## Repeated application
+
+For $\int x^2 e^x\,dx$, choose $u=x^2$; the power drops to $x$ after one application, then to a constant after a second. Each round reduces the polynomial degree by one.
+
+## Definite integrals
+
+Apply the formula with limits:
+
+$$
+\int_a^b u\,dv=\Bigl[uv\Bigr]_a^b-\int_a^b v\,du.
+$$
+
+Evaluate the boundary term numerically and then compute the remaining integral.
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Evaluate $\displaystyle\int x\cos x\,dx$.
+
+<Hint>Let $u=x$, $dv=\cos x\,dx$.</Hint>
+
+<Answer>$x\sin x+\cos x+C$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Evaluate $\displaystyle\int \ln x\,dx$.
+
+<Hint>Let $u=\ln x$ and $dv=dx$.</Hint>
+
+<Answer>$x\ln x-x+C$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Evaluate $\displaystyle\int_0^1 xe^x\,dx$.
+
+<Hint>Use the antiderivative and the limits.</Hint>
+
+<Answer>$\left[xe^x-e^x\right]_0^1=(e-e)-(0-1)=1$.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Integration by parts always finishes the problem.">
+Sometimes the new integral is harder. A poor choice of $u$ can circle back or complicate the integrand; switch choices if needed.
+</Misconception>
+
+<Misconception claim="You can choose u arbitrarily.">
+The choice determines whether the method succeeds. LIATE is a starting heuristic, not a guarantee.
+</Misconception>
+
+<Misconception claim="The boundary term is optional.">
+$uv$ evaluated at the limits is part of the answer. Dropping it is a common algebra error in definite integrals.
+</Misconception>
+
+## Mastery check
+
+Apply integration by parts to an unfamiliar product, justify the choice of $u$, and verify the antiderivative by differentiating.

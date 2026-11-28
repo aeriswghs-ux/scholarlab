@@ -1,0 +1,100 @@
+---
+title: "Estimating Derivatives of a Function at a Point"
+course: ap-calculus-bc
+unit: "2"
+topics: ["2.3"]
+objectives:
+  - "Estimate a derivative from a graph by drawing a tangent line."
+  - "Estimate a derivative from a table using a symmetric difference quotient."
+  - "Recognize how the estimate improves as the interval shrinks."
+prerequisites:
+  - "Slope of a secant line"
+  - "Limit definition of the derivative"
+essentialQuestion: "How can we approximate an instantaneous rate from information that is only average?"
+difficulty: core
+order: 19
+masteryCheck: "I can estimate a derivative from a graph or table, state the approximation used, and explain its likely direction of error."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §3.1 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+A derivative is a limit of slopes, so every practical estimate is a slope between two nearby points.
+
+- **From a graph:** draw the tangent line at the point and read its slope using two points on that line. Alternatively, use a very short secant between two nearby curve points; as the points close in, the secant approaches the tangent.
+- **From a table:** use a difference quotient. If the point is interior to the data, the symmetric quotient
+
+$$
+\frac{f(a+h)-f(a-h)}{2h}
+$$
+
+is usually better than a one-sided quotient because it averages the left and right behavior. For a one-sided table, use $\dfrac{f(a+h)-f(a)}{h}$ and accept a directional bias.
+
+## Reading the sign and size
+
+Before computing, predict: is the function increasing or decreasing at the point? The derivative's sign must match. Is the graph steep or flat? The magnitude must match. A sign error is the most common estimation mistake.
+
+<Callout type="insight">
+On an AP graph-reading question, the expected answer is usually a simple value such as $2$, $-1$, or $0$. If your slope is $1.87$, you are probably over-reading a grid that was meant to be approximate.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A table gives $f(1.9)=4.2$, $f(2)=4.6$, and $f(2.1)=5.1$. Estimate $f'(2)$.
+
+<Solution>
+
+Use the symmetric quotient with $h=0.1$:
+
+$$
+f'(2)\approx\frac{f(2.1)-f(1.9)}{2(0.1)}=\frac{5.1-4.2}{0.2}=\frac{0.9}{0.2}=4.5.
+$$
+
+The right-hand quotient would give $(5.1-4.6)/0.1=5$ and the left-hand one $4$, bracketing the symmetric estimate. The function is increasing, and the positive derivative agrees.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A tangent line at $x=1$ passes through $(0,3)$ and $(2,7)$. Estimate $f'(1)$.
+
+<Hint>Slope between the two points on the tangent line.</Hint>
+
+<Answer>$\dfrac{7-3}{2-0}=2$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Using $f(5)=10$ and $f(5.01)=9.94$, estimate $f'(5)$.
+
+<Hint>One-sided difference quotient.</Hint>
+
+<Answer>$\dfrac{9.94-10}{0.01}=-6$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A smaller h always gives a better estimate.">
+Mathematically, the limit improves, but numerically, subtraction of nearly equal values loses precision. In practice, a moderate $h$ and a symmetric quotient are often best.
+</Misconception>
+
+<Misconception claim="The derivative equals the average rate over the table's interval.">
+An average rate is a secant slope. The derivative is the limit of secant slopes as the interval shrinks to a point.
+</Misconception>
+
+## Mastery check
+
+Estimate an unfamiliar derivative from a graph and from a table, compare the two estimates, and explain which is likely more reliable and why.

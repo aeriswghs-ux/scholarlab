@@ -1,0 +1,109 @@
+---
+title: "Verifying Solutions for Differential Equations"
+course: ap-calculus-bc
+unit: "7"
+topics: ["7.2"]
+objectives:
+  - "Verify that a function satisfies a differential equation."
+  - "Distinguish a general solution from a particular solution."
+  - "Check an initial condition against a proposed solution."
+prerequisites:
+  - "Differentiation rules"
+  - "Differential equation notation"
+essentialQuestion: "How do we know a proposed function really solves a differential equation?"
+difficulty: core
+order: 63
+masteryCheck: "I can substitute a proposed solution into a differential equation and an initial condition to verify it completely."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 7 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §4.1 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The idea
+
+Verifying a solution requires no integration. Differentiate the proposed function, substitute it and its derivative into the equation, and check that the two sides agree as functions.
+
+If a proposed solution contains a constant $C$, the equation should hold for every value of $C$; that is what makes it a **general solution**. An initial condition then fixes $C$, producing a **particular solution**.
+
+## Procedure
+
+1. Compute the needed derivatives of the proposed $y$.
+2. Substitute $y$ and its derivatives into the differential equation.
+3. Simplify both sides.
+4. Confirm the identity on the relevant domain.
+5. If an initial condition is given, substitute the point and check.
+
+<Callout type="insight">
+Verification is a proof, not a check of one numerical point. The equation must hold identically wherever the solution is defined. A single matching value proves nothing.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Verify that $y=Ce^{3x}$ solves $\dfrac{dy}{dx}=3y$, and find the particular solution with $y(0)=4$.
+
+<Solution>
+
+Differentiate: $\dfrac{dy}{dx}=3Ce^{3x}$. The right side is $3y=3Ce^{3x}$. The two expressions are identical for every $C$ and every $x$, so $y=Ce^{3x}$ is the general solution.
+
+Apply the initial condition: $y(0)=Ce^0=C=4$. The particular solution is $y=4e^{3x}$.
+
+</Solution>
+
+</WorkedExample>
+
+## A second example
+
+Does $y=x^2$ solve $\dfrac{dy}{dx}=\dfrac{2y}{x}$? Differentiating gives $2x$, and the right side is $\dfrac{2x^2}{x}=2x$ for $x\neq0$. The equation holds on any interval not containing zero. The domain restriction matters.
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Verify that $y=5\cos t$ solves $\dfrac{d^2y}{dt^2}=-y$.
+
+<Hint>Differentiate twice.</Hint>
+
+<Answer>$y'=-5\sin t$ and $y''=-5\cos t=-y$. The equation holds for all $t$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Is $y=e^{2x}+3$ a solution of $\dfrac{dy}{dx}=2y$?
+
+<Hint>Substitute and compare.</Hint>
+
+<Answer>No. $y'=2e^{2x}$ but $2y=2e^{2x}+6$. The two differ by 6, so it is not a solution.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If $y=C/x$ solves $\dfrac{dy}{dx}=-\dfrac{y}{x}$, find the particular solution with $y(2)=3$.
+
+<Hint>Use the initial condition to find $C$.</Hint>
+
+<Answer>$3=C/2$, so $C=6$ and $y=6/x$ for $x>0$.</Answer>
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A function that matches at one point is a solution.">
+A solution must satisfy the equation identically on an interval, not at isolated points.
+</Misconception>
+
+<Misconception claim="Any constant C works with any initial condition.">
+The initial condition determines $C$. A general solution contains the family; the initial condition selects one member.
+</Misconception>
+
+<Misconception claim="Verification requires solving the equation.">
+Verification only requires differentiation and substitution. It is often much easier than finding the solution.
+</Misconception>
+
+## Mastery check
+
+Verify an unfamiliar proposed solution to a differential equation, check its domain, and use an initial condition to identify the particular member of the family.

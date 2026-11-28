@@ -1,0 +1,117 @@
+---
+title: "Implicit Differentiation"
+course: ap-calculus-bc
+unit: "3"
+topics: ["3.2"]
+objectives:
+  - "Differentiate equations that define y implicitly as a function of x."
+  - "Apply the chain rule to terms involving y."
+  - "Evaluate the derivative at a point on an implicitly defined curve."
+prerequisites:
+  - "Chain rule"
+  - "Product and quotient rules"
+essentialQuestion: "How do we find a slope when the curve is not given as y equals f of x?"
+difficulty: core
+order: 28
+masteryCheck: "I can differentiate an implicit equation, solve for dy/dx, and compute the tangent slope at a specified point."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §3.8 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+Some curves are easier to describe by an equation relating $x$ and $y$ than by an explicit formula. A circle is $x^2+y^2=25$; solving for $y$ gives two branches and square roots. **Implicit differentiation** finds $\frac{dy}{dx}$ without solving for $y$.
+
+The method rests on one fact: $y$ is assumed to be a differentiable function of $x$. Therefore every expression in $y$ is a composite function, and differentiating it requires the chain rule.
+
+$$
+\frac{d}{dx}\bigl[y^2\bigr]=2y\frac{dy}{dx}, \qquad
+\frac{d}{dx}\bigl[\sin y\bigr]=\cos y\frac{dy}{dx}.
+$$
+
+## The procedure
+
+1. Differentiate both sides of the equation with respect to $x$.
+2. Treat $y$ as a function of $x$; attach $\frac{dy}{dx}$ to every derivative of a $y$-term.
+3. Collect all $\frac{dy}{dx}$ terms on one side.
+4. Factor and solve for $\frac{dy}{dx}$.
+5. Substitute the point's coordinates to get a numerical slope.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find $\frac{dy}{dx}$ for $x^2+y^2=25$, and the slope of the tangent at $(3,4)$.
+
+<Solution>
+
+Differentiate both sides:
+
+$$
+2x+2y\frac{dy}{dx}=0.
+$$
+
+Solve:
+
+$$
+\frac{dy}{dx}=-\frac{x}{y}.
+$$
+
+At $(3,4)$, the slope is $-\frac34$. This matches the geometry: the radius to $(3,4)$ has slope $\frac43$, and the tangent is perpendicular to it.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Find $\frac{dy}{dx}$ for $x^2+xy=6$.
+
+<Hint>Use the product rule on $xy$.</Hint>
+
+<Answer>$2x+y+x\frac{dy}{dx}=0$, so $\frac{dy}{dx}=-\dfrac{2x+y}{x}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Find the slope of $x^2+y^2=25$ at $(0,5)$.
+
+<Hint>Substitute into $-\frac{x}{y}$.</Hint>
+
+<Answer>The slope is $0$; the tangent is horizontal at the top of the circle.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+For $e^y=x$, find $\frac{dy}{dx}$.
+
+<Hint>Differentiate $e^y$ with the chain rule.</Hint>
+
+<Answer>$e^y\frac{dy}{dx}=1$, so $\frac{dy}{dx}=e^{-y}=\frac1x$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Differentiating y^2 gives 2y.">
+It gives $2y\frac{dy}{dx}$ because $y$ depends on $x$. Omitting the chain factor is the classic error.
+</Misconception>
+
+<Misconception claim="dy/dx is constant along an implicit curve.">
+The derivative usually depends on both $x$ and $y$, so it varies from point to point even on the same curve.
+</Misconception>
+
+<Misconception claim="Implicit differentiation only works for circles.">
+It works for any equation defining $y$ locally as a differentiable function of $x$, including ellipses, lemniscates, and exponential relations.
+</Misconception>
+
+## Mastery check
+
+Differentiate an unfamiliar implicit equation, solve for the slope in terms of both variables, and evaluate it at a point on the curve.

@@ -1,0 +1,122 @@
+---
+title: "Defining and Differentiating Parametric Equations"
+course: ap-calculus-bc
+unit: "9"
+topics: ["9.1"]
+objectives:
+  - "Find dy/dx for a curve given parametrically."
+  - "Interpret the parametric derivative as a slope."
+  - "Locate horizontal and vertical tangents of a parametric curve."
+prerequisites:
+  - "Chain rule"
+  - "Derivatives of elementary functions"
+essentialQuestion: "How do we find a slope when x and y are each changing with a third variable?"
+difficulty: core
+order: 82
+masteryCheck: "I can compute dy/dx from parametric equations and identify horizontal and vertical tangents."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §7.1 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The idea
+
+A parametric curve specifies both coordinates as functions of a parameter:
+
+$$
+x=x(t), \qquad y=y(t).
+$$
+
+The slope of the curve is still $\frac{dy}{dx}$, but neither coordinate is written directly in terms of the other. The chain rule supplies the link:
+
+$$
+\frac{dy}{dx}=\frac{dy/dt}{dx/dt},
+$$
+
+provided $\frac{dx}{dt}\neq0$.
+
+## Horizontal and vertical tangents
+
+- **Horizontal tangent:** $\frac{dy}{dt}=0$ while $\frac{dx}{dt}\neq0$, so the numerator of the slope vanishes.
+- **Vertical tangent:** $\frac{dx}{dt}=0$ while $\frac{dy}{dt}\neq0$, so the slope is undefined.
+- If both derivatives vanish at the same parameter value, further analysis is needed; the curve may have a cusp or a corner.
+
+<Callout type="insight">
+Do not differentiate $y$ with respect to $x$ directly by treating $t$ as a constant. Both coordinates depend on $t$, and the ratio of their rates is what gives the slope.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A curve is given by $x=t^2$, $y=t^3-3t$. Find $\frac{dy}{dx}$ and all horizontal tangents.
+
+<Solution>
+
+$$
+\frac{dx}{dt}=2t, \qquad \frac{dy}{dt}=3t^2-3=3(t-1)(t+1).
+$$
+
+Therefore
+
+$$
+\frac{dy}{dx}=\frac{3(t^2-1)}{2t}.
+$$
+
+Horizontal tangents occur where the numerator is zero and the denominator is not: $t=\pm1$.
+
+At $t=1$: $(x,y)=(1,-2)$. At $t=-1$: $(x,y)=(1,2)$.
+
+Vertical tangents occur where $2t=0$, at $t=0$, giving $(0,0)$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+For $x=t+1$, $y=t^2$, find $\frac{dy}{dx}$.
+
+<Hint>Differentiate each coordinate with respect to $t$.</Hint>
+
+<Answer>$\frac{dy/dt}{dx/dt}=\frac{2t}{1}=2t$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+For $x=\cos t$, $y=\sin t$, find the slope at $t=\pi/4$.
+
+<Hint>$\frac{dy}{dx}=\frac{\cos t}{-\sin t}$.</Hint>
+
+<Answer>$-\cot(\pi/4)=-1$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What happens at a parameter value where both dx/dt and dy/dt are zero?
+
+<Hint>The ratio becomes indeterminate.</Hint>
+
+<Answer>The formula gives $0/0$. The curve may have a cusp, corner, or smooth behavior; analyze the limit or the local geometry.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="dy/dx equals dy/dt.">
+It is the ratio of $dy/dt$ to $dx/dt$. Omitting the denominator gives a rate with respect to the wrong variable.
+</Misconception>
+
+<Misconception claim="A zero derivative of y means the whole curve stops.">
+It means the tangent is horizontal at that parameter value. The point can still be moving, since $x$ may be changing.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar parametric curve, compute the slope, find all horizontal and vertical tangents with their coordinates, and explain any indeterminate case.

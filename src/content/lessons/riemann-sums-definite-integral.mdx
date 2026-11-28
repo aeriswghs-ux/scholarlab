@@ -1,0 +1,124 @@
+---
+title: "Riemann Sums, Summation Notation, and the Definite Integral"
+course: ap-calculus-bc
+unit: "6"
+topics: ["6.3"]
+objectives:
+  - "Write left, right, midpoint, and trapezoidal sums in sigma notation."
+  - "Express a definite integral as a limit of Riemann sums."
+  - "Evaluate simple definite integrals from the limit definition."
+prerequisites:
+  - "Riemann sum approximations"
+  - "Summation formulas"
+essentialQuestion: "How does a finite sum become an exact integral?"
+difficulty: core
+order: 50
+masteryCheck: "I can convert between a Riemann sum and integral notation and evaluate a polynomial integral as a limit of sums."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §5.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## From sum to integral
+
+Partition $[a,b]$ into $n$ equal subintervals of width $\Delta x=\frac{b-a}{n}$, with sample points $x_i^*$. A Riemann sum is
+
+$$
+\sum_{i=1}^{n} f(x_i^*)\,\Delta x.
+$$
+
+As $n\to\infty$, the mesh shrinks and the sum approaches the definite integral:
+
+$$
+\int_a^b f(x)\,dx=\lim_{n\to\infty}\sum_{i=1}^{n}f(x_i^*)\,\Delta x.
+$$
+
+For continuous $f$, the limit is independent of the sample points. Left, right, and midpoint sums all converge to the same value.
+
+## Sigma notation for the standard sums
+
+With $x_i=a+i\Delta x$:
+
+- right sum: $\displaystyle\sum_{i=1}^n f(a+i\Delta x)\Delta x$;
+- left sum: $\displaystyle\sum_{i=0}^{n-1} f(a+i\Delta x)\Delta x$;
+- midpoint sum: sample at $a+\left(i-\tfrac12\right)\Delta x$.
+
+## Evaluating from the definition
+
+Use the formulas
+
+$$
+\sum_{i=1}^n 1=n,\qquad
+\sum_{i=1}^n i=\frac{n(n+1)}{2},\qquad
+\sum_{i=1}^n i^2=\frac{n(n+1)(2n+1)}{6}.
+$$
+
+Then take the limit as $n\to\infty$.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Evaluate $\displaystyle\int_0^1 x\,dx$ as a limit of right Riemann sums.
+
+<Solution>
+
+Here $\Delta x=\frac1n$ and $x_i=\frac{i}{n}$, so
+
+$$
+\sum_{i=1}^n \frac{i}{n}\cdot\frac1n
+=\frac{1}{n^2}\sum_{i=1}^n i
+=\frac{1}{n^2}\cdot\frac{n(n+1)}{2}
+=\frac{n+1}{2n}.
+$$
+
+Taking the limit:
+
+$$
+\lim_{n\to\infty}\frac{n+1}{2n}=\frac12.
+$$
+
+This matches the triangle area under $y=x$ from $0$ to $1$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Write $\displaystyle\lim_{n\to\infty}\sum_{i=1}^n \left(2+\frac{3i}{n}\right)\frac3n$ as a definite integral.
+
+<Hint>Identify $a$, $b$, and the integrand.</Hint>
+
+<Answer>$\displaystyle\int_0^3 (2+x)\,dx$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Evaluate $\displaystyle\int_0^2 3\,dx$ as a limit of right sums.
+
+<Hint>The integrand is constant.</Hint>
+
+<Answer>Each term is $3\cdot\frac2n$, and there are $n$ terms, so the sum is $6$ for every $n$; the limit is $6$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Different sample points give different integrals.">
+For continuous functions, all choices converge to the same limit. Only finite approximations depend on the choice.
+</Misconception>
+
+<Misconception claim="dx is just decoration.">
+$dx$ records the variable of integration and the width of the limiting subintervals. It is part of the notation's meaning and its units.
+</Misconception>
+
+## Mastery check
+
+Convert an unfamiliar Riemann sum to integral notation, evaluate a simple integral from the limit definition, and explain why the limit is independent of sample points.

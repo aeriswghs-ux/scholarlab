@@ -1,0 +1,116 @@
+---
+title: "Selecting Techniques for Antidifferentiation"
+course: ap-calculus-bc
+unit: "6"
+topics: ["6.14"]
+objectives:
+  - "Choose an integration technique from the integrand's structure."
+  - "Recognize when rewriting, substitution, parts, or partial fractions applies."
+  - "Avoid forcing a technique that does not fit."
+prerequisites:
+  - "Substitution, long division, parts, and partial fractions"
+  - "Standard antiderivative formulas"
+essentialQuestion: "How do you recognize which integration method an integrand is asking for?"
+difficulty: advanced
+order: 61
+masteryCheck: "I can classify an unfamiliar integral by structure and select a technique with a stated reason."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "Paul's Online Math Notes — Integration Techniques (linked, not reproduced)"
+    url: "https://tutorial.math.lamar.edu/Classes/CalcII/CalcII.aspx"
+---
+
+## A decision guide
+
+| What you see | First move |
+|---|---|
+| Basic power, trig, exponential | Use the standard formula table |
+| Composite with inner derivative present | Substitution |
+| Improper rational function | Polynomial long division |
+| Proper rational function with linear factors | Partial fractions |
+| Product of unlike families | Integration by parts |
+| Root or power that simplifies | Rewrite before integrating |
+| Infinite limit or blow-up | Improper-integral limit |
+
+## Rewriting first
+
+Many integrals look harder than they are. Expand, split a fraction, or use an identity before choosing a technique:
+
+$$
+\int \frac{x^2+1}{x^2}\,dx=\int\left(1+\frac1{x^2}\right)dx,
+$$
+
+$$
+\int \sin^2 x\,dx=\int\frac{1-\cos 2x}{2}\,dx.
+$$
+
+<Callout type="insight">
+Technique selection is diagnosis, not trial and error. Name the structure — composite, improper rational, product, unbounded — and the method usually follows. If two methods both work, choose the one that produces a simpler integral.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Evaluate $\displaystyle\int \frac{2x}{x^2+1}\,dx$.
+
+<Solution>
+
+The numerator is exactly the derivative of the denominator, so substitution is the natural choice. Let $u=x^2+1$, $du=2x\,dx$:
+
+$$
+\int\frac{2x}{x^2+1}\,dx=\int\frac{du}{u}=\ln|u|+C=\ln(x^2+1)+C.
+$$
+
+The absolute value is unnecessary because $x^2+1>0$ for all real $x$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Which technique fits $\displaystyle\int x^2\ln x\,dx$?
+
+<Hint>Two unlike families multiplied.</Hint>
+
+<Answer>Integration by parts, with $u=\ln x$ and $dv=x^2\,dx$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Which technique fits $\displaystyle\int \frac{x+3}{x^2+x}\,dx$?
+
+<Hint>The denominator factors.</Hint>
+
+<Answer>Partial fractions, since $x^2+x=x(x+1)$ has distinct linear factors.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Which technique fits $\displaystyle\int_0^\infty e^{-x}\,dx$?
+
+<Hint>Infinite upper limit.</Hint>
+
+<Answer>An improper integral: evaluate $\lim_{b\to\infty}\int_0^b e^{-x}\,dx$, which converges to 1.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Every integral has an elementary antiderivative.">
+Many do not, including $e^{-x^2}$ and $\frac{\sin x}{x}$. The course focuses on integrals that do, but recognizing limits of technique is part of understanding.
+</Misconception>
+
+<Misconception claim="If one technique fails, the integral is impossible.">
+A failed attempt often means the wrong choice. Re-examine the structure and try a different rewrite or method.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar integral, identify the structure, choose a technique with a one-sentence justification, carry it out, and verify by differentiating.

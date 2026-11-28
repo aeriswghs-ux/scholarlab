@@ -1,0 +1,114 @@
+---
+title: "The nth Term Test for Divergence"
+course: ap-calculus-bc
+unit: "10"
+topics: ["10.3"]
+objectives:
+  - "State the nth term test for divergence."
+  - "Apply the test to identify divergent series."
+  - "Explain why the test cannot prove convergence."
+prerequisites:
+  - "Limits of sequences"
+  - "Definition of series convergence"
+essentialQuestion: "If the terms of a series do not shrink to zero, why must the series diverge?"
+difficulty: core
+order: 93
+masteryCheck: "I can apply the nth term test correctly and explain why a zero limit is inconclusive."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 10 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §5.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The test
+
+<Def term="nth term test for divergence">
+  If $\displaystyle\lim_{n\to\infty}a_n\neq0$ or the limit does not exist, then $\displaystyle\sum a_n$ diverges.
+</Def>
+
+The contrapositive is the useful form: a convergent series must have terms tending to zero. If the terms do not tend to zero, there is no chance of convergence.
+
+## Why it works
+
+If a series converges to $S$, then $S_N\to S$ and $S_{N-1}\to S$. But $a_N=S_N-S_{N-1}$, so
+
+$$
+a_N\to S-S=0.
+$$
+
+Thus vanishing terms are necessary. They are not sufficient: the harmonic series has $a_n\to0$ but diverges.
+
+<Callout type="insight">
+The test can only prove **divergence**. A limit of zero tells you nothing — you must use another test. This asymmetry is the most common source of lost points on series questions.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Does $\displaystyle\sum_{n=1}^{\infty}\frac{n}{n+3}$ converge?
+
+<Solution>
+
+Compute the limit of the terms:
+
+$$
+\lim_{n\to\infty}\frac{n}{n+3}=1\neq0.
+$$
+
+By the nth term test, the series diverges. The terms approach 1, so the partial sums grow roughly linearly.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Does $\sum \frac{1}{n}$ converge by the nth term test?
+
+<Hint>What is the limit of the terms?</Hint>
+
+<Answer>The limit is $0$, so the test is inconclusive. The series actually diverges, but that requires a different argument.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does $\sum (-1)^n$ converge?
+
+<Hint>Do the terms approach zero?</Hint>
+
+<Answer>No. The terms oscillate between $-1$ and $1$, so the limit does not exist and the series diverges by the nth term test.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does $\sum \frac{2n+1}{3n-2}$ converge?
+
+<Hint>Take the limit of the terms.</Hint>
+
+<Answer>The limit is $\frac23\neq0$, so the series diverges.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="If the terms tend to zero, the series converges.">
+False. The harmonic series is the standard counterexample. Zero limits require a deeper test.
+</Misconception>
+
+<Misconception claim="The nth term test can establish convergence.">
+It can only establish divergence. It is silent when the limit is zero.
+</Misconception>
+
+<Misconception claim="A few large early terms determine divergence.">
+The test concerns the limit of the terms, not finitely many initial values. Only the tail behavior matters.
+</Misconception>
+
+## Mastery check
+
+Apply the nth term test to several unfamiliar series, identify which diverge, and explain for the inconclusive cases why another test is needed.

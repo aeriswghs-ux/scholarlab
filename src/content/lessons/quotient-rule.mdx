@@ -1,0 +1,119 @@
+---
+title: "The Quotient Rule"
+course: ap-calculus-bc
+unit: "2"
+topics: ["2.9"]
+objectives:
+  - "Differentiate quotients using the quotient rule."
+  - "Recall the numerator's subtraction order correctly."
+  - "Choose between the quotient rule and rewriting as a product."
+prerequisites:
+  - "Product rule"
+  - "Derivatives of elementary functions"
+essentialQuestion: "How does the rate of a ratio depend on the rates of its numerator and denominator?"
+difficulty: core
+order: 25
+masteryCheck: "I can differentiate a rational or trigonometric quotient and explain why the denominator is squared."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §3.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The rule
+
+<Def term="Quotient rule">
+  If $f$ and $g$ are differentiable and $g(x)\neq0$, then
+  $$\frac{d}{dx}\frac{f(x)}{g(x)}=\frac{f'(x)g(x)-f(x)g'(x)}{\bigl[g(x)\bigr]^2}.$$
+</Def>
+
+The mnemonic "low d-high minus high d-low, over low squared" keeps the order straight: the denominator times the derivative of the numerator comes first.
+
+## Where it comes from
+
+Write the quotient as $Q=f/g$, so $f=Qg$. Differentiate both sides with the product rule:
+
+$$
+f'=Q'g+Qg' \quad\Longrightarrow\quad Q'=\frac{f'-Qg'}{g}=\frac{f'g-fg'}{g^2}.
+$$
+
+The rule is therefore a consequence of the product rule, not an independent fact.
+
+## When to rewrite instead
+
+If the denominator is a constant, use the constant-multiple rule. If the numerator can be split term by term, divide first:
+
+$$
+\frac{x^3+2x}{x}=\ x^2+2 \quad (x\neq0),
+$$
+
+which is far easier to differentiate than the quotient. Use the quotient rule when the denominator genuinely varies and the numerator does not divide evenly.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Differentiate $y=\dfrac{x^2+1}{x-3}$.
+
+<Solution>
+
+Here $f=x^2+1$, $g=x-3$, so $f'=2x$ and $g'=1$.
+
+$$
+y'=\frac{2x(x-3)-(x^2+1)(1)}{(x-3)^2}
+=\frac{2x^2-6x-x^2-1}{(x-3)^2}
+=\frac{x^2-6x-1}{(x-3)^2}.
+$$
+
+The derivative is undefined at $x=3$, where the original function has a vertical asymptote.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Differentiate $y=\dfrac{\sin x}{x}$.
+
+<Hint>Low d-high minus high d-low.</Hint>
+
+<Answer>$y'=\dfrac{x\cos x-\sin x}{x^2}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Differentiate $y=\dfrac{e^x}{x+1}$.
+
+<Hint>Take care with the subtraction order.</Hint>
+
+<Answer>$y'=\dfrac{e^x(x+1)-e^x}{(x+1)^2}=\dfrac{xe^x}{(x+1)^2}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Differentiate $y=\dfrac{x^2+4x}{x}$ for $x\neq0$.
+
+<Hint>Simplify first.</Hint>
+
+<Answer>$y=x+4$, so $y'=1$. The quotient rule gives the same result but with more work.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The quotient rule is high d-low minus low d-high.">
+The order is reversed. Reversing it changes the sign of the derivative.
+</Misconception>
+
+<Misconception claim="The denominator is not squared in the quotient rule.">
+It is squared. The square also guarantees the denominator is nonnegative, so its sign never affects the derivative's sign.
+</Misconception>
+
+## Mastery check
+
+Differentiate an unfamiliar quotient, simplify the numerator, state where the derivative is undefined, and explain why the denominator is squared.

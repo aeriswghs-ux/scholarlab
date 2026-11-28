@@ -1,0 +1,116 @@
+---
+title: "Using the Mean Value Theorem"
+course: ap-calculus-bc
+unit: "5"
+topics: ["5.1"]
+objectives:
+  - "State the hypotheses and conclusion of the Mean Value Theorem."
+  - "Find a point whose instantaneous rate equals the average rate."
+  - "Use the theorem to justify conclusions about a function's behavior."
+prerequisites:
+  - "Continuity on a closed interval"
+  - "Differentiability and the derivative as a slope"
+essentialQuestion: "Must a trip's average speed be achieved at some exact instant?"
+difficulty: core
+order: 36
+masteryCheck: "I can verify the hypotheses of the Mean Value Theorem and solve for the guaranteed point in an unfamiliar function."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §4.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The statement
+
+<Def term="Mean Value Theorem">
+  If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then there exists at least one $c$ in $(a,b)$ such that
+  $$f'(c)=\frac{f(b)-f(a)}{b-a}.$$
+</Def>
+
+The right side is the average rate of change, the slope of the secant line through the endpoints. The theorem says the tangent line is parallel to that secant somewhere in between.
+
+## Why the hypotheses matter
+
+- **Continuity on the closed interval** ensures no break in the graph.
+- **Differentiability on the open interval** ensures a tangent exists everywhere inside.
+
+The absolute value function on $[-1,1]$ is continuous but not differentiable at $0$. Its average rate is $0$, but the derivative is never $0$, so the conclusion fails. Both hypotheses are doing real work.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Verify the Mean Value Theorem for $f(x)=x^3-x$ on $[0,2]$ and find all guaranteed values of $c$.
+
+<Solution>
+
+$f$ is a polynomial, so it is continuous and differentiable everywhere. Hypotheses hold.
+
+Average rate:
+
+$$
+\frac{f(2)-f(0)}{2-0}=\frac{(8-2)-0}{2}=3.
+$$
+
+Solve $f'(c)=3$:
+
+$$
+3c^2-1=3 \quad\Longrightarrow\quad c^2=\frac43 \quad\Longrightarrow\quad c=\pm\frac{2}{\sqrt3}.
+$$
+
+Only $c=\frac{2}{\sqrt3}\approx1.155$ lies in $(0,2)$. That is the guaranteed point.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+For $f(x)=x^2$ on $[1,3]$, find the MVT point.
+
+<Hint>The average rate is $\frac{9-1}{2}=4$.</Hint>
+
+<Answer>$f'(c)=2c=4$, so $c=2$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A car travels 120 miles in 2 hours. What does MVT guarantee about its speed?
+
+<Hint>Assume position is continuous and differentiable.</Hint>
+
+<Answer>At some instant the car's instantaneous speed was exactly 60 miles per hour, the average speed.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does MVT apply to $f(x)=1/x$ on $[-1,1]$? Explain.
+
+<Hint>Check continuity on the closed interval.</Hint>
+
+<Answer>No. $f$ is undefined at $0$, so it is not continuous on $[-1,1]$ and the hypotheses fail.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The theorem identifies the exact time the average speed occurs.">
+It guarantees at least one such time but gives no procedure for finding it in real data.
+</Misconception>
+
+<Misconception claim="MVT requires the function to be differentiable at the endpoints.">
+Differentiability is required only on the open interval; continuity is required on the closed interval.
+</Misconception>
+
+<Misconception claim="If f(a)=f(b), MVT is unnecessary.">
+That is Rolle's Theorem, a special case. The derivative is still guaranteed to vanish somewhere inside.
+</Misconception>
+
+## Mastery check
+
+Verify MVT hypotheses for an unfamiliar function, compute the average rate, solve for all interior points satisfying the conclusion, and reject any outside the interval.

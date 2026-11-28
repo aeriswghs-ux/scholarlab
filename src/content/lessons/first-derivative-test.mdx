@@ -1,0 +1,114 @@
+---
+title: "Using the First Derivative Test for Local Extrema"
+course: ap-calculus-bc
+unit: "5"
+topics: ["5.4"]
+objectives:
+  - "Classify critical points using sign changes in the first derivative."
+  - "Distinguish maxima, minima, and neither from a sign chart."
+  - "Explain why a sign change is the deciding evidence."
+prerequisites:
+  - "Intervals of increase and decrease"
+  - "Critical points"
+essentialQuestion: "What does a change in the derivative's sign reveal about a graph's turning points?"
+difficulty: core
+order: 39
+masteryCheck: "I can classify every critical point of an unfamiliar function using a first-derivative sign chart and justify each classification."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §4.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The test
+
+<Def term="First derivative test">
+  At a critical point $c$ where $f$ is continuous:
+  if $f'$ changes from positive to negative at $c$, $f$ has a local maximum there;
+  if $f'$ changes from negative to positive, $f$ has a local minimum;
+  if $f'$ does not change sign, $c$ is neither.
+</Def>
+
+The reasoning is direct. Positive derivative means the function was rising into $c$; negative means it falls afterward. A peak sits between rising and falling. A minimum sits between falling and rising.
+
+## Procedure
+
+1. Find critical points in the domain.
+2. Build a sign chart of $f'$ around each point.
+3. Record the sign immediately to the left and right.
+4. Classify: $+\to-$ maximum, $-\to+$ minimum, no change neither.
+5. Report the extremum's *value*, $f(c)$, not just its location.
+
+<Callout type="insight">
+A sign change is required. A derivative that touches zero without crossing, as with $f(x)=x^4$ at $0$, produces a flat spot but no extremum.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Classify the critical points of $f(x)=x^4-4x^3$.
+
+<Solution>
+
+$$
+f'(x)=4x^3-12x^2=4x^2(x-3).
+$$
+
+Critical points: $x=0$ and $x=3$.
+
+Sign chart: for $x<0$, $f'$ is negative. For $0<x<3$, $f'$ is negative. For $x>3$, $f'$ is positive.
+
+- At $x=0$, no sign change: neither a maximum nor a minimum. The graph flattens and continues downward.
+- At $x=3$, $f'$ changes from negative to positive: local minimum, with value $f(3)=81-108=-27$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+$f'(x)=(x-1)(x+4)$. Classify the critical points.
+
+<Hint>Test the sign in each interval.</Hint>
+
+<Answer>At $x=-4$, $f'$ changes from positive to negative: local maximum. At $x=1$, negative to positive: local minimum.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+$f'(x)=(x-2)^2$. What happens at $x=2$?
+
+<Hint>Does the sign change?</Hint>
+
+<Answer>No sign change — $f'$ is positive on both sides — so there is no local extremum at $2$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A function has $f'(x)>0$ on $(0,2)$ and $f'(x)<0$ on $(2,5)$. What is at $x=2$?
+
+<Hint>Positive to negative.</Hint>
+
+<Answer>A local maximum at $x=2$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Every zero of f' is a local extremum.">
+Only a sign change makes it one. A repeated factor can produce a zero with no sign change.
+</Misconception>
+
+<Misconception claim="The first derivative test classifies global extrema.">
+It classifies local behavior. Global extrema require comparing values across the whole interval, as in the candidates test.
+</Misconception>
+
+## Mastery check
+
+Given an unfamiliar derivative in factored form, build the sign chart, classify each critical point, and state the coordinates of every local extremum.

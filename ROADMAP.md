@@ -40,7 +40,8 @@ Phases follow the project specification. Completed items are marked.
 - [x] Complete AP Statistics (26 of 26 topics)
 - [x] Complete AP Physics C: Electricity and Magnetism (25 of 25 topics)
 - [x] Complete AP Physics C: Mechanics (41 of 41 topics)
-- [ ] Systematic coverage of the remaining 234 topics across four courses
+- [x] Complete AP Calculus BC (105 of 105 topics)
+- [ ] Systematic coverage of the remaining 130 topics across three courses
 
 ## Phase 5 — Interactive learning
 

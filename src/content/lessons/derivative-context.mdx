@@ -1,0 +1,110 @@
+---
+title: "Interpreting the Meaning of the Derivative in Context"
+course: ap-calculus-bc
+unit: "4"
+topics: ["4.1"]
+objectives:
+  - "Interpret a derivative as a rate with units in an applied setting."
+  - "Distinguish a function's value from its rate of change."
+  - "Write a sentence that correctly reports the sign, size, and units of a derivative."
+prerequisites:
+  - "Derivative notation"
+  - "Dimensional analysis"
+essentialQuestion: "What does a derivative tell a reader who cares about the real-world situation, not the algebra?"
+difficulty: core
+order: 30
+masteryCheck: "I can write a complete contextual interpretation of a derivative, including units and direction, and avoid confusing it with the function's value."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 4 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §3.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+In an applied problem, a derivative answers "how fast, and in which direction, is this quantity changing *right now*?" The function value and the derivative answer different questions:
+
+- $f(5)=120$ means the quantity *is* 120 at the moment $t=5$.
+- $f'(5)=-8$ means the quantity is *decreasing* at 8 units per unit of time at that moment.
+
+The units of $f'$ are always the units of $f$ divided by the units of the input.
+
+## Writing the interpretation
+
+A complete sentence has four parts:
+
+1. the quantity being described,
+2. the input value at which it is measured,
+3. the value of the derivative with units,
+4. the direction (increasing or decreasing).
+
+For example: "At $t=5$ hours, the amount of water in the tank is decreasing at 8 liters per hour."
+
+<Callout type="insight">
+Avoid the word "rate" without units. "The rate is $-8$" is incomplete; "the volume is decreasing at 8 liters per hour" is an interpretation a reader can act on.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** The cost of producing $q$ hundred widgets is $C(q)$ dollars. Given $C(30)=4500$ and $C'(30)=12$, interpret both values.
+
+<Solution>
+
+$C(30)=4500$: producing 3000 widgets costs 4500 dollars.
+
+$C'(30)=12$: at a production level of 3000 widgets, cost is increasing at about 12 dollars per additional *hundred* widgets — equivalently about 0.12 dollars, or 12 cents, per additional widget. The units come from dollars divided by hundreds of widgets.
+
+The positive sign means costs rise with quantity, as expected.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+$P(t)$ is a population in thousands and $t$ is years. Interpret $P'(4)=2.5$.
+
+<Hint>Attach units to the derivative.</Hint>
+
+<Answer>At $t=4$ years, the population is increasing at 2.5 thousand people per year.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A temperature reading satisfies $T(10)=72$ and $T'(10)=-3$ in degrees Fahrenheit per minute. Describe the situation.
+
+<Hint>Value versus rate.</Hint>
+
+<Answer>At 10 minutes the temperature is 72 degrees Fahrenheit and falling at 3 degrees per minute.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If $f'(x)$ is measured in meters per second, what are the units of $x$?
+
+<Hint>Divide the units of the output by the units of the derivative.</Hint>
+
+<Answer>Seconds, since meters per second divided by meters gives per second as the reciprocal, so $x$ is in seconds.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A negative derivative means the function value is negative.">
+The sign of the derivative describes direction of change. A positive quantity can be decreasing, and a negative quantity can be increasing.
+</Misconception>
+
+<Misconception claim="The derivative is the value at a nearby point.">
+The derivative is a local rate. Linear approximation (topic 4.6) uses it to *estimate* nearby values, with error that grows with distance.
+</Misconception>
+
+## Mastery check
+
+Given an applied function and a derivative value, write a complete contextual sentence with units, then state what the derivative does not tell you about the function's value.

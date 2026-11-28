@@ -1,0 +1,128 @@
+---
+title: "Extreme Value Theorem, Global vs. Local Extrema, and Critical Points"
+course: ap-calculus-bc
+unit: "5"
+topics: ["5.2"]
+objectives:
+  - "Distinguish local from global extrema."
+  - "Locate critical points where a derivative is zero or undefined."
+  - "State why a continuous function on a closed interval attains a maximum and minimum."
+prerequisites:
+  - "Continuity and differentiability"
+  - "Solving polynomial and algebraic equations"
+essentialQuestion: "Where can a continuous function on a closed interval possibly reach its highest and lowest values?"
+difficulty: core
+order: 37
+masteryCheck: "I can find every critical point of a function and explain the difference between a local extremum and a global one."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §4.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## Definitions
+
+<Def term="Critical point">
+  An interior point $c$ of the domain of $f$ where $f'(c)=0$ or $f'(c)$ does not exist.
+</Def>
+
+<Def term="Local extremum">
+  $f(c)$ is a local maximum if $f(c)\ge f(x)$ for all $x$ near $c$; a local minimum is defined analogously. Local means "in some neighborhood."
+</Def>
+
+<Def term="Global extremum">
+  $f(c)$ is the global maximum on an interval if $f(c)\ge f(x)$ for every $x$ in that interval. A global extremum is the overall winner, not just a neighborhood winner.
+</Def>
+
+## The Extreme Value Theorem
+
+<Def term="Extreme Value Theorem">
+  If $f$ is continuous on a closed interval $[a,b]$, then $f$ attains both a global maximum and a global minimum on that interval.
+</Def>
+
+The theorem is an existence guarantee. It does not say the extrema are unique or interior. They can occur at endpoints, and a global extremum need not be a critical point.
+
+## Where extrema can occur
+
+On a closed interval, candidates are:
+
+1. interior points where $f'=0$,
+2. interior points where $f'$ does not exist,
+3. the endpoints $a$ and $b$.
+
+Any global extremum must appear on this list. Checking the list is the **candidates test**, developed in topic 5.5.
+
+<Callout type="insight">
+A critical point is a *candidate*, not a guarantee. The function $f(x)=x^3$ has $f'(0)=0$, but $0$ is neither a local maximum nor a local minimum.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the critical points of $f(x)=x^{2/3}$ and classify the extrema.
+
+<Solution>
+
+For $x\neq0$,
+
+$$
+f'(x)=\frac{2}{3}x^{-1/3}=\frac{2}{3\sqrt[3]{x}}.
+$$
+
+The derivative is never zero but is undefined at $x=0$, which is in the domain, so $0$ is a critical point. At $x=0$, $f(0)=0$, and for every $x\neq0$, $x^{2/3}>0$. Therefore $f$ has a global minimum at $0$ — a cusp where the graph fails to be differentiable.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Find the critical points of $f(x)=x^3-3x$.
+
+<Hint>Solve $f'=0$.</Hint>
+
+<Answer>$f'(x)=3x^2-3=3(x-1)(x+1)$, so the critical points are $x=-1$ and $x=1$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Can an endpoint be a local extremum?
+
+<Hint>Think about the definition's neighborhood.</Hint>
+
+<Answer>Under the usual definition, local extrema are interior points. Endpoints can be global extrema on the closed interval but are not called local extrema.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does every critical point produce an extremum?
+
+<Hint>Recall $x^3$ at zero.</Hint>
+
+<Answer>No. $f(x)=x^3$ has a critical point at $0$, but the function is increasing through it, so there is no extremum.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Global extrema always occur where the derivative is zero.">
+They can occur at endpoints or where the derivative is undefined. The derivative-zero test covers only one category of candidates.
+</Misconception>
+
+<Misconception claim="Every critical point is a maximum or minimum.">
+Critical points are candidates. Some, like the inflection point of $x^3$, are neither.
+</Misconception>
+
+<Misconception claim="A local maximum is also a global maximum.">
+Local describes nearby behavior. A function can have many local maxima and one global maximum.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar function on a closed interval, list all critical points and endpoints, classify each local extremum, and explain how EVT guarantees a global winner.

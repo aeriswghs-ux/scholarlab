@@ -1,0 +1,107 @@
+---
+title: "The Product Rule"
+course: ap-calculus-bc
+unit: "2"
+topics: ["2.8"]
+objectives:
+  - "Differentiate products using the product rule."
+  - "Explain why the product rule has two terms."
+  - "Combine the product rule with other differentiation rules."
+prerequisites:
+  - "Basic derivative rules"
+  - "Derivatives of elementary functions"
+essentialQuestion: "When two changing quantities multiply, how do their rates combine?"
+difficulty: core
+order: 24
+masteryCheck: "I can differentiate a product of two nontrivial factors and explain the two-term structure in words."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §3.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The rule
+
+<Def term="Product rule">
+  If $f$ and $g$ are differentiable, then
+  $$\frac{d}{dx}\bigl[f(x)g(x)\bigr]=f'(x)g(x)+f(x)g'(x).$$
+</Def>
+
+In words: **the derivative of the first times the second, plus the first times the derivative of the second.**
+
+## Why two terms
+
+Consider a rectangle with width $f(t)$ and height $g(t)$, both changing. Its area is $A=fg$. When time advances by $h$, the width grows by about $f'h$ and the height by about $g'h$. The new area gains a strip of area $g\cdot f'h$ along one side and a strip $f\cdot g'h$ along the other, plus a tiny corner of area $(f'h)(g'h)$ that vanishes faster than $h$. Dividing by $h$ and taking the limit leaves exactly the two strip terms.
+
+So the product rule is not arbitrary: each factor gets a turn at changing while the other is held fixed, to first order.
+
+<Callout type="insight">
+A common error is differentiating only one factor. If either factor is nonconstant, both terms generally contribute. The rule reduces to the constant-multiple rule only when one factor is constant.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Differentiate $y=x^2\sin x$.
+
+<Solution>
+
+Take $f=x^2$ and $g=\sin x$. Then $f'=2x$ and $g'=\cos x$:
+
+$$
+y'=2x\sin x+x^2\cos x.
+$$
+
+Check at $x=0$: the formula gives $0$, and the graph of $x^2\sin x$ indeed has slope $0$ at the origin because both factors are locally flat or zero.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Differentiate $y=x e^x$.
+
+<Hint>First factor $x$, second $e^x$.</Hint>
+
+<Answer>$y'=e^x+xe^x=(1+x)e^x$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Differentiate $y=(x+1)(x^2+3)$.
+
+<Hint>Use the product rule, or expand first and compare.</Hint>
+
+<Answer>$y'=1\cdot(x^2+3)+(x+1)(2x)=3x^2+2x+3$. Expanding first gives $x^3+x^2+3x+3$, whose derivative matches.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If $f(2)=3$, $f'(2)=-1$, $g(2)=4$, and $g'(2)=5$, find $(fg)'(2)$.
+
+<Hint>Substitute into the two-term formula.</Hint>
+
+<Answer>$(-1)(4)+(3)(5)=11$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The derivative of a product is the product of the derivatives.">
+That would miss the cross terms. The correct rule adds the two contributions.
+</Misconception>
+
+<Misconception claim="The product rule is unnecessary because you can always expand.">
+Expansion works for polynomials but not for products such as $x^2\sin x$ or $e^x\ln x$. The rule is the general tool.
+</Misconception>
+
+## Mastery check
+
+Differentiate an unfamiliar product of a polynomial and a transcendental function, simplify, and verify the sign at one point against the graph.

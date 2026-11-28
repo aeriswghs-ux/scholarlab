@@ -1,0 +1,127 @@
+---
+title: "Derivatives of Sine, Cosine, Exponential, and Logarithm"
+course: ap-calculus-bc
+unit: "2"
+topics: ["2.7"]
+objectives:
+  - "Differentiate sine, cosine, exponential, and natural logarithm functions."
+  - "Explain the radian requirement in the trigonometric derivatives."
+  - "Combine these derivatives with the basic rules."
+prerequisites:
+  - "Power rule and basic derivative rules"
+  - "Unit-circle values of sine and cosine"
+essentialQuestion: "Why are the sine and cosine derivatives cyclic, and why do radians matter?"
+difficulty: core
+order: 23
+masteryCheck: "I can differentiate any sum of these elementary functions and justify the radian condition in the trigonometric formulas."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §3.3 and §3.5 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The formulas
+
+$$
+\frac{d}{dx}\sin x=\cos x, \qquad
+\frac{d}{dx}\cos x=-\sin x,
+$$
+
+$$
+\frac{d}{dx}e^x=e^x, \qquad
+\frac{d}{dx}\ln x=\frac1x \quad (x>0).
+$$
+
+The sine and cosine derivatives form a four-step cycle: $\sin\to\cos\to-\sin\to-\cos\to\sin$. The exponential is its own derivative. The logarithm's derivative is a reciprocal power, which is why $\ln x$ grows so slowly.
+
+## Why radians
+
+The derivative of sine depends on the special limit $\lim_{h\to0}\frac{\sin h}{h}=1$, which holds only when angles are measured in **radians**. In degrees, that limit is $\pi/180$, and the derivative picks up the same factor:
+
+$$
+\frac{d}{dx}\sin(x^\circ)=\frac{\pi}{180}\cos(x^\circ).
+$$
+
+Calculus therefore uses radians exclusively.
+
+## Proof sketch for sine
+
+Use the angle-sum identity and the two special limits:
+
+$$
+\frac{\sin(x+h)-\sin x}{h}
+=\sin x\,\frac{\cos h-1}{h}+\cos x\,\frac{\sin h}{h}.
+$$
+
+As $h\to0$, the first quotient tends to $0$ and the second to $1$, leaving $\cos x$.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Differentiate $f(x)=3\sin x-2\cos x+4e^x-\ln x$.
+
+<Solution>
+
+Differentiate term by term:
+
+$$
+f'(x)=3\cos x+2\sin x+4e^x-\frac1x.
+$$
+
+The cosine term contributes a negative sine, and the minus sign in front of $2\cos x$ makes it $+2\sin x$. The logarithm is defined only for $x>0$, so this derivative is valid on $(0,\infty)$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Differentiate $y=x^2+\sin x$.
+
+<Hint>Two independent terms.</Hint>
+
+<Answer>$y'=2x+\cos x$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Differentiate $y=e^x-\ln x$.
+
+<Hint>The exponential is its own derivative.</Hint>
+
+<Answer>$y'=e^x-\dfrac1x$, for $x>0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+At $x=0$, what is the slope of $y=\cos x$?
+
+<Hint>Evaluate the derivative at zero.</Hint>
+
+<Answer>$y'=-\sin x$, so the slope is $0$. The cosine curve has a horizontal tangent at its peak.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The derivative of cosine is sine.">
+The derivative is negative sine. The minus sign is what makes the cosine curve decrease immediately to the right of its peak.
+</Misconception>
+
+<Misconception claim="The derivative formulas work with degrees.">
+They require radians. Degree-mode calculus introduces a factor of $\pi/180$.
+</Misconception>
+
+<Misconception claim="The derivative of ln x is ln x.">
+It is $1/x$. Only $e^x$ is its own derivative.
+</Misconception>
+
+## Mastery check
+
+Differentiate a mixed expression involving all four function families, state the domain restriction from the logarithm, and check one value against the graph's local behavior.

@@ -1,0 +1,124 @@
+---
+title: "Differentiating Inverse Functions"
+course: ap-calculus-bc
+unit: "3"
+topics: ["3.3"]
+objectives:
+  - "Use the inverse-function derivative formula."
+  - "Evaluate the derivative of an inverse at a point without solving for the inverse."
+  - "Apply the formula to inverse trigonometric functions."
+prerequisites:
+  - "Chain rule"
+  - "Concept of an inverse function"
+essentialQuestion: "How is the slope of an inverse function related to the slope of the original?"
+difficulty: core
+order: 29
+masteryCheck: "I can compute the derivative of an inverse function at a value using the original function's derivative, and derive the arcsine derivative."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §3.7 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The formula
+
+If $f$ is differentiable and has a differentiable inverse, then at points where $f'(x)\neq0$,
+
+$$
+\bigl(f^{-1}\bigr)'(b)=\frac{1}{f'\bigl(f^{-1}(b)\bigr)}.
+$$
+
+In Leibniz form, if $y=f^{-1}(x)$, then $x=f(y)$ and
+
+$$
+\frac{dy}{dx}=\frac{1}{\frac{dx}{dy}}.
+$$
+
+Geometrically, inverse functions reflect across $y=x$, and reflection maps a slope $m$ to $1/m$ (for $m\neq0$). A horizontal tangent on $f$ becomes a vertical tangent on $f^{-1}$.
+
+## Evaluating without solving
+
+To find $\bigl(f^{-1}\bigr)'(b)$, you need the input $a$ where $f(a)=b$. You do not need a formula for $f^{-1}$. Find $a$ by inspection or algebra, compute $f'(a)$, then take the reciprocal.
+
+<Callout type="insight">
+The formula is the chain rule in disguise. Differentiate $f\bigl(f^{-1}(x)\bigr)=x$ to get $f'\bigl(f^{-1}(x)\bigr)\cdot\bigl(f^{-1}\bigr)'(x)=1$.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Let $f(x)=x^3+x$. Find $\bigl(f^{-1}\bigr)'(2)$.
+
+<Solution>
+
+Find $a$ such that $f(a)=2$: $a=1$ works since $1+1=2$.
+
+Differentiate: $f'(x)=3x^2+1$, so $f'(1)=4$. Therefore
+
+$$
+\bigl(f^{-1}\bigr)'(2)=\frac{1}{f'(1)}=\frac14.
+$$
+
+No inverse formula was needed.
+
+</Solution>
+
+</WorkedExample>
+
+## Inverse trigonometric derivatives
+
+The same formula, applied to $\sin$ restricted to $[-\pi/2,\pi/2]$, gives
+
+$$
+\frac{d}{dx}\arcsin x=\frac{1}{\sqrt{1-x^2}}.
+$$
+
+Here $x=\sin y$, so $\frac{dx}{dy}=\cos y=\sqrt{1-\sin^2 y}=\sqrt{1-x^2}$ on the restricted range. Analogous derivations give $\arccos$ (with a minus sign) and $\arctan$.
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+If $f(3)=7$ and $f'(3)=2$, find $\bigl(f^{-1}\bigr)'(7)$.
+
+<Hint>Use the reciprocal formula.</Hint>
+
+<Answer>$\frac12$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Differentiate $\arctan x$.
+
+<Hint>Let $x=\tan y$ and use $\sec^2 y=1+\tan^2 y$.</Hint>
+
+<Answer>$\dfrac{1}{1+x^2}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does the formula require $f'(a)\neq0$?
+
+<Hint>What happens to a reciprocal of zero?</Hint>
+
+<Answer>The reciprocal would be undefined, corresponding to a vertical tangent on the inverse. The inverse is not differentiable at that point.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The derivative of an inverse is the inverse of the derivative at the same x.">
+The derivative of $f^{-1}$ at $b$ uses $f'$ evaluated at $a=f^{-1}(b)$, not at $b$.
+</Misconception>
+
+<Misconception claim="You must solve for the inverse function first.">
+You only need one input-output pair and the derivative at that input. Solving explicitly is often impossible.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar one-to-one function, find an input-output pair, compute the inverse's derivative at the output, and explain the geometric reflection that justifies the reciprocal.

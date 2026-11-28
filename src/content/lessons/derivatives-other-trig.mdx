@@ -1,0 +1,123 @@
+---
+title: "Derivatives of Tangent, Cotangent, Secant, and Cosecant"
+course: ap-calculus-bc
+unit: "2"
+topics: ["2.10"]
+objectives:
+  - "Differentiate tangent, cotangent, secant, and cosecant."
+  - "Derive the tangent derivative from sine and cosine."
+  - "Use trigonometric identities to simplify results."
+prerequisites:
+  - "Derivatives of sine and cosine"
+  - "Quotient rule"
+essentialQuestion: "How do the remaining trigonometric derivatives follow from sine and cosine?"
+difficulty: core
+order: 26
+masteryCheck: "I can derive any of the four remaining trigonometric derivatives from sine and cosine and evaluate it at a given angle."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §3.5 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The formulas
+
+$$
+\frac{d}{dx}\tan x=\sec^2 x, \qquad
+\frac{d}{dx}\cot x=-\csc^2 x,
+$$
+
+$$
+\frac{d}{dx}\sec x=\sec x\tan x, \qquad
+\frac{d}{dx}\csc x=-\csc x\cot x.
+$$
+
+The two "co-" functions carry minus signs, mirroring the cosine derivative.
+
+## Deriving the tangent rule
+
+Write $\tan x=\dfrac{\sin x}{\cos x}$ and apply the quotient rule:
+
+$$
+\frac{d}{dx}\tan x
+=\frac{\cos x\cdot\cos x-\sin x\cdot(-\sin x)}{\cos^2 x}
+=\frac{\cos^2 x+\sin^2 x}{\cos^2 x}
+=\frac{1}{\cos^2 x}=\sec^2 x.
+$$
+
+The Pythagorean identity does the final simplification. The other three follow similarly by rewriting in sine and cosine.
+
+<Callout type="insight">
+$\sec^2 x$ is always at least $1$, so tangent is always increasing on its domain. This matches the graph, which climbs steeply near each vertical asymptote.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Differentiate $f(x)=x\tan x$ and evaluate $f'(\pi/4)$.
+
+<Solution>
+
+Use the product rule with $f_1=x$ and $f_2=\tan x$:
+
+$$
+f'(x)=\tan x+x\sec^2 x.
+$$
+
+At $x=\pi/4$, $\tan(\pi/4)=1$ and $\sec^2(\pi/4)=2$, so
+
+$$
+f'(\pi/4)=1+\frac{\pi}{4}\cdot2=1+\frac{\pi}{2}.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Differentiate $y=\sec x$.
+
+<Hint>Write $\sec x=1/\cos x$ and use the quotient rule.</Hint>
+
+<Answer>$y'=\sec x\tan x$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Differentiate $y=\cot x$.
+
+<Hint>Write $\cot x=\cos x/\sin x$.</Hint>
+
+<Answer>$y'=-\csc^2 x$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Evaluate the slope of $y=\tan x$ at $x=0$.
+
+<Hint>$\sec^2 0=1$.</Hint>
+
+<Answer>The slope is $1$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The derivative of sec x is sec x tan x, so the derivative of csc x is csc x cot x.">
+The cosecant derivative is negative: $-\csc x\cot x$. Every co-function derivative has the opposite sign pattern of its partner.
+</Misconception>
+
+<Misconception claim="The derivative of tan x is sec x.">
+It is $\sec^2 x$. Squaring matters, and it keeps the derivative positive everywhere on the domain.
+</Misconception>
+
+## Mastery check
+
+Derive the derivative of cotangent from the quotient rule, simplify with a Pythagorean identity, and check the sign against the graph on an interval where cotangent is decreasing.

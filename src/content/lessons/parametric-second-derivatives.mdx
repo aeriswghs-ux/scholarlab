@@ -1,0 +1,118 @@
+---
+title: "Second Derivatives of Parametric Equations"
+course: ap-calculus-bc
+unit: "9"
+topics: ["9.2"]
+objectives:
+  - "Compute the second derivative of a parametrically defined curve."
+  - "Avoid the common error of differentiating dy/dx with respect to t alone."
+  - "Use the second derivative to determine concavity."
+prerequisites:
+  - "Parametric first derivatives"
+  - "Quotient rule"
+essentialQuestion: "Why is the second parametric derivative not simply the ratio of second derivatives?"
+difficulty: advanced
+order: 83
+masteryCheck: "I can compute d²y/dx² for a parametric curve and use its sign to determine concavity."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 9 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §7.1 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The formula
+
+The second derivative is the derivative of $\frac{dy}{dx}$ with respect to $x$. Since $\frac{dy}{dx}$ is expressed in terms of $t$,
+
+$$
+\frac{d^2y}{dx^2}
+=\frac{\frac{d}{dt}\left(\frac{dy}{dx}\right)}{\frac{dx}{dt}}.
+$$
+
+The denominator is essential: it converts a $t$-rate into an $x$-rate. Without it, the result has the wrong units and the wrong value.
+
+## Procedure
+
+1. Compute $\frac{dy}{dx}=\frac{dy/dt}{dx/dt}$.
+2. Differentiate that expression with respect to $t$.
+3. Divide by $\frac{dx}{dt}$.
+4. Evaluate at the parameter value of interest.
+
+<Callout type="insight">
+It is not true that $\frac{d^2y}{dx^2}=\frac{d^2y/dt^2}{d^2x/dt^2}$. The correct formula applies the chain rule to a first derivative that is itself a ratio.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** For $x=t^2$, $y=t^3$, find $\frac{d^2y}{dx^2}$ at $t=1$.
+
+<Solution>
+
+First derivative:
+
+$$
+\frac{dy}{dx}=\frac{3t^2}{2t}=\frac{3t}{2} \quad (t\neq0).
+$$
+
+Differentiate with respect to $t$: $\frac{d}{dt}\left(\frac{3t}{2}\right)=\frac32$.
+
+Divide by $\frac{dx}{dt}=2t$:
+
+$$
+\frac{d^2y}{dx^2}=\frac{3/2}{2t}=\frac{3}{4t}.
+$$
+
+At $t=1$, this is $\frac34>0$, so the curve is concave up at that point.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+For $x=t$, $y=t^2$, find $\frac{d^2y}{dx^2}$.
+
+<Hint>The curve is $y=x^2$.</Hint>
+
+<Answer>$\frac{dy}{dx}=2t$, then $\frac{d}{dt}(2t)=2$ and $\frac{dx}{dt}=1$, so $\frac{d^2y}{dx^2}=2$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+For $x=\cos t$, $y=\sin t$, find $\frac{d^2y}{dx^2}$ in terms of $t$.
+
+<Hint>$\frac{dy}{dx}=-\cot t$.</Hint>
+
+<Answer>$\frac{d}{dt}(-\cot t)=\csc^2 t$, and $\frac{dx}{dt}=-\sin t$, so $\frac{d^2y}{dx^2}=-\csc^3 t$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What does a positive second derivative tell you about a parametric curve?
+
+<Hint>Relate it to concavity.</Hint>
+
+<Answer>The curve is concave up at that parameter value, assuming the first derivative is defined nearby.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Differentiate dy/dx with respect to t and stop.">
+That gives the rate with respect to $t$, not $x$. Divide by $\frac{dx}{dt}$ to finish.
+</Misconception>
+
+<Misconception claim="Divide the second derivatives of y and x.">
+The correct expression involves the derivative of the first slope, not the ratio of second derivatives.
+</Misconception>
+
+## Mastery check
+
+Compute the second parametric derivative for an unfamiliar curve, evaluate it at a point, and use its sign to classify concavity there.

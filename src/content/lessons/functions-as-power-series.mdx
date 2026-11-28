@@ -1,0 +1,130 @@
+---
+title: "Representing Functions as Power Series"
+course: ap-calculus-bc
+unit: "10"
+topics: ["10.15"]
+objectives:
+  - "Build power series by substitution, differentiation, and integration."
+  - "Use term-by-term integration to represent new functions."
+  - "State the interval of convergence of a derived series."
+prerequisites:
+  - "Taylor and Maclaurin series"
+  - "Term-by-term differentiation and integration"
+essentialQuestion: "How can one known series generate series for many other functions?"
+difficulty: advanced
+order: 105
+masteryCheck: "I can derive a power series representation for an unfamiliar function from a standard series and state its interval."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 10 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 2, §6.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-2"
+---
+
+## The generating series
+
+The geometric series is the source of many representations:
+
+$$
+\frac{1}{1-x}=\sum_{n=0}^{\infty}x^n, \qquad |x|<1.
+$$
+
+Substitute a function for $x$, differentiate, or integrate term by term to produce new series. Inside the interval of convergence, these operations preserve the representation.
+
+## Differentiation and integration
+
+If $f(x)=\sum c_n(x-a)^n$ on an open interval, then
+
+$$
+f'(x)=\sum n c_n(x-a)^{n-1},
+$$
+
+$$
+\int f(x)\,dx=C+\sum \frac{c_n}{n+1}(x-a)^{n+1}.
+$$
+
+The radius of convergence is unchanged by differentiation or integration. Endpoint behavior can change, so endpoints must be rechecked.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find a power series for $\ln(1+x)$ by integrating the geometric series.
+
+<Solution>
+
+Start with
+
+$$
+\frac{1}{1+t}=\sum_{n=0}^{\infty}(-1)^n t^n, \qquad |t|<1.
+$$
+
+Integrate from $0$ to $x$:
+
+$$
+\ln(1+x)=\int_0^x\frac{dt}{1+t}
+=\sum_{n=0}^{\infty}(-1)^n\int_0^x t^n\,dt
+=\sum_{n=0}^{\infty}\frac{(-1)^n x^{n+1}}{n+1}.
+$$
+
+Reindex with $n+1\to n$:
+
+$$
+\ln(1+x)=\sum_{n=1}^{\infty}\frac{(-1)^{n-1}x^n}{n}.
+$$
+
+The radius is still $1$. At $x=1$ the series is the alternating harmonic series and converges; at $x=-1$ it is the harmonic series and diverges. The interval is $(-1,1]$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Find a power series for $\frac{1}{1+x}$.
+
+<Hint>Substitute $-x$ into the geometric series.</Hint>
+
+<Answer>$\sum_{n=0}^\infty(-1)^n x^n$, for $|x|<1$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Differentiate the geometric series to represent $\frac{1}{(1-x)^2}$.
+
+<Hint>Differentiate term by term.</Hint>
+
+<Answer>$\sum_{n=1}^\infty n x^{n-1}$, for $|x|<1$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Find a power series for $\arctan x$.
+
+<Hint>Integrate $1/(1+t^2)$ after substituting $t^2$.</Hint>
+
+<Answer>$\sum_{n=0}^\infty\frac{(-1)^n x^{2n+1}}{2n+1}$, for $|x|\le1$ (with endpoint convergence at both ends).</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Differentiation changes the interval of convergence.">
+The radius stays the same. Only endpoint behavior may change.
+</Misconception>
+
+<Misconception claim="Any substitution preserves convergence.">
+The substituted expression must lie inside the original series' interval. For $\frac{1}{1-x^2}$, substituting $x^2$ requires $|x^2|<1$.
+</Misconception>
+
+<Misconception claim="Term-by-term integration requires no constant.">
+An indefinite integral needs a constant, and a definite integral from the center fixes it. The constant is part of the representation.
+</Misconception>
+
+## Mastery check
+
+Derive a power series for an unfamiliar function by substitution, differentiation, or integration, write the first several terms, and state the interval with endpoint checks.

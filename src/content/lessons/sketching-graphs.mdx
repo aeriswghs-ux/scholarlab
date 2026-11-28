@@ -1,0 +1,114 @@
+---
+title: "Sketching Graphs of Functions and Their Derivatives"
+course: ap-calculus-bc
+unit: "5"
+topics: ["5.8"]
+objectives:
+  - "Sketch a function's graph from sign information about its derivatives."
+  - "Sketch the graph of f' given the graph of f, and vice versa."
+  - "Mark extrema, inflection points, and asymptotes accurately."
+prerequisites:
+  - "First and second derivative tests"
+  - "Concavity and asymptotes"
+essentialQuestion: "How much of a graph is determined by the signs of its first and second derivatives?"
+difficulty: core
+order: 43
+masteryCheck: "I can produce a qualitatively correct sketch from a derivative sign chart and sketch f' from the graph of f."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §4.5 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+A derivative sign chart is a set of instructions for drawing. Each interval of $f'$ says rise or fall; each interval of $f''$ says bend up or bend down. Combine them and the shape is forced, up to vertical translation.
+
+## The four combinations
+
+| $f'$ | $f''$ | Shape |
+|---|---|---|
+| $+$ | $+$ | increasing, concave up |
+| $+$ | $-$ | increasing, concave down |
+| $-$ | $+$ | decreasing, concave up |
+| $-$ | $-$ | decreasing, concave down |
+
+Turning points occur where $f'$ changes sign; inflection points occur where $f''$ changes sign.
+
+## Sketching f' from f
+
+Read slopes off the graph of $f$:
+
+- Where $f$ has a horizontal tangent, $f'$ crosses zero.
+- Where $f$ is increasing, $f'$ is above the axis.
+- Where $f$ is concave down, $f'$ is decreasing.
+- Where $f$ has a corner or vertical tangent, $f'$ has a jump or asymptote.
+
+The height of $f'$ is the slope of $f$, not the height of $f$. A high peak in $f$ can correspond to $f'=0$.
+
+<Callout type="insight">
+Never copy the shape of $f$ as the shape of $f'$. Translate features: peak to zero, rising to positive, steepening to increasing.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Sketch a function with $f'<0$ on $(-\infty,0)$, $f'>0$ on $(0,\infty)$, and $f''<0$ on $(-2,2)$.
+
+<Solution>
+
+The derivative changes from negative to positive at $0$, so there is a local minimum at $x=0$. The function is concave down only between $-2$ and $2$, so the graph bends downward there and upward outside.
+
+A sketch: falling from the left, reaching a valley at $x=0$, rising to the right; the valley region is rounded downward (concave down), producing a flattened bottom rather than a sharp cup. Concavity changes at $-2$ and $2$, so those are inflection points.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+If $f$ is increasing and concave down, what are the signs of $f'$ and $f''$?
+
+<Hint>Use the table.</Hint>
+
+<Answer>$f'>0$ and $f''<0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+The graph of $f$ has a local maximum at $x=3$. What does the graph of $f'$ do at $3$?
+
+<Hint>Slope at a smooth maximum.</Hint>
+
+<Answer>$f'$ crosses the $x$-axis from positive to negative at $x=3$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+The graph of $f$ is a straight line with positive slope. Describe $f'$.
+
+<Hint>Slope is constant.</Hint>
+
+<Answer>$f'$ is a positive constant, a horizontal line above the axis.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The graph of f' looks like the graph of f.">
+$f'$ records slopes. Its shape is related to the *changes* in $f$'s slope, not to $f$'s height.
+</Misconception>
+
+<Misconception claim="A high point on f means a high point on f'.">
+At a smooth maximum, the slope is zero, so $f'$ is zero there.
+</Misconception>
+
+## Mastery check
+
+From a derivative sign chart alone, sketch a plausible graph with all extrema and inflection points marked, then sketch $f'$ from a given graph of $f$.

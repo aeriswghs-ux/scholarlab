@@ -1,0 +1,120 @@
+---
+title: "Straight-Line Motion: Position, Velocity, and Acceleration"
+course: ap-calculus-bc
+unit: "4"
+topics: ["4.2"]
+objectives:
+  - "Relate position, velocity, and acceleration by differentiation."
+  - "Determine when a particle is at rest, moving left, or moving right."
+  - "Distinguish speed from velocity and displacement from distance."
+prerequisites:
+  - "Derivative rules"
+  - "Sign analysis"
+essentialQuestion: "How can one position function describe where an object is, which way it moves, and how its motion is changing?"
+difficulty: core
+order: 31
+masteryCheck: "I can analyze a particle's motion from a position function, including direction, rest points, and speeding up versus slowing down."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 4 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §3.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The chain of derivatives
+
+For a particle on a line with position $s(t)$:
+
+$$
+v(t)=s'(t), \qquad a(t)=v'(t)=s''(t).
+$$
+
+- **Velocity** carries direction: $v>0$ means moving in the positive direction, $v<0$ the negative direction.
+- **Speed** is $|v(t)|$, always nonnegative.
+- **At rest** means $v(t)=0$.
+- **Acceleration** describes how velocity changes, not whether the particle is speeding up.
+
+## Speeding up or slowing down
+
+Compare the signs of $v$ and $a$:
+
+- same sign: speed is increasing (speeding up);
+- opposite signs: speed is decreasing (slowing down).
+
+This sign test avoids the common trap of equating negative acceleration with slowing down.
+
+<Callout type="insight">
+A particle can have negative velocity and positive acceleration: it is moving left and slowing down. Both signs matter, and neither alone determines the speed trend.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A particle has $s(t)=t^3-6t^2+9t$ meters for $t\ge0$. Find when it is at rest and describe its motion on $[0,4]$.
+
+<Solution>
+
+$$
+v(t)=3t^2-12t+9=3(t-1)(t-3).
+$$
+
+The particle is at rest at $t=1$ and $t=3$.
+
+Sign chart: $v>0$ on $[0,1)$, $v<0$ on $(1,3)$, and $v>0$ on $(3,4]$. So it moves in the positive direction, reverses at $t=1$, moves negatively until $t=3$, then reverses again.
+
+Acceleration is $a(t)=6t-12=6(t-2)$. At $t=0.5$, $v>0$ and $a<0$: moving positively and slowing down. At $t=2$, $v<0$ and $a<0$: moving negatively and speeding up.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+For $s(t)=t^2-4t$, when is the particle at rest?
+
+<Hint>Set $v=0$.</Hint>
+
+<Answer>$v=2t-4=0$ at $t=2$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+If $v(3)=-5$ and $a(3)=2$, is the particle speeding up or slowing down?
+
+<Hint>Compare signs.</Hint>
+
+<Answer>Opposite signs, so it is slowing down while moving in the negative direction.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What is the difference between displacement and distance traveled on $[0,4]$?
+
+<Hint>Displacement is net change; distance accumulates speed.</Hint>
+
+<Answer>Displacement is $s(4)-s(0)$, a signed net change. Distance traveled is $\int_0^4 |v(t)|\,dt$, which counts reversals as positive motion.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Negative acceleration means the particle is slowing down.">
+It means velocity is decreasing. Whether speed decreases depends on the sign of velocity as well.
+</Misconception>
+
+<Misconception claim="At rest means the particle has stopped permanently.">
+At rest is instantaneous: $v=0$ at one moment. The particle may reverse direction immediately after.
+</Misconception>
+
+<Misconception claim="Speed and velocity are the same.">
+Velocity is signed; speed is its absolute value. A particle moving left at 5 m/s has velocity $-5$ m/s and speed 5 m/s.
+</Misconception>
+
+## Mastery check
+
+Given an unfamiliar position function, produce velocity and acceleration, find rest points, build a sign chart, and classify speeding up versus slowing down on each interval.

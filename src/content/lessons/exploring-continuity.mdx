@@ -1,0 +1,108 @@
+---
+title: "Exploring Continuity"
+course: ap-calculus-bc
+unit: "1"
+topics: ["1.10"]
+objectives:
+  - "Describe continuity informally as absence of breaks in a graph."
+  - "Identify where familiar function families are continuous."
+  - "Classify a discontinuity as removable, jump, or infinite from a graph."
+prerequisites:
+  - "One-sided and two-sided limits"
+  - "Graphs of polynomial, rational, trig, exponential, and logarithmic functions"
+essentialQuestion: "What does it mean for a function to have no interruption at a point?"
+difficulty: core
+order: 10
+masteryCheck: "I can look at a graph or formula and say where it is continuous and what kind of break occurs where it is not."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §2.4 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The idea
+
+Continuity is the graph's version of "no interruption": a pen drawing the curve never has to lift. Formally, a function is continuous at $c$ when the limit exists, the function is defined there, and the two agree. Topic 1.11 makes that precise; here we build the picture.
+
+## The three break types
+
+<Def term="Removable discontinuity">
+  A hole: the two-sided limit exists, but the function is undefined at the point or its value is displaced. The break can be repaired by redefining one value.
+</Def>
+
+<Def term="Jump discontinuity">
+  The one-sided limits both exist but differ. No single value can bridge the gap, so the break is permanent.
+</Def>
+
+<Def term="Infinite discontinuity">
+  At least one one-sided limit is unbounded, usually at a vertical asymptote.
+</Def>
+
+Oscillation is a fourth possibility, as with $\sin(1/x)$ near $0$: the function never settles, so no limit exists and the break is neither a hole nor a jump.
+
+## Where familiar functions are continuous
+
+- Polynomials: everywhere.
+- Rational functions: everywhere their denominator is nonzero.
+- $\sin x$ and $\cos x$: everywhere.
+- $e^x$: everywhere.
+- $\ln x$: for $x>0$.
+- Compositions of continuous functions: continuous wherever defined.
+
+<Callout type="insight">
+Continuity is a local property: a function can be continuous at one point and broken at the next. Asking "is it continuous?" without naming the point or interval is an incomplete question.
+</Callout>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Classify the discontinuities of $f(x)=\dfrac{x^2-1}{x-1}$ and $g(x)=\dfrac{1}{x-2}$.
+
+<Solution>
+
+For $f$, the denominator vanishes at $x=1$ but the numerator also vanishes. Factoring gives $f(x)=x+1$ for $x\neq1$, so both one-sided limits equal $2$. The break is removable; defining $f(1)=2$ repairs it.
+
+For $g$, as $x\to2^-$ the values go to $-\infty$ and as $x\to2^+$ they go to $+\infty$. The break is infinite, with a vertical asymptote at $x=2$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A graph has values approaching $4$ from both sides of $x=3$, but $f(3)=0$. What kind of discontinuity is this?
+
+<Hint>The limit exists; only the value disagrees.</Hint>
+
+<Answer>A removable discontinuity.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Where is $h(x)=\ln(x-5)$ continuous?
+
+<Hint>Logarithms require a positive argument.</Hint>
+
+<Answer>On $(5,\infty)$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A function with a hole is discontinuous everywhere it is drawn.">
+Continuity is a point-by-point property. A single hole makes the function discontinuous at that point only.
+</Misconception>
+
+<Misconception claim="Every discontinuity can be repaired by defining a value.">
+Only removable discontinuities can. Jumps and infinite breaks cannot be fixed by changing one output.
+</Misconception>
+
+## Mastery check
+
+Given a graph with a hole, a jump, and an asymptote, name each break, state the limit behavior at each, and say which one can be removed.

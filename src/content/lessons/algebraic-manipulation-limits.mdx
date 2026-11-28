@@ -1,0 +1,118 @@
+---
+title: "Determining Limits Using Algebraic Manipulation"
+course: ap-calculus-bc
+unit: "1"
+topics: ["1.6"]
+objectives:
+  - "Resolve indeterminate forms by factoring, expanding, or rationalizing."
+  - "Simplify complex fractions and combine rational expressions before taking a limit."
+  - "Explain why rewriting is legitimate away from the point."
+prerequisites:
+  - "Factoring polynomials"
+  - "Rationalizing numerators and denominators"
+essentialQuestion: "If substitution gives 0/0, what does that tell us about the expression?"
+difficulty: core
+order: 6
+masteryCheck: "I can turn an indeterminate limit into a determinate one by an algebraic rewrite and justify why the rewrite preserves the limit."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "Paul's Online Math Notes — Limits (linked, not reproduced)"
+    url: "https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx"
+---
+
+## The idea
+
+The form $0/0$ is called **indeterminate** because it does not determine a value: different expressions of that form have different limits. The cure is to rewrite the expression into an equivalent one where substitution succeeds.
+
+The rewrite is legitimate because a limit ignores the point itself. If two expressions agree for every $x$ near $c$ except possibly at $c$, they have the same limit at $c$.
+
+## The standard moves
+
+1. **Factor and cancel** — for polynomials with a shared factor.
+2. **Rationalize** — multiply by a conjugate when a square root creates the cancellation.
+3. **Combine fractions** — write sums of rational expressions over a common denominator.
+4. **Expand or simplify** — clear a difference that vanishes at the point.
+
+Each move targets the same goal: expose the factor causing both numerator and denominator to vanish, then cancel it.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Evaluate $\displaystyle\lim_{x\to4}\frac{\sqrt{x}-2}{x-4}$.
+
+<Solution>
+
+Substitution gives $0/0$. Multiply numerator and denominator by the conjugate $\sqrt{x}+2$:
+
+$$
+\frac{\sqrt{x}-2}{x-4}\cdot\frac{\sqrt{x}+2}{\sqrt{x}+2}
+= \frac{x-4}{(x-4)(\sqrt{x}+2)} = \frac{1}{\sqrt{x}+2}.
+$$
+
+The cancellation is valid for $x\neq4$. Now substitution works:
+
+$$
+\lim_{x\to4}\frac{1}{\sqrt{x}+2} = \frac{1}{2+2} = \frac14.
+$$
+
+</Solution>
+
+</WorkedExample>
+
+## A second pattern
+
+For $\displaystyle\lim_{x\to0}\frac{1}{x}\left(\frac{1}{x+2}-\frac12\right)$, combine the fractions first:
+
+$$
+\frac{2-(x+2)}{2x(x+2)} = \frac{-x}{2x(x+2)} = \frac{-1}{2(x+2)} \to -\frac14.
+$$
+
+The apparent singularity was an artifact of an uncombined difference.
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Evaluate $\displaystyle\lim_{x\to3}\frac{x^2-9}{x-3}$.
+
+<Hint>Difference of squares.</Hint>
+
+<Answer>$\dfrac{(x-3)(x+3)}{x-3}=x+3\to6$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Evaluate $\displaystyle\lim_{x\to0}\frac{(2+x)^2-4}{x}$.
+
+<Hint>Expand the square.</Hint>
+
+<Answer>$\dfrac{4+4x+x^2-4}{x}=4+x\to4$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Evaluate $\displaystyle\lim_{x\to2}\frac{\frac1x-\frac12}{x-2}$.
+
+<Hint>Combine the numerator over $2x$.</Hint>
+
+<Answer>$\dfrac{2-x}{2x(x-2)}=\dfrac{-1}{2x}\to-\dfrac14$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Canceling a factor changes the function, so it changes the limit.">
+Canceling changes the function only at the point where the factor is zero. Limits ignore that point, so the limit is unchanged.
+</Misconception>
+
+<Misconception claim="0/0 means the limit is zero.">
+$0/0$ is indeterminate. It may lead to any finite value, to infinity, or to no limit at all.
+</Misconception>
+
+## Mastery check
+
+For an unfamiliar $0/0$ limit, choose a manipulation, carry it out, state the domain restriction that makes it valid, and finish by substitution.

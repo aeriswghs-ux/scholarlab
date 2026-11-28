@@ -1,0 +1,134 @@
+---
+title: "Applying the Power Rule"
+course: ap-calculus-bc
+unit: "2"
+topics: ["2.5"]
+objectives:
+  - "Differentiate power functions using the power rule."
+  - "Apply the rule to negative and fractional exponents."
+  - "Justify the rule for positive integer powers from the limit definition."
+prerequisites:
+  - "Limit definition of the derivative"
+  - "Exponent rules"
+essentialQuestion: "Why does differentiating a power lower its exponent by one?"
+difficulty: core
+order: 21
+masteryCheck: "I can differentiate any power function, including rewritten radicals and reciprocals, and state the rule's restriction at zero for negative powers."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "OpenStax Calculus Volume 1, §3.3 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1"
+---
+
+## The rule
+
+<Def term="Power rule">
+  For any real constant $n$, if $f(x)=x^n$ then $f'(x)=nx^{n-1}$, on the domain where the expression is defined.
+</Def>
+
+Examples:
+
+$$
+\frac{d}{dx}x^5=5x^4, \qquad
+\frac{d}{dx}x^{-2}=-2x^{-3}, \qquad
+\frac{d}{dx}\sqrt{x}=\frac{1}{2\sqrt{x}}.
+$$
+
+For the last one, write $\sqrt{x}=x^{1/2}$, so the derivative is $\frac12x^{-1/2}$.
+
+## Where the rule comes from
+
+For a positive integer $n$, expand $(x+h)^n$ by the binomial theorem:
+
+$$
+(x+h)^n=x^n+nx^{n-1}h+\text{terms with }h^2\text{ or higher}.
+$$
+
+Subtract $x^n$, divide by $h$, and let $h\to0$:
+
+$$
+\frac{(x+h)^n-x^n}{h}=nx^{n-1}+O(h)\longrightarrow nx^{n-1}.
+$$
+
+The leading correction vanishes, leaving the power rule. The same result extends to all real exponents by other arguments.
+
+## Rewrite first
+
+The power rule applies to a single power. Rewrite roots and reciprocals before differentiating:
+
+$$
+\frac{1}{x^3}=x^{-3}, \qquad \sqrt[3]{x^2}=x^{2/3}, \qquad \frac{1}{\sqrt{x}}=x^{-1/2}.
+$$
+
+Then differentiate. Constants multiplying the power wait until after the power rule, a fact formalized in topic 2.6.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Differentiate $f(x)=\dfrac{5}{x^2}$ and evaluate $f'(1)$.
+
+<Solution>
+
+Rewrite: $f(x)=5x^{-2}$. By the power rule (with the constant factor temporarily in place),
+
+$$
+f'(x)=5(-2)x^{-3}=-10x^{-3}=-\frac{10}{x^3}.
+$$
+
+At $x=1$, $f'(1)=-10$. The function is decreasing at $x=1$, consistent with the negative derivative.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Differentiate $y=x^7$.
+
+<Hint>Bring the exponent down, then subtract one.</Hint>
+
+<Answer>$y'=7x^6$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Differentiate $y=\sqrt[3]{x}$.
+
+<Hint>Write it as $x^{1/3}$.</Hint>
+
+<Answer>$y'=\frac13x^{-2/3}=\dfrac{1}{3\sqrt[3]{x^2}}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Differentiate $y=\dfrac{1}{x}$.
+
+<Hint>Write it as $x^{-1}$.</Hint>
+
+<Answer>$y'=-x^{-2}=-\dfrac{1}{x^2}$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The derivative of x^n is x^(n-1).">
+The factor $n$ is essential. Dropping it is the most common power-rule error.
+</Misconception>
+
+<Misconception claim="The power rule applies to x^2 + 1 as a single power.">
+It applies to a power of $x$, not to a sum. Differentiate term by term using the sum rule.
+</Misconception>
+
+<Misconception claim="The rule fails for negative exponents.">
+It holds for all real exponents where the expression is defined. Only the domain changes, since negative powers are undefined at zero.
+</Misconception>
+
+## Mastery check
+
+Differentiate a combination of radical and reciprocal powers after rewriting them with exponents, and state any domain restrictions introduced by the rewrite.
