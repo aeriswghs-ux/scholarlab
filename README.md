@@ -1,5 +1,7 @@
 # ScholarLab
 
+[![CI](https://github.com/aeriswghs-ux/scholarlab/actions/workflows/ci.yml/badge.svg)](https://github.com/aeriswghs-ux/scholarlab/actions/workflows/ci.yml)
+
 A free, open-source academic learning and research platform for high school
 students. ScholarLab combines structured course content aligned to official
 curricula, interactive visualizations built on first-principles reasoning, and
