@@ -12,13 +12,13 @@
       "title": "Thinking Geographically",
       "weighting": "8–10%",
       "topics": [
-        { "id": "1.1", "title": "Introduction to Maps" },
-        { "id": "1.2", "title": "Geographic Data" },
-        { "id": "1.3", "title": "The Power of Geographic Data" },
-        { "id": "1.4", "title": "Spatial Concepts" },
-        { "id": "1.5", "title": "Human-Environmental Interaction" },
-        { "id": "1.6", "title": "Scales of Analysis" },
-        { "id": "1.7", "title": "Regional Analysis" }
+        { "id": "1.1", "title": "Introduction to Maps", "lesson": "human-geo-introduction-to-maps" },
+        { "id": "1.2", "title": "Geographic Data", "lesson": "human-geo-geographic-data" },
+        { "id": "1.3", "title": "The Power of Geographic Data", "lesson": "human-geo-the-power-of-geographic-data" },
+        { "id": "1.4", "title": "Spatial Concepts", "lesson": "human-geo-spatial-concepts" },
+        { "id": "1.5", "title": "Human-Environmental Interaction", "lesson": "human-geo-human-environmental-interaction" },
+        { "id": "1.6", "title": "Scales of Analysis", "lesson": "human-geo-scales-of-analysis" },
+        { "id": "1.7", "title": "Regional Analysis", "lesson": "human-geo-regional-analysis" }
       ]
     },
     {
@@ -26,18 +26,18 @@
       "title": "Population and Migration Patterns and Processes",
       "weighting": "12–17%",
       "topics": [
-        { "id": "2.1", "title": "Population Distribution" },
-        { "id": "2.2", "title": "Consequences of Population Distribution" },
-        { "id": "2.3", "title": "Population Composition" },
-        { "id": "2.4", "title": "Population Dynamics" },
-        { "id": "2.5", "title": "The Demographic Transition Model" },
-        { "id": "2.6", "title": "Malthusian Theory" },
-        { "id": "2.7", "title": "Population Policies" },
-        { "id": "2.8", "title": "Women and Demographic Change" },
-        { "id": "2.9", "title": "Aging Populations" },
-        { "id": "2.10", "title": "Causes of Migration" },
-        { "id": "2.11", "title": "Forced and Voluntary Migration" },
-        { "id": "2.12", "title": "Effects of Migration" }
+        { "id": "2.1", "title": "Population Distribution", "lesson": "human-geo-population-distribution" },
+        { "id": "2.2", "title": "Consequences of Population Distribution", "lesson": "human-geo-consequences-of-population-distribution" },
+        { "id": "2.3", "title": "Population Composition", "lesson": "human-geo-population-composition" },
+        { "id": "2.4", "title": "Population Dynamics", "lesson": "human-geo-population-dynamics" },
+        { "id": "2.5", "title": "The Demographic Transition Model", "lesson": "human-geo-the-demographic-transition-model" },
+        { "id": "2.6", "title": "Malthusian Theory", "lesson": "human-geo-malthusian-theory" },
+        { "id": "2.7", "title": "Population Policies", "lesson": "human-geo-population-policies" },
+        { "id": "2.8", "title": "Women and Demographic Change", "lesson": "human-geo-women-and-demographic-change" },
+        { "id": "2.9", "title": "Aging Populations", "lesson": "human-geo-aging-populations" },
+        { "id": "2.10", "title": "Causes of Migration", "lesson": "human-geo-causes-of-migration" },
+        { "id": "2.11", "title": "Forced and Voluntary Migration", "lesson": "human-geo-forced-and-voluntary-migration" },
+        { "id": "2.12", "title": "Effects of Migration", "lesson": "human-geo-effects-of-migration" }
       ]
     },
     {
@@ -45,14 +45,14 @@
       "title": "Cultural Patterns and Processes",
       "weighting": "12–17%",
       "topics": [
-        { "id": "3.1", "title": "Introduction to Culture" },
-        { "id": "3.2", "title": "Cultural Landscapes" },
-        { "id": "3.3", "title": "Cultural Patterns" },
-        { "id": "3.4", "title": "Types of Diffusion" },
-        { "id": "3.5", "title": "Historical Causes of Diffusion" },
-        { "id": "3.6", "title": "Contemporary Causes of Diffusion" },
-        { "id": "3.7", "title": "Diffusion of Religion and Language" },
-        { "id": "3.8", "title": "Effects of Diffusion" }
+        { "id": "3.1", "title": "Introduction to Culture", "lesson": "human-geo-introduction-to-culture" },
+        { "id": "3.2", "title": "Cultural Landscapes", "lesson": "human-geo-cultural-landscapes" },
+        { "id": "3.3", "title": "Cultural Patterns", "lesson": "human-geo-cultural-patterns" },
+        { "id": "3.4", "title": "Types of Diffusion", "lesson": "human-geo-types-of-diffusion" },
+        { "id": "3.5", "title": "Historical Causes of Diffusion", "lesson": "human-geo-historical-causes-of-diffusion" },
+        { "id": "3.6", "title": "Contemporary Causes of Diffusion", "lesson": "human-geo-contemporary-causes-of-diffusion" },
+        { "id": "3.7", "title": "Diffusion of Religion and Language", "lesson": "human-geo-diffusion-of-religion-and-language" },
+        { "id": "3.8", "title": "Effects of Diffusion", "lesson": "human-geo-effects-of-diffusion" }
       ]
     },
     {
@@ -60,16 +60,16 @@
       "title": "Political Patterns and Processes",
       "weighting": "12–17%",
       "topics": [
-        { "id": "4.1", "title": "Introduction to Political Geography" },
-        { "id": "4.2", "title": "Political Processes" },
-        { "id": "4.3", "title": "Political Power and Territoriality" },
-        { "id": "4.4", "title": "Defining Political Boundaries" },
-        { "id": "4.5", "title": "The Function of Political Boundaries" },
-        { "id": "4.6", "title": "Internal Boundaries" },
-        { "id": "4.7", "title": "Forms of Governance" },
-        { "id": "4.8", "title": "Defining Devolutionary Factors" },
-        { "id": "4.9", "title": "Challenges to Sovereignty" },
-        { "id": "4.10", "title": "Consequences of Centrifugal and Centripetal Forces" }
+        { "id": "4.1", "title": "Introduction to Political Geography", "lesson": "human-geo-introduction-to-political-geography" },
+        { "id": "4.2", "title": "Political Processes", "lesson": "human-geo-political-processes" },
+        { "id": "4.3", "title": "Political Power and Territoriality", "lesson": "human-geo-political-power-and-territoriality" },
+        { "id": "4.4", "title": "Defining Political Boundaries", "lesson": "human-geo-defining-political-boundaries" },
+        { "id": "4.5", "title": "The Function of Political Boundaries", "lesson": "human-geo-the-function-of-political-boundaries" },
+        { "id": "4.6", "title": "Internal Boundaries", "lesson": "human-geo-internal-boundaries" },
+        { "id": "4.7", "title": "Forms of Governance", "lesson": "human-geo-forms-of-governance" },
+        { "id": "4.8", "title": "Defining Devolutionary Factors", "lesson": "human-geo-defining-devolutionary-factors" },
+        { "id": "4.9", "title": "Challenges to Sovereignty", "lesson": "human-geo-challenges-to-sovereignty" },
+        { "id": "4.10", "title": "Consequences of Centrifugal and Centripetal Forces", "lesson": "human-geo-consequences-of-centrifugal-and-centripetal-forces" }
       ]
     },
     {
@@ -77,18 +77,18 @@
       "title": "Agriculture and Rural Land-Use Patterns and Processes",
       "weighting": "12–17%",
       "topics": [
-        { "id": "5.1", "title": "Introduction to Agriculture" },
-        { "id": "5.2", "title": "Settlement Patterns and Survey Methods" },
-        { "id": "5.3", "title": "Agricultural Origins and Diffusions" },
-        { "id": "5.4", "title": "The Second Agricultural Revolution" },
-        { "id": "5.5", "title": "The Green Revolution" },
-        { "id": "5.6", "title": "Agricultural Production Regions" },
-        { "id": "5.7", "title": "Spatial Organization of Agriculture" },
-        { "id": "5.8", "title": "Von Thünen Model" },
-        { "id": "5.9", "title": "Global System of Agriculture" },
-        { "id": "5.10", "title": "Consequences of Agricultural Practices" },
-        { "id": "5.11", "title": "Challenges of Contemporary Agriculture" },
-        { "id": "5.12", "title": "Women in Agriculture" }
+        { "id": "5.1", "title": "Introduction to Agriculture", "lesson": "human-geo-introduction-to-agriculture" },
+        { "id": "5.2", "title": "Settlement Patterns and Survey Methods", "lesson": "human-geo-settlement-patterns-and-survey-methods" },
+        { "id": "5.3", "title": "Agricultural Origins and Diffusions", "lesson": "human-geo-agricultural-origins-and-diffusions" },
+        { "id": "5.4", "title": "The Second Agricultural Revolution", "lesson": "human-geo-the-second-agricultural-revolution" },
+        { "id": "5.5", "title": "The Green Revolution", "lesson": "human-geo-the-green-revolution" },
+        { "id": "5.6", "title": "Agricultural Production Regions", "lesson": "human-geo-agricultural-production-regions" },
+        { "id": "5.7", "title": "Spatial Organization of Agriculture", "lesson": "human-geo-spatial-organization-of-agriculture" },
+        { "id": "5.8", "title": "Von Thünen Model", "lesson": "human-geo-von-th-nen-model" },
+        { "id": "5.9", "title": "Global System of Agriculture", "lesson": "human-geo-global-system-of-agriculture" },
+        { "id": "5.10", "title": "Consequences of Agricultural Practices", "lesson": "human-geo-consequences-of-agricultural-practices" },
+        { "id": "5.11", "title": "Challenges of Contemporary Agriculture", "lesson": "human-geo-challenges-of-contemporary-agriculture" },
+        { "id": "5.12", "title": "Women in Agriculture", "lesson": "human-geo-women-in-agriculture" }
       ]
     },
     {
@@ -96,17 +96,17 @@
       "title": "Cities and Urban Land-Use Patterns and Processes",
       "weighting": "12–17%",
       "topics": [
-        { "id": "6.1", "title": "The Origin and Influences of Urbanization" },
-        { "id": "6.2", "title": "Cities Across the World" },
-        { "id": "6.3", "title": "Cities and Globalization" },
-        { "id": "6.4", "title": "The Size and Distribution of Cities" },
-        { "id": "6.5", "title": "The Internal Structure of Cities" },
-        { "id": "6.6", "title": "Density and Land Use" },
-        { "id": "6.7", "title": "Infrastructure" },
-        { "id": "6.8", "title": "Urban Sustainability" },
-        { "id": "6.9", "title": "Urban Data" },
-        { "id": "6.10", "title": "Challenges of Urban Changes" },
-        { "id": "6.11", "title": "Challenges of Urban Sustainability" }
+        { "id": "6.1", "title": "The Origin and Influences of Urbanization", "lesson": "human-geo-the-origin-and-influences-of-urbanization" },
+        { "id": "6.2", "title": "Cities Across the World", "lesson": "human-geo-cities-across-the-world" },
+        { "id": "6.3", "title": "Cities and Globalization", "lesson": "human-geo-cities-and-globalization" },
+        { "id": "6.4", "title": "The Size and Distribution of Cities", "lesson": "human-geo-the-size-and-distribution-of-cities" },
+        { "id": "6.5", "title": "The Internal Structure of Cities", "lesson": "human-geo-the-internal-structure-of-cities" },
+        { "id": "6.6", "title": "Density and Land Use", "lesson": "human-geo-density-and-land-use" },
+        { "id": "6.7", "title": "Infrastructure", "lesson": "human-geo-infrastructure" },
+        { "id": "6.8", "title": "Urban Sustainability", "lesson": "human-geo-urban-sustainability" },
+        { "id": "6.9", "title": "Urban Data", "lesson": "human-geo-urban-data" },
+        { "id": "6.10", "title": "Challenges of Urban Changes", "lesson": "human-geo-challenges-of-urban-changes" },
+        { "id": "6.11", "title": "Challenges of Urban Sustainability", "lesson": "human-geo-challenges-of-urban-sustainability" }
       ]
     },
     {
@@ -114,14 +114,14 @@
       "title": "Industrial and Economic Development Patterns and Processes",
       "weighting": "12–17%",
       "topics": [
-        { "id": "7.1", "title": "The Industrial Revolution" },
-        { "id": "7.2", "title": "Economic Sectors and Patterns" },
-        { "id": "7.3", "title": "Measures of Development" },
-        { "id": "7.4", "title": "Women and Economic Development" },
-        { "id": "7.5", "title": "Theories of Development" },
-        { "id": "7.6", "title": "Trade and the World Economy" },
-        { "id": "7.7", "title": "Changes as a Result of the World Economy" },
-        { "id": "7.8", "title": "Sustainable Development" }
+        { "id": "7.1", "title": "The Industrial Revolution", "lesson": "human-geo-the-industrial-revolution" },
+        { "id": "7.2", "title": "Economic Sectors and Patterns", "lesson": "human-geo-economic-sectors-and-patterns" },
+        { "id": "7.3", "title": "Measures of Development", "lesson": "human-geo-measures-of-development" },
+        { "id": "7.4", "title": "Women and Economic Development", "lesson": "human-geo-women-and-economic-development" },
+        { "id": "7.5", "title": "Theories of Development", "lesson": "human-geo-theories-of-development" },
+        { "id": "7.6", "title": "Trade and the World Economy", "lesson": "human-geo-trade-and-the-world-economy" },
+        { "id": "7.7", "title": "Changes as a Result of the World Economy", "lesson": "human-geo-changes-as-a-result-of-the-world-economy" },
+        { "id": "7.8", "title": "Sustainable Development", "lesson": "human-geo-sustainable-development" }
       ]
     }
   ],

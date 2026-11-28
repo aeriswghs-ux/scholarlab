@@ -12,15 +12,15 @@
       "title": "Foundations of American Democracy",
       "weighting": "15–22%",
       "topics": [
-        { "id": "1.1", "title": "Ideals of Democracy" },
-        { "id": "1.2", "title": "Types of Democracy" },
-        { "id": "1.3", "title": "Government Power and Individual Rights" },
-        { "id": "1.4", "title": "Challenges of the Articles of Confederation" },
-        { "id": "1.5", "title": "Ratification of the U.S. Constitution" },
-        { "id": "1.6", "title": "Principles of American Government" },
-        { "id": "1.7", "title": "Relationship Between the States and the Federal Government" },
-        { "id": "1.8", "title": "Constitutional Interpretations of Federalism" },
-        { "id": "1.9", "title": "Federalism in Action" }
+        { "id": "1.1", "title": "Ideals of Democracy", "lesson": "gov-ideals-of-democracy" },
+        { "id": "1.2", "title": "Types of Democracy", "lesson": "gov-types-of-democracy" },
+        { "id": "1.3", "title": "Government Power and Individual Rights", "lesson": "gov-government-power-and-individual-rights" },
+        { "id": "1.4", "title": "Challenges of the Articles of Confederation", "lesson": "gov-challenges-of-the-articles-of-confederation" },
+        { "id": "1.5", "title": "Ratification of the U.S. Constitution", "lesson": "gov-ratification-of-the-u-s-constitution" },
+        { "id": "1.6", "title": "Principles of American Government", "lesson": "gov-principles-of-american-government" },
+        { "id": "1.7", "title": "Relationship Between the States and the Federal Government", "lesson": "gov-relationship-between-the-states-and-the-federal-government" },
+        { "id": "1.8", "title": "Constitutional Interpretations of Federalism", "lesson": "gov-constitutional-interpretations-of-federalism" },
+        { "id": "1.9", "title": "Federalism in Action", "lesson": "gov-federalism-in-action" }
       ]
     },
     {
@@ -28,21 +28,21 @@
       "title": "Interactions Among Branches of Government",
       "weighting": "25–36%",
       "topics": [
-        { "id": "2.1", "title": "Congress: The Senate and the House of Representatives" },
-        { "id": "2.2", "title": "Structures, Powers, and Functions of Congress" },
-        { "id": "2.3", "title": "Congressional Behavior" },
-        { "id": "2.4", "title": "Roles and Powers of the President" },
-        { "id": "2.5", "title": "Checks on the Presidency" },
-        { "id": "2.6", "title": "Expansion of Presidential Power" },
-        { "id": "2.7", "title": "Presidential Communication" },
-        { "id": "2.8", "title": "The Judicial Branch" },
-        { "id": "2.9", "title": "Legitimacy of the Judicial Branch" },
-        { "id": "2.10", "title": "The Court in Action" },
-        { "id": "2.11", "title": "Checks on the Judicial Branch" },
-        { "id": "2.12", "title": "The Bureaucracy" },
-        { "id": "2.13", "title": "Discretionary and Rule-Making Authority" },
-        { "id": "2.14", "title": "Holding the Bureaucracy Accountable" },
-        { "id": "2.15", "title": "Policy and the Branches of Government" }
+        { "id": "2.1", "title": "Congress: The Senate and the House of Representatives", "lesson": "gov-congress-the-senate-and-the-house-of-representatives" },
+        { "id": "2.2", "title": "Structures, Powers, and Functions of Congress", "lesson": "gov-structures-powers-and-functions-of-congress" },
+        { "id": "2.3", "title": "Congressional Behavior", "lesson": "gov-congressional-behavior" },
+        { "id": "2.4", "title": "Roles and Powers of the President", "lesson": "gov-roles-and-powers-of-the-president" },
+        { "id": "2.5", "title": "Checks on the Presidency", "lesson": "gov-checks-on-the-presidency" },
+        { "id": "2.6", "title": "Expansion of Presidential Power", "lesson": "gov-expansion-of-presidential-power" },
+        { "id": "2.7", "title": "Presidential Communication", "lesson": "gov-presidential-communication" },
+        { "id": "2.8", "title": "The Judicial Branch", "lesson": "gov-the-judicial-branch" },
+        { "id": "2.9", "title": "Legitimacy of the Judicial Branch", "lesson": "gov-legitimacy-of-the-judicial-branch" },
+        { "id": "2.10", "title": "The Court in Action", "lesson": "gov-the-court-in-action" },
+        { "id": "2.11", "title": "Checks on the Judicial Branch", "lesson": "gov-checks-on-the-judicial-branch" },
+        { "id": "2.12", "title": "The Bureaucracy", "lesson": "gov-the-bureaucracy" },
+        { "id": "2.13", "title": "Discretionary and Rule-Making Authority", "lesson": "gov-discretionary-and-rule-making-authority" },
+        { "id": "2.14", "title": "Holding the Bureaucracy Accountable", "lesson": "gov-holding-the-bureaucracy-accountable" },
+        { "id": "2.15", "title": "Policy and the Branches of Government", "lesson": "gov-policy-and-the-branches-of-government" }
       ]
     },
     {
@@ -50,17 +50,17 @@
       "title": "Civil Liberties and Civil Rights",
       "weighting": "13–18%",
       "topics": [
-        { "id": "3.1", "title": "The Bill of Rights" },
-        { "id": "3.2", "title": "First Amendment: Freedom of Religion" },
-        { "id": "3.3", "title": "First Amendment: Freedom of Speech" },
-        { "id": "3.4", "title": "First Amendment: Freedom of the Press" },
-        { "id": "3.5", "title": "Second Amendment: Right to Bear Arms" },
-        { "id": "3.6", "title": "Amendments: Due Process and the Rights of the Accused" },
-        { "id": "3.7", "title": "Amendments: Due Process and the Right to Privacy" },
-        { "id": "3.8", "title": "Amendments: Due Process and Equal Protection" },
-        { "id": "3.9", "title": "Government Responses to Social Movements" },
-        { "id": "3.10", "title": "Balancing Minority and Majority Rights" },
-        { "id": "3.11", "title": "Affirmative Action" }
+        { "id": "3.1", "title": "The Bill of Rights", "lesson": "gov-the-bill-of-rights" },
+        { "id": "3.2", "title": "First Amendment: Freedom of Religion", "lesson": "gov-first-amendment-freedom-of-religion" },
+        { "id": "3.3", "title": "First Amendment: Freedom of Speech", "lesson": "gov-first-amendment-freedom-of-speech" },
+        { "id": "3.4", "title": "First Amendment: Freedom of the Press", "lesson": "gov-first-amendment-freedom-of-the-press" },
+        { "id": "3.5", "title": "Second Amendment: Right to Bear Arms", "lesson": "gov-second-amendment-right-to-bear-arms" },
+        { "id": "3.6", "title": "Amendments: Due Process and the Rights of the Accused", "lesson": "gov-amendments-due-process-and-the-rights-of-the-accused" },
+        { "id": "3.7", "title": "Amendments: Due Process and the Right to Privacy", "lesson": "gov-amendments-due-process-and-the-right-to-privacy" },
+        { "id": "3.8", "title": "Amendments: Due Process and Equal Protection", "lesson": "gov-amendments-due-process-and-equal-protection" },
+        { "id": "3.9", "title": "Government Responses to Social Movements", "lesson": "gov-government-responses-to-social-movements" },
+        { "id": "3.10", "title": "Balancing Minority and Majority Rights", "lesson": "gov-balancing-minority-and-majority-rights" },
+        { "id": "3.11", "title": "Affirmative Action", "lesson": "gov-affirmative-action" }
       ]
     },
     {
@@ -68,16 +68,16 @@
       "title": "American Political Ideologies and Beliefs",
       "weighting": "10–15%",
       "topics": [
-        { "id": "4.1", "title": "American Attitudes About Government and Politics" },
-        { "id": "4.2", "title": "Political Socialization" },
-        { "id": "4.3", "title": "Changes in Ideology" },
-        { "id": "4.4", "title": "Influence of Political Events on Ideology" },
-        { "id": "4.5", "title": "Measuring Public Opinion" },
-        { "id": "4.6", "title": "Evaluating Public Opinion Data" },
-        { "id": "4.7", "title": "Ideologies of Political Parties" },
-        { "id": "4.8", "title": "Ideology and Policy Making" },
-        { "id": "4.9", "title": "Ideology and Economic Policy" },
-        { "id": "4.10", "title": "Ideology and Social Policy" }
+        { "id": "4.1", "title": "American Attitudes About Government and Politics", "lesson": "gov-american-attitudes-about-government-and-politics" },
+        { "id": "4.2", "title": "Political Socialization", "lesson": "gov-political-socialization" },
+        { "id": "4.3", "title": "Changes in Ideology", "lesson": "gov-changes-in-ideology" },
+        { "id": "4.4", "title": "Influence of Political Events on Ideology", "lesson": "gov-influence-of-political-events-on-ideology" },
+        { "id": "4.5", "title": "Measuring Public Opinion", "lesson": "gov-measuring-public-opinion" },
+        { "id": "4.6", "title": "Evaluating Public Opinion Data", "lesson": "gov-evaluating-public-opinion-data" },
+        { "id": "4.7", "title": "Ideologies of Political Parties", "lesson": "gov-ideologies-of-political-parties" },
+        { "id": "4.8", "title": "Ideology and Policy Making", "lesson": "gov-ideology-and-policy-making" },
+        { "id": "4.9", "title": "Ideology and Economic Policy", "lesson": "gov-ideology-and-economic-policy" },
+        { "id": "4.10", "title": "Ideology and Social Policy", "lesson": "gov-ideology-and-social-policy" }
       ]
     },
     {
@@ -85,19 +85,19 @@
       "title": "Political Participation",
       "weighting": "20–27%",
       "topics": [
-        { "id": "5.1", "title": "Voting Rights and Models of Voting Behavior" },
-        { "id": "5.2", "title": "Voter Turnout" },
-        { "id": "5.3", "title": "Political Parties" },
-        { "id": "5.4", "title": "How and Why Political Parties Change and Adapt" },
-        { "id": "5.5", "title": "Third-Party Politics" },
-        { "id": "5.6", "title": "Interest Groups Influencing Policy Making" },
-        { "id": "5.7", "title": "Groups Influencing Policy Outcomes" },
-        { "id": "5.8", "title": "Electing a President" },
-        { "id": "5.9", "title": "Congressional Elections" },
-        { "id": "5.10", "title": "Modern Campaigns" },
-        { "id": "5.11", "title": "Campaign Finance" },
-        { "id": "5.12", "title": "The Media" },
-        { "id": "5.13", "title": "Changing Media" }
+        { "id": "5.1", "title": "Voting Rights and Models of Voting Behavior", "lesson": "gov-voting-rights-and-models-of-voting-behavior" },
+        { "id": "5.2", "title": "Voter Turnout", "lesson": "gov-voter-turnout" },
+        { "id": "5.3", "title": "Political Parties", "lesson": "gov-political-parties" },
+        { "id": "5.4", "title": "How and Why Political Parties Change and Adapt", "lesson": "gov-how-and-why-political-parties-change-and-adapt" },
+        { "id": "5.5", "title": "Third-Party Politics", "lesson": "gov-third-party-politics" },
+        { "id": "5.6", "title": "Interest Groups Influencing Policy Making", "lesson": "gov-interest-groups-influencing-policy-making" },
+        { "id": "5.7", "title": "Groups Influencing Policy Outcomes", "lesson": "gov-groups-influencing-policy-outcomes" },
+        { "id": "5.8", "title": "Electing a President", "lesson": "gov-electing-a-president" },
+        { "id": "5.9", "title": "Congressional Elections", "lesson": "gov-congressional-elections" },
+        { "id": "5.10", "title": "Modern Campaigns", "lesson": "gov-modern-campaigns" },
+        { "id": "5.11", "title": "Campaign Finance", "lesson": "gov-campaign-finance" },
+        { "id": "5.12", "title": "The Media", "lesson": "gov-the-media" },
+        { "id": "5.13", "title": "Changing Media", "lesson": "gov-changing-media" }
       ]
     }
   ],
