@@ -1,0 +1,93 @@
+---
+title: "Equivalent Representations of Polynomial and Rational Expressions"
+course: ap-precalculus
+unit: "1"
+topics: ["1.11"]
+objectives:
+  - "Rewrite a rational expression in factored, expanded, or quotient form."
+  - "Use polynomial division to expose a slant asymptote or a remainder."
+  - "Choose the representation that reveals the feature you need."
+prerequisites:
+  - "Rational Functions and Holes (1.10)"
+essentialQuestion: "Why can the same function look completely different depending on how it is written?"
+difficulty: core
+order: 11
+masteryCheck: "I can produce at least three equivalent forms of a rational expression and state which feature each form makes visible."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §3.5 Dividing Polynomials (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+Algebraic rewriting is not cosmetic; each form answers a different question.
+
+| Form | Reveals |
+| --- | --- |
+| Factored | zeros, holes, vertical asymptotes, sign |
+| Expanded | degree, leading coefficient, end behavior |
+| Quotient + remainder | slant asymptote, long-run comparison |
+| Single fraction | domain restrictions explicitly |
+
+For rational functions, division converts an improper fraction into a polynomial plus a proper remainder:
+
+$$\frac{p(x)}{q(x)} = \text{quotient}(x) + \frac{\text{remainder}(x)}{q(x)}.$$
+
+When $\deg p = \deg q + 1$, the quotient is linear and becomes a slant asymptote, because the remainder term tends to zero as $|x|$ grows.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Rewrite $r(x) = \dfrac{x^2+3x+5}{x+1}$ to expose its end behavior, then check it against the factored form.
+
+<Solution>
+
+Divide: $x^2+3x+5 = (x+1)(x+2) + 3$, so
+
+$$r(x) = x+2 + \frac{3}{x+1}.$$
+
+The slant asymptote is $y=x+2$; the remainder term vanishes for large $|x|$. The vertical asymptote is $x=-1$. Rewriting the numerator as $(x+1)(x+2)+3$ also shows why the fraction never simplifies: the remainder is nonzero, so $x=-1$ is not a factor.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Rewrite $\dfrac{x^2-9}{x-3}$ in a form that shows the hole, then state the domain.
+
+<Hint>Factor the numerator.</Hint>
+
+<Answer>$\frac{(x-3)(x+3)}{x-3} = x+3$ for $x \neq 3$, with a hole at $(3,6)$ and domain $x \neq 3$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Which form best reveals that a rational function has a horizontal asymptote at $y=2$?
+
+<Hint>Compare leading coefficients.</Hint>
+
+<Answer>The expanded form, comparing the leading terms of numerator and denominator; the ratio of leading coefficients is the asymptote value.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Simplified and original expressions are interchangeable everywhere.">
+They agree only where the canceled factor is nonzero. Domains can differ, and graphs can differ by a single hole.
+</Misconception>
+
+<Misconception claim="Polynomial division is only for factoring.">
+Division exposes the quotient polynomial, which is the key to slant asymptotes and to understanding long-run behavior of improper rational functions.
+</Misconception>
+
+## Mastery check
+
+Take one rational expression and write it in factored, expanded, and quotient-remainder form, naming one feature each form makes obvious.

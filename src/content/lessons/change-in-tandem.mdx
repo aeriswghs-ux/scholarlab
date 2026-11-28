@@ -1,0 +1,91 @@
+---
+title: "Change in Tandem"
+course: ap-precalculus
+unit: "1"
+topics: ["1.1"]
+objectives:
+  - "Describe how one quantity changes as another increases, using a graph, table, or formula."
+  - "Identify intervals on which a function is increasing, decreasing, or constant."
+  - "Use concavity to describe how a rate of change itself is changing."
+prerequisites:
+  - "Function notation and reading graphs"
+essentialQuestion: "What does it mean, precisely, for two quantities to change together?"
+difficulty: introductory
+order: 1
+masteryCheck: "I can describe increasing and decreasing behavior and concavity on named intervals, and explain what each statement does and does not claim about the formula."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §1.3 Rates of Change and Behavior of Graphs (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+Two quantities change *in tandem* when you can pair every input with one output. The graph of that pairing is the whole story: as the input moves right, the output may rise, fall, or hold steady, and the *way* it rises or falls matters too.
+
+<Def term="Increasing on an interval">
+  A function $f$ is increasing on an interval if, for every pair $a \lt b$ in the interval, $f(a) \lt f(b)$. Decreasing reverses the inequality; constant means $f(a) = f(b)$.
+</Def>
+
+Notice what the definition uses: pairs of inputs and a comparison of outputs. It never mentions slope, a formula, or the endpoints of the interval.
+
+## Concavity: the rate of change of the rate
+
+Increasing alone is a weak description. A curve can rise steeply, then flatten while still rising. Concavity names that difference.
+
+- **Concave up:** the graph bends upward; successive slopes increase, and chords sit above the curve.
+- **Concave down:** the graph bends downward; successive slopes decrease, and chords sit below the curve.
+
+A single graph can be increasing and concave down (rising, but slowing), or decreasing and concave up (falling, but leveling off).
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A cup of coffee cools after being poured. Its temperature $T$ in °C is measured every five minutes: $T(0)=88$, $T(5)=74$, $T(10)=64$, $T(15)=57$, $T(20)=52$. Describe the change.
+
+<Solution>
+
+The temperature decreases on the whole interval $0 \lt t \lt 20$. Average rates over successive five-minute windows are $-14$, $-10$, $-7$, and $-5$ °C per five minutes. The rate of change is negative and becoming *less negative*, so the graph is decreasing and concave up. The coffee cools quickly at first and then approaches room temperature, which is consistent with a model that levels off rather than crossing zero.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Over $0 \lt x \lt 4$ a function's graph falls steeply, then falls gently. Is the function decreasing? Is it concave up or concave down?
+
+<Hint>Compare successive slopes, not heights.</Hint>
+
+<Answer>It is decreasing on the whole interval. Slopes are negative and increasing toward zero, so the graph is concave up.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A table shows $g(1)=3$, $g(2)=3$, $g(3)=5$. On which intervals can you claim $g$ is constant or increasing?
+
+<Hint>You only know the values at the listed inputs.</Hint>
+
+<Answer>$g$ is constant between $x=1$ and $x=2$, and increasing between $x=2$ and $x=3$. Nothing is known about behavior between sampled points, so no wider interval claim is justified.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A function that is increasing must be concave up.">
+Increasing describes direction; concavity describes bending. A rising curve can bend downward the entire time, as a cooling curve or a saturating response does.
+</Misconception>
+
+<Misconception claim="If a graph is flat between two points, the function is constant everywhere between them.">
+A flat chord only shows equal endpoint values. The function may rise above or dip below that chord in between, so check the graph itself.
+</Misconception>
+
+## Mastery check
+
+Sketch a function that is decreasing and concave down on one interval and increasing on the next, then write one sentence for each interval that a classmate could verify from your sketch alone.

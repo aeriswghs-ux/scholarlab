@@ -1,0 +1,97 @@
+---
+title: "Sinusoidal Functions"
+course: ap-precalculus
+unit: "3"
+topics: ["3.5"]
+objectives:
+  - "Write a sinusoidal model as $a\\sin(b(x-h))+k$ and identify each parameter."
+  - "Compute period, amplitude, midline, and phase shift from a formula."
+  - "Build a model from a graph's maximum, minimum, and spacing."
+prerequisites:
+  - "Sine and Cosine Function Graphs (3.4)"
+essentialQuestion: "Which four numbers fully determine a sinusoidal graph?"
+difficulty: core
+order: 34
+masteryCheck: "I can extract all four parameters from a formula or graph and write an equivalent model starting at a different phase."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §6.1 Graphs of the Sine and Cosine Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+A sinusoidal function has four adjustable quantities:
+
+$$f(x) = a\sin\left(b(x-h)\right) + k.$$
+
+<Def term="Sinusoidal parameters">
+  $|a|$ is the amplitude, $\frac{2\pi}{|b|}$ the period, $h$ the phase shift, and $k$ the midline. A negative $a$ reflects vertically; a negative $b$ reflects horizontally.
+</Def>
+
+Given a graph, read in this order:
+
+1. **Midline** $k = \frac{\max+\min}{2}$.
+2. **Amplitude** $|a| = \frac{\max-\min}{2}$.
+3. **Period** from the horizontal distance between corresponding peaks.
+4. **Phase** from where the maximum or a zero crossing occurs, then solve for $h$.
+
+## Equivalent models
+
+Infinitely many formulas describe the same wave, differing by phase and by using sine versus cosine. Adding a full period to $h$, or replacing sine with cosine shifted by a quarter period, leaves the graph unchanged. Choose the one that makes the context easiest to state.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A wave has a maximum of 14 at $x=2$, a minimum of 2 at $x=7$, and repeats every 10 units. Write a cosine model.
+
+<Solution>
+
+Midline $k = \frac{14+2}{2} = 8$; amplitude $a = 6$; period $10$, so $b = \frac{2\pi}{10} = \frac{\pi}{5}$. A cosine peaks at its phase shift, and the peak is at $x=2$, so $h=2$. Thus
+
+$$f(x) = 6\cos\!\left(\frac{\pi}{5}(x-2)\right) + 8.$$
+
+Check the minimum: a half-period after the peak is $x=7$, where cosine equals $-1$, giving $8-6 = 2$ as required.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+State the period and amplitude of $g(x) = -4\sin(3x) + 1$.
+
+<Hint>Use $|a|$ and $2\pi/|b|$.</Hint>
+
+<Answer>Amplitude 4, period $\frac{2\pi}{3}$, midline $y=1$, with a vertical reflection.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A sinusoid has maximum 20 and minimum 4. What are the amplitude and midline?
+
+<Hint>Half the difference and the midpoint.</Hint>
+
+<Answer>Amplitude 8, midline $y=12$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The coefficient of sine is always positive.">
+It can be negative, reflecting the wave. The amplitude is the absolute value, so report amplitude as a positive number.
+</Misconception>
+
+<Misconception claim="The period is $2\pi/b$ regardless of the form.">
+That formula holds for $b(x-h)$; if the argument is written $bx - c$, the period is still $2\pi/|b|$, but the phase shift is $c/b$, not $c$.
+</Misconception>
+
+## Mastery check
+
+From a graph with labelled extrema, write a sinusoidal model and verify it reproduces both the maximum and the minimum.

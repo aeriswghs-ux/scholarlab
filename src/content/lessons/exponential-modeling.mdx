@@ -1,0 +1,90 @@
+---
+title: "Exponential Function Context and Data Modeling"
+course: ap-precalculus
+unit: "2"
+topics: ["2.5"]
+objectives:
+  - "Fit $ab^x$ to data using an initial value and a growth ratio."
+  - "Interpret parameters in context, including a shifted asymptote."
+  - "Predict values and assess whether extrapolation is justified."
+prerequisites:
+  - "Exponential Function Manipulation (2.4)"
+essentialQuestion: "How do you build an exponential model when the data never starts at x = 0?"
+difficulty: advanced
+order: 19
+masteryCheck: "I can fit an exponential model from two data points, state the parameters in context, and give a prediction with an explicit caveat about its domain."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §4.8 Fitting Exponential Models to Data (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+An exponential model is fitted from two facts: a value at some input and the ratio between values at two inputs.
+
+Given $(x_1, y_1)$ and $(x_2, y_2)$ with equal ratio behavior, solve
+
+$$y_2 = y_1 b^{x_2-x_1} \implies b = \left(\frac{y_2}{y_1}\right)^{1/(x_2-x_1)}.$$
+
+Then back-substitute to get $a$. For data measured at irregular times, this ratio method is more honest than eyeballing a growth rate.
+
+## Shifted asymptotes
+
+Real processes often approach a nonzero baseline $k$: cooling toward room temperature, adoption approaching a market limit. The model becomes
+
+$$y = k + ab^x,$$
+
+where $a$ is the *distance from the baseline* at $x=0$, not the value itself. Subtracting $k$ from every observation converts the problem back to a standard exponential fit.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A culture has 240 cells at 2 hours and 960 at 5 hours. Fit $N(t)=ab^t$ and predict at 8 hours.
+
+<Solution>
+
+The ratio over 3 hours is $960/240 = 4$, so $b^3 = 4$ and $b = 4^{1/3} \approx 1.5874$, about 58.7% growth per hour. Then $240 = a(1.5874)^2$ gives $a \approx 95.2$. At $t=8$, $N \approx 95.2(1.5874)^8 \approx 3840$ cells — consistent with doubling every 1.5 hours. The prediction assumes unlimited nutrients; a real culture levels off, so this is a short-horizon estimate.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Fit an exponential to $(0, 50)$ and $(4, 200)$. State the hourly factor.
+
+<Hint>$b^4 = 4$.</Hint>
+
+<Answer>$b = 4^{1/4} \approx 1.414$, a 41.4% hourly increase, with $a=50$, so $y = 50(1.414)^t$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A device cools from 90 °C toward a 20 °C room. What is the baseline in the model $y = k + ab^x$?
+
+<Hint>The long-run value is the baseline.</Hint>
+
+<Answer>$k = 20$, and $a = 70$ if the initial reading is taken at $x=0$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The initial value is always the first data point.">
+Only if the first observation is at $x=0$. Otherwise solve for $a$ by evaluating the fitted model at zero.
+</Misconception>
+
+<Misconception claim="A growth factor of 4 over 3 hours means 4 per hour.">
+The factor applies to the whole 3-hour step. The hourly factor is $4^{1/3}$, which is much smaller.
+</Misconception>
+
+## Mastery check
+
+From two data points at unequal times, fit an exponential model, interpret both parameters, and give a prediction with one stated assumption.

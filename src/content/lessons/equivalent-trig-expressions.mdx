@@ -1,0 +1,91 @@
+---
+title: "Equivalent Representations of Trigonometric Functions"
+course: ap-precalculus
+unit: "3"
+topics: ["3.12"]
+objectives:
+  - "Apply Pythagorean, reciprocal, and quotient identities."
+  - "Verify a trigonometric identity by rewriting one side."
+  - "Use identities to solve equations and simplify models."
+prerequisites:
+  - "The Secant, Cosecant, and Cotangent Functions (3.11)"
+essentialQuestion: "How many different-looking expressions can describe the same trigonometric function?"
+difficulty: advanced
+order: 41
+masteryCheck: "I can verify an identity with a coherent chain of rewrites and use one to convert a model into a more useful form."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §7.1 Solving Trigonometric Equations with Identities (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+An identity is an equation true for every input in the shared domain. The core set is small:
+
+$$\sin^2\theta + \cos^2\theta = 1, \qquad 1 + \tan^2\theta = \sec^2\theta, \qquad 1 + \cot^2\theta = \csc^2\theta,$$
+
+plus the reciprocal and quotient relations.
+
+Each Pythagorean identity is the unit-circle equation divided by $\cos^2$ or $\sin^2$. That derivation explains the restrictions: dividing by $\cos^2\theta$ requires $\cos\theta \neq 0$, so the secant form excludes the asymptotes of tangent.
+
+## Verifying versus solving
+
+- **Verify:** start from one side and transform it until it matches the other. Never add to both sides or cross-multiply — that assumes what you are proving.
+- **Solve:** identities can replace a term with an equivalent one to expose a factorable structure, such as turning $1-\cos^2\theta$ into $\sin^2\theta$.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Verify $\dfrac{\sec^2\theta - 1}{\sec^2\theta} = \sin^2\theta$ for $\cos\theta \neq 0$.
+
+<Solution>
+
+Start with the left side and substitute $\sec^2\theta - 1 = \tan^2\theta$:
+
+$$\frac{\tan^2\theta}{\sec^2\theta} = \frac{\sin^2\theta/\cos^2\theta}{1/\cos^2\theta} = \sin^2\theta.$$
+
+The $\cos^2\theta$ denominators cancel, giving the right side. Both steps are valid where $\cos\theta \neq 0$, which is exactly the domain of the original expression.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Simplify $1 - \sin^2\theta$.
+
+<Hint>Rearrange the Pythagorean identity.</Hint>
+
+<Answer>$\cos^2\theta$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Verify $\tan\theta\cos\theta = \sin\theta$ for $\cos\theta \neq 0$.
+
+<Hint>Write tangent as sine over cosine.</Hint>
+
+<Answer>$\tan\theta\cos\theta = \frac{\sin\theta}{\cos\theta}\cos\theta = \sin\theta$, valid wherever $\cos\theta \neq 0$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="$\sin^2\theta$ means $\sin(\theta^2)$.">
+The notation means $(\sin\theta)^2$. The square applies to the value, not to the angle.
+</Misconception>
+
+<Misconception claim="An identity holds even where either side is undefined.">
+Identities hold on the shared domain. Where a denominator vanishes, the expressions are undefined and the identity does not apply.
+</Misconception>
+
+## Mastery check
+
+Verify one identity with a chain of valid rewrites, stating the domain restriction, and use an identity to simplify a two-term expression.

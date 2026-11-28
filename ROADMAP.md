@@ -44,6 +44,7 @@ Phases follow the project specification. Completed items are marked.
 - [x] Complete AP Chemistry (83 of 83 topics)
 - [x] Complete AP United States History (34 of 34 topics)
 - [x] Complete PCIS and Independent Research (16 of 16 topics, provisional curriculum)
+- [x] Complete AP Precalculus (44 of 44 assessed topics; CED Unit 4 is not exam-assessed)
 - [x] Systematic coverage of all curriculum topics
 
 ## Phase 5 — Interactive learning
@@ -56,7 +57,8 @@ Phases follow the project specification. Completed items are marked.
 
 ## Phase 6 — Curriculum expansion
 
-- [ ] AP Biology, AP Computer Science A, AP Precalculus, AP World History,
+- [x] AP Precalculus (registry, course map, and 44 lessons)
+- [ ] AP Biology, AP Computer Science A, AP Microeconomics, AP World History,
       SAT prep (registry already supports adding courses without core changes)
 
 ## Phase 7 — Research academy

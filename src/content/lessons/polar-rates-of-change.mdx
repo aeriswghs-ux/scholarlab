@@ -1,0 +1,96 @@
+---
+title: "Rates of Change in Polar Functions"
+course: ap-precalculus
+unit: "3"
+topics: ["3.15"]
+objectives:
+  - "Compute an average rate of change of r with respect to θ."
+  - "Interpret that rate geometrically on a polar graph."
+  - "Explain why average rate of change in polar form is not a slope."
+prerequisites:
+  - "Polar Function Graphs (3.14)"
+essentialQuestion: "What does it mean for the distance from the origin to change per radian?"
+difficulty: advanced
+order: 44
+masteryCheck: "I can compute and interpret an average rate of change for a polar function, and explain why it differs from the slope of the curve."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §8.4 Polar Coordinates: Graphs (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+For a polar function $r=f(\theta)$, the natural rate of change is
+
+$$\frac{\Delta r}{\Delta \theta} = \frac{f(\theta_2)-f(\theta_1)}{\theta_2-\theta_1},$$
+
+measured in distance units per radian. It answers: *how fast is the point moving toward or away from the origin as the angle sweeps?*
+
+<Def term="Polar average rate of change">
+  The average change in radius per unit change in angle over an interval of angles. Positive means moving outward as $\theta$ increases; negative means moving inward.
+</Def>
+
+This is **not** the slope of the curve in the plane. Slope is $\frac{\Delta y}{\Delta x}$, which mixes both coordinates. A point can move steadily outward along a spiral yet trace a curve whose visual steepness varies with position.
+
+## Reading the sign
+
+- $r$ increasing with $\theta$: the spiral opens outward.
+- $r$ decreasing: the curve winds inward, but a negative radius can make the plotted point appear elsewhere entirely.
+- Average rate zero over an interval: the radius returns to its starting value, even if the point traveled a long arc.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** For the spiral $r = 2\theta$, find the average rate of change of $r$ from $\theta = \frac{\pi}{2}$ to $\theta = \frac{3\pi}{2}$ and interpret it.
+
+<Solution>
+
+$r\left(\frac{\pi}{2}\right) = \pi$ and $r\left(\frac{3\pi}{2}\right) = 3\pi$. Then
+
+$$\frac{\Delta r}{\Delta \theta} = \frac{3\pi - \pi}{\frac{3\pi}{2}-\frac{\pi}{2}} = \frac{2\pi}{\pi} = 2.$$
+
+The distance from the origin grows by 2 units per radian, on average, across that half-turn. The spiral does not retrace itself: although the angle increased by $\pi$, the radius more than doubled, so the later arc lies outside the earlier one.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+For $r = 6 - 2\theta$, find the average rate of change on $0 \le \theta \le \pi$.
+
+<Hint>Subtract radii and angles in matching order.</Hint>
+
+<Answer>$\frac{(6-2\pi)-6}{\pi} = \frac{-2\pi}{\pi} = -2$ units per radian.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A polar curve has $r(\theta) = 3$ for all $\theta$. What is its average rate of change, and what is the graph?
+
+<Hint>Constant radius.</Hint>
+
+<Answer>Zero on every interval; the graph is a circle of radius 3 centered at the origin, traced with constant distance.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The average rate of change of r equals the slope of the tangent line.">
+They measure different things. $\Delta r/\Delta\theta$ describes radial motion; slope compares vertical and horizontal displacements in the plane.
+</Misconception>
+
+<Misconception claim="A negative average rate means the point is moving toward the origin along the curve.">
+It means the radius is shrinking. Because negative $r$ plots on the opposite ray, the visible motion can differ from the sign of the radius change.
+</Misconception>
+
+## Mastery check
+
+Compute an average rate of change for a polar function on a stated interval, interpret the units, and explain one way the curve's visual slope can differ from that number.

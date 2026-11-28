@@ -1,0 +1,90 @@
+---
+title: "Polynomial Functions and Complex Zeros"
+course: ap-precalculus
+unit: "1"
+topics: ["1.5"]
+objectives:
+  - "Use the Fundamental Theorem of Algebra to count zeros with multiplicity."
+  - "Explain why nonreal zeros of real-coefficient polynomials occur in conjugate pairs."
+  - "Factor a polynomial completely over the real numbers given one complex zero."
+prerequisites:
+  - "Polynomial Functions and Rates of Change (1.4)"
+essentialQuestion: "What do complex zeros tell us about a polynomial that never touches the x-axis?"
+difficulty: core
+order: 5
+masteryCheck: "I can count a polynomial's zeros with multiplicity, pair nonreal zeros correctly, and reconstruct real quadratic factors from a given complex zero."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §3.6 Complex Zeros (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+Over the complex numbers every polynomial of degree $n$ factors into exactly $n$ linear factors, counted with multiplicity. This is the **Fundamental Theorem of Algebra**, and it makes "degree" a promise: there are always $n$ zeros, even when the graph shows none.
+
+<Def term="Conjugate Pair Theorem">
+  If $p$ has real coefficients and $a+bi$ is a zero with $b \neq 0$, then $a-bi$ is also a zero. Multiplying the two factors gives the real quadratic $x^2 - 2ax + (a^2+b^2)$.
+</Def>
+
+Consequences worth carrying into calculus:
+
+- A real polynomial of odd degree has at least one real zero, because complex zeros arrive in pairs.
+- Nonreal zeros never appear on the graph; the graph only shows real zeros.
+- Knowing one complex zero of a real polynomial gives you two factors at once.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A cubic with real coefficients has zeros $2$ and $1-3i$, and $p(0)=20$. Find $p(x)$.
+
+<Solution>
+
+The conjugate $1+3i$ must also be a zero. The real quadratic factor is
+
+$$(x-(1-3i))(x-(1+3i)) = x^2 - 2x + 10.$$
+
+So $p(x) = a(x-2)(x^2-2x+10)$. At $x=0$: $a(-2)(10) = -20a = 20$, giving $a=-1$. Therefore $p(x) = -(x-2)(x^2-2x+10)$, a cubic whose only real zero is $2$ and whose graph crosses the axis once, downward.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A degree-4 real polynomial has zeros $3$, $3$, and $2+i$. What is the fourth zero?
+
+<Hint>Use the conjugate pair and count multiplicity.</Hint>
+
+<Answer>$2-i$. The conjugate arrives with the nonreal zero, and the two 3s use the remaining multiplicity.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Can a degree-6 real polynomial have exactly one real zero? Explain.
+
+<Hint>Count how nonreal zeros are packaged.</Hint>
+
+<Answer>No. Nonreal zeros come in pairs, so with one real zero the remaining five cannot be paired; the real-zero count has the same parity as the degree.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Complex zeros mean the polynomial has no solutions.">
+Complex zeros are genuine solutions in the complex numbers. They are simply invisible on a real-coordinate graph because the output is not real there.
+</Misconception>
+
+<Misconception claim="A graph that misses the x-axis has degree 2.">
+Degree is fixed by the expression, not by visible intercepts. A quartic such as $x^4+3x^2+2$ has no real zeros but degree 4 and four complex zeros.
+</Misconception>
+
+## Mastery check
+
+Given one nonreal zero of a real polynomial and one real zero, write the complete factorization up to a constant and explain how the graph's real intercepts are consistent with it.

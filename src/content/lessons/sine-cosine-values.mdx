@@ -1,0 +1,91 @@
+---
+title: "Sine and Cosine Function Values"
+course: ap-precalculus
+unit: "3"
+topics: ["3.3"]
+objectives:
+  - "Recall exact values at the standard angles."
+  - "Use periodicity and symmetry to evaluate any angle."
+  - "Solve simple equations of the form $\\sin\\theta = k$ on an interval."
+prerequisites:
+  - "Sine, Cosine, and Tangent (3.2)"
+essentialQuestion: "How few facts do you need to evaluate sine and cosine anywhere?"
+difficulty: core
+order: 32
+masteryCheck: "I can evaluate sine and cosine at any multiple of π/6 or π/4, including negative and large angles, and list all solutions on a given interval."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §5.3 The Other Trigonometric Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+Three ingredients cover every standard angle:
+
+1. **Quadrant I values** at $\frac{\pi}{6}, \frac{\pi}{4}, \frac{\pi}{3}$.
+2. **Symmetry:** sine is odd, $\sin(-\theta)=-\sin\theta$; cosine is even, $\cos(-\theta)=\cos\theta$.
+3. **Periodicity:** $\sin(\theta+2\pi)=\sin\theta$ and $\cos(\theta+2\pi)=\cos\theta$.
+
+| $\theta$ | $0$ | $\frac{\pi}{6}$ | $\frac{\pi}{4}$ | $\frac{\pi}{3}$ | $\frac{\pi}{2}$ |
+| --- | --- | --- | --- | --- | --- |
+| $\sin\theta$ | $0$ | $\frac12$ | $\frac{\sqrt2}{2}$ | $\frac{\sqrt3}{2}$ | $1$ |
+| $\cos\theta$ | $1$ | $\frac{\sqrt3}{2}$ | $\frac{\sqrt2}{2}$ | $\frac12$ | $0$ |
+
+Sine values climb $0, \frac12, \frac{\sqrt2}{2}, \frac{\sqrt3}{2}, 1$; cosine values are the same list reversed.
+
+## Reducing any angle
+
+Subtract multiples of $2\pi$ to land in $[0, 2\pi)$, then use the reference angle and quadrant sign. A negative angle reflects across the $x$-axis first.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Evaluate $\sin\!\left(\frac{19\pi}{6}\right)$ and $\cos\!\left(-\frac{5\pi}{4}\right)$, then find all $\theta$ in $[0, 2\pi)$ with $\sin\theta = \frac{\sqrt3}{2}$.
+
+<Solution>
+
+$\frac{19\pi}{6} - 2\pi = \frac{7\pi}{6}$, which is in quadrant III with reference angle $\frac{\pi}{6}$, so sine is $-\frac12$. For the cosine, $-\frac{5\pi}{4} + 2\pi = \frac{3\pi}{4}$, quadrant II with reference angle $\frac{\pi}{4}$, so cosine is $-\frac{\sqrt2}{2}$. Finally $\sin\theta = \frac{\sqrt3}{2}$ occurs at the quadrant I angle $\frac{\pi}{3}$ and its quadrant II mirror $\frac{2\pi}{3}$; adding $2\pi$ leaves the interval.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Evaluate $\cos\frac{7\pi}{6}$.
+
+<Hint>Quadrant III, reference angle $\frac{\pi}{6}$.</Hint>
+
+<Answer>$-\frac{\sqrt3}{2}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+How many solutions does $\cos\theta = 0.3$ have on $[0, 2\pi)$?
+
+<Hint>Cosine is positive in two quadrants.</Hint>
+
+<Answer>Two: one in quadrant I and one in quadrant IV, symmetric about the horizontal axis.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Reference angle values keep the sign of the original angle.">
+The reference angle gives magnitude only. The quadrant supplies the sign, which must be decided separately.
+</Misconception>
+
+<Misconception claim="An angle larger than $2\pi$ is undefined.">
+Angles are unbounded; the functions are periodic. Reduce modulo $2\pi$ before evaluating, and the values repeat exactly.
+</Misconception>
+
+## Mastery check
+
+Evaluate sine and cosine at four angles spanning all quadrants, including one negative and one exceeding $2\pi$, and list all solutions of one simple equation on $[0, 2\pi)$.

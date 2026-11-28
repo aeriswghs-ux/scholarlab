@@ -1,0 +1,88 @@
+---
+title: "Competing Function Model Validation"
+course: ap-precalculus
+unit: "2"
+topics: ["2.6"]
+objectives:
+  - "Compare linear and exponential models for the same data set."
+  - "Use residual plots to detect systematic misfit."
+  - "Choose a model using fit, context, and extrapolation together."
+prerequisites:
+  - "Exponential Function Context and Data Modeling (2.5)"
+essentialQuestion: "When two models both look reasonable, how do you decide which to trust?"
+difficulty: advanced
+order: 20
+masteryCheck: "I can compare two candidate models with residuals and contextual reasoning, then defend a choice and name its risk."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §4.8 Fitting Exponential Models to Data (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+Validation asks a sharper question than "which model fits best?" It asks: **is the remaining error patternless, and does the model's story match the situation?**
+
+<Def term="Systematic residual pattern">
+  Residuals that run consistently positive then consistently negative (or curve) show the model is wrong in a structured way. Random-looking residuals of small size support the model.
+</Def>
+
+A practical comparison:
+
+1. Plot both candidate curves over the data.
+2. Compute residuals $y_i - \hat{y}_i$ and plot them against the input.
+3. Look for curvature, fanning, or long runs of one sign.
+4. Ask which model's assumptions the context can support.
+5. Test both on a held-out point if one exists.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Data at $x = 0,1,2,3,4$ are $10, 13, 18, 25, 34$. Compare a linear model $13+6x$ with an exponential model.
+
+<Solution>
+
+Linear residuals: $10-13=-3$, $13-19=-6$, $18-25=-7$, $25-31=-6$, $34-37=-3$. The residuals form a symmetric arc — the line is systematically too high in the middle and too low at the ends, the signature of curvature. Ratios are $1.3, 1.38, 1.39, 1.36$, nearly constant, so an exponential near $10(1.37)^x$ fits the multiplicative structure. The exponential wins on both residual pattern and mechanism, but its prediction beyond the data still assumes the percent rate persists.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Model A has smaller residuals but they alternate sign in a strict pattern; Model B has slightly larger, randomly scattered residuals. Which is more trustworthy?
+
+<Hint>Structure in residuals is a warning.</Hint>
+
+<Answer>Model B. A strict alternating or curved pattern means Model A misses a real feature, so its small residuals are not evidence of a correct family.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+What single extra observation would most help distinguish linear from exponential growth?
+
+<Hint>Where do the two families diverge most?</Hint>
+
+<Answer>A point far outside the observed input range, where linear and exponential predictions differ substantially.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Residuals that average to zero mean the model is good.">
+Least-squares fits force the mean residual to zero. The *pattern* of residuals, not their average, carries the diagnostic information.
+</Misconception>
+
+<Misconception claim="The better-fitting model is always safer to extrapolate.">
+Fit inside the data says nothing about behavior far outside it. Extrapolation risk must be argued from the context.
+</Misconception>
+
+## Mastery check
+
+Given two fitted models and a residual plot for each, choose one, justify the choice with two specific observations, and state the main risk in using it.

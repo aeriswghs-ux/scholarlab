@@ -1,0 +1,93 @@
+---
+title: "Sinusoidal Function Transformations"
+course: ap-precalculus
+unit: "3"
+topics: ["3.6"]
+objectives:
+  - "Apply amplitude, period, phase, and vertical shifts in the correct order."
+  - "Choose a phase shift that matches a described starting point."
+  - "Recognize equivalent sinusoidal expressions."
+prerequisites:
+  - "Sinusoidal Functions (3.5)"
+essentialQuestion: "How do you build the exact wave a context calls for?"
+difficulty: advanced
+order: 35
+masteryCheck: "I can transform a parent sinusoid to hit a specified maximum, minimum, period, and starting value, then justify the phase choice."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §6.1 Graphs of the Sine and Cosine Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+Transformations of a sinusoid compose in a fixed order when written as $a\sin(b(x-h))+k$:
+
+1. horizontal scale by $1/b$ (changes the period),
+2. horizontal shift by $h$,
+3. vertical scale by $a$ (sets amplitude and reflection),
+4. vertical shift by $k$.
+
+Working outside-in on the formula is reliable: the factor $b$ changes how fast you traverse a cycle, and $h$ says where the cycle starts.
+
+## Choosing the phase
+
+For a cosine model, the phase is where the maximum occurs, because $\cos 0 = 1$. For a sine model with positive $a$, the phase is where the graph crosses the midline rising, because $\sin 0 = 0$. If your chosen feature is a minimum, you can either use $-a$ or shift by half a period — both are valid.
+
+Check a candidate by evaluating at $x=h$: the output should be $k+a$.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A tide is 1.2 m at low water (t = 3 h) and 3.6 m at high water (t = 9 h), repeating every 12 hours. Write a sine model with a positive amplitude.
+
+<Solution>
+
+Midline $k = 2.4$, amplitude $a = 1.2$, period $12$ so $b = \frac{\pi}{6}$. A sine with positive amplitude is at its midline rising a quarter period before the peak, i.e. at $t = 9-3 = 6$ h. Since the graph crosses the midline upward at $t=6$, the phase shift is $h=6$:
+
+$$h(t) = 1.2\sin\!\left(\frac{\pi}{6}(t-6)\right) + 2.4.$$
+
+Check: at $t=9$, $\sin(\frac{\pi}{2})=1$ gives 3.6 m; at $t=3$, $\sin(-\frac{\pi}{2})=-1$ gives 1.2 m.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Write a cosine model for a wave with amplitude 5, midline 10, period 8, peaking at $x=1$.
+
+<Hint>Cosine peaks at its phase shift.</Hint>
+
+<Answer>$f(x) = 5\cos\!\left(\frac{\pi}{4}(x-1)\right) + 10$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Is $2\sin\left(x+\frac{\pi}{2}\right)$ the same function as $2\cos x$? Explain.
+
+<Hint>Use the shift identity.</Hint>
+
+<Answer>Yes. $\sin(x+\frac{\pi}{2}) = \cos x$, so both give the same values for every $x$; only the written form differs.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A negative amplitude changes the period.">
+The sign of $a$ reflects the graph vertically. The period depends only on $b$; amplitude is $|a|$.
+</Misconception>
+
+<Misconception claim="Any phase shift gives the same graph if the period is right.">
+Phase determines where extrema land. Two waves with identical amplitude and period but different phase are different functions.
+</Misconception>
+
+## Mastery check
+
+Given a context with a maximum, minimum, and cycle length, write a model and verify it at both extrema.

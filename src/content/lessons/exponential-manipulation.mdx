@@ -1,0 +1,94 @@
+---
+title: "Exponential Function Manipulation"
+course: ap-precalculus
+unit: "2"
+topics: ["2.4"]
+objectives:
+  - "Rewrite $ab^x$ using exponent properties without changing the function."
+  - "Convert a growth factor between different time units."
+  - "Recognize equivalent forms such as $b^x = e^{kx}$."
+prerequisites:
+  - "Exponential Functions (2.3)"
+essentialQuestion: "How can the same exponential growth wear different-looking formulas?"
+difficulty: core
+order: 18
+masteryCheck: "I can convert a yearly growth factor to a monthly one, rewrite an exponential in an equivalent base, and show both forms give the same value."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §4.1 Exponential Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+Two exponential expressions are equivalent when they agree at every input — different bases and coefficients can encode the same growth. The tools are the exponent laws:
+
+$$b^{x+h} = b^x b^h, \qquad b^{mn} = (b^m)^n, \qquad b^{-x} = \frac{1}{b^x}.$$
+
+<Def term="Equivalent exponential forms">
+  $ab^x = a\left(b^{1/k}\right)^{kx}$ and $ab^x = a e^{(\ln b)x}$. Each is the same function written at a different time scale or base.
+</Def>
+
+## Changing the time unit
+
+If a quantity grows by factor $b$ per year, then over one month it grows by $b^{1/12}$:
+
+$$a b^t = a\left(b^{1/12}\right)^{12t}.$$
+
+The *annual* factor stays the same; only the exponent's time unit changes. Any $k$-fold subdivision uses the $k$th root.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** An investment follows $V(t)=5000(1.07)^t$ with $t$ in years. Rewrite it with $m$ in months and find the monthly percent growth.
+
+<Solution>
+
+Twelve months per year, so $t = m/12$ and
+
+$$V = 5000(1.07)^{m/12} = 5000\left(1.07^{1/12}\right)^m.$$
+
+Now $1.07^{1/12} \approx 1.00565$, a monthly growth of about 0.565%. Note that 0.565% per month compounds to 7% per year, not 6.78%; simple division of the annual rate is the classic error.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Rewrite $f(x)=3(4)^x$ in the form $3(2)^{kx}$.
+
+<Hint>$4 = 2^2$.</Hint>
+
+<Answer>$3(2)^{2x}$, since $(2^2)^x = 2^{2x}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A quantity decays by 40% per decade. What is the yearly factor?
+
+<Hint>Convert the decade factor $0.6$ to a yearly one.</Hint>
+
+<Answer>$0.6^{1/10} \approx 0.9502$, about a 4.98% yearly decrease.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Divide the annual percent by 12 to get the monthly percent.">
+Compounding makes the correct monthly rate slightly smaller than the naive division: use the twelfth root of the annual factor.
+</Misconception>
+
+<Misconception claim="Changing the base changes the growth.">
+Equivalent forms describe identical values. The apparent difference comes from the exponent's units, not from different behavior.
+</Misconception>
+
+## Mastery check
+
+Convert an annual growth factor to a quarterly and a monthly factor, verify that each reproduces the same one-year value, and explain why the three per-period percentages differ.

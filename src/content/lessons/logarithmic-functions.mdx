@@ -1,0 +1,89 @@
+---
+title: "Logarithmic Functions"
+course: ap-precalculus
+unit: "2"
+topics: ["2.11"]
+objectives:
+  - "Sketch $f(x)=\\log_b x$ and its transformations."
+  - "Determine domain, range, intercepts, and asymptote from a formula."
+  - "Explain why logarithmic growth is unbounded but slow."
+prerequisites:
+  - "Inverses of Exponential Functions (2.10)"
+essentialQuestion: "How can a function grow forever yet so slowly that it looks flat?"
+difficulty: core
+order: 25
+masteryCheck: "I can graph a transformed logarithm, state its domain and asymptote from the argument, and describe its rate of growth in words."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §4.4 Graphs of Logarithmic Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+The parent $f(x)=\log_b x$ for $b \gt 1$ is defined for $x \gt 0$, increasing, concave down, with a vertical asymptote at $x=0$ and an $x$-intercept at $1$. It is unbounded above, but each doubling of $x$ adds only $\log_b 2$ to the output.
+
+That is why logarithmic scales compress enormous ranges: equal *ratios* become equal *distances*.
+
+## Transformations
+
+For $f(x)=a\log_b(x-h)+k$:
+
+- $x-h \gt 0$ sets the domain: $x \gt h$ (or $x \lt h$ if the argument is reversed).
+- $x=h$ is the vertical asymptote.
+- $k$ shifts the graph vertically and moves the $x$-intercept.
+- $a \lt 0$ reflects across the horizontal line $y=k$, turning an increasing graph into a decreasing one.
+
+Always rewrite the argument in the form $(x-h)$ before reading off the shift; $2x-6$ is $2(x-3)$, not a shift by 6.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Describe $g(x) = 2\log_3(x-1) - 4$: domain, asymptote, intercept, and behavior as $x \to \infty$.
+
+<Solution>
+
+The argument requires $x-1 \gt 0$, so the domain is $x \gt 1$ with vertical asymptote $x=1$. As $x \to 1^+$, $\log_3(x-1) \to -\infty$, so $g \to -\infty$. As $x \to \infty$, $g$ increases without bound, slowly. The $x$-intercept solves $2\log_3(x-1)=4$, so $\log_3(x-1)=2$ and $x=10$. At $x=2$ the value is $2(0)-4=-4$, confirming the vertical shift.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Find the domain and asymptote of $h(x)=\ln(4-x)$.
+
+<Hint>Set the argument greater than zero; note the sign.</Hint>
+
+<Answer>Domain $x \lt 4$, vertical asymptote $x=4$. As $x \to 4^-$, $h \to -\infty$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is $\log_{10}$ useful for a range from $10^{-6}$ to $10^{6}$?
+
+<Hint>Consider equal ratios.</Hint>
+
+<Answer>Logarithms turn ratios into differences, compressing the twelve orders of magnitude into a span of 12 units that a single axis can show.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A logarithmic graph is bounded because it looks flat.">
+It is unbounded: $\log_b x \to \infty$ as $x \to \infty$. The growth is slow, not capped, so it still eventually exceeds any fixed value.
+</Misconception>
+
+<Misconception claim="The asymptote of $\log(x-2)$ is $x=-2$.">
+The asymptote is where the argument is zero: $x=2$. The sign inside the shift is read from the rewritten form, not copied directly.
+</Misconception>
+
+## Mastery check
+
+Sketch a transformed logarithm, label the asymptote and intercept, and state the domain without graphing technology.

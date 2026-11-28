@@ -1,0 +1,91 @@
+---
+title: "Periodic Phenomena"
+course: ap-precalculus
+unit: "3"
+topics: ["3.1"]
+objectives:
+  - "Identify period, amplitude, and midline from a graph or table."
+  - "Explain what makes a phenomenon periodic rather than merely oscillating once."
+  - "Estimate period from data taken at irregular intervals."
+prerequisites:
+  - "Logarithmic Function Context and Data Modeling (2.14)"
+essentialQuestion: "What has to repeat for a function to be called periodic?"
+difficulty: introductory
+order: 30
+masteryCheck: "I can read period, amplitude, and midline from a graph, and justify from data why a pattern is or is not periodic."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §5.1 Angles (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+A periodic function repeats exactly, forever. Tides, daylight, alternating current, and a wheel's rotation all produce graphs that are the same shape shifted horizontally.
+
+<Def term="Period">
+  The smallest positive $p$ such that $f(x+p)=f(x)$ for every $x$ in the domain. Every integer multiple of $p$ also repeats the function; the period is the *smallest* one.
+</Def>
+
+Two related measurements:
+
+- **Amplitude:** half the vertical distance between maximum and minimum, $\frac{\max-\min}{2}$.
+- **Midline:** the horizontal line halfway between them, $y=\frac{\max+\min}{2}$.
+
+Neither is the same as the period: amplitude measures height, period measures horizontal spacing.
+
+## Estimating period from data
+
+Find two corresponding features — consecutive peaks, consecutive troughs, or two crossings in the same direction. Their horizontal separation is one period. If the data are evenly spaced, the number of steps between peaks times the step size gives the period, with uncertainty from sampling.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A Ferris wheel's height in metres is recorded as $h(t)=18+15\sin\!\left(\frac{\pi t}{30}\right)$ with $t$ in seconds. Find the period, amplitude, and midline, then interpret each.
+
+<Solution>
+
+The argument is $\frac{\pi}{30}t$, so the period is $\frac{2\pi}{\pi/30} = 60$ seconds — one full revolution per minute. The amplitude is 15 m, the radius of the wheel, and the midline is $18$ m, the height of the axle above the ground. The maximum height is $33$ m and the minimum is $3$ m, consistent with boarding at the bottom.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A graph oscillates between 4 and 20 with peaks every 8 units. Give the amplitude, midline, and period.
+
+<Hint>Amplitude is half the range.</Hint>
+
+<Answer>Amplitude $8$, midline $y=12$, period $8$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A table repeats every 12 hours only approximately, with peaks drifting later each day. Is the phenomenon periodic?
+
+<Hint>Exact repetition is required by the definition.</Hint>
+
+<Answer>Strictly, no. It is approximately periodic over a short window; the drifting phase indicates a period slightly longer than 12 hours or a changing cycle.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Any repeating visual pattern is periodic.">
+Periodicity requires exact repetition for all inputs. A pattern that repeats a few times and then changes is not periodic, however regular it looks.
+</Misconception>
+
+<Misconception claim="Amplitude equals the maximum value.">
+Amplitude is measured from the midline: $(\max-\min)/2$. A wave between 4 and 20 has amplitude 8, not 20.
+</Misconception>
+
+## Mastery check
+
+From a graph or table, state period, amplitude, and midline with units, and explain how you identified one full cycle.

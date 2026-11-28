@@ -1,0 +1,93 @@
+---
+title: "Polar Function Graphs"
+course: ap-precalculus
+unit: "3"
+topics: ["3.14"]
+objectives:
+  - "Graph polar equations by tabulating r for key angles."
+  - "Recognize circles, limaçons, and roses from their equations."
+  - "Determine symmetry and maximum radius."
+prerequisites:
+  - "Trigonometry and Polar Coordinates (3.13)"
+essentialQuestion: "What shapes appear when the radius itself depends on the angle?"
+difficulty: advanced
+order: 43
+masteryCheck: "I can graph a polar equation from a table of values, identify its family, and state its symmetry and maximum distance from the origin."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §8.4 Polar Coordinates: Graphs (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+A polar graph plots all points $(r(\theta), \theta)$. Instead of tracing left to right, you sweep around the origin while the distance changes.
+
+Families worth recognizing:
+
+| Equation | Shape |
+| --- | --- |
+| $r = a$ | circle of radius $a$ |
+| $r = a\cos\theta$ | circle of diameter $a$ through the pole |
+| $r = a + b\cos\theta$ | limaçon (inner loop if $|a| \lt |b|$) |
+| $r = a\cos(n\theta)$ | rose with $n$ petals if $n$ is odd, $2n$ if even |
+
+## Symmetry tests
+
+- About the polar axis (the positive $x$-axis): replacing $\theta$ with $-\theta$ leaves $r$ unchanged.
+- About the vertical line $\theta = \frac{\pi}{2}$: replacing $\theta$ with $\pi - \theta$ works.
+- About the pole: replacing $r$ with $-r$ works.
+
+Because polar representations are not unique, a failed symmetry test is inconclusive — a graph can be symmetric without passing the algebraic test you chose.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Sketch $r = 2 + 4\cos\theta$ and identify its family.
+
+<Solution>
+
+Here $a=2$ and $b=4$ with $|a| \lt |b|$, so it is a limaçon with an inner loop. At $\theta = 0$, $r = 6$ (the far right point). At $\theta = \frac{\pi}{2}$, $r = 2$. At $\theta = \pi$, $r = -2$, which plots on the opposite ray — the inner loop's edge. The maximum distance is $6$, and the graph is symmetric about the polar axis because cosine is even. The inner loop is traversed when $r$ is negative, between the angles where $\cos\theta = -\frac12$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+How many petals does $r = 3\sin(2\theta)$ have?
+
+<Hint>Even n doubles the count.</Hint>
+
+<Answer>Four petals, since $n=2$ is even and the count is $2n$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Describe $r = 5\cos\theta$.
+
+<Hint>Complete the square after converting to rectangular form.</Hint>
+
+<Answer>A circle of diameter 5 centered at $(2.5, 0)$, passing through the origin.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A negative r value is an error.">
+Negative radius is meaningful: the point is placed on the ray opposite the angle. Inner loops in limaçons depend on exactly this.
+</Misconception>
+
+<Misconception claim="Every rose with n = 4 has eight petals.">
+For $r=a\cos(n\theta)$, odd $n$ gives $n$ petals because the negative-radius petals overlap existing ones; even $n$ gives $2n$. Count from a sketch, not from the coefficient alone.
+</Misconception>
+
+## Mastery check
+
+Graph a polar equation from a table of at least six angles, name its family, and state its symmetry and maximum radius.

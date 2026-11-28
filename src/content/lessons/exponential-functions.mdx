@@ -1,0 +1,89 @@
+---
+title: "Exponential Functions"
+course: ap-precalculus
+unit: "2"
+topics: ["2.3"]
+objectives:
+  - "Sketch $f(x)=ab^x$ for growth and decay factors."
+  - "Identify the initial value, growth factor, and horizontal asymptote."
+  - "Explain why the base must be positive and not equal to 1."
+prerequisites:
+  - "Change in Linear and Exponential Functions (2.2)"
+essentialQuestion: "What does the base of an exponential function control, and what stays fixed?"
+difficulty: core
+order: 17
+masteryCheck: "I can graph an exponential function from its parameters, state its domain, range, and asymptote, and interpret a base below 1 as decay."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §4.1 Exponential Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+<Def term="Exponential function">
+  $f(x) = ab^x$ with $a \neq 0$, $b \gt 0$, and $b \neq 1$. Then $f(0)=a$ is the initial value and $b$ is the growth or decay factor per unit of $x$.
+</Def>
+
+Key graph facts:
+
+- Domain is all real numbers; range is positive when $a \gt 0$ (negative when $a \lt 0$).
+- The horizontal asymptote is $y=0$ for the parent $ab^x$; vertical shifts move it.
+- $b \gt 1$ gives growth from left to right; $0 \lt b \lt 1$ gives decay.
+- $a \lt 0$ reflects the graph across the $x$-axis but does not change the *type* of change.
+
+## Why the base is restricted
+
+Negative bases produce undefined values at fractional exponents (for example $(-4)^{1/2}$ is not real), so a continuous function over all reals requires $b \gt 0$. A base of 1 makes $f(x)=a$ constant, which is linear with slope zero — not exponential growth at all.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A drug's concentration in mg/L is $C(t)=8(0.82)^t$ with $t$ in hours. Describe the graph, find the concentration at 3 hours, and determine the asymptote's meaning.
+
+<Solution>
+
+Since $0 \lt 0.82 \lt 1$ the model decays by 18% per hour from an initial 8 mg/L. At $t=3$, $C = 8(0.82)^3 \approx 8(0.5514) = 4.41$ mg/L. The asymptote $y=0$ means the concentration approaches zero but never mathematically reaches it; medically, a threshold where the drug is undetectable matters long before the mathematical limit.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+State the asymptote and range of $f(x) = -3(2)^x + 5$.
+
+<Hint>Track the reflection and the shift.</Hint>
+
+<Answer>Asymptote $y=5$, range $(-\infty, 5)$ because the reflected exponential lies below the asymptote.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Does $g(x)=4(1)^x$ belong to the exponential family? Explain.
+
+<Hint>Evaluate the expression.</Hint>
+
+<Answer>No. It simplifies to the constant 4; a base of 1 gives constant, not multiplicative, change.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Any function with an exponent is exponential.">
+$x^2$ has a variable base and constant exponent — a polynomial. Exponential functions have a constant base and variable exponent.
+</Misconception>
+
+<Misconception claim="An exponential graph never crosses its asymptote, so it never reaches zero.">
+The limit is zero, but that is a statement about the function, not about a context. Real quantities often round to zero or become unmeasurable.
+</Misconception>
+
+## Mastery check
+
+Sketch $f(x)=ab^x+k$ for given parameters, label the asymptote, state domain and range, and describe the percent change per unit.

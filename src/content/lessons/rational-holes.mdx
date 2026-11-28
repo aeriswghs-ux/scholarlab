@@ -1,0 +1,89 @@
+---
+title: "Rational Functions and Holes"
+course: ap-precalculus
+unit: "1"
+topics: ["1.10"]
+objectives:
+  - "Recognize a removable discontinuity from a shared factor."
+  - "Find the coordinates of a hole after simplifying."
+  - "Distinguish a hole from a vertical asymptote in a graph and a table."
+prerequisites:
+  - "Rational Functions and Vertical Asymptotes (1.9)"
+essentialQuestion: "How can a function be undefined at a point yet approach a finite value there?"
+difficulty: core
+order: 10
+masteryCheck: "I can locate every hole, compute its y-coordinate from the simplified expression, and explain why the original function is undefined there."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §3.7 Rational Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+When numerator and denominator share a factor, that factor forces both to be zero at the same input. The fraction is undefined there, but nearby values behave like the simplified quotient — they approach a finite number. The graph has a single missing point: a **hole**.
+
+<Def term="Removable discontinuity">
+  An input $x=c$ at which $r$ is undefined but $\lim_{x \to c} r(x)$ exists and is finite. In factored form, $(x-c)$ divides both numerator and denominator.
+</Def>
+
+Procedure:
+
+1. Factor completely.
+2. Cancel shared factors and record each canceled input.
+3. Evaluate the *simplified* expression at that input to get the hole's height.
+4. Keep the input excluded from the domain.
+
+The domain is a property of the original expression, not the simplified one. This is the detail most often lost.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Let $r(x) = \dfrac{x^2 - 4x - 12}{x^2 - 9}$. Find all holes and vertical asymptotes.
+
+<Solution>
+
+Factor: numerator $(x-6)(x+2)$, denominator $(x-3)(x+3)$. Nothing cancels, so there are no holes; vertical asymptotes at $x=3$ and $x=-3$. Now compare with $s(x) = \dfrac{x^2-4}{x-2} = \dfrac{(x-2)(x+2)}{x-2}$. Here $(x-2)$ cancels, so $s$ has a hole at $x=2$ with height $2+2=4$. The graph is the line $y=x+2$ with the point $(2,4)$ removed, and the domain excludes $2$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Find the hole in $r(x)=\dfrac{x^2-1}{x-1}$ and give its coordinates.
+
+<Hint>Cancel, then substitute into what remains.</Hint>
+
+<Answer>Hole at $(1, 2)$: after canceling, $r(x)=x+1$ for $x \neq 1$, and $1+1=2$. The domain still excludes $x=1$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A table of values near $x=4$ shows outputs approaching $7$ from both sides, but $r(4)$ is undefined. What feature is this?
+
+<Hint>Finite approach with a missing value.</Hint>
+
+<Answer>A hole at $(4,7)$ — a removable discontinuity, not an asymptote.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Canceling a factor changes the domain.">
+Canceling produces an equivalent expression only where the canceled factor is nonzero. The original denominator still forbids that input, so the hole remains.
+</Misconception>
+
+<Misconception claim="A hole can be filled by the graph automatically.">
+The function does not attain the value; only a *different* function, the simplified one, would. Describing the graph as having a hole is the accurate statement.
+</Misconception>
+
+## Mastery check
+
+Given a rational function with a shared factor, identify the hole's coordinates, state the domain, and explain why the limit exists while the function value does not.

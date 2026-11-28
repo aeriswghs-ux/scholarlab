@@ -1,0 +1,94 @@
+---
+title: "Logarithmic Expressions"
+course: ap-precalculus
+unit: "2"
+topics: ["2.9"]
+objectives:
+  - "Translate between exponential and logarithmic statements."
+  - "Evaluate logarithms exactly without a calculator when possible."
+  - "Identify the domain restriction that makes a logarithm real."
+prerequisites:
+  - "Inverse Functions (2.8)"
+essentialQuestion: "What question is a logarithm actually answering?"
+difficulty: introductory
+order: 23
+masteryCheck: "I can rewrite any exponential equation as a logarithm, evaluate common values, and explain why the argument must be positive."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §4.3 Logarithmic Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+A logarithm is an exponent.
+
+<Def term="Logarithm">
+  For $b \gt 0$, $b \neq 1$, and $x \gt 0$:
+  $$\log_b x = y \iff b^y = x.$$
+</Def>
+
+Read $\log_b x$ as "the power of $b$ that produces $x$." That reading makes most properties obvious:
+
+- $\log_2 8 = 3$ because $2^3=8$.
+- $\log_5 1 = 0$ because $5^0=1$.
+- $\log_9 3 = \tfrac12$ because $9^{1/2}=3$.
+- $\log_3 \tfrac{1}{9} = -2$ because $3^{-2}=\tfrac19$.
+
+The two standard bases are base 10 (common log, written $\log$) and base $e$ (natural log, written $\ln$).
+
+## Domain
+
+Exponentials are always positive, so $b^y$ can never be zero or negative. Therefore $\log_b x$ requires $x \gt 0$. This domain restriction reappears whenever you solve logarithmic equations, and it is the source of most extraneous solutions.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Evaluate $\log_4 64$, $\log_7 \tfrac{1}{49}$, and solve $\log_3 x = -1$.
+
+<Solution>
+
+$64 = 4^3$, so $\log_4 64 = 3$. Since $\tfrac{1}{49} = 7^{-2}$, $\log_7 \tfrac{1}{49} = -2$. For $\log_3 x = -1$, rewrite as $3^{-1} = x$, so $x = \tfrac13$, which is positive and therefore valid.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Evaluate $\log_2 \tfrac{1}{16}$.
+
+<Hint>Write the argument as a power of 2.</Hint>
+
+<Answer>$\tfrac{1}{16} = 2^{-4}$, so the value is $-4$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+For what values of $x$ is $\log(x-3)$ defined?
+
+<Hint>Logarithms require a strictly positive argument.</Hint>
+
+<Answer>$x \gt 3$. At $x=3$ the argument is zero, which no power can produce.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="$\log_b x$ can be negative when x is negative.">
+A logarithm's *value* can be negative, but its *argument* must be positive. $\log_2(-8)$ is undefined in the reals because $2^y$ is never negative.
+</Misconception>
+
+<Misconception claim="$\log_b 0 = 0$ because anything to the zero power is 1.">
+$\log_b 0$ is undefined: no exponent makes $b^y$ equal zero. Zero is not in the domain.
+</Misconception>
+
+## Mastery check
+
+Convert five exponential statements to logarithmic form and back, evaluate each exactly, and state the domain requirement for the logarithmic versions.

@@ -1,0 +1,90 @@
+---
+title: "Logarithmic Function Context and Data Modeling"
+course: ap-precalculus
+unit: "2"
+topics: ["2.14"]
+objectives:
+  - "Recognize contexts modeled by logarithms, such as pH, decibels, and magnitude."
+  - "Fit a logarithmic model and interpret its parameters."
+  - "Invert a logarithmic model to recover the original quantity."
+prerequisites:
+  - "Exponential and Logarithmic Equations and Inequalities (2.13)"
+essentialQuestion: "Why do scientists measure some quantities on a logarithmic scale?"
+difficulty: advanced
+order: 28
+masteryCheck: "I can interpret a logarithmic model's parameters in context, invert it to solve for the input quantity, and explain what a one-unit change means."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §4.7 Exponential and Logarithmic Models (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+Logarithmic models appear whenever a quantity spans many orders of magnitude and human perception (or instrument sensitivity) responds to *ratios*, not absolute differences. Sound intensity, earthquake energy, acidity, and stellar brightness are all measured this way.
+
+A generic model is
+
+$$y = a + b\log_c x,$$
+
+where $x$ is the physical quantity and $y$ is the scale reading. Parameters have concrete meanings: $b$ is the change in $y$ per *multiplicative* factor $c$ in $x$, and $a$ sets the reading at $x=1$.
+
+## Inverting the model
+
+Because the log is an exponent, solving for $x$ gives
+
+$$x = c^{(y-a)/b}.$$
+
+That inversion is how a measured pH becomes a concentration, or a magnitude becomes an energy ratio.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** pH is defined as $\mathrm{pH} = -\log_{10}\!\left[\mathrm{H^+}\right]$, with concentration in mol/L. Find the concentration at pH 4.2, and describe what a drop of 1 pH unit does.
+
+<Solution>
+
+Solve $-1 \cdot \log_{10} c = 4.2$, so $\log_{10} c = -4.2$ and $c = 10^{-4.2} \approx 6.3 \times 10^{-5}$ mol/L. A decrease of one pH unit multiplies the hydrogen-ion concentration by 10, since $\log_{10}$ changes by 1 exactly when the argument changes by a factor of 10. That is why pH 3 is ten times more acidic than pH 4, not "one more acidic."
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A sound level model is $L = 10\log_{10}(I/10^{-12})$ dB. What intensity gives 60 dB?
+
+<Hint>Invert the log step by step.</Hint>
+
+<Answer>$6 = \log_{10}(I/10^{-12})$, so $I/10^{-12} = 10^6$ and $I = 10^{-6}$ W/m².</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A model $y = 3 + 2\log_{10} x$ predicts $y=9$. What is $x$?
+
+<Hint>Isolate the logarithm first.</Hint>
+
+<Answer>$2\log_{10} x = 6$, so $\log_{10} x = 3$ and $x = 1000$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A one-unit change on a log scale always means adding one unit of the quantity.">
+A one-unit change usually means multiplying the underlying quantity by the base. The scale compresses ratios into equal steps.
+</Misconception>
+
+<Misconception claim="Logarithmic models can predict zero or negative inputs.">
+The model requires $x \gt 0$. Reporting a value at $x=0$ means the model has left its domain, not that the quantity vanished.
+</Misconception>
+
+## Mastery check
+
+Given a logarithmic model with context, interpret both parameters, invert it for a specified reading, and explain the meaning of a one-unit change on the scale.

@@ -1,0 +1,101 @@
+---
+title: "Sine, Cosine, and Tangent"
+course: ap-precalculus
+unit: "3"
+topics: ["3.2"]
+objectives:
+  - "Define sine and cosine on the unit circle and tangent as their ratio."
+  - "Convert between degrees and radians."
+  - "Determine signs of the three functions by quadrant."
+prerequisites:
+  - "Periodic Phenomena (3.1)"
+essentialQuestion: "How do the coordinates of a point on the unit circle generate the trigonometric functions?"
+difficulty: core
+order: 31
+masteryCheck: "I can place any angle on the unit circle, read sine and cosine from coordinates, and state the sign of each function in each quadrant."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §5.2 Unit Circle: Sine and Cosine Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+Rotate a point counterclockwise from $(1,0)$ around the unit circle by angle $\theta$. Its coordinates define the two functions:
+
+<Def term="Sine and cosine">
+  For the point $(x,y)$ at angle $\theta$ on the unit circle, $\cos\theta = x$ and $\sin\theta = y$. Since the radius is 1, $x^2+y^2=1$, so $\cos^2\theta + \sin^2\theta = 1$.
+</Def>
+
+Tangent is the ratio:
+
+$$\tan\theta = \frac{\sin\theta}{\cos\theta} = \frac{y}{x},$$
+
+undefined wherever $\cos\theta = 0$ (at $\frac{\pi}{2}$ and its odd multiples).
+
+## Degrees and radians
+
+A full turn is $360^\circ$ or $2\pi$ radians, so multiply by $\frac{\pi}{180}$ to convert degrees to radians and by $\frac{180}{\pi}$ for the reverse. Radians are dimensionless arc length per radius, which is why calculus and most formulas use them.
+
+## Signs by quadrant
+
+| Quadrant | $\cos$ | $\sin$ | $\tan$ |
+| --- | --- | --- | --- |
+| I | + | + | + |
+| II | − | + | − |
+| III | − | − | + |
+| IV | + | − | − |
+
+Use the mnemonic "all students take calculus" only as a check; the coordinate definition explains *why*.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find $\sin$, $\cos$, and $\tan$ of $\frac{5\pi}{6}$.
+
+<Solution>
+
+$\frac{5\pi}{6}$ is in quadrant II with reference angle $\frac{\pi}{6}$. At the reference angle, $\cos\frac{\pi}{6}=\frac{\sqrt3}{2}$ and $\sin\frac{\pi}{6}=\frac12$. In quadrant II cosine is negative and sine positive, so $\cos\frac{5\pi}{6}=-\frac{\sqrt3}{2}$ and $\sin\frac{5\pi}{6}=\frac12$. Then $\tan = \frac{1/2}{-\sqrt3/2} = -\frac{1}{\sqrt3} = -\frac{\sqrt3}{3}$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Convert $150^\circ$ to radians and state $\cos 150^\circ$.
+
+<Hint>Quadrant II, reference angle $30^\circ$.</Hint>
+
+<Answer>$\frac{5\pi}{6}$ radians; $\cos 150^\circ = -\frac{\sqrt3}{2}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+For which angles in $0 \le \theta \lt 2\pi$ is $\tan\theta$ undefined?
+
+<Hint>Where is the x-coordinate zero?</Hint>
+
+<Answer>At $\theta = \frac{\pi}{2}$ and $\theta = \frac{3\pi}{2}$, where $\cos\theta=0$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Sine and cosine can exceed 1.">
+On the unit circle the coordinates lie in $[-1,1]$, so both functions are bounded by 1. Only tangent is unbounded.
+</Misconception>
+
+<Misconception claim="Tangent is positive wherever sine is positive.">
+Tangent's sign is the quotient of the two signs. In quadrant II sine is positive but cosine is negative, so tangent is negative.
+</Misconception>
+
+## Mastery check
+
+Sketch the unit circle, mark $\frac{\pi}{6}$, $\frac{3\pi}{4}$, and $\frac{5\pi}{3}$, and state exact sine, cosine, and tangent values with correct signs.

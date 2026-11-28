@@ -1,0 +1,90 @@
+---
+title: "The Tangent Function"
+course: ap-precalculus
+unit: "3"
+topics: ["3.8"]
+objectives:
+  - "Sketch $y=\\tan x$ and identify its asymptotes and period."
+  - "Describe transformations of the tangent function."
+  - "Explain why tangent has period π rather than 2π."
+prerequisites:
+  - "Sinusoidal Function Transformations (3.6)"
+essentialQuestion: "Why is the tangent graph so different from sine and cosine?"
+difficulty: core
+order: 37
+masteryCheck: "I can graph a transformed tangent, locate all vertical asymptotes on an interval, and justify its period from the ratio definition."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §6.2 Graphs of the Other Trigonometric Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+$\tan\theta = \frac{\sin\theta}{\cos\theta}$ has no maximum or minimum because the denominator can approach zero. Wherever $\cos\theta = 0$, tangent is undefined and the graph has a vertical asymptote.
+
+<Def term="Tangent graph">
+  $y=\tan x$ has period $\pi$, zeros at integer multiples of $\pi$, vertical asymptotes at $x = \frac{\pi}{2} + k\pi$, and range $(-\infty, \infty)$.
+</Def>
+
+Why period $\pi$? Both sine and cosine change sign when you add $\pi$, so their ratio is unchanged:
+
+$$\tan(x+\pi) = \frac{-\sin x}{-\cos x} = \tan x.$$
+
+## Shape within one period
+
+From $-\frac{\pi}{2}$ to $\frac{\pi}{2}$, tangent rises from $-\infty$ through $0$ at the origin to $+\infty$. It is always increasing on each interval between asymptotes, but it is *not* increasing across an asymptote — the graph jumps from $+\infty$ to $-\infty$.
+
+For $y = a\tan(b(x-h)) + k$, the period is $\frac{\pi}{|b|}$ and asymptotes solve $b(x-h) = \frac{\pi}{2} + k\pi$.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Sketch $y = \tan\!\left(2x\right)$ and list its asymptotes in $0 \le x \lt \pi$.
+
+<Solution>
+
+Here $b=2$, so the period is $\frac{\pi}{2}$. Asymptotes occur where $2x = \frac{\pi}{2} + k\pi$, i.e. $x = \frac{\pi}{4} + \frac{k\pi}{2}$. In $[0,\pi)$ these are $x = \frac{\pi}{4}, \frac{3\pi}{4}$. Zeros occur where $2x = k\pi$, so $x = 0, \frac{\pi}{2}$. The graph has two full branches in that interval, each rising steeply near its asymptotes.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Find the period of $y=\tan\left(\frac{x}{3}\right)$.
+
+<Hint>Period is $\pi/|b|$.</Hint>
+
+<Answer>$3\pi$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Where are the asymptotes of $y=\tan(x)$ on $-2\pi \le x \le 2\pi$?
+
+<Hint>Asymptotes occur at odd multiples of $\frac{\pi}{2}$.</Hint>
+
+<Answer>$x = -\frac{3\pi}{2}, -\frac{\pi}{2}, \frac{\pi}{2}, \frac{3\pi}{2}$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Tangent has period 2π like sine and cosine.">
+The ratio cancels the simultaneous sign change, so tangent repeats every $\pi$. Its graph shows twice as many branches per full turn.
+</Misconception>
+
+<Misconception claim="Tangent is increasing everywhere.">
+It increases on each branch separately, but the vertical asymptotes break the domain. Across an asymptote the values do not increase; the branch restarts from $-\infty$.
+</Misconception>
+
+## Mastery check
+
+Graph one period of a transformed tangent, mark its asymptotes and zero, and state the period and range.

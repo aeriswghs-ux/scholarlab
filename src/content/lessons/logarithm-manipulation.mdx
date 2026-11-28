@@ -1,0 +1,88 @@
+---
+title: "Logarithmic Function Manipulation"
+course: ap-precalculus
+unit: "2"
+topics: ["2.12"]
+objectives:
+  - "Apply product, quotient, and power laws for logarithms."
+  - "Expand and condense logarithmic expressions correctly."
+  - "Change bases to evaluate any logarithm."
+prerequisites:
+  - "Logarithmic Functions (2.11)"
+essentialQuestion: "Which algebraic moves are valid for logs, and which silently change the domain?"
+difficulty: core
+order: 26
+masteryCheck: "I can expand and condense expressions accurately, note where domain restrictions appear, and evaluate a logarithm in any base."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §4.5 Logarithmic Properties (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+Logarithm laws are exponent laws in disguise:
+
+$$\log_b(MN) = \log_b M + \log_b N, \qquad \log_b\!\left(\frac{M}{N}\right) = \log_b M - \log_b N, \qquad \log_b(M^p) = p\log_b M.$$
+
+Each requires $M \gt 0$ and $N \gt 0$. The power law is the only one that can *extend* a domain: $\log_b(x^2)$ is defined for $x \neq 0$, while $2\log_b x$ is defined only for $x \gt 0$. Expanding a squared term can therefore shrink the domain — a real change in the function, not a cosmetic one.
+
+<Def term="Change of base">
+  $\log_b x = \dfrac{\log_c x}{\log_c b}$ for any valid base $c$, typically $10$ or $e$.
+</Def>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Expand $\log_2\!\left(\dfrac{8x^3}{y}\right)$ and evaluate $\log_7 50$.
+
+<Solution>
+
+The quotient law gives $\log_2(8x^3) - \log_2 y$. The product law gives $\log_2 8 + \log_2(x^3) - \log_2 y$. The power law and $\log_2 8 = 3$ give
+
+$$3 + 3\log_2 x - \log_2 y,$$
+
+valid for $x \gt 0$ and $y \gt 0$. For the second: $\log_7 50 = \frac{\ln 50}{\ln 7} \approx \frac{3.912}{1.946} \approx 2.010$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Condense $2\ln x - \ln 3$ into a single logarithm.
+
+<Hint>Use the power law first, then the quotient law.</Hint>
+
+<Answer>$\ln\!\left(\dfrac{x^2}{3}\right)$, for $x \gt 0$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Is $\log(x^2) = 2\log x$ for all $x \neq 0$?
+
+<Hint>Test a negative input.</Hint>
+
+<Answer>No. The left side is defined for $x \neq 0$, but the right side requires $x \gt 0$; at $x=-2$ the right side is undefined while the left equals $\log 4$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="$\log(M+N) = \log M + \log N$.">
+The product law applies to multiplication. There is no simple law for a sum of arguments; $\log(2+8)=1$ while $\log 2 + \log 8 \approx 1.204$.
+</Misconception>
+
+<Misconception claim="Expanding a logarithm is an identity everywhere.">
+Expansion can narrow the domain, because the split pieces require each factor to be positive. Keep the original expression's restrictions in mind.
+</Misconception>
+
+## Mastery check
+
+Expand one expression and condense another, state the domain of each form, and evaluate a logarithm base 7 without a dedicated key.

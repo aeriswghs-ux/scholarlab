@@ -1,0 +1,92 @@
+---
+title: "Inverse Trigonometric Functions"
+course: ap-precalculus
+unit: "3"
+topics: ["3.9"]
+objectives:
+  - "Explain why inverse trig functions require restricted domains."
+  - "Evaluate $\\arcsin$, $\\arccos$, and $\\arctan$ exactly."
+  - "Use inverse trig to solve right-triangle and periodic problems."
+prerequisites:
+  - "The Tangent Function (3.8)"
+essentialQuestion: "How do you undo a periodic function that repeats forever?"
+difficulty: core
+order: 38
+masteryCheck: "I can state each inverse's range, evaluate standard values exactly, and explain why the principal value is only one of infinitely many angles."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §6.3 Inverse Trigonometric Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+Sine and cosine repeat, so they are not one-to-one. To define inverses, we restrict each to a single monotonic stretch:
+
+<Def term="Principal values">
+  $\arcsin x$ has domain $[-1,1]$ and range $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$. $\arccos x$ has domain $[-1,1]$ and range $[0, \pi]$. $\arctan x$ has domain all reals and range $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$.
+</Def>
+
+These ranges are conventions, not consequences. They make the inverse a function: exactly one output per input, chosen from the restricted interval.
+
+## Evaluating
+
+Ask: *within the principal range*, which angle has this sine, cosine, or tangent?
+
+- $\arcsin\frac12 = \frac{\pi}{6}$, since $\frac{\pi}{6}$ lies in the range and $\sin\frac{\pi}{6}=\frac12$.
+- $\arccos\left(-\frac{\sqrt2}{2}\right) = \frac{3\pi}{4}$, not $-\frac{\pi}{4}$, because arccos outputs in $[0,\pi]$.
+- $\arctan(-1) = -\frac{\pi}{4}$.
+
+When solving a periodic equation, the inverse gives the principal solution; the others come from symmetry and periodicity.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A ramp rises 1.5 m over a horizontal run of 4 m. Find the incline angle, and find all angles in $[0, 2\pi)$ with $\sin\theta = \frac12$ using the inverse.
+
+<Solution>
+
+The angle satisfies $\tan\theta = \frac{1.5}{4} = 0.375$, so $\theta = \arctan(0.375) \approx 20.6^\circ$. For the equation, the principal value is $\arcsin\frac12 = \frac{\pi}{6}$. Sine is also positive in quadrant II, so the second solution is $\pi - \frac{\pi}{6} = \frac{5\pi}{6}$. Adding $2\pi$ would leave the interval, so the full solution set is $\frac{\pi}{6}$ and $\frac{5\pi}{6}$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Evaluate $\arccos(0)$.
+
+<Hint>Which angle in $[0,\pi]$ has cosine zero?</Hint>
+
+<Answer>$\frac{\pi}{2}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why is $\arcsin(\sin\frac{3\pi}{4})$ not equal to $\frac{3\pi}{4}$?
+
+<Hint>Check the range of arcsine.</Hint>
+
+<Answer>$\arcsin$ outputs only in $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$. Since $\sin\frac{3\pi}{4} = \frac{\sqrt2}{2}$, the inverse returns $\frac{\pi}{4}$, the principal angle with the same sine.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="$\arcsin(\sin\theta) = \theta$ for every θ.">
+Only within the principal range. Outside it, the inverse returns the equivalent angle inside the range, so the equality fails.
+</Misconception>
+
+<Misconception claim="Inverse trig functions output multiple angles.">
+Each returns exactly one principal value. Additional solutions must be generated separately using symmetry and periodicity.
+</Misconception>
+
+## Mastery check
+
+Evaluate three inverse trig expressions exactly, state each output's range restriction, and use one to write the full solution set of a trig equation.

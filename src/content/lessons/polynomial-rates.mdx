@@ -1,0 +1,90 @@
+---
+title: "Polynomial Functions and Rates of Change"
+course: ap-precalculus
+unit: "1"
+topics: ["1.4"]
+objectives:
+  - "Relate a polynomial's degree to its possible number of real zeros and turning points."
+  - "Identify intervals of increase and decrease from a factored form or graph."
+  - "Explain the relationship between multiplicity and graph behavior at a zero."
+prerequisites:
+  - "Rates of Change in Linear and Quadratic Functions (1.3)"
+essentialQuestion: "How much does the degree of a polynomial constrain what its graph can do?"
+difficulty: core
+order: 4
+masteryCheck: "I can predict the maximum number of turning points and real zeros from a polynomial's degree, and justify local behavior at a zero from its multiplicity."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §3.4 Graphs of Polynomial Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+A polynomial of degree $n$ is built from $n$ linear factors in the complex numbers. That single fact constrains the graph:
+
+- at most $n$ real zeros;
+- at most $n-1$ turning points;
+- ends that eventually behave like the leading term.
+
+None of these are exact counts. A quartic may have four, two, or zero real zeros and still turn three times, once, or not at all.
+
+## Multiplicity at a zero
+
+<Def term="Multiplicity">
+  If $(x-r)^k$ is the highest power of $(x-r)$ dividing the polynomial, then $r$ is a zero of multiplicity $k$. Odd multiplicity crosses the axis; even multiplicity touches and turns back. Larger $k$ means a flatter graph near $r$.
+</Def>
+
+Between consecutive zeros of odd multiplicity, the sign of the polynomial must change, so a turning point lies somewhere in between — but its exact location is not determined by the zeros alone.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Let $p(x) = -2(x+1)^2(x-3)$. Describe the zeros, the end behavior, and the sign of $p$ on each interval between zeros.
+
+<Solution>
+
+Zeros are $x=-1$ (multiplicity 2, touches and turns) and $x=3$ (multiplicity 1, crosses). Degree 3 with leading coefficient negative, so as $x \to -\infty$, $p \to +\infty$ and as $x \to +\infty$, $p \to -\infty$. Testing one point in each interval: $p(-2) = -2(1)(-5) = 10 \gt 0$; $p(0) = -2(1)(-3) = 6 \gt 0$; $p(4) = -2(25)(1) = -50 \lt 0$. So $p$ is positive left of $-1$, positive between $-1$ and $3$, and negative to the right of $3$. A local maximum occurs at the touch at $x=-1$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A degree-5 polynomial has four distinct real zeros, one of multiplicity 2. How many turning points can it have at most, and how many does it have at least?
+
+<Hint>Turning points must sit between zeros of odd multiplicity.</Hint>
+
+<Answer>At most 4. At least 2: one between each pair of consecutive crossing zeros, given the sign changes.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Describe the graph of $q(x)=(x-2)^3$ at $x=2$.
+
+<Hint>Odd multiplicity, and the power is larger than 1.</Hint>
+
+<Answer>It crosses the axis at $x=2$, flattening as it passes through, in the shape of a cubic inflection point.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A degree-n polynomial always has n real zeros.">
+It has n complex zeros counted with multiplicity. Real zeros are at most n and may be far fewer, as with $x^2+1$.
+</Misconception>
+
+<Misconception claim="A double zero means the graph stops there.">
+The graph is defined everywhere. Even multiplicity means the graph touches the axis and turns back without crossing.
+</Misconception>
+
+## Mastery check
+
+Given a factored polynomial, list its zeros with multiplicities, state the end behavior, and sketch a graph consistent with the sign chart — without graphing technology.

@@ -1,0 +1,91 @@
+---
+title: "Rational Functions and Vertical Asymptotes"
+course: ap-precalculus
+unit: "1"
+topics: ["1.9"]
+objectives:
+  - "Locate vertical asymptotes from the zeros of the denominator after canceling."
+  - "Use one-sided limit notation to describe behavior near an asymptote."
+  - "Predict whether both sides go to the same infinity or opposite ones."
+prerequisites:
+  - "Rational Functions and Zeros (1.8)"
+essentialQuestion: "What happens to a quotient as the denominator is driven toward zero?"
+difficulty: core
+order: 9
+masteryCheck: "I can identify vertical asymptotes, write both one-sided limits, and justify each sign from the factors."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §3.7 Rational Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+As the denominator of a fraction shrinks toward zero while the numerator stays away from zero, the magnitude of the quotient grows without bound. That is a vertical asymptote.
+
+<Def term="Vertical asymptote">
+  The line $x=c$ is a vertical asymptote of $r$ if $|r(x)| \to \infty$ as $x \to c$ from at least one side.
+</Def>
+
+The procedure is precise:
+
+1. Factor numerator and denominator.
+2. Cancel common factors — those inputs become holes, not asymptotes.
+3. Any remaining denominator zero is a vertical asymptote.
+4. Determine the sign of each factor on each side to decide whether $r \to +\infty$ or $r \to -\infty$.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Describe the behavior of $r(x) = \dfrac{x+2}{(x-1)^2(x+3)}$ near its vertical asymptotes.
+
+<Solution>
+
+Denominator zeros are $x=1$ and $x=-3$; no factors cancel. Near $x=1$ the squared factor is positive on both sides, and the numerator $x+2 \to 3 \gt 0$, so $r(x) \to +\infty$ from both sides:
+
+$$\lim_{x \to 1^-} r(x) = +\infty, \qquad \lim_{x \to 1^+} r(x) = +\infty.$$
+
+Near $x=-3$, the factor $(x+3)$ changes sign while $(x-1)^2$ stays positive and the numerator tends to $-1$. For $x \to -3^-$, the denominator is negative, so $r \to +\infty$; for $x \to -3^+$, the denominator is positive, so $r \to -\infty$. Opposite infinities mean the graph approaches the asymptote from opposite directions.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Where are the vertical asymptotes of $r(x)=\dfrac{2x}{x^2-16}$?
+
+<Hint>Factor the denominator as a difference of squares.</Hint>
+
+<Answer>$x=4$ and $x=-4$. Neither factor cancels with the numerator, so both are asymptotes.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A denominator factor appears squared and the numerator is positive nearby. Do the one-sided limits agree?
+
+<Hint>An even power is positive on both sides.</Hint>
+
+<Answer>Yes. The squared factor keeps the same sign on both sides, so both one-sided limits are $+\infty$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Every denominator zero is a vertical asymptote.">
+Only after canceling. A shared factor produces a hole, where the function approaches a finite value and is simply undefined at the point.
+</Misconception>
+
+<Misconception claim="A vertical asymptote means the function equals infinity at that input.">
+Infinity is not a real number and the function is undefined there. The notation describes unbounded growth of nearby values, not an attained value.
+</Misconception>
+
+## Mastery check
+
+Given a factored rational function, name each vertical asymptote, write both one-sided limits with signs, and explain the sign pattern from the factors.

@@ -1,0 +1,97 @@
+---
+title: "Composition of Functions"
+course: ap-precalculus
+unit: "2"
+topics: ["2.7"]
+objectives:
+  - "Evaluate and interpret a composition in context."
+  - "Find the domain of a composite function."
+  - "Decompose a function into simpler inner and outer pieces."
+prerequisites:
+  - "Competing Function Model Validation (2.6)"
+essentialQuestion: "When one quantity depends on another that itself changes, how do the dependencies combine?"
+difficulty: core
+order: 21
+masteryCheck: "I can compose functions in both orders, compute the correct domain, and explain why composition is not generally commutative."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §1.4 Composition of Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+<Def term="Composition">
+  $(f \circ g)(x) = f(g(x))$. The output of $g$ becomes the input of $f$; read it inside-out.
+</Def>
+
+Composition chains two dependencies. If $g$ converts minutes to hours and $f$ converts hours to cost, then $f \circ g$ converts minutes to cost directly.
+
+## Domains
+
+Two conditions must hold for $x$ in the domain of $f \circ g$:
+
+1. $x$ is in the domain of $g$.
+2. $g(x)$ is in the domain of $f$.
+
+Both are necessary. A composite can be undefined even where the final formula looks harmless.
+
+## Order matters
+
+$f(g(x))$ and $g(f(x))$ are usually different functions. For $f(x)=x^2$ and $g(x)=x+1$:
+
+$$f(g(x)) = (x+1)^2, \qquad g(f(x)) = x^2+1.$$
+
+They agree only at special inputs, and in general the composition is not commutative. But composition *is* associative: $f \circ (g \circ h) = (f \circ g) \circ h$, which is why multi-step unit conversions can be grouped freely.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Let $f(x)=\sqrt{x}$ and $g(x)=x-4$. Find $f \circ g$, its domain, and evaluate at $x=13$.
+
+<Solution>
+
+$(f \circ g)(x) = \sqrt{x-4}$. The inner function is defined everywhere, but the outer requires $x-4 \ge 0$, so the domain is $x \ge 4$. At $x=13$, $g(13)=9$ and $f(9)=3$. Note $(g \circ f)(x) = \sqrt{x}-4$ has domain $x \ge 0$ and a different value, which shows the two orders describe different processes.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+For $f(x)=1/x$ and $g(x)=x-2$, find $f \circ g$ and its domain.
+
+<Hint>The denominator cannot be zero.</Hint>
+
+<Answer>$(f \circ g)(x) = \frac{1}{x-2}$, domain $x \neq 2$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Write $h(x) = (3x+1)^5$ as a composition, naming the inner and outer functions.
+
+<Hint>Identify what is being raised to the fifth power.</Hint>
+
+<Answer>Inner $g(x)=3x+1$, outer $f(u)=u^5$, so $h = f \circ g$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="$f(g(x))$ means multiply f by g(x).">
+The notation denotes composition, not multiplication. Multiplication is written $f(x)\,g(x)$.
+</Misconception>
+
+<Misconception claim="The domain of a composite is just the domain of the inner function.">
+The outer function can reject outputs the inner one produces, so both conditions must be checked.
+</Misconception>
+
+## Mastery check
+
+Given two functions, compute both compositions, state the domain of each, and explain the contextual difference between the two orders.

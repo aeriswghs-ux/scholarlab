@@ -6,15 +6,17 @@ curricula, interactive visualizations built on first-principles reasoning, and
 a private, local-first personal workspace — with no accounts, no ads, and no
 tracking.
 
-**Status:** Phase 1–2 foundation (research, architecture, course navigation,
-lesson rendering, sample lessons). See `ROADMAP.md`.
+**Status:** Phase 1–2 foundation plus systematic lesson coverage. See `ROADMAP.md`.
 
 ## What works today
 
-- **Course catalog and navigation** for 9 courses: AP Calculus BC, AP Physics C:
-  Mechanics, AP Physics C: E&M, AP Chemistry, AP Statistics, AP United States
-  History, AP English Language and Composition, Aerospace Engineering, and
-  PCIS / Independent Research.
+- **Course catalog and navigation** for 10 courses: AP Calculus BC, AP
+  Precalculus, AP Physics C: Mechanics, AP Physics C: E&M, AP Chemistry, AP
+  Statistics, AP United States History, AP English Language and Composition,
+  Aerospace Engineering, and PCIS / Independent Research.
+- **A personal course list** — visitors hide the courses they are not taking.
+  The choice lives in that browser's localStorage only: no account, no server,
+  and a separate list per browser profile.
 - **Machine-readable curriculum registry** (`resources/curriculum-registry.json`)
   tracking official College Board CED versions, effective years, retrieval
   dates, and verification status — including both the legacy and revised

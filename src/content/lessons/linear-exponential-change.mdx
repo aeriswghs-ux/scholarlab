@@ -1,0 +1,87 @@
+---
+title: "Change in Linear and Exponential Functions"
+course: ap-precalculus
+unit: "2"
+topics: ["2.2"]
+objectives:
+  - "Distinguish constant-difference data from constant-ratio data."
+  - "Compare linear and exponential growth over equal intervals."
+  - "Explain how a percent change becomes a growth factor."
+prerequisites:
+  - "Change in Arithmetic and Geometric Sequences (2.1)"
+essentialQuestion: "Why does a constant percent change eventually outrun any constant addition?"
+difficulty: core
+order: 16
+masteryCheck: "I can classify a table as linear or exponential, build the matching function, and explain which will dominate for large inputs."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §4.1 Exponential Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+Linear change adds a fixed amount per unit input. Exponential change multiplies by a fixed factor per unit input.
+
+| Feature | Linear $f(x)=mx+b$ | Exponential $g(x)=ab^x$ |
+| --- | --- | --- |
+| Equal input steps | equal output differences | equal output ratios |
+| Parameter meaning | $m$ = amount per unit | $b$ = factor per unit |
+| Percent view | constant absolute change | constant percent change |
+| Long-run | grows without bound, steadily | grows without bound, explosively |
+
+A percent change converts to a factor directly: a 12% increase per year means multiply by $1.12$ each year, so $b = 1.12$. A 5% decrease means $b = 0.95$.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Account A starts at \$1,000 and gains \$200 per year. Account B starts at \$1,000 and gains 12% per year. Compare them after 5 and after 30 years.
+
+<Solution>
+
+$A(t) = 1000 + 200t$ and $B(t) = 1000(1.12)^t$.
+
+At $t=5$: $A = 2000$ and $B = 1000(1.12)^5 \approx 1000(1.7623) = 1762.34$, so A is ahead. At $t=30$: $A = 7000$ while $B = 1000(1.12)^{30} \approx 1000(29.96) = 29{,}960$, so B is far ahead. Exponential growth starts slower and overtakes permanently, because each year's gain is computed from a larger base.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A quantity falls from 80 to 60 in one year. What is the yearly factor, and what is the percent decrease?
+
+<Hint>Factor equals new divided by old.</Hint>
+
+<Answer>Factor $0.75$, a 25% decrease per year, so $Q(t)=80(0.75)^t$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A table shows outputs $3, 6, 12, 24$ at unit steps. Linear or exponential? Give the formula.
+
+<Hint>Compare ratios as well as differences.</Hint>
+
+<Answer>Exponential: each output doubles, so $f(x)=3 \cdot 2^x$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Doubling is the same as adding the original amount each year.">
+For one step they coincide; afterward they diverge. Adding a fixed amount is linear and never catches exponential doubling.
+</Misconception>
+
+<Misconception claim="A 200% increase means multiply by 200.">
+A 200% increase means the new value is 300% of the old, a factor of 3. Factors convert as $1 + p/100$.
+</Misconception>
+
+## Mastery check
+
+From a table or description, identify linear versus exponential change, justify it with differences or ratios, and write the function with parameters interpreted in context.

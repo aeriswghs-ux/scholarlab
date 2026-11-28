@@ -1,0 +1,95 @@
+---
+title: "Sinusoidal Function Context and Data Modeling"
+course: ap-precalculus
+unit: "3"
+topics: ["3.7"]
+objectives:
+  - "Fit a sinusoidal model to periodic data."
+  - "Interpret amplitude, period, phase, and midline in context."
+  - "Assess how long a fitted periodic model remains credible."
+prerequisites:
+  - "Sinusoidal Function Transformations (3.6)"
+essentialQuestion: "How do you turn a table of repeating measurements into a usable model?"
+difficulty: advanced
+order: 36
+masteryCheck: "I can fit a sinusoidal model from data, explain each parameter in the units of the context, and state one reason the model will eventually fail."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §6.6 Modeling with Trigonometric Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+Periodic data are fitted from four summaries, not by trial and error:
+
+1. **Midline:** average of the maximum and minimum observations.
+2. **Amplitude:** half their difference.
+3. **Period:** time between consecutive peaks (average over several cycles when data are noisy).
+4. **Phase:** location of one peak or trough, converted to the function you choose.
+
+Then $f(t) = a\cos\!\left(\frac{2\pi}{P}(t-h)\right) + k$ with $h$ at a maximum, or the sine equivalent with $h$ where the curve rises through the midline.
+
+## Interpretation
+
+Each parameter should be said in words: "the temperature swings 7 °C either side of 15 °C, with a 24-hour cycle, warmest at 15:00." A model whose parameters cannot be explained in context is not yet understood.
+
+## Limits of periodic models
+
+Real cycles drift: days lengthen and shorten, populations respond to shocks, and instruments fail. A sinusoidal fit assumes a *fixed* period and constant amplitude forever, so its credibility decays outside the observed window.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A town's midday temperature is 5 °C in January and 25 °C in July, repeating yearly. Write a cosine model with $t$ in months, and predict October's value.
+
+<Solution>
+
+Midline $k = 15$, amplitude $a = 10$, period $P = 12$ months so $\frac{2\pi}{P} = \frac{\pi}{6}$. The maximum is July, $t=7$, so
+
+$$T(t) = 10\cos\!\left(\frac{\pi}{6}(t-7)\right) + 15.$$
+
+October is $t=10$, three months after the peak, so the cosine equals $\cos(\frac{\pi}{2}) = 0$ and $T = 15$ °C — the midline, plausible for a shoulder month. The model ignores altitude, weather fronts, and climate trends, so it should not be treated as a forecast.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Data peak at 40 and bottom at 10 with a 6-hour cycle. State amplitude, midline, and period.
+
+<Hint>Use max and min.</Hint>
+
+<Answer>Amplitude 15, midline 25, period 6 hours.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A fitted sinusoid predicts a negative population for one month. What does that indicate?
+
+<Hint>Check the amplitude relative to the midline.</Hint>
+
+<Answer>The amplitude exceeds the midline, so the model's minimum crosses below zero. The sinusoid is an inappropriate family for a nonnegative quantity in that range.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A good sinusoidal fit means the quantity is truly periodic.">
+Fitting finds a wave that matches the window. It does not prove the underlying process repeats exactly, and it cannot establish the future.
+</Misconception>
+
+<Misconception claim="The phase is the time of the first data point.">
+Phase is where the chosen function reaches its reference feature (peak for cosine, rising midline for sine). It must be computed from the data, not assumed from where recording began.
+</Misconception>
+
+## Mastery check
+
+Fit a sinusoid to a short periodic table, interpret all four parameters in context, and state one assumption the model makes about the future.

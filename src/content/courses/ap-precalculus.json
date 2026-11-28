@@ -1,0 +1,79 @@
+{
+  "id": "ap-precalculus",
+  "title": "AP Precalculus",
+  "subject": "mathematics",
+  "tagline": "Functions as models: rates of change, exponentials, logarithms, and periodic behavior before calculus.",
+  "description": "AP Precalculus builds the function fluency that calculus assumes — average and instantaneous rates of change, polynomial and rational behavior, exponential and logarithmic modeling, and trigonometric and polar functions. ScholarLab treats each unit as modeling practice: describe a context, choose a function family, justify the choice, and state what the model cannot tell you. Unit 4 of the CED (parameters, vectors, matrices) is not assessed on the AP exam and is tracked as pending.",
+  "level": "Grade 9–12 · prerequisite: Algebra 2",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-precalculus",
+  "units": [
+    {
+      "id": "1",
+      "title": "Polynomial and Rational Functions",
+      "topics": [
+        { "id": "1.1", "title": "Change in Tandem", "lesson": "change-in-tandem" },
+        { "id": "1.2", "title": "Rates of Change", "lesson": "rates-of-change" },
+        { "id": "1.3", "title": "Rates of Change in Linear and Quadratic Functions", "lesson": "rates-linear-quadratic" },
+        { "id": "1.4", "title": "Polynomial Functions and Rates of Change", "lesson": "polynomial-rates" },
+        { "id": "1.5", "title": "Polynomial Functions and Complex Zeros", "lesson": "polynomial-complex-zeros" },
+        { "id": "1.6", "title": "Polynomial Functions and End Behavior", "lesson": "polynomial-end-behavior" },
+        { "id": "1.7", "title": "Rational Functions and End Behavior", "lesson": "rational-end-behavior" },
+        { "id": "1.8", "title": "Rational Functions and Zeros", "lesson": "rational-zeros" },
+        { "id": "1.9", "title": "Rational Functions and Vertical Asymptotes", "lesson": "rational-vertical-asymptotes" },
+        { "id": "1.10", "title": "Rational Functions and Holes", "lesson": "rational-holes" },
+        { "id": "1.11", "title": "Equivalent Representations of Polynomial and Rational Expressions", "lesson": "equivalent-rational-expressions" },
+        { "id": "1.12", "title": "Transformations of Functions", "lesson": "function-transformations" },
+        { "id": "1.13", "title": "Function Model Selection and Assumption Articulation", "lesson": "function-model-selection" },
+        { "id": "1.14", "title": "Function Model Construction and Application", "lesson": "function-model-construction" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Exponential and Logarithmic Functions",
+      "topics": [
+        { "id": "2.1", "title": "Change in Arithmetic and Geometric Sequences", "lesson": "arithmetic-geometric-sequences" },
+        { "id": "2.2", "title": "Change in Linear and Exponential Functions", "lesson": "linear-exponential-change" },
+        { "id": "2.3", "title": "Exponential Functions", "lesson": "exponential-functions" },
+        { "id": "2.4", "title": "Exponential Function Manipulation", "lesson": "exponential-manipulation" },
+        { "id": "2.5", "title": "Exponential Function Context and Data Modeling", "lesson": "exponential-modeling" },
+        { "id": "2.6", "title": "Competing Function Model Validation", "lesson": "model-validation" },
+        { "id": "2.7", "title": "Composition of Functions", "lesson": "function-composition" },
+        { "id": "2.8", "title": "Inverse Functions", "lesson": "inverse-functions" },
+        { "id": "2.9", "title": "Logarithmic Expressions", "lesson": "logarithmic-expressions" },
+        { "id": "2.10", "title": "Inverses of Exponential Functions", "lesson": "inverses-exponential" },
+        { "id": "2.11", "title": "Logarithmic Functions", "lesson": "logarithmic-functions" },
+        { "id": "2.12", "title": "Logarithmic Function Manipulation", "lesson": "logarithm-manipulation" },
+        { "id": "2.13", "title": "Exponential and Logarithmic Equations and Inequalities", "lesson": "exponential-log-equations" },
+        { "id": "2.14", "title": "Logarithmic Function Context and Data Modeling", "lesson": "log-modeling" },
+        { "id": "2.15", "title": "Semi-log Plots", "lesson": "semi-log-plots" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Trigonometric and Polar Functions",
+      "topics": [
+        { "id": "3.1", "title": "Periodic Phenomena", "lesson": "periodic-phenomena" },
+        { "id": "3.2", "title": "Sine, Cosine, and Tangent", "lesson": "sine-cosine-tangent" },
+        { "id": "3.3", "title": "Sine and Cosine Function Values", "lesson": "sine-cosine-values" },
+        { "id": "3.4", "title": "Sine and Cosine Function Graphs", "lesson": "sine-cosine-graphs" },
+        { "id": "3.5", "title": "Sinusoidal Functions", "lesson": "sinusoidal-functions" },
+        { "id": "3.6", "title": "Sinusoidal Function Transformations", "lesson": "sinusoidal-transformations" },
+        { "id": "3.7", "title": "Sinusoidal Function Context and Data Modeling", "lesson": "sinusoidal-modeling" },
+        { "id": "3.8", "title": "The Tangent Function", "lesson": "tangent-function" },
+        { "id": "3.9", "title": "Inverse Trigonometric Functions", "lesson": "inverse-trig" },
+        { "id": "3.10", "title": "Trigonometric Equations and Inequalities", "lesson": "trig-equations-inequalities" },
+        { "id": "3.11", "title": "The Secant, Cosecant, and Cotangent Functions", "lesson": "reciprocal-trig" },
+        { "id": "3.12", "title": "Equivalent Representations of Trigonometric Functions", "lesson": "equivalent-trig-expressions" },
+        { "id": "3.13", "title": "Trigonometry and Polar Coordinates", "lesson": "polar-coordinates" },
+        { "id": "3.14", "title": "Polar Function Graphs", "lesson": "polar-graphs" },
+        { "id": "3.15", "title": "Rates of Change in Polar Functions", "lesson": "polar-rates-of-change" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "AP Precalculus Course and Exam Description (College Board, linked not reproduced)", "url": "https://apcentral.collegeboard.org/courses/ap-precalculus", "type": "official CED" },
+    { "label": "OpenStax — Precalculus 2e", "url": "https://openstax.org/details/books/precalculus-2e", "type": "free textbook (CC BY)" },
+    { "label": "Desmos — graphing calculator", "url": "https://www.desmos.com/calculator", "type": "tool" },
+    { "label": "Khan Academy — AP Precalculus", "url": "https://www.khanacademy.org/math/ap-precalculus", "type": "lessons + practice" }
+  ]
+}

@@ -1,0 +1,88 @@
+---
+title: "Function Model Construction and Application"
+course: ap-precalculus
+unit: "1"
+topics: ["1.14"]
+objectives:
+  - "Construct a model from a context, table, or set of constraints."
+  - "Interpret each parameter in the units of the problem."
+  - "Use a model to answer a question and evaluate the answer's reasonableness."
+prerequisites:
+  - "Function Model Selection and Assumption Articulation (1.13)"
+essentialQuestion: "How do you turn a real question into a function you can actually use?"
+difficulty: advanced
+order: 14
+masteryCheck: "I can build a model with stated variables and units, solve a question with it, and flag any answer that falls outside the model's credible domain."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §4.8 Fitting Exponential Models to Data (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+A model is a function plus a story about what its symbols mean. Constructing one has a fixed shape:
+
+1. **Define variables** with units and a domain.
+2. **Translate constraints** into equations or inequalities.
+3. **Choose the family** from the structure of the situation.
+4. **Solve for parameters** using given data or conditions.
+5. **Answer the question**, then **check** whether the answer is inside the credible domain.
+
+The last step is what separates modeling from symbol pushing. A model that predicts a negative population or a temperature below absolute zero has told you it no longer applies.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A rectangular pen is built against a barn using 40 metres of fencing for the other three sides. Write the area as a function of the pen's width and find the maximum area.
+
+<Solution>
+
+Let $w$ be the width perpendicular to the barn and $l$ the side parallel to it. The fencing constraint is $2w + l = 40$, so $l = 40-2w$ with $0 \lt w \lt 20$. Area:
+
+$$A(w) = w(40-2w) = -2w^2 + 40w = -2(w-10)^2 + 200.$$
+
+The vertex form shows a maximum of 200 m² at $w=10$, giving $l=20$. Both dimensions are inside the domain, and the answer is a plausible physical rectangle, so the model's conclusion stands.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A tank drains so that its volume after $t$ minutes is $V(t) = 120 - 8t$ litres. When is the tank empty, and what domain is meaningful?
+
+<Hint>Solve $V(t)=0$, then restrict to physical values.</Hint>
+
+<Answer>Empty at $t=15$ minutes. The meaningful domain is $0 \le t \le 15$; beyond that the linear model predicts negative volume, which is impossible.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A model gives $P(50) = -300$ for a population. What should you report?
+
+<Hint>Consider the model's domain, not the arithmetic alone.</Hint>
+
+<Answer>That the model is invalid at $t=50$: a negative population is outside its credible domain, so the model should not be extrapolated that far.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="If the algebra produces a number, the model supports it.">
+Extrapolating outside the fitted or physical domain can produce impossible values. Reasonableness is part of the answer.
+</Misconception>
+
+<Misconception claim="Units can be added at the end.">
+Parameter meanings depend on units from the start. Mixing hours and minutes silently changes every coefficient and every prediction.
+</Misconception>
+
+## Mastery check
+
+Build a model from a short context and a constraint, state its domain, use it to answer one question, and identify one input where you would refuse to trust it.

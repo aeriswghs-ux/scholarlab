@@ -1,0 +1,92 @@
+---
+title: "Trigonometry and Polar Coordinates"
+course: ap-precalculus
+unit: "3"
+topics: ["3.13"]
+objectives:
+  - "Plot points given in polar form and convert between polar and rectangular coordinates."
+  - "Explain why a polar point has infinitely many representations."
+  - "Convert simple equations between coordinate systems."
+prerequisites:
+  - "Equivalent Representations of Trigonometric Functions (3.12)"
+essentialQuestion: "What changes when a location is described by distance and angle instead of horizontal and vertical offsets?"
+difficulty: core
+order: 42
+masteryCheck: "I can convert points and simple equations both ways, and give two different polar descriptions of the same point."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §8.3 Polar Coordinates (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+A polar point is written $(r, \theta)$: start at the origin, turn through angle $\theta$, then move $r$ units along that ray.
+
+<Def term="Polar–rectangular conversion">
+  $$x = r\cos\theta, \qquad y = r\sin\theta, \qquad r^2 = x^2+y^2, \qquad \tan\theta = \frac{y}{x}.$$
+</Def>
+
+Use the first pair for polar to rectangular; use the second pair for the reverse, choosing the quadrant by checking the signs of $x$ and $y$ rather than trusting the inverse tangent alone.
+
+## Infinitely many names
+
+Because angles repeat and a negative radius points backward:
+
+$$(r, \theta) = (r, \theta + 2\pi k) = (-r, \theta + \pi + 2\pi k).$$
+
+The standard convention takes $r \ge 0$ and $\theta$ in $[0, 2\pi)$ or $(-\pi, \pi]$, but the alternatives are not wrong — they describe the same location. This non-uniqueness is a defining feature of polar coordinates, not a defect.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Convert $\left(4, \frac{5\pi}{6}\right)$ to rectangular coordinates, then convert $(-3, 4)$ to polar form.
+
+<Solution>
+
+$x = 4\cos\frac{5\pi}{6} = 4\left(-\frac{\sqrt3}{2}\right) = -2\sqrt3$ and $y = 4\sin\frac{5\pi}{6} = 2$. So the point is $(-2\sqrt3, 2)$, in quadrant II as expected.
+
+For $(-3,4)$: $r = \sqrt{9+16} = 5$. The reference angle satisfies $\tan\alpha = \frac{4}{3}$, so $\alpha \approx 53.13^\circ$; quadrant II gives $\theta \approx 180^\circ - 53.13^\circ = 126.87^\circ$, or about $2.214$ radians. Thus $(5, 2.214)$, and equivalently $(-5, 2.214+\pi)$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Convert $\left(2, \frac{\pi}{3}\right)$ to rectangular coordinates.
+
+<Hint>Use the standard cosine and sine values.</Hint>
+
+<Answer>$(1, \sqrt3)$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Give a second polar representation of $\left(3, \frac{\pi}{4}\right)$ using a negative radius.
+
+<Hint>Add π to the angle and negate the radius.</Hint>
+
+<Answer>$\left(-3, \frac{5\pi}{4}\right)$ describes the same point.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Each polar point has a unique representation.">
+Infinitely many pairs describe the same location, through angle periodicity and negative radii. Converting back requires choosing a convention.
+</Misconception>
+
+<Misconception claim="θ = arctan(y/x) always gives the polar angle.">
+Inverse tangent returns values in $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$. Points in quadrants II and III need a half-turn correction.
+</Misconception>
+
+## Mastery check
+
+Convert two points in each direction, including one in quadrant III, and give two polar names for the same location.

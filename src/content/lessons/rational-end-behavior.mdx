@@ -1,0 +1,94 @@
+---
+title: "Rational Functions and End Behavior"
+course: ap-precalculus
+unit: "1"
+topics: ["1.7"]
+objectives:
+  - "Compare numerator and denominator degrees to predict end behavior."
+  - "Find horizontal asymptotes, including the zero-asymptote case."
+  - "Explain the difference between a graph touching and approaching an asymptote."
+prerequisites:
+  - "Polynomial Functions and End Behavior (1.6)"
+essentialQuestion: "Where does a quotient of polynomials settle when the input grows without bound?"
+difficulty: core
+order: 7
+masteryCheck: "I can classify a rational function's end behavior from degrees alone and state the horizontal asymptote with correct limit notation."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §3.7 Rational Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+A rational function is a quotient $r(x) = \dfrac{p(x)}{q(x)}$ with $q(x) \neq 0$. For large $|x|$, only the leading terms matter, so the end behavior is decided by a single comparison of degrees.
+
+<Def term="Horizontal asymptote">
+  The line $y=L$ is a horizontal asymptote if $r(x) \to L$ as $x \to +\infty$ or as $x \to -\infty$. It describes end behavior only; the graph may cross it elsewhere.
+</Def>
+
+## Three cases
+
+Let $\deg p = m$ and $\deg q = n$ with leading coefficients $a$ and $b$.
+
+1. **$m \lt n$:** the denominator wins, so $r(x) \to 0$; the asymptote is $y=0$.
+2. **$m = n$:** the leading terms cancel in ratio, so $r(x) \to a/b$; the asymptote is $y = a/b$.
+3. **$m \gt n$:** the quotient grows without bound (possibly toward different signs on each side) and there is no horizontal asymptote.
+
+Case 3 can still have a *slant* asymptote when $m = n+1$, found by polynomial division.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the end behavior of $r(x) = \dfrac{6x^2 - 5x + 1}{2x^2 + 8}$ and determine whether the graph can cross $y=3$.
+
+<Solution>
+
+Degrees match at 2, so divide leading coefficients: $6/2 = 3$. Thus $r(x) \to 3$ as $x \to \pm\infty$. To see whether the graph crosses $y=3$, solve
+
+$$\frac{6x^2-5x+1}{2x^2+8} = 3 \implies 6x^2-5x+1 = 6x^2+24 \implies -5x = 23,$$
+
+so the graph crosses the asymptote at $x = -23/5$. A horizontal asymptote is a statement about distant behavior, not a barrier.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Find the horizontal asymptote of $r(x) = \dfrac{4x^3+1}{x^2-9}$.
+
+<Hint>Compare degrees before dividing anything.</Hint>
+
+<Answer>None. The numerator's degree exceeds the denominator's, so the function grows without bound; polynomial division gives a slant asymptote $y = 4x$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A rational function has horizontal asymptote $y=0$ and passes through $(0, 5)$. Is that possible?
+
+<Hint>End behavior constrains only large inputs.</Hint>
+
+<Answer>Yes. For example $\frac{5}{x^2+1}$ equals 5 at $x=0$ and tends to 0 at both ends.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A graph never crosses its horizontal asymptote.">
+It can cross any number of times. The asymptote constrains only the limit as $|x|$ grows, not values at finite inputs.
+</Misconception>
+
+<Misconception claim="A larger-degree numerator means no asymptote of any kind.">
+There is no horizontal asymptote, but a slant asymptote often exists when the degree differs by exactly one, and the graph still follows that line at a distance.
+</Misconception>
+
+## Mastery check
+
+For a rational function given as a quotient, name the end behavior in both directions, find the horizontal or slant asymptote, and give one input where the graph crosses it if one exists.

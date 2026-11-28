@@ -1,0 +1,95 @@
+---
+title: "Inverses of Exponential Functions"
+course: ap-precalculus
+unit: "2"
+topics: ["2.10"]
+objectives:
+  - "Show that $\\log_b$ and $b^x$ are inverse functions."
+  - "Relate the graphs of exponential and logarithmic functions by reflection."
+  - "Use inverse relationships to solve simple equations."
+prerequisites:
+  - "Logarithmic Expressions (2.9)"
+essentialQuestion: "What does an exponential function look like when you reverse its input and output?"
+difficulty: core
+order: 24
+masteryCheck: "I can justify the inverse relationship symbolically and graphically, including the asymptote that becomes an intercept and vice versa."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §4.3 Logarithmic Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+Exponential growth is one-to-one, so it has an inverse. That inverse is the logarithm with the same base.
+
+$$\log_b\left(b^x\right) = x \ \text{for all real } x, \qquad b^{\log_b x} = x \ \text{for } x \gt 0.$$
+
+The domain asymmetry is the whole story: the exponential accepts every real input and produces only positive outputs, so its inverse accepts only positive inputs and produces every real output.
+
+## Graph correspondence
+
+Because the graphs are reflections across $y=x$:
+
+| Exponential $b^x$ | Logarithm $\log_b x$ |
+| --- | --- |
+| horizontal asymptote $y=0$ | vertical asymptote $x=0$ |
+| $y$-intercept $(0,1)$ | $x$-intercept $(1,0)$ |
+| passes through $(1,b)$ | passes through $(b,1)$ |
+| increases for $b \gt 1$ | increases for $b \gt 1$ |
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Solve $5^{2x-1} = 40$ exactly, then approximate.
+
+<Solution>
+
+Apply $\log_5$ to both sides — the inverse undoes the exponential:
+
+$$2x-1 = \log_5 40 \implies x = \frac{1+\log_5 40}{2}.$$
+
+Using change of base, $\log_5 40 = \frac{\ln 40}{\ln 5} \approx 2.292$, so $x \approx 1.646$. Checking in the original: $5^{2(1.646)-1} = 5^{2.292} \approx 40$, as required.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Solve $2^{x} = 7$ using logarithms.
+
+<Hint>Take $\log_2$ of both sides.</Hint>
+
+<Answer>$x = \log_2 7 = \frac{\ln 7}{\ln 2} \approx 2.807$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+The graph of $y=3^x$ has asymptote $y=0$ and passes through $(0,1)$. What does the inverse graph have?
+
+<Hint>Swap coordinates and axes.</Hint>
+
+<Answer>Vertical asymptote $x=0$, $x$-intercept $(1,0)$, and it passes through $(3,1)$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Logarithms and exponentials cancel in either order without restriction.">
+$b^{\log_b x}=x$ requires $x \gt 0$. Without that condition the expression is undefined, which matters when checking solutions.
+</Misconception>
+
+<Misconception claim="The inverse of $b^x$ is $x^b$.">
+The inverse exchanges the roles of base and exponent position: it is $\log_b x$, not a power function.
+</Misconception>
+
+## Mastery check
+
+Given an exponential function, write its inverse, sketch both on the same axes, and mark the asymptotic and intercept correspondence.

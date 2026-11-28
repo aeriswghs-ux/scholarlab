@@ -1,0 +1,92 @@
+---
+title: "Rates of Change"
+course: ap-precalculus
+unit: "1"
+topics: ["1.2"]
+objectives:
+  - "Compute an average rate of change from a table, graph, or formula."
+  - "Interpret the sign and magnitude of a rate of change in context."
+  - "Express a rate of change with correct units."
+prerequisites:
+  - "Change in Tandem (1.1)"
+essentialQuestion: "How much does one quantity change per unit change in another?"
+difficulty: introductory
+order: 2
+masteryCheck: "I can compute an average rate of change over any interval and explain, with units, what the number means for the situation."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §1.3 Rates of Change and Behavior of Graphs (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+An average rate of change answers one question: *per unit of input, how much did the output move?* It is a quotient of two differences.
+
+<Def term="Average rate of change">
+  For a function $f$ on the interval from $x=a$ to $x=b$,
+  $$\text{average rate of change} = \frac{f(b)-f(a)}{b-a}.$$
+  The units are output units per input unit.
+</Def>
+
+Geometrically this is the slope of the **secant line** through the two graph points $(a, f(a))$ and $(b, f(b))$. It is one number summarizing a whole interval, so it can hide a great deal of behavior inside that interval.
+
+## Reading the sign
+
+- Positive: the output is higher at the end than at the start.
+- Negative: lower at the end.
+- Zero: equal endpoints — which does **not** mean the function was constant.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A hiker's elevation $E$ in metres is recorded at hours $t=1$ and $t=4$: $E(1)=1200$ and $E(4)=1650$. Find and interpret the average rate of change, then explain why it cannot be used to predict the elevation at $t=2$.
+
+<Solution>
+
+$$\frac{E(4)-E(1)}{4-1}=\frac{1650-1200}{3}=150 \text{ m per hour}.$$
+
+On average, the hiker gained 150 metres of elevation per hour between hour 1 and hour 4. The value at $t=2$ is unknown: the hiker might have climbed steadily, rested and then sprinted, or descended into a valley and climbed out. An average over an interval is not a value at a point.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A town's population is 12,400 in 2015 and 13,900 in 2020. Find the average rate of change and give units.
+
+<Hint>Subtract outputs, then subtract inputs in the same order.</Hint>
+
+<Answer>$\frac{13900-12400}{2020-2015} = 300$ people per year.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A function has average rate of change $0$ on $2 \lt x \lt 8$, and $f(2)=f(8)=5$. Must $f(x)=5$ throughout?
+
+<Hint>A zero average only compares the endpoints.</Hint>
+
+<Answer>No. The graph could leave 5 and return, for example rising to 9 at $x=5$. A zero average rate of change means only that the endpoint values agree.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Average rate of change over an interval is the rate at every instant inside it.">
+It is a single summary computed from two points. Behavior inside the interval can be wildly different, which is why the next lessons study how the rate itself changes.
+</Misconception>
+
+<Misconception claim="A rate of change of 300 people per year means 300 people were added every year.">
+It is an average. Actual yearly changes may be 100, 700, and 100 and still average 300.
+</Misconception>
+
+## Mastery check
+
+Given a table of values with uneven time spacing, compute one average rate of change, state its units, and describe one conclusion the number supports and one it does not.

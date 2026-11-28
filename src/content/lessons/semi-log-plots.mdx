@@ -1,0 +1,91 @@
+---
+title: "Semi-log Plots"
+course: ap-precalculus
+unit: "2"
+topics: ["2.15"]
+objectives:
+  - "Explain why an exponential relationship becomes linear on a semi-log plot."
+  - "Estimate a growth factor from the slope of a semi-log line."
+  - "Decide whether data are better described as exponential or power-law."
+prerequisites:
+  - "Logarithmic Function Context and Data Modeling (2.14)"
+essentialQuestion: "How can plotting a logarithm turn a curve into a straight line you can measure?"
+difficulty: advanced
+order: 29
+masteryCheck: "I can take logs of exponential data, fit a line, recover the original exponential parameters, and say what the slope means."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §4.8 Fitting Exponential Models to Data (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+If $y = ab^x$, take a logarithm of both sides:
+
+$$\log_{10} y = \log_{10} a + x\log_{10} b.$$
+
+The right side is a linear function of $x$. So plotting $\log y$ against $x$ — a **semi-log plot**, since only the vertical axis is logarithmic — produces a straight line with:
+
+- intercept $\log_{10} a$, giving $a = 10^{\text{intercept}}$;
+- slope $\log_{10} b$, giving $b = 10^{\text{slope}}$.
+
+This is why straightness on a semi-log plot is the standard test for exponential behavior. Curvature there means the growth factor is not constant.
+
+## Reading the slope
+
+A slope of $0.301$ corresponds to $b = 10^{0.301} \approx 2$, doubling per unit. A slope of $-0.046$ corresponds to $b \approx 0.90$, a 10% decay per unit. The *sign* tells growth or decay; the magnitude gives the factor per step.
+
+Power functions $y = ax^p$ linearize on a **log-log** plot instead, with slope $p$. Confusing the two is the classic misinterpretation.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** On a semi-log plot, data form a line through $(0, 1.3)$ and $(5, 2.8)$. Find the exponential model.
+
+<Solution>
+
+The slope is $\frac{2.8-1.3}{5} = 0.30$, so $b = 10^{0.30} \approx 2.00$. The intercept $1.3$ gives $a = 10^{1.3} \approx 20$. The model is $y \approx 20(2)^x$, doubling every unit. Since $\log_{10} 2 \approx 0.301$, a slope near 0.30 is the signature of doubling — a useful mental landmark.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Semi-log data show a slope of $-0.1$. What is the per-unit factor?
+
+<Hint>Convert slope to a factor with base 10.</Hint>
+
+<Answer>$b = 10^{-0.1} \approx 0.794$, a decay of about 20.6% per unit.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Data are straight on a log-log plot but curved on a semi-log plot. What family fits?
+
+<Hint>Log-log straightness signals a power law.</Hint>
+
+<Answer>A power function $y = ax^p$, with the slope of the log-log line equal to the exponent $p$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Any straight line on a semi-log plot means the data are linear.">
+Straightness after a log transformation means the *original* data are exponential. The plot is a diagnostic, not the model.
+</Misconception>
+
+<Misconception claim="The slope of a semi-log line is the growth rate in percent.">
+The slope is $\log b$, not a percent. Convert with $b = 10^{\text{slope}}$, then subtract 1 for the decimal growth rate.
+</Misconception>
+
+## Mastery check
+
+Given semi-log data, estimate $a$ and $b$, write the model, and explain in one sentence what a slope of 0.301 would mean.

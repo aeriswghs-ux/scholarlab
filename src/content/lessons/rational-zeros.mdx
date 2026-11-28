@@ -1,0 +1,89 @@
+---
+title: "Rational Functions and Zeros"
+course: ap-precalculus
+unit: "1"
+topics: ["1.8"]
+objectives:
+  - "Find the zeros of a rational function from its numerator."
+  - "Build a sign chart that accounts for both numerator and denominator zeros."
+  - "Distinguish a zero from an excluded input."
+prerequisites:
+  - "Rational Functions and End Behavior (1.7)"
+essentialQuestion: "Where can a quotient equal zero, and where can it never be evaluated?"
+difficulty: core
+order: 8
+masteryCheck: "I can find every zero, exclude every domain restriction, and produce a correct sign chart for a factored rational function."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §3.7 Rational Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+A fraction equals zero exactly when its numerator is zero *and* its denominator is not. That single sentence separates two different sets of inputs:
+
+- **Zeros:** numerator zero, denominator nonzero — the graph touches or crosses the axis.
+- **Domain restrictions:** denominator zero — the function is undefined, regardless of the numerator.
+
+<Def term="Rational zero">
+  $r(x) = p(x)/q(x)$ has a zero at $x=c$ only if $p(c)=0$ and $q(c) \neq 0$.
+</Def>
+
+## Sign charts
+
+Factor everything, list every input where a factor is zero (numerator or denominator), and mark those points on a number line. Each factor changes sign at its own zero. Track the sign of numerator and denominator separately, then divide.
+
+The result gives the sign of $r$ on each interval, which is the most efficient way to sketch without technology. Where the denominator's sign changes but the numerator's does not, expect asymptotic behavior rather than a crossing.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the zeros and domain of $r(x) = \dfrac{(x-1)(x+4)}{(x-3)(x+4)}$ and describe the sign on each interval.
+
+<Solution>
+
+The numerator is zero at $x=1$ and $x=-4$; the denominator is zero at $x=3$ and $x=-4$. At $x=-4$ the common factor cancels — that input is a *hole*, not a zero. At $x=3$ the function is undefined with a vertical asymptote. So the only zero is $x=1$, and the domain is all reals except $-4$ and $3$. Sign chart on the simplified $r(x)=\frac{x-1}{x-3}$: positive for $x \lt 1$, negative for $1 \lt x \lt 3$, positive for $x \gt 3$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Find the zeros of $r(x)=\dfrac{x^2-9}{x^2-4}$.
+
+<Hint>Factor both; check which numerator zeros are allowed.</Hint>
+
+<Answer>$x=3$ and $x=-3$. The denominator is zero at $x=\pm 2$, which are excluded from the domain but are not zeros.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A rational function has a numerator zero at $x=5$ and a denominator zero there too. Does the graph cross the axis at $x=5$?
+
+<Hint>Cancel first, then decide.</Hint>
+
+<Answer>Not necessarily. After canceling, the remaining expression decides: it may leave a hole on the axis or a hole above/below it, never a simple crossing at a point where the function is undefined.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Every numerator zero is a zero of the rational function.">
+Only numerator zeros that are not also denominator zeros qualify. Shared factors create holes and must be removed before reading the graph.
+</Misconception>
+
+<Misconception claim="A negative value between two zeros is impossible.">
+The sign depends on the number of negative factors in each interval. Odd numbers of negative factors give negative outputs even between two positive zeros.
+</Misconception>
+
+## Mastery check
+
+For a factored rational function, list zeros, domain restrictions, and the sign on each interval, then sketch a graph consistent with that chart and the end behavior.

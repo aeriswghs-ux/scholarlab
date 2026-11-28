@@ -1,0 +1,85 @@
+---
+title: "Transformations of Functions"
+course: ap-precalculus
+unit: "1"
+topics: ["1.12"]
+objectives:
+  - "Apply vertical and horizontal shifts, stretches, and reflections to a parent function."
+  - "Determine the order in which transformations act."
+  - "Write an equation from a described or graphed transformation."
+prerequisites:
+  - "Equivalent Representations of Polynomial and Rational Expressions (1.11)"
+essentialQuestion: "How does changing a formula move or reshape its graph?"
+difficulty: core
+order: 12
+masteryCheck: "I can translate a graph description into an equation and apply transformations in an order that reproduces the graph exactly."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §1.5 Transformation of Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+Every transformation is a change to the input or to the output:
+
+- **Outside** the function: $a f(x) + k$ — vertical stretch by $|a|$, reflection across the $x$-axis if $a \lt 0$, vertical shift by $k$.
+- **Inside** the function: $f(b(x-h))$ — horizontal stretch by $1/|b|$ (a compression when $|b| \gt 1$), reflection across the $y$-axis if $b \lt 0$, horizontal shift by $h$.
+
+Inside changes feel backwards because they act on the *input*. To find where a feature lands, ask: what input makes the inside equal the parent's key input?
+
+## Order matters
+
+For $y = a f(b(x-h)) + k$, evaluate inside-out: shift/scale horizontally first, then apply outside scaling, then the vertical shift. A single formula can also be read as "stretch, then shift" outside and "shift, then stretch" inside; mixing the two produces different graphs.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** The point $(4, 9)$ lies on $y=f(x)$. Where does it move under $y = -2f\left(\tfrac{1}{2}(x+3)\right) + 1$?
+
+<Solution>
+
+Set the inside equal to 4: $\tfrac{1}{2}(x+3) = 4$ gives $x = 5$. So the new $x$-coordinate is 5. The new $y$-coordinate is $-2(9) + 1 = -17$. The image point is $(5, -17)$. Check the directions: a horizontal shift left by 3 and a horizontal stretch by 2 combine to move the point right by 5; a reflection, vertical stretch by 2, and upward shift then place the height at $-17$.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Describe the transformations in $y = 3f(x-2) - 4$.
+
+<Hint>Classify each change as inside or outside.</Hint>
+
+<Answer>Shift right 2, vertical stretch by 3, shift down 4.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+$f$ has a zero at $x=1$. Where does $g(x) = f(2x+6)$ have a zero?
+
+<Hint>Solve $2x+6=1$.</Hint>
+
+<Answer>$x = -2.5$. The horizontal compression by 2 and shift left by 3 place the zero there.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="f(x+3) shifts the graph right by 3.">
+Inside changes run opposite to intuition: $f(x+3)$ shifts left, because the input must be 3 smaller to reach the same place.
+</Misconception>
+
+<Misconception claim="Horizontal stretch by 2 means multiply x-coordinates by 2 in the formula.">
+The formula multiplies the input by $1/2$; coordinates double. The factor inside and the factor applied to coordinates are reciprocals.
+</Misconception>
+
+## Mastery check
+
+Given a parent function and a list of transformations, write the equation, then verify by tracking two key points to their images.

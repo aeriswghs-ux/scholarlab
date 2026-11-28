@@ -1,0 +1,99 @@
+---
+title: "Inverse Functions"
+course: ap-precalculus
+unit: "2"
+topics: ["2.8"]
+objectives:
+  - "Determine whether a function is one-to-one and therefore invertible."
+  - "Find an inverse algebraically and verify it by composition."
+  - "Relate the graph of a function to its inverse by reflection."
+prerequisites:
+  - "Composition of Functions (2.7)"
+essentialQuestion: "When can a process be undone, and what does undoing look like?"
+difficulty: core
+order: 22
+masteryCheck: "I can test invertibility, derive an inverse, verify both compositions equal x, and explain the reflection across y = x."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §1.7 Inverse Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+An inverse function reverses the input-output pairing. It exists as a function only when each output came from exactly one input.
+
+<Def term="One-to-one">
+  $f$ is one-to-one if $f(a)=f(b)$ implies $a=b$. Equivalently, every horizontal line meets the graph at most once.
+</Def>
+
+When $f$ is one-to-one, $f^{-1}$ satisfies
+
+$$f^{-1}(f(x)) = x \quad \text{and} \quad f(f^{-1}(x)) = x$$
+
+on the appropriate domains. The domain of $f^{-1}$ is the range of $f$, and vice versa. On a graph, $f^{-1}$ is the reflection of $f$ across the line $y=x$, so a point $(a,b)$ on $f$ becomes $(b,a)$ on $f^{-1}$.
+
+## Finding an inverse
+
+1. Write $y=f(x)$.
+2. Swap $x$ and $y$.
+3. Solve for $y$.
+4. Restrict the domain if needed to keep the result a function.
+
+A function that is not one-to-one everywhere, such as $x^2$, can still be inverted on a restricted domain — for example $x \ge 0$ gives $\sqrt{x}$.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Find the inverse of $f(x)=\dfrac{3x-1}{2}$ and verify one composition.
+
+<Solution>
+
+Swap: $x = \dfrac{3y-1}{2}$. Then $2x = 3y-1$, so $3y = 2x+1$ and $f^{-1}(x) = \dfrac{2x+1}{3}$. Verify:
+
+$$f\left(f^{-1}(x)\right) = \frac{3\left(\frac{2x+1}{3}\right)-1}{2} = \frac{(2x+1)-1}{2} = x.$$
+
+The graph of $f^{-1}$ is the reflection of the line $y=\frac{3x-1}{2}$ across $y=x$; both are lines, and their slopes are reciprocals.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Does $f(x)=x^2-4$ have an inverse function on all real numbers? Explain.
+
+<Hint>Check the horizontal line test.</Hint>
+
+<Answer>No. It is not one-to-one: $f(2)=f(-2)=0$. Restricting to $x \ge 0$ makes it invertible with inverse $f^{-1}(x)=\sqrt{x+4}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+$f$ has domain $[1, 5]$ and range $[3, 9]$. What are the domain and range of $f^{-1}$?
+
+<Hint>Swap them.</Hint>
+
+<Answer>Domain $[3,9]$, range $[1,5]$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="$f^{-1}$ means $1/f$.">
+The superscript $-1$ denotes the inverse function, not a reciprocal. $\frac{1}{f(x)}$ is a different function entirely.
+</Misconception>
+
+<Misconception claim="Every function has an inverse function.">
+Every relation has an inverse relation, but it is a function only when the original is one-to-one (or suitably restricted).
+</Misconception>
+
+## Mastery check
+
+Given a formula, decide whether it is invertible on its stated domain, find the inverse, and verify with both compositions.

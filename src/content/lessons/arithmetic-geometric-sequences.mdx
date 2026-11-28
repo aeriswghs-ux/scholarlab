@@ -1,0 +1,90 @@
+---
+title: "Change in Arithmetic and Geometric Sequences"
+course: ap-precalculus
+unit: "2"
+topics: ["2.1"]
+objectives:
+  - "Identify a sequence as arithmetic or geometric from consecutive terms."
+  - "Write explicit and recursive rules for each type."
+  - "Relate the common difference or ratio to the sequence's graph."
+prerequisites:
+  - "Function Model Construction and Application (1.14)"
+essentialQuestion: "What two kinds of regular change can a discrete list of numbers have?"
+difficulty: introductory
+order: 15
+masteryCheck: "I can classify a sequence, write both an explicit and a recursive rule, and explain how its growth appears on a graph of term number versus value."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §11.1 Sequences and Their Notations (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+A sequence is a function whose domain is the counting numbers. There are exactly two ways for consecutive terms to change regularly:
+
+<Def term="Arithmetic sequence">
+  Consecutive terms differ by a constant $d$: $a_n = a_1 + (n-1)d$, equivalently $a_n = a_{n-1} + d$. The graph is a set of collinear points.
+</Def>
+
+<Def term="Geometric sequence">
+  Consecutive terms have a constant ratio $r$: $a_n = a_1 r^{n-1}$, equivalently $a_n = r\,a_{n-1}$. The graph curves exponentially when $r \neq 1$.
+</Def>
+
+Arithmetic sequences change by *adding*; geometric sequences change by *multiplying*. That distinction is the difference between a linear function and an exponential one restricted to whole-number inputs.
+
+## Locating a term without listing
+
+Because the explicit rule is a function of $n$, any term can be computed directly. For arithmetic sequences, $a_n = a_k + (n-k)d$ for any known term $k$; for geometric, $a_n = a_k r^{n-k}$.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A sequence begins $7, 21, 63, 189$. Classify it, write both rules, and find $a_{10}$.
+
+<Solution>
+
+Differences are $14, 42, 126$ — not constant. Ratios are $3, 3, 3$, so the sequence is geometric with $r=3$ and $a_1 = 7$. Explicit rule: $a_n = 7 \cdot 3^{n-1}$. Recursive: $a_1 = 7$, $a_n = 3a_{n-1}$. Then $a_{10} = 7 \cdot 3^9 = 7 \cdot 19683 = 137{,}781$. The graph rises with increasing steepness because each step multiplies rather than adds.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Is $4, 11, 18, 25$ arithmetic, geometric, or neither? Give the rule.
+
+<Hint>Check differences first, then ratios.</Hint>
+
+<Answer>Arithmetic with $d=7$ and $a_1=4$, so $a_n = 7n-3$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A geometric sequence has $a_3 = 20$ and $a_6 = 160$. Find $r$ and $a_1$.
+
+<Hint>Use $a_6 = a_3 r^3$.</Hint>
+
+<Answer>$r^3 = 8$ so $r=2$; then $20 = a_1(2)^2$ gives $a_1 = 5$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A sequence with increasing differences must be geometric.">
+Increasing differences occur in many sequences, including quadratic ones. Only a constant *ratio* establishes geometric growth.
+</Misconception>
+
+<Misconception claim="a_n = a_1 + nd is the arithmetic rule.">
+Off by one: the first term already has no additions, so $a_n = a_1 + (n-1)d$. Use $n=1$ as a check on every rule you write.
+</Misconception>
+
+## Mastery check
+
+Given four consecutive terms, decide which family the sequence belongs to, write explicit and recursive rules, and verify each with the first and third terms.

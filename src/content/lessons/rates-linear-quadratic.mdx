@@ -1,0 +1,91 @@
+---
+title: "Rates of Change in Linear and Quadratic Functions"
+course: ap-precalculus
+unit: "1"
+topics: ["1.3"]
+objectives:
+  - "Identify linear functions by a constant rate of change."
+  - "Show that a quadratic function has a linear rate of change over equal intervals."
+  - "Use concavity to classify a quadratic's leading coefficient."
+prerequisites:
+  - "Rates of Change (1.2)"
+essentialQuestion: "How does the rate of change itself change for linear and quadratic functions?"
+difficulty: core
+order: 3
+masteryCheck: "I can move between a function's table, formula, and graph and justify whether it is linear or quadratic from differences alone."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §3.3 Rates of Change and Behavior of Graphs (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+Linear and quadratic functions are distinguished not by their shape but by how their rates of change behave.
+
+<Def term="Linear function">
+  $f(x)=mx+b$. Over any interval, the average rate of change equals $m$: the rate is constant. Equal input steps give equal output steps.
+</Def>
+
+<Def term="Quadratic function">
+  $f(x)=ax^2+bx+c$, with $a \neq 0$. Over equal input steps, the first differences of the outputs change linearly and the second differences are constant, equal to $2a h^2$ for step size $h$.
+</Def>
+
+For a quadratic, the average rate of change over $[x, x+h]$ is $2ax + ah + b$ — a linear function of the starting point $x$. So the rate of change of a quadratic is itself linear.
+
+## Concavity from the leading coefficient
+
+- $a \gt 0$: opens upward, concave up everywhere, rates increasing.
+- $a \lt 0$: opens downward, concave down everywhere, rates decreasing.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A table with step $h=1$ gives outputs $5, 11, 21, 35$. Identify the family and the formula.
+
+<Solution>
+
+First differences: $6, 10, 14$. Second differences: $4, 4$. Constant second differences mean a quadratic. Since $2ah^2 = 4$ with $h=1$, $a=2$. Use $f(0)=5$ so $c=5$, then $f(1)=2+b+5=11$ gives $b=4$. Therefore $f(x)=2x^2+4x+5$. Because $a \gt 0$, the graph is concave up and its rate of change increases by 4 units per unit step.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+A table with equal steps has first differences $3, 3, 3$. What family is it, and what is the average rate of change over the full interval?
+
+<Hint>Constant first differences are the signature of a line.</Hint>
+
+<Answer>Linear, with rate of change 3 output units per input unit.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A quadratic has constant second difference $-8$ with step $h=1$. What is $a$, and where does the function turn?
+
+<Hint>Use $2ah^2=-8$, then locate the vertex where the rate changes sign.</Hint>
+
+<Answer>$a=-4$, so the parabola opens downward and is concave down. The vertex is where the first differences change from positive to negative.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A curve that is not straight must be quadratic.">
+Rejecting linear leaves infinitely many families. Only constant *second* differences confirm a quadratic; exponential and higher-degree functions also curve.
+</Misconception>
+
+<Misconception claim="A quadratic's rate of change is constant because the second difference is constant.">
+The second difference is constant; the first difference — the rate of change over equal steps — changes by that constant amount each step.
+</Misconception>
+
+## Mastery check
+
+From a short table with equal input steps, compute first and second differences, name the family, and state whether the graph is concave up or down with a one-sentence justification.

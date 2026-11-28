@@ -1,0 +1,90 @@
+---
+title: "The Secant, Cosecant, and Cotangent Functions"
+course: ap-precalculus
+unit: "3"
+topics: ["3.11"]
+objectives:
+  - "Define secant, cosecant, and cotangent as reciprocals."
+  - "Graph each function and locate its asymptotes."
+  - "Use reciprocal identities to simplify expressions."
+prerequisites:
+  - "Trigonometric Equations and Inequalities (3.10)"
+essentialQuestion: "What happens to a trigonometric graph when you take the reciprocal?"
+difficulty: core
+order: 40
+masteryCheck: "I can graph each reciprocal function, list its asymptotes and range, and simplify an expression using reciprocal identities."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §6.2 Graphs of the Other Trigonometric Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+The three remaining functions are reciprocals:
+
+$$\sec\theta = \frac{1}{\cos\theta}, \qquad \csc\theta = \frac{1}{\sin\theta}, \qquad \cot\theta = \frac{\cos\theta}{\sin\theta} = \frac{1}{\tan\theta}.$$
+
+Reciprocals invert magnitudes. When $|\sin\theta|$ is small, $|\csc\theta|$ is large — so the zeros of the original become asymptotes of the reciprocal, and the extrema become minima of magnitude.
+
+<Def term="Ranges">
+  $|\sec\theta| \ge 1$ and $|\csc\theta| \ge 1$, so their ranges exclude $(-1,1)$. $\cot\theta$ has range all reals.
+</Def>
+
+## Graphs and asymptotes
+
+- $\sec$: asymptotes where $\cos\theta = 0$, at $\frac{\pi}{2}+k\pi$; period $2\pi$; local minima of magnitude 1 where $\cos\theta=\pm1$.
+- $\csc$: asymptotes where $\sin\theta = 0$, at $k\pi$; period $2\pi$; local minima of magnitude 1 where $\sin\theta = \pm1$.
+- $\cot$: asymptotes where $\sin\theta = 0$; period $\pi$; decreasing on each branch, unlike tangent.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Graph $y = 2\sec(x)$ on one period and evaluate $\csc\frac{7\pi}{6}$.
+
+<Solution>
+
+$\sec x$ has asymptotes at $x=\pm\frac{\pi}{2}$; multiplying by 2 stretches vertically, so the local extrema are at $(\pm\pi, \pm2)$ and $(0,2)$, with arches opening away from the $x$-axis. The period remains $2\pi$. For the cosecant, $\sin\frac{7\pi}{6} = -\frac12$, so $\csc\frac{7\pi}{6} = -2$. The value is outside $(-1,1)$, consistent with the range restriction.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Where does $y=\csc x$ have vertical asymptotes on $[0, 2\pi]$?
+
+<Hint>Reciprocal of sine: asymptotes at sine's zeros.</Hint>
+
+<Answer>$x = 0, \pi, 2\pi$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Simplify $\sec\theta\cos\theta$.
+
+<Hint>Use the definition of secant.</Hint>
+
+<Answer>$1$ wherever $\cos\theta \neq 0$; the expressions are reciprocal by definition.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Secant is the inverse of sine.">
+Secant is the reciprocal of cosine. The inverse of sine is arcsine — a completely different function.
+</Misconception>
+
+<Misconception claim="Reciprocal graphs share the same asymptotes as the original.">
+The reverse holds: zeros of the original become asymptotes, and asymptotes of the original become zeros.
+</Misconception>
+
+## Mastery check
+
+Sketch one period of secant and cosecant, mark asymptotes and extrema, and simplify a short expression using reciprocal identities.

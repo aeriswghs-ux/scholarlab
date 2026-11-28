@@ -1,0 +1,89 @@
+---
+title: "Function Model Selection and Assumption Articulation"
+course: ap-precalculus
+unit: "1"
+topics: ["1.13"]
+objectives:
+  - "Choose a function family from the shape and rate structure of data."
+  - "State the assumptions a chosen model makes about the context."
+  - "Use residuals to judge whether a model is appropriate."
+prerequisites:
+  - "Transformations of Functions (1.12)"
+essentialQuestion: "How do you decide which family of functions a real situation is asking for?"
+difficulty: advanced
+order: 13
+masteryCheck: "I can select a model family from a scatterplot and differences, justify the choice, and name at least two assumptions it makes."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §4.8 Fitting Exponential Models to Data (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+Model selection is a decision made from *behavior*, not from what looks impressive. Work through four questions:
+
+1. **Is the change additive or multiplicative?** Equal additions suggest linear; equal ratios suggest exponential.
+2. **Does the graph turn?** One turn suggests quadratic; several turns suggest higher-degree polynomial.
+3. **Does it level off or blow up?** Leveling suggests a rational, logistic, or logarithmic shape; blow-up suggests polynomial or exponential growth.
+4. **Does it repeat?** Repetition at a fixed spacing suggests a trigonometric model.
+
+<Def term="Residual">
+  For data point $(x_i, y_i)$ and model $f$, the residual is $y_i - f(x_i)$. A good model leaves residuals small and patternless; curvature in a residual plot signals the wrong family.
+</Def>
+
+## Articulating assumptions
+
+Every model silently claims something. A linear model assumes a constant rate forever. An exponential model assumes a constant percent change and no ceiling. A quadratic assumes a single turning point. Stating these out loud — and the domain over which they hold — is part of the answer, not a disclaimer.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A population is 500, then 650, then 845, then 1099 at equal time steps. Select a family, estimate parameters, and state one limitation.
+
+<Solution>
+
+Ratios are $650/500 = 1.3$, $845/650 = 1.3$, $1099/845 = 1.3$, so the change is multiplicative with factor 1.3 per step. An exponential model $P(t) = 500(1.3)^t$ fits exactly. The model assumes a constant 30% growth rate indefinitely and no resource limit, so it must fail eventually; it is credible only over the observed window and a short extrapolation.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Data rise quickly and then flatten toward a ceiling. Which two families are plausible, and what extra information would separate them?
+
+<Hint>Both can saturate; look at symmetry and long-run behavior.</Hint>
+
+<Answer>Logistic and rational (or square-root) models. Additional data past the bend, or a residual comparison, can distinguish them.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A residual plot for a linear fit curves upward steadily. What does that suggest?
+
+<Hint>The model systematically under-predicts at the high end.</Hint>
+
+<Answer>The relationship is not linear; a model with increasing rate — exponential or quadratic — is likely more appropriate.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The model with the highest R-squared is always the best choice.">
+Fit quality is necessary but not sufficient. A flexible model can fit noise while violating the context, and extrapolation can be absurd.
+</Misconception>
+
+<Misconception claim="A good fit proves the model's assumptions are true.">
+A fit only shows the model reproduces the observed window. Assumptions about mechanism and future behavior remain unverified.
+</Misconception>
+
+## Mastery check
+
+For a described data set, name the chosen family, justify it from differences or ratios, state two assumptions, and give a domain where the model should not be trusted.

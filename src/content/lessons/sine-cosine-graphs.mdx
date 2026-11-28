@@ -1,0 +1,94 @@
+---
+title: "Sine and Cosine Function Graphs"
+course: ap-precalculus
+unit: "3"
+topics: ["3.4"]
+objectives:
+  - "Sketch $y=\\sin x$ and $y=\\cos x$ with key points and asymptotes."
+  - "Explain the phase relationship between sine and cosine."
+  - "Use symmetry to simplify evaluations."
+prerequisites:
+  - "Sine and Cosine Function Values (3.3)"
+essentialQuestion: "Why do the sine and cosine graphs have the same shape?"
+difficulty: core
+order: 33
+masteryCheck: "I can sketch both parent graphs from memory, label the five key points per period, and express cosine as a shifted sine."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §6.1 Graphs of the Sine and Cosine Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+Both graphs are waves of period $2\pi$ with amplitude 1 and midline $y=0$. The only difference is where the cycle starts.
+
+- $y=\sin x$: starts at $(0,0)$, rises to $( \frac{\pi}{2}, 1)$, crosses zero at $\pi$, falls to $(\frac{3\pi}{2}, -1)$, returns at $2\pi$.
+- $y=\cos x$: starts at $(0,1)$, crosses zero at $\frac{\pi}{2}$, bottoms at $(\pi,-1)$, returns at $2\pi$.
+
+Since cosine already has the same shape shifted left by $\frac{\pi}{2}$,
+
+$$\cos x = \sin\!\left(x + \frac{\pi}{2}\right).$$
+
+Either function can be written in terms of the other, which is why a fitted model may use either.
+
+## Five key points
+
+Using quarters of the period $P$:
+
+- sine: $0, \max, 0, \min, 0$ at $x = 0, \frac{P}{4}, \frac{P}{2}, \frac{3P}{4}, P$;
+- cosine: $\max, 0, \min, 0, \max$ at the same inputs.
+
+Plot those five points and the curve follows. This is faster and more reliable than plotting many points.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Sketch one period of $y = -\sin x$ and describe it as a transformation of cosine.
+
+<Solution>
+
+Negating sine reflects it across the $x$-axis: it starts at $(0,0)$, drops to $-1$ at $\frac{\pi}{2}$, and returns. Since $-\sin x = \cos\!\left(x+\frac{\pi}{2}\right)$, the graph is also a cosine shifted left by $\frac{\pi}{2}$, which puts the minimum at $\frac{\pi}{2}$ and confirms the reflection. Both descriptions must produce the same picture — a useful self-check.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+Where does $y=\cos x$ first reach a minimum on $x \gt 0$?
+
+<Hint>Minimum of cosine is $-1$.</Hint>
+
+<Answer>At $x=\pi$, the first quarter-turn after the zero at $\frac{\pi}{2}$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Write $\sin x$ as a shifted cosine.
+
+<Hint>Shift cosine to the right or left by $\frac{\pi}{2}$.</Hint>
+
+<Answer>$\sin x = \cos\!\left(x - \frac{\pi}{2}\right)$; shifting cosine right by $\frac{\pi}{2}$ moves its peak from $0$ to $\frac{\pi}{2}$, matching sine's.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Sine and cosine graphs have different periods.">
+Both have period $2\pi$ on the real line. Starting values and phase differ, not the repetition.
+</Misconception>
+
+<Misconception claim="A phase shift changes the amplitude.">
+Shifting horizontally moves the wave without changing its height. Amplitude depends only on the coefficient outside the function.
+</Misconception>
+
+## Mastery check
+
+Sketch both parent functions over one period, label the five key points, and show one equation converting between them.

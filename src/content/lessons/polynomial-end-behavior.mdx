@@ -1,0 +1,95 @@
+---
+title: "Polynomial Functions and End Behavior"
+course: ap-precalculus
+unit: "1"
+topics: ["1.6"]
+objectives:
+  - "Determine end behavior from degree and leading coefficient."
+  - "Write end behavior with limit notation."
+  - "Explain why non-leading terms stop mattering for large inputs."
+prerequisites:
+  - "Polynomial Functions and Rates of Change (1.4)"
+essentialQuestion: "Which part of a polynomial decides what happens far from the origin?"
+difficulty: introductory
+order: 6
+masteryCheck: "I can state all four end-behavior cases from degree parity and sign, and justify the claim by comparing term sizes."
+references:
+  - label: "AP Precalculus Course and Exam Description — Unit 1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-precalculus"
+  - label: "OpenStax Precalculus 2e, §3.4 Graphs of Polynomial Functions (CC BY 4.0)"
+    url: "https://openstax.org/books/precalculus-2e"
+---
+
+## The idea
+
+For large $|x|$, the leading term overwhelms everything else. Factor it out:
+
+$$p(x) = a_n x^n\left(1 + \frac{a_{n-1}}{a_n x} + \cdots + \frac{a_0}{a_n x^n}\right).$$
+
+Every fraction inside the parentheses tends to $0$, so $p(x)$ eventually behaves like $a_n x^n$: same sign, same growth.
+
+<Def term="End behavior">
+  The behavior of $p(x)$ as $x \to -\infty$ and as $x \to +\infty$, determined by the leading term $a_n x^n$.
+</Def>
+
+## The four cases
+
+| Degree | Leading coefficient | $x \to -\infty$ | $x \to +\infty$ |
+| --- | --- | --- | --- |
+| even | positive | $+\infty$ | $+\infty$ |
+| even | negative | $-\infty$ | $-\infty$ |
+| odd | positive | $-\infty$ | $+\infty$ |
+| odd | negative | $+\infty$ | $-\infty$ |
+
+Even degree makes the two ends agree; odd degree makes them oppose. The sign of $a_n$ decides whether the right end rises or falls.
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Describe the end behavior of $p(x) = -3x^4 + 100x^3 - 7x + 12$ and find an input beyond which $p(x)$ is certainly negative.
+
+<Solution>
+
+Degree 4 is even and the leading coefficient $-3$ is negative, so $p(x) \to -\infty$ at both ends. The trailing terms matter only for moderate $x$; solve approximately $-3x^4 + 100x^3 = x^3(100-3x) = 0$ to see the sign change near $x \approx 33$. Beyond that point the negative quartic term dominates, so for large positive $x$ the values are negative. No finite computation proves the limit, but the factored comparison does.
+
+</Solution>
+
+</WorkedExample>
+
+## Practice
+
+<ol>
+<PracticeItem>
+
+State the end behavior of $q(x) = 7x^5 - x^2 + 4$.
+
+<Hint>Check parity of the degree, then the sign.</Hint>
+
+<Answer>Odd degree with positive leading coefficient: $q(x) \to -\infty$ as $x \to -\infty$ and $q(x) \to +\infty$ as $x \to +\infty$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Two polynomials have the same end behavior but different graphs near the origin. How is that possible?
+
+<Hint>End behavior ignores lower-degree terms.</Hint>
+
+<Answer>The leading terms agree in degree and sign, while the constants and lower-degree terms differ and control local behavior near $x=0$.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The largest constant term controls end behavior.">
+Constants are fixed while $|x|$ grows. Only the highest power, with its coefficient, survives in the limit.
+</Misconception>
+
+<Misconception claim="An even-degree polynomial is always positive.">
+Even degree only makes the two ends agree. A negative leading coefficient sends both ends to $-\infty$, and the graph may still cross the axis in between.
+</Misconception>
+
+## Mastery check
+
+Given a polynomial's formula, state both end-behavior limits in symbols and explain in one sentence why the lower-degree terms are irrelevant for large $|x|$.
