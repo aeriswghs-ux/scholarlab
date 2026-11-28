@@ -1,0 +1,145 @@
+---
+title: PDF Viewer
+description: Render PDF documents using pdf.js
+---
+
+<div class="pdf-viewer min-h-[600px] bg-white dark:bg-gray-900 overflow-hidden">
+  {/* Toolbar -->
+  <div class="pdf-toolbar px-4 py-3 border-b border-gray-200 dark:border-gray-700 flex items-center justify-between">
+    <div class="flex items-center gap-2">
+      <span class="text-sm text-gray-600 dark:text-gray-300" id="pdf-page-label">Page loading&hellip;</span>
+    </div>
+    <div class="text-sm text-gray-500 dark:text-gray-400" id="pdf-page-info">Loading&hellip;</div>
+    
+    <div class="flex items-center gap-2">
+      <button
+        class="pdf-prev bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-300 rounded px-2 py-1 hover:bg-gray-200 dark:hover:bg-gray-700"
+        aria-label="Previous page"
+        id="pdf-prev-btn"
+        disabled
+      >
+        ←
+      </button>
+      <button
+        class="pdf-next bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-300 rounded px-2 py-1 hover:bg-gray-200 dark:hover:bg-gray-700"
+        aria-label="Next page"
+        id="pdf-next-btn"
+        disabled
+      >
+        →
+      </button>
+    </div>
+  </div>
+
+  {/* PDF Canvas Area -->
+  <div class="pdf-area flex-1 min-h-[400px] relative">
+    <div id="pdf-loading" class="pdf-loading min-h-[400px] flex items-center justify-center text-gray-400">
+      <span>Loading PDF&hellip;</span>
+    </div>
+    <div id="pdf-canvas-area" class="pdf-canvas-area absolute inset-0 hidden"></div>
+  </div>
+</div>
+
+<script>
+  import { onMount } from 'astro';
+  import { getDocument } from 'pdfjs-dist';
+
+  onMount(async () => {
+    const src = Astro.props.src;
+    const page = Astro.props.page || 1;
+    
+    try {
+      const pdfDoc = await getDocument(src).promise;
+      const totalPages = pdfDoc.numPages;
+      
+      // Render the initial page
+      const pageNum = Math.min(Math.max(page, 1), totalPages);
+      const page = await pdfDoc.getPage(pageNum);
+      const viewport = page.getViewport({ scale: 1.5 });
+      
+      // Update UI
+      const pageLabel = document.getElementById('pdf-page-label');
+      const pageInfo = document.getElementById('pdf-page-info');
+      const prevBtn = document.getElementById('pdf-prev-btn');
+      const nextBtn = document.getElementById('pdf-next-btn');
+      const canvasArea = document.getElementById('pdf-canvas-area');
+      const loading = document.getElementById('pdf-loading');
+      
+      if (pageLabel) pageLabel.textContent = `Page ${pageNum} of ${totalPages}`;
+      if (pageInfo) pageInfo.textContent = `${pageNum} / ${totalPages}`;
+      if (prevBtn) prevBtn.disabled = pageNum <= 1;
+      if (nextBtn) nextBtn.disabled = pageNum >= totalPages;
+      if (loading) loading.classList.add('hidden');
+      if (canvasArea) canvasArea.classList.remove('hidden');
+      
+      // Create canvas and render
+      const canvas = document.createElement('canvas');
+      const context = canvas.getContext('2d');
+      if (context) {
+        canvas.height = viewport.height;
+        canvas.width = viewport.width;
+        canvas.style.width = '100%';
+        canvas.style.height = `${viewport.height}px`;
+        
+        const canvasInArea = canvasArea.querySelector('canvas');
+        if (canvasInArea) {
+          canvasArea.replaceChild(canvas, canvasInArea);
+        } else {
+          canvasArea.appendChild(canvas);
+        }
+        
+        page.render({ canvasContext: context, viewport }).promise;
+      }
+      
+      // Navigation button handlers
+      const handlePrev = () => {
+        if (pageNum > 1) {
+          renderPage(pageNum - 1);
+        }
+      };
+      const handleNext = () => {
+        if (pageNum < totalPages) {
+          renderPage(pageNum + 1);
+        }
+      };
+      
+      if (prevBtn) {
+        prevBtn.onclick = handlePrev;
+      }
+      if (nextBtn) {
+        nextBtn.onclick = handleNext;
+      }
+      
+      // Render function
+      const renderPage = async (num) => {
+        const page = await pdfDoc.getPage(num);
+        const viewport = page.getViewport({ scale: 1.5 });
+        
+        const newCanvas = document.createElement('canvas');
+        const newContext = newCanvas.getContext('2d');
+        if (newContext) {
+          newCanvas.height = viewport.height;
+          newCanvas.width = viewport.width;
+          newCanvas.style.width = '100%';
+          newCanvas.style.height = `${viewport.height}px`;
+          
+          canvasArea.replaceChild(newCanvas, canvasArea.querySelector('canvas'));
+          newContext.clearRect(0, 0, viewport.width, viewport.height);
+          page.render({ canvasContext: newContext, viewport }).promise;
+        }
+        
+        // Update UI
+        if (pageLabel) pageLabel.textContent = `Page ${num} of ${totalPages}`;
+        if (pageInfo) pageInfo.textContent = `${num} / ${totalPages}`;
+        if (prevBtn) prevBtn.disabled = num <= 1;
+        if (nextBtn) nextBtn.disabled = num >= totalPages;
+      };
+    } catch (error) {
+      console.error('Error loading PDF:', error);
+      const loading = document.getElementById('pdf-loading');
+      const canvasArea = document.getElementById('pdf-canvas-area');
+      if (loading) loading.innerHTML = 'Error loading PDF';
+      if (canvasArea) canvasArea.classList.add('hidden');
+    }
+  });
+</script>

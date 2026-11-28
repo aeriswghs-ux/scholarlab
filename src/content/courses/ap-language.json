@@ -1,0 +1,46 @@
+{
+  "id": "ap-language",
+  "title": "AP English Language and Composition",
+  "subject": "english",
+  "tagline": "Reading and writing arguments: rhetoric, evidence, and your own voice.",
+  "description": "AP English Language develops rhetorical analysis, argumentation, and synthesis through close reading of nonfiction. ScholarLab lessons analyze public-domain speeches and essays, teach the rubric's language, and support students in developing their own writing — never in generating work to submit.",
+  "level": "Grade 10–12",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-english-language-composition",
+  "units": [
+    {
+      "id": "1",
+      "title": "Rhetoric and the Rhetorical Situation",
+      "topics": [
+        { "id": "1.1", "title": "The Rhetorical Situation (SOAPS)", "lesson": "rhetorical-situation" },
+        { "id": "1.2", "title": "Claims and Evidence" },
+        { "id": "1.3", "title": "Reasoning and Organization" },
+        { "id": "1.4", "title": "Style" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Reading and Analyzing Arguments",
+      "topics": [
+        { "id": "2.1", "title": "Analyzing Arguments: Speaker, Occasion, Audience" },
+        { "id": "2.2", "title": "Rhetorical Choices: Diction, Syntax, Imagery" },
+        { "id": "2.3", "title": "Synthesis of Multiple Sources" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Writing Arguments",
+      "topics": [
+        { "id": "3.1", "title": "Developing a Defensible Claim" },
+        { "id": "3.2", "title": "Evidence and Commentary" },
+        { "id": "3.3", "title": "Sophistication and Style" },
+        { "id": "3.4", "title": "Revision and Rubric-Based Self-Assessment" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "Purdue OWL — Rhetoric", "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/establishing_arguments/index.html", "type": "writing reference" },
+    { "label": "Project Gutenberg — public-domain speeches and essays", "url": "https://www.gutenberg.org/", "type": "texts (public domain)" },
+    { "label": "Khan Academy — Grammar / rhetoric", "url": "https://www.khanacademy.org/humanities/grammar", "type": "lessons" },
+    { "label": "Library of Congress — American English texts", "url": "https://www.loc.gov/", "type": "primary sources" }
+  ]
+}

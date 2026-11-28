@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base
+  title="Page not found"
+  description="The page you requested does not exist."
+  path="/404/"
+  noindex
+>
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 py-24 text-center">
+    <p class="font-mono text-[0.75rem] uppercase tracking-[0.2em] text-faint mb-4">404</p>
+    <h1 class="display text-5xl mb-4">Nothing at this address.</h1>
+    <p class="text-ink-soft leading-relaxed mb-8">
+      The page may have moved as the catalog grows. Try the catalog or search.
+    </p>
+    <div class="flex justify-center gap-3">
+      <a class="mono-tag no-underline px-4! py-2! hover:border-ink transition-colors" href={`${import.meta.env.BASE_URL}courses/`}>
+        Course catalog
+      </a>
+      <a class="mono-tag no-underline px-4! py-2! hover:border-ink transition-colors" href={`${import.meta.env.BASE_URL}search/`}>
+        Search
+      </a>
+    </div>
+  </div>
+</Base>

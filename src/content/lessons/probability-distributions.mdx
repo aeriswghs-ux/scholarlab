@@ -1,0 +1,125 @@
+---
+title: "Probability Distributions"
+course: ap-statistics
+unit: "2"
+topics: ["2.1", "2.2", "2.3", "2.4", "2.5", "2.6"]
+objectives:
+  - "Distinguish between discrete and continuous random variables."
+  - "Construct and interpret probability distributions for discrete random variables."
+  - "Calculate and interpret the mean (expected value) and standard deviation of
+discrete probability distributions."
+  - "Describe the normal distribution and use the Standard Normal model."
+  - "Apply the Empirical Rule (68-95-99.7%) to normal distributions."
+  - "Use normal distribution calculations to find probabilities and percentiles."
+prerequisites:
+  - "Basic set notation and probability concepts"
+  - "Sampling distributions (Unit 3)"
+essentialQuestion: "How do we model the likelihood of different outcomes for a
+random phenomenon?"
+difficulty: core
+order: 6
+masteryCheck: "I can describe a random variable distribution and compute its mean and standard deviation."
+references:
+  - label: "AP Statistics Course and Exam Description — Unit 2 topics 2.1–2.6 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "Seeing Theory, 'Probability Distributions'"
+    url: "https://seeing-theory.brown.edu/"
+---
+
+## Discrete Random Variables
+
+A **discrete random variable** takes on countable values. Its probability
+distribution lists each possible value and its probability.
+
+**Requirements:**
+1. $0 \le P(x_i) \le 1$ for each value $x_i$.
+2. $\sum P(x_i) = 1$ (the total probability is 1).
+
+**Example: Rolling a fair die.**
+$$
+P(x) = \frac{1}{6} \quad \text{for } x = 1, 2, 3, 4, 5, 6
+$$
+
+## Expected Value (Mean)
+
+The **expected value** (or mean) of a discrete random variable $X$ is:
+$$
+E(X) = \mu_X = \sum x_i \cdot P(x_i)
+$$
+
+It represents the long-run average value of repetitions of the experiment.
+
+**Example:** For a fair die, $E(X) = 1\cdot\frac{1}{6} + 2\cdot\frac{1}{6} + 3\cdot\frac{1}{6} + 4\cdot\frac{1}{6} + 5\cdot\frac{1}{6} + 6\cdot\frac{1}{6} = 3.5$.
+
+## Variance and Standard Deviation
+
+The **variance** of a discrete random variable is:
+$$
+\sigma_X^2 = \sum (x_i - \mu_X)^2 \cdot P(x_i)
+$$
+
+The **standard deviation** is $\sigma_X = \sqrt{\sigma_X^2}$.
+
+## Continuous Random Variables and the Normal Distribution
+
+A **continuous random variable** takes on any value in an interval. Its
+probability distribution is described by a density curve. The probability that
+$X$ falls in an interval is the area under the density curve over that interval.
+
+### The Normal Distribution
+
+The normal distribution is the most important continuous distribution. It is
+symmetric, bell-shaped, and characterized by two parameters:
+- Mean $\mu$ (center of the distribution)
+- Standard deviation $\sigma$ (spread of the distribution)
+
+**Notation:** $X \sim N(\mu, \sigma^2)$ means $X$ follows a normal distribution
+with mean $\mu$ and variance $\sigma^2$.
+
+### The Standard Normal Distribution
+
+The **standard normal distribution** has $\mu = 0$ and $\sigma = 1$. We use the
+variable $z$ (or $z$-score) to standardize any normal random variable:
+$$
+z = \frac{x - \mu}{\sigma}
+$$
+
+This converts any normal distribution to the standard normal, allowing us to
+use standard normal tables or technology.
+
+### The Empirical Rule (68-95-99.7%)
+
+For any normal distribution:
+- About 68% of data falls within 1 standard deviation of the mean: $\[ \mu - \sigma, \mu + \sigma \]$
+- About 95% of data falls within 2 standard deviations: $\[ \mu - 2\sigma, \mu + 2\sigma \]$
+- About 99.7% of data falls within 3 standard deviations: $\[ \mu - 3\sigma, \mu + 3\sigma \]$
+
+## Normal Calculations
+
+To find probabilities or percentiles for a normal distribution:
+1. **Standardize:** Convert to $z$-scores using $z = \frac{x - \mu}{\sigma}$.
+2. **Use technology/tables:** Use a calculator, software, or standard normal
+   table to find the area under the standard normal curve.
+3. **Interpret:** Translate the area back into a probability or percentile.
+
+**Example:** If adult male heights are $N(70, 3^2)$ (inches), what percent of
+men are taller than 73 inches?
+
+$z = \frac{73 - 70}{3} = 1$. Using the Empirical Rule, about 68% of data
+is within 1 $\sigma$, so about 32% is outside. Since the distribution issymmetric, about 16% is above 73 inches (one tail beyond $+1\sigma$).
+
+## Active Recall
+
+1. What are the two parameters of a normal distribution?
+2. What does the $z$-score represent?
+3. According to the Empirical Rule, what percentage of data falls within 2
+   standard deviations of the mean?
+
+## Mastery Check
+
+The time to complete a certain exam is $N(90, 12^2)$ minutes. What percent of
+students finish in under 75 minutes?
+
+**Solution.** $z = \frac{75 - 90}{12} = -1.25$. Using technology or a table,
+the area to the left of $z = -1.25$ is approximately 0.1056. So about 10.56%
+of students finish in under 75 minutes.

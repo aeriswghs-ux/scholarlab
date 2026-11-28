@@ -1,0 +1,92 @@
+---
+title: "Limits and Continuity: Introduction to Calculus"
+course: ap-calculus-bc
+unit: "1"
+topics: ["1.1"]
+objectives:
+  - "Understand the intuitive idea of a limit as a value that a function approaches."
+  - "Use limit notation to describe the behavior of functions."
+  - "Estimate limits from graphs and tables."
+prerequisites:
+  - "Function notation and graphing (precalculus)"
+  - "Delta-epsilon intuition (conceptual only)"
+essentialQuestion: "How can we describe the behavior of a function near a point without evaluating it exactly?"
+difficulty: core
+order: 1
+masteryCheck: "I can estimate a limit from a graph or table and explain when it does not exist."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 1 topics 1.1–1.2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "3Blue1Brown, 'The essence of calculus, chapter 1'"
+    url: "https://www.3blue1brown.com/lessons/area-and-slope"
+---
+
+## The Intuitive Idea
+
+Imagine you are walking toward a doorway. As you get closer and closer,
+you can predict where you'll be — not by measuring your exact position, but
+by noting how close you're getting.
+
+In calculus, we do the same thing with functions. We ask: as $x$ gets
+closer and closer to some value $c$, what value does $f(x)$ approach?
+
+**Key intuition:** We don't care what $f(c)$ equals (or even if it's defined).
+We care about the *trend* as we approach $c$.
+
+## Estimating Limits from Graphs
+
+Look at the graph of $f(x)$ as $x$ approaches $c$ from the left and from the
+right:
+
+- If both sides approach the same value $L$, we say $\lim_{x\to c} f(x) = L$.
+- If the left and right limits differ, the limit does not exist.
+- If the function grows without bound, we write $\lim_{x\to c} f(x) = \infty$ (or $-\infty$).
+
+## Estimating Limits from Tables
+
+When we have a table of values, we look at what happens to $f(x)$ as $x$ gets
+closer to $c$:
+
+| $x$ | $f(x)$ |
+|---|---|
+| 2.9 | 5.1 |
+| 2.99 | 5.01 |
+| 2.999 | 5.001 |
+| 3.001 | 4.999 |
+| 3.01 | 4.99 |
+| 3.1 | 4.8 |
+
+As $x$ approaches 3 from both sides, $f(x)$ appears to approach 5.
+
+## When Limits Don't Exist
+
+A limit fails to exist when:
+1. **Left vs. right disagreement:** The function approaches different values
+   from the left and right.
+2. **Unbounded growth:** The function grows without bound (we say the limit
+   is $\infty$, but technically it does not exist).
+3. **Oscillation:** The function oscillates without approaching any single
+   value (like $\sin(1/x)$ near $x=0$).
+
+## The Formal Idea (Conceptual Only)
+
+For a rigorous definition: We say $\lim_{x\to c} f(x) = L$ if we can make
+$f(x)$ arbitrarily close to $L$ by taking $x$ sufficiently close to $c$ (but
+$x \neq c$). This is the $\epsilon\delta$ definition, which you'll study in
+more depth later.
+
+## Active Recall
+
+1. If $\lim_{x\to 2} f(x) = 5$ and $\lim_{x\to 2} f(x) = 3$ from the left
+   and right respectively, what is the limit? (Answer: The limit does not
+   exist.)
+2. When estimating a limit from a graph, what two things do you check?
+   (Answer: The left-hand limit and the right-hand limit.)
+3. Can a limit exist at a point where the function is undefined? (Answer:
+   Yes — the limit depends on the trend, not the value.)
+
+## Mastery Check
+
+Given the graph of $f(x)$, estimate $\lim_{x\to 2} f(x)$ and state whether
+the limit exists. Then explain what $f(2)$ equals (if defined) and how it
+relates to the limit.

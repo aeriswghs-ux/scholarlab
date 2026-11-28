@@ -1,0 +1,17 @@
+---
+interface Props {
+  problem: string;
+  solution: string;
+}
+const { problem, solution } = Astro.props;
+---
+<div class="my-6 border border-line">
+  <div class="px-5 py-4 border-b border-line">
+    <p class="kicker mb-2">Worked example</p>
+    <p class="font-serif text-[1.05rem] leading-relaxed" set:html={problem} />
+  </div>
+  <details class="practice px-5 py-3">
+    <summary>Reveal worked solution</summary>
+    <div class="pt-2 text-[0.97rem] leading-relaxed text-ink-soft" set:html={solution} />
+  </details>
+</div>

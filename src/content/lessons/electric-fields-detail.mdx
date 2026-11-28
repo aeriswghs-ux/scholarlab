@@ -1,0 +1,125 @@
+---
+title: "Electric Fields and Forces"
+course: ap-physics-c-em
+unit: "1"
+topics: ["1.2", "1.3", "1.4"]
+objectives:
+  - "Calculate the electric force between point charges using Coulomb's Law."
+  - "Determine the electric field due to point charges and charge distributions."
+  - "Compute the electric potential due to point charges."
+  - "Apply Gauss's Law to symmetric charge distributions."
+prerequisites:
+  - "Algebra and vector operations"
+  - "Calculus (derivatives and integrals) helpful for continuous distributions"
+essentialQuestion: "How do electric charges create fields that affect other charges?"
+difficulty: core
+order: 10
+masteryCheck: "I can compute the electric field of a point charge and reason about superposition."
+references:
+  - label: "AP Physics C: Electricity and Magnetism Course and Exam Description — Unit 1 topics 1.1–1.4 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "MIT OCW, 8.02 Electricity and Magnetism"
+    url: "https://ocw.mit.edu/courses/8-02sc-physics-ii-electricity-and-magnetism-fall-2010/"
+---
+
+## Coulomb's Law
+
+The electric force between two point charges is given by Coulomb's Law:
+$$
+F = k \frac{|q_1 q_2|}{r^2},
+$$
+where:
+- $F$ is the magnitude of the force.
+- $k = 8.99 \times 10^9 \ \text{N·m}^2/\text{C}^2$ is Coulomb's constant.
+- $q_1$ and $q_2$ are the magnitudes of the charges.
+- $r$ is the distance between the charges.
+
+The force is **directly proportional** to the product of the charges and **inversely
+proportional** to the square of the distance.
+
+The direction of the force is along the line joining the charges:
+- Like charges repel; opposite charges attract.
+
+## Electric Field
+
+The electric field $\mathbf{E}$ at a point in space describes the force per
+unit charge that would be placed at that point:
+$$
+\mathbf{E} = \frac{\mathbf{F}}{q_0},
+$$
+where $q_0$ is a test charge (small enough not to disturb the original field).
+
+### Electric Field Due to a Point Charge
+$$
+\mathbf{E} = k \frac{q}{r^2} \hat{\mathbf{r}},
+$$
+where $\hat{\mathbf{r}}$ is the unit vector pointing from the charge to the
+point of interest.
+
+### Superposition Principle
+The total electric field from multiple charges is the vector sum of the fields
+due to each individual charge:
+$$
+\mathbf{E}_{total} = \mathbf{E}_1 + \mathbf{E}_2 + \cdots + \mathbf{E}_n.
+$$
+
+## Electric Potential (Voltage)
+
+The **electric potential** $V$ at a point is the potential energy per unit charge:
+$$
+V = \frac{U}{q_0}.
+$$
+For a point charge:
+$$
+V = k \frac{q}{r}.
+$$
+
+**Key differences from electric field:**
+- $\mathbf{E}$ is a vector (has direction); $V$ is a scalar (no direction).
+- Field decreases as $1/r^2$; potential decreases as $1/r$.
+- The change in potential energy is $\Delta U = q \Delta V$.
+
+## Gauss's Law
+
+Gauss's Law relates the electric flux through a closed surface to the charge
+enclosed:
+$$
+\Phi_E = \oint \mathbf{E} \cdot d\mathbf{A} = \frac{q_{enc}}{\epsilon_0},
+$$
+where $q_{enc}$ is the net charge inside the surface and $\epsilon_0 = 8.85 \times 10^{-12}\ \text{F/m}$ is the permittivity of free space.
+
+### Useful Symmetry Cases
+- **Point charge:** Choose a spherical Gaussian surface. $E \cdot 4\pi r^2 = q / \epsilon_0$, so
+  $E = kq / r^2$ (Coulomb's Law derived from Gauss's Law).
+- **Uniformly charged infinite line:** Choose a cylindrical Gaussian surface.
+- **Uniformly charged infinite sheet:** The field is constant, independent of distance.
+
+## Worked Example
+
+**Problem.** Find the electric field at a point $P$ located a distance $r = 0.5$ m to
+the right of a point charge $q = +2 \times 10^{-6}$ C.
+
+**Solution.**
+$$
+E = k \frac{q}{r^2} = (8.99 \times 10^9) \frac{2 \times 10^{-6}}{(0.5)^2} = (8.99 \times 10^9) \frac{2 \times 10^{-6}}{0.25} = (8.99 \times 10^9) \cdot (8 \times 10^{-6}) = 71.92 \ \text{N/C}.
+
+The direction is radially outward from the positive charge (to the right).
+
+## Active Recall
+
+1. State Coulomb's Law, including the formula and the meaning of each variable.
+2. How does the electric field differ from the electric force?
+3. How does the electric potential differ from the electric field?
+
+## Mastery Check
+
+Two point charges, $q_1 = +3 \mu$C and $q_2 = -3 \mu$C, are separated by $d = 0.2$ m.
+Find the electric field at the midpoint between the charges.
+
+**Solution.** The midpoint is $r = d/2 = 0.1$ m from each charge.
+$\mathbf{E}_1$ due to $q_1$ (positive): points away from $q_1$, i.e., to the right.
+$\mathbf{E}_2$ due to $q_2$ (negative): points toward $q_2$, i.e., to the right.
+Both fields point in the same direction! 
+$E_1 = k \frac{q_1}{r^2} = (8.99 \times 10^9) \frac{3 \times 10^{-6}}{(0.1)^2} = 2.697 \times 10^6 \ \text{N/C}$.
+$E_2 = k \frac{|q_2|}{r^2} = same = 2.697 \times 10^6 \ \text{N/C}$.
+$E_{total} = E_1 + E_2 = 5.394 \times 10^6 \ \text{N/C}$ to the right.

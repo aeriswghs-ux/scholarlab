@@ -1,0 +1,18 @@
+name: Visualization
+about: Propose an interactive simulation
+title: "[viz] "
+labels: [visualization]
+body:
+  - type: textarea
+    id: objective
+    attributes: { label: Educational objective }
+    validations: { required: true }
+  - type: textarea
+    id: spec
+    attributes:
+      label: Parameters, units, model assumptions, equations, expected behavior, limitations
+    validations: { required: true }
+  - type: textarea
+    id: accessibility
+    attributes: { label: Textual alternative for screen readers }
+    validations: { required: true }

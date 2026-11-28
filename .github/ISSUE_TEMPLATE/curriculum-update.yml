@@ -1,0 +1,17 @@
+name: Curriculum update
+description: A College Board CED changed version or effective year
+title: "[ced] "
+labels: [curriculum]
+body:
+  - type: input
+    id: course
+    attributes: { label: Course }
+    validations: { required: true }
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed (units, topics, weightings, exam format) with official link
+    validations: { required: true }
+  - type: input
+    id: effective
+    attributes: { label: Effective school year / first exam }

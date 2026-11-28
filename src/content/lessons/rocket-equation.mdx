@@ -1,0 +1,226 @@
+---
+title: "The Rocket Equation: Why Mass Is the Master Variable"
+course: aerospace
+unit: "2"
+topics: ["2.2"]
+objectives:
+  - "Derive Tsiolkovsky's rocket equation from conservation of momentum."
+  - "Compute delta-v for single-stage rockets and interpret the mass ratio's exponential leverage."
+  - "Explain why staging multiplies mission capability and what it costs."
+  - "Read a delta-v budget and judge whether a mission is energetically feasible."
+prerequisites:
+  - "Conservation of momentum (Physics C: Mechanics, Unit 4)"
+  - "Logarithms and exponentials (Algebra II / Precalculus)"
+  - "Calculus BC students: the derivation uses u-substitution"
+essentialQuestion: "Why does throwing mass out the back let a vehicle go faster than anything it could push against — and why is every rocket mostly fuel?"
+difficulty: core
+simulation: rocket
+masteryCheck: "Derive the rocket equation from momentum conservation, compute the delta-v of a given stage, and explain in plain language why delta-v grows only logarithmically with propellant."
+order: 1
+references:
+  - label: "NASA Glenn — Beginner's Guide to Rockets (Beginner's Guide to Propulsion), public domain"
+    url: "https://www1.grc.nasa.gov/beginners-guide-to-propulsion/"
+  - label: "NASA NTRS — Tsiolkovsky's original work and mission design reports"
+    url: "https://ntrs.nasa.gov/"
+  - label: "OpenStax University Physics Vol. 1, §9.6 (CC BY 4.0) — momentum conservation"
+    url: "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass"
+---
+
+<Def term="Delta-v (Δv)">
+  The total velocity change a rocket can produce — the currency of
+  spaceflight. Missions are budgeted in Δv: Earth orbit ≈ 9.4 km/s,
+  Earth → Moon ≈ 12 km/s round trip structure, Earth → Mars transfer ≈
+  5–6 km/s one way (plus return). A rocket that cannot produce its
+  mission's Δv cannot go, no matter how powerful its engines.
+</Def>
+
+## The intuitive idea
+
+A rocket is different from every other vehicle: it carries its own
+"ground." A car pushes on the road, a propeller on the air — both absent
+in space. A rocket instead throws part of itself backward at high speed
+and, by momentum conservation, moves forward. The fuel is not just energy;
+it is *reaction mass* — something to push on.
+
+Now the cruel twist that shapes every rocket ever built: as you burn fuel,
+the fuel you have left is easier to accelerate, so you gain speed faster and
+faster — a feedback loop. But the *total* speed you gain depends on how
+much mass you started with versus how much you end with, and that ratio
+sits inside a **logarithm**. Adding fuel makes you heavier before it makes
+you faster, and the two effects nearly cancel — leaving only slow,
+logarithmic gains. The consequence is the iconic fact of astronautics:
+*most of a rocket is fuel, and the payload is almost an afterthought.*
+
+## First principles: the derivation
+
+Consider a rocket of mass $m$ moving at velocity $v$. In a short instant it
+expels a small mass $dm_e$ backward at exhaust speed $v_e$ (relative to the
+rocket). Conservation of momentum (no external forces) gives, in the
+instantaneous rocket frame:
+
+$$
+m\,dv = -v_e\,dm_e, \qquad \text{and since } dm_e = -dm, \qquad m\,dv = v_e\,dm
+$$
+
+Divide by $m$ and integrate from ignition ($m_0$, $v=0$) to burnout ($m_f$):
+
+$$
+\int_0^{\Delta v} dv = v_e \int_{m_0}^{m_f} \frac{dm}{m}
+\quad\Longrightarrow\quad
+\boxed{\ \Delta v = v_e\,\ln\!\frac{m_0}{m_f}\ }
+$$
+
+This is the **rocket equation** (Tsiolkovsky, 1903). Three levers, in
+decreasing order of usefulness:
+
+1. **Exhaust velocity $v_e$** — multiplies Δv *linearly*. Chemistry caps it:
+   the best practical chemical propellants reach $v_e \approx 4.5$ km/s.
+2. **Mass ratio $m_0/m_f$** — inside a *logarithm*. Going from ratio 2 to
+   ratio 4 adds the same Δv as going from 4 to 16. Diminishing returns are
+   structural.
+3. **Staging** — dropping empty tankage resets the ratio. Throw away the
+   dead mass, and the next stage's logarithm starts fresh.
+
+<Callout type="insight">
+The logarithm is why single-stage-to-orbit is brutally hard: reaching orbit
+needs Δv ≈ 9.4 km/s with $v_e \approx 4.5$ km/s ⇒ $m_0/m_f = e^{9.4/4.5}
+\approx 8$, and that ratio must include *everything* — engines, tank, heat
+shield, payload. Real structures struggle below 10; hence rockets stage.
+</Callout>
+
+<SimPanel sim="rocket" title="Rocket equation explorer"
+  objective="Feel the logarithm: vary exhaust velocity and mass ratio, watch Δv respond, and compare single-stage vs two-stage performance."
+  assumptions="Ideal rocket equation: no gravity losses, no drag, no steering; exhaust speed constant; stage masses: payload 5 t, second stage dry 2 t + prop 18 t, first stage dry 10 t + prop 90 t."
+  units="Δv and exhaust velocity in km/s; masses in tonnes (t); ratios dimensionless."
+  limitations="Educational sizing tool, not a trajectory model. Real launches lose 1–2 km/s to gravity/drag/steering, and real exhaust velocity varies with altitude.">
+
+Start with the default single-stage settings and note the Δv. Now double
+only the propellant: how much Δv did you buy? Halve it back, then double
+only the exhaust velocity: which lever moved Δv more? Finally engage
+staging and compare total Δv at the same combined mass — the tank you
+threw away was pure denominator.
+
+</SimPanel>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A single stage burns 90 t of propellant from an initial mass of 120 t with exhaust velocity 4.0 km/s. Find the Δv, then the additional Δv available if the same stage instead starts at 240 t (by adding 120 t of propellant), dry mass unchanged.
+
+<Solution>
+
+Case 1: $m_0/m_f = 120/30 = 4$; $\Delta v = 4.0\,\ln 4 = 4.0 \times 1.386 = 5.55$ km/s.
+
+Case 2: $m_0/m_f = 240/30 = 8$; $\Delta v = 4.0\,\ln 8 = 4.0 \times 2.079 = 8.32$ km/s.
+
+Gain: 2.77 km/s for *doubling* the propellant — a 100% mass increase bought a 50% Δv increase. That sublinear trade is the logarithm at work. (A third doubling, to ratio 16, would add only another 2.77 km/s.)
+
+Feasibility check: 5.55 km/s is short of the ~9.4 km/s needed for low Earth orbit even before losses — one stage cannot do this job with chemical propellant.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+What mass ratio is required for Δv = 9.0 km/s with $v_e = 4.5$ km/s? Interpret the number.
+
+<Hint>Invert the equation: $m_0/m_f = e^{\Delta v/v_e}$.</Hint>
+
+<Answer>e² ≈ 7.39 — the rocket must be ~86% propellant by mass at ignition (1 − 1/7.39), leaving 14% for tanks, engines, guidance, and payload.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A two-stage rocket: stage 1 (dry 10 t, prop 90 t, $v_e$ 4.0 km/s) drops its dry mass at burnout; stage 2 (dry 2 t, prop 18 t, $v_e$ 4.5 km/s) carries a 5 t payload. Find total Δv.
+
+<Hint>Compute each stage's ratio with the upper mass included, then add the Δvs.</Hint>
+
+<Answer>Stage 1: ratio = (10+90+20+5)/(10+20+5) = 125/35 = 3.571 ⇒ Δv₁ = 4.0·ln 3.571 ≈ 5.10 km/s. Stage 2: ratio = (2+18+5)/(2+5) = 25/7 = 3.571 ⇒ Δv₂ = 4.5·ln 3.571 ≈ 5.74 km/s. Total ≈ 10.8 km/s — enough for orbit with margin for losses.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does Δv — not thrust or power — budget a space mission?
+
+<Hint>Think about what limits a *trajectory*, not an engine's feel.</Hint>
+
+<Answer>Thrust decides how fast you accelerate (and whether you can lift off); Δv decides what orbits and transfers are energetically reachable at all. A gentle engine with huge Δv can reach Mars; a violent engine with little Δv cannot leave LEO — Δv is the mission's admission price.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Rockets push against their exhaust the way a car pushes against the road.">
+The exhaust IS the reaction mass, not a medium to push against. Momentum
+conservation is the whole mechanism, and it needs nothing external — which
+is exactly why rockets work in vacuum. (See PhET's collision sims and
+Mechanics Unit 4 for the conservation law behind it.)
+</Misconception>
+
+<Misconception claim="More fuel always helps.">
+Fuel has mass; before it burns, you must accelerate it too. The rocket
+equation's logarithm is the mathematical statement of this bind. There is
+an optimum — and beyond it, you're building a heavier rocket to carry fuel
+to carry fuel.
+</Misconception>
+
+<Misconception claim="Staging is about having more engines.">
+Staging is about *denominators*: dropping spent tankage shrinks $m_f$ for
+the remaining propellant's logarithm. The engines of the lower stage are
+usually dead weight after burnout — that's why we drop them.
+</Misconception>
+
+## Applications and connections
+
+- **Physics C: Mechanics (Unit 4)** — the derivation is momentum
+  conservation with a variable-mass system; the integral is pure BC
+  calculus.
+- **Calculus BC (Unit 6)** — u-substitution in the integral; the
+  logarithm's slow growth as an applied case study.
+- **Statistics** — real vehicle performance varies; flight software carries
+  uncertainty margins into Δv budgets.
+- **Research methods** — rocket sizing is a documented-assumptions exercise:
+  state your losses, cite your $v_e$, show your work.
+
+## Active recall
+
+<ol>
+<li>
+
+Derive the rocket equation from momentum conservation in three lines.
+
+</li>
+<li>
+
+Why does Δv depend on the *ratio* of masses rather than the amount of propellant?
+
+</li>
+<li>
+
+Interpret $e^{\Delta v/v_e} = 20$ in plain language.
+
+</li>
+<li>
+
+Name the two levers for more Δv and which one staging exploits.
+
+</li>
+<li>
+
+Estimate: can one chemical stage reach low Earth orbit? Justify with numbers.
+
+</li>
+</ol>
+
+## Mastery check
+
+Derive the rocket equation from momentum conservation; compute Δv for a
+given single stage; then compute the two-stage total at fixed combined mass
+and explain in plain language why the staged version wins and why the gain
+is bounded.

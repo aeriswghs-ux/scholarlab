@@ -1,0 +1,155 @@
+---
+import { getCollection, getEntry, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Callout from '../../components/mdx/Callout.astro';
+import Def from '../../components/mdx/Def.astro';
+import WorkedExample from '../../components/mdx/WorkedExample.astro';
+import Solution from '../../components/mdx/Solution.astro';
+import Misconception from '../../components/mdx/Misconception.astro';
+import PracticeItem from '../../components/mdx/PracticeItem.astro';
+import Hint from '../../components/mdx/Hint.astro';
+import Answer from '../../components/mdx/Answer.astro';
+import SimPanel from '../../components/mdx/SimPanel.astro';
+
+export async function getStaticPaths() {
+  const lessons = await getCollection('lessons');
+  return lessons.map((lesson) => ({
+    params: { slug: lesson.id },
+    props: { lesson },
+  }));
+}
+
+const { lesson } = Astro.props;
+const { Content } = await render(lesson);
+const course = await getEntry('courses', lesson.data.course);
+
+// Prev / next within the same course, by `order`
+const siblings = (await getCollection('lessons'))
+  .filter((l) => l.data.course === lesson.data.course)
+  .sort((a, b) => a.data.order - b.data.order);
+const idx = siblings.findIndex((l) => l.id === lesson.id);
+const prev = idx > 0 ? siblings[idx - 1] : null;
+const next = idx < siblings.length - 1 ? siblings[idx + 1] : null;
+
+const components = {
+  Callout,
+  Def,
+  WorkedExample,
+  Solution,
+  Misconception,
+  PracticeItem,
+  Hint,
+  Answer,
+  SimPanel,
+};
+
+const difficultyLabel: Record<string, string> = {
+  introductory: 'Introductory',
+  core: 'Core',
+  advanced: 'Advanced',
+};
+---
+
+<Base
+  title={lesson.data.title}
+  description={lesson.data.essentialQuestion}
+  path={`/lessons/${lesson.id}/`}
+>
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 pt-10 pb-4">
+    <nav class="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-mute mb-6" aria-label="Breadcrumb">
+      <a class="hover:text-ink" href={`${import.meta.env.BASE_URL}courses/`}>Catalog</a>
+      <span class="mx-2 text-faint">/</span>
+      <a class="hover:text-ink" href={`${import.meta.env.BASE_URL}courses/${course?.id}/`}>{course?.data.title ?? lesson.data.course}</a>
+      <span class="mx-2 text-faint">/</span>
+      <span class="text-ink">Unit {lesson.data.unit}</span>
+    </nav>
+
+    <p class="kicker mb-3">
+      {course?.data.title} · Unit {lesson.data.unit}
+      {lesson.data.topics.length > 0 && <> · Topics {lesson.data.topics.join(', ')}</>}
+    </p>
+    <h1 class="display text-4xl sm:text-5xl leading-[1.05] mb-4">{lesson.data.title}</h1>
+    <p class="font-serif text-xl text-ink-soft leading-relaxed mb-6">{lesson.data.essentialQuestion}</p>
+
+    <div class="flex flex-wrap gap-2 mb-8">
+      <span class="mono-tag">{difficultyLabel[lesson.data.difficulty]}</span>
+      <button
+        id="mark-studied"
+        type="button"
+        class="mono-tag cursor-pointer hover:border-ink transition-colors"
+        data-lesson={lesson.id}
+      >
+        Mark as studied
+      </button>
+    </div>
+  </div>
+
+  <article class="max-w-3xl mx-auto px-4 sm:px-6 lesson-body">
+    <Content components={components} />
+  </article>
+
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 mt-12">
+    <section class="border border-line p-5" aria-labelledby="mastery-heading">
+      <p class="kicker mb-2" id="mastery-heading">Mastery check</p>
+      <p class="text-ink-soft leading-relaxed">{lesson.data.masteryCheck}</p>
+    </section>
+
+    {lesson.data.references.length > 0 && (
+      <section class="mt-8" aria-labelledby="refs-heading">
+        <p class="kicker mb-3" id="refs-heading">Sources &amp; further reading</p>
+        <ul class="space-y-2 text-sm">
+          {lesson.data.references.map((ref) => (
+            <li class="flex gap-2">
+              <span class="text-faint" aria-hidden="true">→</span>
+              <a class="text-ink-soft hover:text-ink underline decoration-line underline-offset-4" href={ref.url} rel="noopener noreferrer">
+                {ref.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+        <p class="mt-3 font-mono text-[0.68rem] uppercase tracking-[0.14em] text-faint">
+          Official CEDs are linked, never reproduced. Verify against the current version on AP Central.
+        </p>
+      </section>
+    )}
+
+    <nav class="mt-12 grid sm:grid-cols-2 gap-4" aria-label="Lesson navigation">
+      {prev ? (
+        <a class="border border-line p-4 no-underline hover:border-ink transition-colors" href={`${import.meta.env.BASE_URL}lessons/${prev.id}/`}>
+          <p class="kicker mb-1">← Previous</p>
+          <p class="font-serif">{prev.data.title}</p>
+        </a>
+      ) : <span />}
+      {next ? (
+        <a class="border border-line p-4 no-underline hover:border-ink transition-colors sm:text-right" href={`${import.meta.env.BASE_URL}lessons/${next.id}/`}>
+          <p class="kicker mb-1">Next →</p>
+          <p class="font-serif">{next.data.title}</p>
+        </a>
+      ) : <span />}
+    </nav>
+  </div>
+
+  <script is:inline define:vars={{ lessonId: lesson.id }}>
+    (function () {
+      var key = 'scholarlab-studied';
+      var btn = document.getElementById('mark-studied');
+      if (!btn) return;
+      function read() {
+        try { return JSON.parse(localStorage.getItem(key) || '[]'); } catch (e) { return []; }
+      }
+      function paint() {
+        var done = read().indexOf(lessonId) !== -1;
+        btn.textContent = done ? '✓ Studied' : 'Mark as studied';
+        btn.setAttribute('aria-pressed', done ? 'true' : 'false');
+      }
+      btn.addEventListener('click', function () {
+        var list = read();
+        var i = list.indexOf(lessonId);
+        if (i === -1) list.push(lessonId); else list.splice(i, 1);
+        try { localStorage.setItem(key, JSON.stringify(list)); } catch (e) {}
+        paint();
+      });
+      paint();
+    })();
+  </script>
+</Base>

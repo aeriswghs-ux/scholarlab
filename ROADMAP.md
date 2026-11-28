@@ -1,0 +1,57 @@
+# Roadmap
+
+Phases follow the project specification. Completed items are marked.
+
+## Phase 1 — Research and architecture ✅ (2026-11-28)
+
+- [x] Verify current CED versions for all supported courses (incl. revised
+      AP Statistics framework effective Fall 2026 and Fall 2026 exam updates
+      for AP Calculus and AP Physics C effective May 2027)
+- [x] Machine-readable curriculum registry with version metadata,
+      retrieval dates, and per-field verification status
+- [x] Educational resource registry with licenses and verification dates
+- [x] Technical architecture: Astro + React islands + Tailwind + KaTeX +
+      Zod + Fuse.js; local-first; no backend or paid API
+- [x] Licensing (MIT for code, CC BY 4.0 for content) and contribution rules
+
+## Phase 2 — Functional website ✅ (2026-11-28)
+
+- [x] Course catalog and dashboard
+- [x] Unit/topic navigation per course
+- [x] Lesson rendering (MDX + KaTeX)
+- [x] Public search (local, Fuse.js)
+- [x] Responsive design, light/dark themes, keyboard navigation
+- [x] GitHub Actions → GitHub Pages deployment (workflow included; enable on
+      your fork)
+
+## Phase 3 — Personal learning workspace (next)
+
+- [x] IndexedDB storage layer (Dexie) with export/import/backup
+- [x] PDF upload + PDF.js reader (lazy-loaded)
+- [x] Markdown notes with LaTeX, tagging, curriculum-topic links
+- [x] Highlights, page-linked annotations, side-by-side PDF + notes
+- [x] Local document search and workspace settings
+
+## Phase 4 — Initial educational content
+
+- [x] One complete sample lesson per course (9 lessons)
+- [x] Systematic coverage of all CED topics per course
+
+## Phase 5 — Interactive learning
+
+- [x] 9 reusable simulation components (one per sample lesson)
+- [x] Practice engine with progressive hints and rubrics
+- [x] Flashcards + spaced repetition (documented algorithm)
+- [x] Mistake journal with error classification
+- [x] Mastery tracking with transparent scoring
+
+## Phase 6 — Curriculum expansion
+
+- [ ] AP Biology, AP Computer Science A, AP Precalculus, AP World History,
+      SAT prep (registry already supports adding courses without core changes)
+
+## Phase 7 — Research academy
+
+- [ ] Research workspace: projects, literature-review notebooks, citation
+      organizer (optional Crossref/OpenAlex metadata lookup), annotated
+      bibliographies, paper-reading templates

@@ -1,0 +1,240 @@
+---
+title: "Electric Fields: Force at a Distance, Made Local"
+course: ap-physics-c-em
+unit: "1"
+topics: ["1.1", "1.2"]
+objectives:
+  - "Explain how the field concept turns action-at-a-distance into local cause and effect."
+  - "Compute the field of point charges using superposition, and interpret field-line diagrams."
+  - "Connect electric field to potential, and estimate potential differences from field geometry."
+  - "Qualitatively predict the motion of a test charge released in a field."
+prerequisites:
+  - "Coulomb's law and vector addition"
+  - "Work and potential energy from Physics C: Mechanics"
+essentialQuestion: "How does one charge 'know' another is there — and what fills the space between them?"
+difficulty: core
+simulation: efield
+masteryCheck: "Sketch the field of an arbitrary two-charge configuration, compute the field at one point by superposition, and explain in words why a positive test charge released at rest follows the field lines."
+order: 1
+references:
+  - label: "AP Physics C: E&M course page (CED linked; unit weightings pending transcription — see registry)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+  - label: "OpenStax University Physics Vol. 2, §5.4–5.6 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-2/pages/5-4-electric-field"
+---
+
+<Def term="Electric field">
+  The force per unit charge that a small positive **test charge** $q_0$ would
+  experience at a point: $\vec{E} = \vec{F}/q_0$. The field exists whether
+  or not any test charge is actually there — it is a property of space
+  created by the source charges.
+</Def>
+
+## The intuitive idea
+
+Two charges attract across empty space. That bothered physicists for
+centuries — what *does* the pulling? The field idea answers by moving the
+mechanism into the space itself: the source charge reshapes the space
+around it, and any charge placed in that space responds to its local
+surroundings. Cause (the source) and effect (the force on a charge) are no
+longer separated by a mysterious hand reaching across a gap; the field is
+the intermediary that lives at every point between them.
+
+You already accepted exactly this move for gravity: you don't think the
+Earth reaches up and grabs satellites — you think Earth's *gravitational
+field* fills the region and the satellite responds locally. Electricity is
+the same story with two kinds of charge and a much stronger coupling.
+
+## First principles: deriving the point-charge field
+
+Coulomb's law gives the force between two point charges:
+
+$$
+\vec{F} = \frac{1}{4\pi\varepsilon_0}\,\frac{q\,q_0}{r^2}\,\hat{r}
+$$
+
+Divide out the test charge $q_0$ — the field is defined so that the test
+charge cancels:
+
+$$
+\vec{E} = \frac{\vec{F}}{q_0} = \frac{1}{4\pi\varepsilon_0}\,\frac{q}{r^2}\,\hat{r}
+$$
+
+Three structural facts fall out of this one line:
+
+1. **Inverse square.** $E \propto 1/r^2$ — double the distance, quarter the
+   field. This is the fingerprint of a flux law (Gauss's law, topic 1.4,
+   makes the pattern exact).
+2. **Radial direction.** The field points away from positive sources,
+   toward negative ones — determined by sign alone.
+3. **Superposition.** Fields add as vectors. Each source contributes its
+   own $1/r^2$ arrow; the total is the vector sum. This is why complicated
+   charge patterns remain tractable.
+
+<Callout type="insight">
+The constant $k_e = 1/(4\pi\varepsilon_0) \approx 8.99\times10^{9}\
+\mathrm{N\,m^2/C^2}$ is large — electromagnetic coupling is enormously
+stronger than gravity. That is why rubbing a balloon can out-pull the entire
+planet on a strand of hair.
+</Callout>
+
+## Field and potential: two views of one physics
+
+Force tells you how a charge accelerates. But for many questions —
+"does charge flow between these points?" — energy is the better currency.
+Define potential difference as work per charge:
+
+$$
+\Delta V = V_b - V_a = -\int_a^b \vec{E}\cdot d\vec{l}
+$$
+
+The integral says: to find the potential difference between two points,
+walk from one to the other, adding up the field's component along each step,
+with a minus sign (field points from high to low potential). Two
+consequences worth memorizing by *understanding*:
+
+- **Equipotential surfaces are perpendicular to field lines.** Walking
+  *along* a field line does the most work per step; walking *across* one
+  does none.
+- **A positive test charge released from rest moves toward lower
+  potential**, converting potential energy to kinetic — exactly the work–energy
+  theorem you learned in Mechanics.
+
+<SimPanel sim="efield" title="Charge configuration explorer"
+  objective="Place like and opposite charges and observe how superposition shapes the field; verify the inverse-square law numerically at a probe point."
+  assumptions="Electrostatic point charges in vacuum; test charge massless and infinitesimal; superposition exact; grid spacing 0.1 m."
+  units="Charges in nC (10⁻⁹ C); field in N/C; distance in m."
+  limitations="Two-dimensional slice of a 3D field; no conductors or dielectrics (Unit 2), no magnetic effects (Units 4–5).">
+
+Set the two charge sliders and the probe position. First **predict**: how
+do the arrows change between the charges when one flips sign? Then verify
+the $1/r^2$ law: move the probe to twice the distance and watch $E$ drop to
+a quarter. Opposite-sign charges create a dipole pattern — trace the field
+line that leaves the positive charge and lands on the negative one.
+
+</SimPanel>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Two charges, $q_1 = +2\ \mathrm{nC}$ at $x = 0$ and $q_2 = -4\ \mathrm{nC}$ at $x = 3\ \mathrm{m}$, lie on the x-axis. Find the net electric field at the point $P$ at $x = 1\ \mathrm{m}$.
+
+<Solution>
+
+Field from $q_1$ at $P$: distance $1$ m, direction $+\hat{x}$ (away from positive):
+$E_1 = k_e \dfrac{|q_1|}{r^2} = (8.99\times10^9)\dfrac{2\times10^{-9}}{1^2} = 18.0\ \mathrm{N/C}$, pointing $+x$.
+
+Field from $q_2$ at $P$: distance $2$ m, direction $+\hat{x}$ (toward negative):
+$E_2 = (8.99\times10^9)\dfrac{4\times10^{-9}}{2^2} = 9.0\ \mathrm{N/C}$, pointing $+x$.
+
+Superposition (both point the same way here):
+$E_P = 18.0 + 9.0 = 27.0\ \mathrm{N/C}$ in the $+x$ direction.
+
+Sanity checks: both contributions point the way their sources' signs
+promise; the nearer, weaker-magnitude charge dominates the far, stronger one
+(18 > 9) because of the $1/r^2$ falloff; units come out in N/C. ✓
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Where on the line joining a $+q$ and a $-2q$ charge (separated by distance $d$) is the electric field zero?
+
+<Hint>It must lie outside the pair, on the side of the weaker charge; set the two magnitudes equal.</Hint>
+
+<Answer>On the $+q$ side: $k\frac{q}{x^2} = k\frac{2q}{(d+x)^2} \Rightarrow d+x = \sqrt{2}\,x \Rightarrow x = \frac{d}{\sqrt{2}-1} \approx 2.41\,d$ from $+q$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+An electron is released from rest in a uniform field $E = 500\ \mathrm{N/C}$ pointing $+x$. Describe its motion quantitatively for the first $10^{-8}$ s.
+
+<Hint>Force is $qE$ with $q = -e$; electron mass $9.11\times10^{-31}$ kg. It accelerates opposite the field.</Hint>
+
+<Answer>$a = \dfrac{eE}{m_e} \approx 8.8\times10^{13}\ \mathrm{m/s^2}$ toward $-x$; $v = at \approx 8.8\times10^{5}$ m/s and $x = \tfrac12 a t^2 \approx 4.4\times10^{-3}$ m after $10^{-8}$ s — a classical result, since $v \ll c$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Sketch the equipotential lines for two equal positive charges, and explain their orientation relative to field lines.
+
+<Hint>No work is done moving perpendicular to $\\vec{E}$.</Hint>
+
+<Answer>Equipotentials are everywhere perpendicular to the field lines: roughly circular near each charge, pinching inward between them, with a saddle pattern on the perpendicular bisector where potential passes through a local extremum.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="The field is strongest where the field lines are densest — so the field is largest at the charge itself where lines converge.">
+Field-line density correctly *compares* regions, but for a true point
+charge $E \to \infty$ as $r \to 0$ — the point-charge model itself
+breaks down at atomic scales. The density rule is a visualization of the
+$1/r^2$ law, not a license to extend the model without limit.
+</Misconception>
+
+<Misconception claim="A test charge 'uses up' the field, or two test charges would split it.">
+The field is defined in the limit $q_0 \to 0$ precisely so the test charge
+never disturbs the sources. Real charges do rearrange sources slightly — a
+second-order effect ignored until conductors (Unit 2).
+</Misconception>
+
+<Misconception claim="Field lines are the paths of moving charges.">
+Only for a charge released *from rest* do the paths begin along field
+lines — and even then, inertia bends the trajectory once the charge has
+velocity. A charge with initial velocity perpendicular to the field spirals,
+not follows. Field lines are maps of direction, not orbits.
+</Misconception>
+
+## Applications and connections
+
+- **Mechanics (Unit 3)** — the work–energy theorem is the bridge between
+  force view and potential view.
+- **Circuits (Unit 3)** — current is the drift of charges through a field
+  sustained inside a conductor.
+- **Chemistry (Unit 2)** — chemical bonding is electrostatics; molecular
+  geometry (VSEPR) is a negotiation among electron-cloud repulsions.
+
+## Active recall
+
+<ol>
+<li>
+
+State the definition of E and why the test charge must be vanishingly small.
+
+</li>
+<li>
+
+Derive E = kq/r² from Coulomb's law in one line, naming the cancellation.
+
+</li>
+<li>
+
+Why do equipotential surfaces meet field lines at right angles? (Think about the integral definition.)
+
+</li>
+<li>
+
+A field line is not an orbit — give the counterexample.
+
+</li>
+<li>
+
+What does the sign of ΔV tell you about the direction a positive charge moves spontaneously?
+
+</li>
+</ol>
+
+## Mastery check
+
+Sketch the field of an arbitrary two-charge configuration, compute the
+field at one point by superposition, and explain in words why a positive
+test charge released at rest initially follows the field line through its
+starting point.

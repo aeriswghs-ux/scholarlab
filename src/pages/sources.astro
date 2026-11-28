@@ -1,0 +1,73 @@
+---
+import fs from 'node:fs';
+import Base from '../layouts/Base.astro';
+
+const registry = JSON.parse(
+  fs.readFileSync(new URL('../../resources/source-registry.json', import.meta.url), 'utf-8')
+);
+const sources: Array<{
+  id: string;
+  title: string;
+  organization: string;
+  url: string;
+  courses: string[];
+  resourceType: string;
+  license: string;
+  purpose: string;
+  verificationDate: string;
+}> = registry.resources;
+---
+
+<Base
+  title="Sources & verification"
+  description="Every external resource ScholarLab references, with license notes and verification dates. Curriculum data comes from official CEDs, linked never reproduced."
+  path="/sources/"
+>
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 py-12">
+    <p class="kicker mb-3">Sources</p>
+    <h1 class="display text-4xl sm:text-5xl mb-4">Sources &amp; verification</h1>
+    <p class="max-w-2xl text-ink-soft leading-relaxed mb-10">
+      ScholarLab links to official Course and Exam Descriptions rather than reproducing them, and
+      records the version, verification status, and retrieval date of every curriculum fact in
+      <code>resources/curriculum-registry.json</code> (validated in CI against its JSON Schema).
+      The external materials below are curated with license notes; "link/embed only" entries are
+      deliberately never mirrored or re-uploaded.
+    </p>
+
+    <div class="overflow-x-auto border border-line">
+      <table class="w-full text-sm">
+        <thead>
+          <tr class="border-b border-line text-left">
+            <th class="px-4 py-3 kicker font-normal">Resource</th>
+            <th class="px-4 py-3 kicker font-normal">Type</th>
+            <th class="px-4 py-3 kicker font-normal">License / use</th>
+            <th class="px-4 py-3 kicker font-normal">Verified</th>
+          </tr>
+        </thead>
+        <tbody>
+          {sources.map((s) => (
+            <tr class="border-b border-line last:border-b-0 align-top">
+              <td class="px-4 py-3">
+                <a class="text-ink underline decoration-line underline-offset-4 hover:decoration-ink" href={s.url} rel="noopener noreferrer">
+                  {s.title}
+                </a>
+                <p class="text-mute text-xs mt-0.5">{s.organization} · {s.purpose}</p>
+              </td>
+              <td class="px-4 py-3 font-mono text-[0.7rem] uppercase tracking-[0.1em] text-mute whitespace-nowrap">
+                {s.resourceType.replace(/-/g, ' ')}
+              </td>
+              <td class="px-4 py-3 text-ink-soft max-w-[16rem]">{s.license}</td>
+              <td class="px-4 py-3 font-mono text-[0.7rem] text-faint whitespace-nowrap">{s.verificationDate}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <p class="mt-6 text-sm text-ink-soft leading-relaxed max-w-2xl">
+      Spot an outdated license, a dead link, or a resource used outside its terms? File a
+      <em>source-correction</em> issue — the registry is rebuilt and re-verified with every
+      curriculum update.
+    </p>
+  </div>
+</Base>

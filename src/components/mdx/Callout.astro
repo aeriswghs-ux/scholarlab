@@ -1,0 +1,17 @@
+---
+interface Props {
+  type?: 'insight' | 'warning' | 'note';
+}
+const { type = 'note' } = Astro.props;
+const labels = { insight: 'Insight', warning: 'Watch out', note: 'Note' };
+---
+<aside
+  class="my-6 border border-line border-l-2 border-l-ink bg-panel px-5 py-4"
+  role="note"
+  aria-label={labels[type]}
+>
+  <p class="kicker mb-2">{labels[type]}</p>
+  <div class="text-[0.98rem] leading-relaxed">
+    <slot />
+  </div>
+</aside>

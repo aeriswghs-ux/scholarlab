@@ -1,0 +1,57 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+
+const courses = (await getCollection('courses')).sort((a, b) => a.data.title.localeCompare(b.data.title));
+const lessons = await getCollection('lessons');
+const countFor = (id: string) => lessons.filter((l) => l.data.course === id).length;
+
+const subjectLabel: Record<string, string> = {
+  mathematics: 'Mathematics',
+  physics: 'Physics',
+  chemistry: 'Chemistry',
+  statistics: 'Statistics',
+  history: 'History',
+  english: 'English',
+  engineering: 'Engineering',
+  research: 'Research methods',
+};
+---
+
+<Base
+  title="Course catalog"
+  description="All ScholarLab courses: AP Calculus BC, AP Physics C, AP Chemistry, AP Statistics, AP US History, AP English Language, Aerospace Engineering, and research methods."
+  path="/courses/"
+>
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+    <p class="kicker mb-3">Catalog</p>
+    <h1 class="display text-4xl sm:text-5xl mb-4">Courses</h1>
+    <p class="max-w-2xl text-ink-soft leading-relaxed mb-10">
+      Every course is mapped to its official Course and Exam Description — linked and versioned,
+      never reproduced. Lesson coverage grows unit by unit; the registry states exactly what is
+      verified and what is still pending.
+    </p>
+
+    <div class="grid gap-px border border-line bg-line sm:grid-cols-2">
+      {courses.map((course) => (
+        <a
+          href={`${import.meta.env.BASE_URL}courses/${course.data.id}/`}
+          class="block bg-paper p-6 no-underline hover:bg-panel transition-colors"
+        >
+          <div class="flex items-baseline justify-between gap-3 mb-2">
+            <p class="kicker">{subjectLabel[course.data.subject]}</p>
+            <p class="font-mono text-[0.68rem] uppercase tracking-[0.14em] text-faint">
+              {countFor(course.data.id)} lesson{countFor(course.data.id) === 1 ? '' : 's'}
+            </p>
+          </div>
+          <h2 class="display text-2xl mb-2">{course.data.title}</h2>
+          <p class="text-ink-soft text-sm leading-relaxed mb-3">{course.data.tagline}</p>
+          <div class="flex flex-wrap items-center gap-2">
+            {course.data.provisional && <span class="mono-tag">Provisional</span>}
+            {course.data.level && <span class="mono-tag">{course.data.level}</span>}
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+</Base>

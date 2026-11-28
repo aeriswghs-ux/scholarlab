@@ -1,0 +1,316 @@
+---
+title: Personal Workspace
+description: IndexedDB storage layer for notes, highlights, and bookmarks
+---
+
+<div class="workspace-container min-h-screen bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 font-sans">
+  <div class="max-w-7xl mx-auto p-4">
+    
+    {/* Header -->
+    <header class="border-b border-gray-200 dark:border-gray-700 mb-4">
+      <h1 class="text-2xl font-bold">Personal Workspace</h1>
+      <p class="text-sm text-gray-500 dark:text-gray-400">Notes, highlights, and bookmarks stored locally</p>
+    </header>
+    
+    {/* Stats Summary -->
+    <div class="grid grid-cols-2 gap-4 mb-4">
+      <div class="bg-white dark:bg-gray-800 rounded-p-lg p-3">
+        <p class="text-sm text-gray-500 dark:text-gray-400">Notes</p>
+        <p class="text-3xl font-bold" id="notes-count">0</p>
+      </div>
+      <div class="bg-white dark:bg-gray-800 rounded-p-lg p-3">
+        <p class="text-sm text-gray-500 dark:text-gray-400">Highlights</p>
+        <p class="text-3xl font-bold" id="highlights-count">0</p>
+      </div>
+      <div class="bg-white dark:bg-gray-800 rounded-p-lg p-3">
+        <p class="text-sm text-gray-500 dark:text-gray-400">Bookmarks</p>
+        <p class="text-3xl font-bold" id="bookmarks-count">0</p>
+      </div>
+    </div>
+    
+    {/* Tabs Navigation -->
+    <div class="border-b border-gray-200 dark:border-gray-700 mb-4">
+      <div class="flex">
+        <button class="tab active data-tab="notes"">Notes</button>
+        <button class="tab data-tab="highlights"">Highlights</button>
+        <button class="tab data-tab="bookmarks"">Bookmarks</button>
+      </div>
+    </div>
+    
+    {/* Content Area -->
+    <div class="p-4">
+      {/* Notes Section -->
+      <div class="notes-section hidden" id="notes-section">
+        <div class="mb-4">
+          <button class="btn-add note-btn bg-blue-500 text-white px-3 py-1 rounded hover:bg-blue-600 transition" new-note>
+            + New Note
+          </button>
+        </div>
+        <div class="notes-list space-y-3" id="notes-list">
+          <!-- Notes rendered here -->
+          <p class="text-gray-400 italic">No notes yet. Click "+ New Note" to add one.</p>
+        </div>
+      </div>
+      
+      {/* Highlights Section -->
+      <div class="highlights-section hidden" id="highlights-section">
+        <div class="mb-4">
+          <button class="btn-add highlight-btn bg-green-500 text-white px-3 py-1 rounded hover:bg-green-600 transition" new-highlight>
+            + New Highlight
+          </button>
+        </div>
+        <div class="highlights-list space-y-3" id="highlights-list">
+          <!-- Highlights rendered here -->
+          <p class="text-gray-400 italic">No highlights yet.</p>
+        </div>
+      </div>
+      
+      {/* Bookmarks Section -->
+      <div class="bookmarks-section hidden" id="bookmarks-section">
+        <div class="mb-4">
+          <button class="btn-add bookmark-btn bg-purple-500 text-white px-3 py-1 rounded hover:bg-purple-600 transition" new-bookmark>
+            + New Bookmark
+          </button>
+        </div>
+        <div class="bookmarks-list space-y-3" id="bookmarks-list">
+          <!-- Bookmarks rendered here -->
+          <p class="text-gray-400 italic">No bookmarks yet.</p>
+        </div>
+      </div>
+    </div>
+    
+    {/* Export/Import Controls -->
+    <footer class="mt-6 pt-6 border-t border-gray-200 dark:border-gray-700 flex flex-col sm:flex-row gap-3">
+      <button class="btn-export bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-4 py-2 rounded hover:bg-gray-300 dark:hover:bg-gray-600 transition">
+        Export Data
+      </button>
+      <button class="btn-import bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-4 py-2 rounded hover:bg-gray-300 dark:hover:bg-gray-600 transition">
+        Import Data
+        <input type="file" class="hidden" id="import-file" accept=".json" />
+      </button>
+    </footer>
+    
+  </div>
+</div>
+
+<script>
+  import Dexie from 'dexie';
+
+  // Initialize IndexedDB database
+  class ScholarDB extends Dexie {
+    constructor() {
+      super('ScholarLabWorkspace');
+      this.version(1).stores({
+        notes: '++id, title, content, chapter, createdAt',
+        highlights: '++id, text, page, chapter, createdAt',
+        bookmarks: '++id, title, url, chapter, createdAt',
+      });
+    }
+  }
+
+  const db = new ScholarDB();
+
+  // Wait for DB to open
+  await db.open();
+
+  // State
+  let currentTab = 'notes';
+  const totalElements = {
+    notes: db.notes.count(),
+    highlights: db.highlights.count(),
+    bookmarks: db.bookmarks.count(),
+  };
+
+  // Render notes
+  const renderNotes = async () => {
+    const noteList = document.getElementById('notes-list');
+    if (!noteList) return;
+    
+    const allNotes = await db.notes.orderBy('createdAt').reverse().toArray();
+    totalElements.notes = allNotes.length;
+    document.getElementById('notes-count').textContent = totalElements.notes;
+    
+    if (allNotes.length === 0) {
+      noteList.innerHTML = '<p class="text-gray-400 italic">No notes yet. Click "+ New Note" to add one.</p>';
+      return;
+    }
+    
+    noteList.innerHTML = allNotes.map((note, idx) => `
+      <div class="note-item p-3 bg-white dark:bg-gray-800 rounded border border-gray-200 dark:border-gray-700">
+        <div class="flex justify-between items-start">
+          <h4 class="font-medium truncate w-full">${note.title || `Note ${idx + 1}`}</h4>
+          <button class="delete-note text-red-500 dark:text-red-300 text-sm" data-id="${note.id}">×</button>
+        </div>
+        <p class="text-sm text-gray-500 dark:text-gray-400 line-clamp-2 mt-1">${note.content ? note.content.substring(0, 100) + (note.content.length > 100 ? '…' : '') : ''}</p>
+      </div>
+    `).join('');
+    
+    // Add delete handlers
+    document.querySelectorAll('.delete-note').forEach(btn => {
+      btn.addEventListener('click', async (e) => {
+        const id = e.target.getAttribute('data-id');
+        await db.notes.delete(Number(id));
+        renderNotes();
+      });
+    });
+  };
+
+  // Render highlights
+  const renderHighlights = async () => {
+    const highlightList = document.getElementById('highlights-list');
+    if (!highlightList) return;
+    
+    const allHighlights = await db.highlights.orderBy('createdAt').reverse().toArray();
+    totalElements.highlights = allHighlights.length;
+    document.getElementById('highlights-count').textContent = totalElements.highlights;
+    
+    if (allHighlights.length === 0) {
+      highlightList.innerHTML = '<p class="text-gray-400 italic">No highlights yet.</p>';
+      return;
+    }
+    
+    highlightList.innerHTML = allHighlights.map((h, idx) => `
+      <div class="highlight-item p-3 bg-white dark:bg-gray-800 rounded border border-gray-200 dark:border-gray-700">
+        <p class="font-medium truncate">${h.text.substring(0, 80)}${h.text.length > 80 ? '…' : ''}</p>
+        <p class="text-xs text-gray-400 dark:text-gray-400 mt-1">Page ${h.page || '?'}</p>
+      </div>
+    `).join('');
+  };
+
+  // Render bookmarks
+  const renderBookmarks = async () => {
+    const bookmarkList = document.getElementById('bookmarks-list');
+    if (!bookmarkList) return;
+    
+    const allBookmarks = await db.bookmarks.orderBy('createdAt').reverse().toArray();
+    totalElements.bookmarks = allBookmarks.length;
+    document.getElementById('bookmarks-count').textContent = totalElements.bookmarks;
+    
+    if (allBookmarks.length === 0) {
+      bookmarkList.innerHTML = '<p class="text-gray-400 italic">No bookmarks yet.</p>';
+      return;
+    }
+    
+    bookmarkList.innerHTML = allBookmarks.map((b, idx) => `
+      <div class="bookmark-item p-3 bg-white dark:bg-gray-800 rounded border border-gray-200 dark:border-gray-700">
+        <h4 class="font-medium truncate">${b.title || `Bookmark ${idx + 1}`}</h4>
+        <p class="text-xs text-gray-400 dark:text-gray-400 mt-1">${b.url || 'No URL'}</p>
+      </div>
+    `).join('');
+  };
+
+  // Tab switching
+  document.querySelectorAll('.tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      
+      currentTab = tab.dataset.tab;
+      
+      document.getElementById(`${currentTab}-section`).classList.remove('hidden');
+      document.getElementById(`${currentTab === 'notes' ? 'highlights' : 'notes'}-section`).classList.add('hidden');
+      document.getElementById(`${currentTab === 'highlights' ? 'bookmarks' : currentTab === 'bookmarks' ? 'notes' : 'highlights'}-section`).classList.add('hidden');
+      
+      // Re-render the active section
+      if (currentTab === 'notes') renderNotes();
+      if (currentTab === 'highlights') renderHighlights();
+      if (currentTab === 'bookmarks') renderBookmarks();
+    });
+  });
+
+  // Add new note
+  document.querySelector('[new-note]').addEventListener('click', async () => {
+    const title = prompt('Enter note title:');
+    if (!title) return;
+    const content = prompt('Enter note content:');
+    await db.notes.add({
+      title,
+      content,
+      chapter: Astro.props.chapter || 'general',
+      createdAt: new Date().toISOString(),
+    });
+    renderNotes();
+  });
+
+  // Add new highlight
+  document.querySelector('[new-highlight]').addEventListener('click', async () => {
+    const text = prompt('Enter highlight text:');
+    if (!text) return;
+    const page = prompt('Enter page number (optional):');
+    await db.highlights.add({
+      text,
+      page: page || undefined,
+      chapter: Astro.props.chapter || 'general',
+      createdAt: new Date().toISOString(),
+    });
+    renderHighlights();
+  });
+
+  // Add new bookmark
+  document.querySelector('[new-bookmark]').addEventListener('click', async () => {
+    const title = prompt('Enter bookmark title:');
+    if (!title) return;
+    const url = prompt('Enter URL:');
+    if (!url) return;
+    await db.bookmarks.add({
+      title,
+      url,
+      chapter: Astro.props.chapter || 'general',
+      createdAt: new Date().toISOString(),
+    });
+    renderBookmarks();
+  });
+
+  // Export data
+  document.querySelector('.btn-export').addEventListener('click', async () => {
+    const data = {
+      notes: await db.notes.toArray(),
+      highlights: await db.highlights.toArray(),
+      bookmarks: await db.bookmarks.toArray(),
+      exportedAt: new Date().toISOString(),
+    };
+    
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `scholarlab-workspace-${new Date().toISOString().split('T')[0]}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+  });
+
+  // Import data
+  document.querySelector('.btn-import').addEventListener('click', () => {
+    document.getElementById('import-file').click();
+  });
+
+  document.getElementById('import-file').addEventListener('change', async (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    
+    const text = await file.text();
+    const data = JSON.parse(text);
+    
+    // Clear existing data
+    await db.notes.clear();
+    await db.highlights.clear();
+    await db.bookmarks.clear();
+    
+    // Import new data
+    if (data.notes) await db.notes.add(...data.notes);
+    if (data.highlights) await db.highlights.add(...data.highlights);
+    if (data.bookmarks) await db.bookmarks.add(...data.bookmarks);
+    
+    // Re-render
+    renderNotes();
+    renderHighlights();
+    renderBookmarks();
+    
+    alert('Data imported successfully!');
+  });
+
+  // Initial render
+  renderNotes();
+  renderHighlights();
+  renderBookmarks();
+</script>

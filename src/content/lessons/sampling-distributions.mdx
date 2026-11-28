@@ -1,0 +1,223 @@
+---
+title: "Sampling Distributions: The Bridge from Data to World"
+course: ap-statistics
+unit: "3"
+topics: ["3.1"]
+objectives:
+  - "Distinguish parameter from statistic, and population from sample, in any statistical claim."
+  - "Describe the sampling distribution of a sample proportion: shape, center, and spread."
+  - "Verify the Large Counts condition and use the normal model for p̂ when appropriate."
+  - "Explain why sampling variability shrinks with sample size — as 1/√n, from first principles."
+prerequisites:
+  - "Binomial random variables and the normal distribution (Unit 2)"
+  - "Standard deviation and z-scores"
+essentialQuestion: "How can a random sample of 1000 people speak for 250 million — and how often is it wrong?"
+difficulty: core
+simulation: sampling
+masteryCheck: "Given a population proportion and a sample size, describe p̂'s sampling distribution completely (shape, center, spread), check the conditions, and explain in words why the spread shrinks like 1/√n."
+order: 1
+references:
+  - label: "AP Statistics CED (revised, effective Fall 2026) — Unit 3; legacy mapping: topics 5.1, 6.1 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "Seeing Theory — Central Limit Theorem chapter"
+    url: "https://seeing-theory.brown.edu/probability-distributions/index.html"
+  - label: "OpenIntro Statistics 4e, §4.1, §5.1"
+    url: "https://www.openintro.org/book/os/"
+---
+
+<Def term="Sampling distribution">
+  The distribution of a **statistic** (like the sample proportion $\hat{p}$)
+  over *all possible samples* of a fixed size from the population. It is the
+  object that lets us reason from one sample back to the world — it answers
+  "how much would my estimate wiggle if I resampled?"
+</Def>
+
+## The intuitive idea
+
+Ask 1000 randomly chosen voters a yes/no question; 53% say yes. Does the
+whole population agree 53–47? Almost certainly not *exactly* — another
+random 1000 would give 54%, or 51%, just by the luck of the draw. Sampling
+distributions take that luck seriously as a *quantity*: they describe the
+full range of answers the world could have handed you, and how likely each
+is. Statistics inference is then disciplined humility: report the estimate
+**and** how far off it could plausibly be.
+
+The magical structure: although individual samples wander, their wanderings
+follow an extraordinarily regular pattern — bell-shaped, centered on the
+true proportion, with a spread that shrinks predictably as samples grow.
+That regularity, not the bell curve itself, is the deep fact.
+
+## First principles: deriving the mean and SD of p̂
+
+Take a population with true proportion $p$. Draw $n$ individuals
+independently; let $X$ = number of "yes" responses, so $X \sim
+\mathrm{Binomial}(n, p)$, and
+
+$$
+\hat{p} = \frac{X}{n}
+$$
+
+**Center.** $E[\hat{p}] = \dfrac{E[X]}{n} = \dfrac{np}{n} = p$. The estimator
+is *unbiased*: on average, over all possible samples, it lands exactly on
+the truth. Individual samples miss; the average sample doesn't.
+
+**Spread.** Since multiplying a random variable by a constant multiplies its
+SD by the same constant,
+
+$$
+\sigma_{\hat{p}} = \frac{\sqrt{np(1-p)}}{n} = \sqrt{\frac{p(1-p)}{n}}
+$$
+
+That single formula encodes the most important scaling law in applied
+statistics: **quadrupling the sample size halves the margin of error**
+(because spread ∝ $1/\sqrt{n}$). Doubling your budget buys you √2, not 2.
+
+**Shape.** A binomial count is a sum of independent Bernoulli trials, and
+sums of many independent contributions become approximately normal — the
+Central Limit Theorem. Practically (the AP's *Large Counts* condition), the
+normal model for $\hat{p}$ is trustworthy when
+
+$$
+np \ge 10 \quad \text{and} \quad n(1-p) \ge 10
+$$
+
+<Callout type="insight">
+The 10% condition (sample ≤ 10% of population) is what licenses
+*independence*: sampling more than 10% without replacement makes draws
+noticeably dependent. Conditions are not ritual — each one repairs a
+specific assumption in the derivation.
+</Callout>
+
+<SimPanel sim="sampling" title="Sampling distribution builder"
+  objective="Draw thousands of samples from a population with true proportion p and watch p̂'s distribution assemble itself — then change n and watch the spread obey 1/√n."
+  assumptions="Independent draws (or <10% of population); fixed true proportion; binary response; normal approximation per Large Counts."
+  units="p and p̂ dimensionless (0 to 1); n in individuals; spread in standard-deviation units."
+  limitations="Binary populations only. Real surveys add non-sampling errors — nonresponse, wording bias — that no sampling distribution captures.">
+
+Set $p$ and $n$, then **predict** the distribution's center and spread
+before drawing. Run 1000 samples and compare. Now quadruple $n$: the spread
+should halve. Try $p = 0.5$ vs $p = 0.05$ at small $n$ — which one resists
+the normal shape, and does that match the Large Counts condition?
+
+</SimPanel>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A candidate's true support is $p = 0.42$ in a large population. A poll samples $n = 400$ likely voters. Describe the sampling distribution of $\hat{p}$, and find the probability the poll reports 45% or more.
+
+<Solution>
+
+Check conditions: independence (random sample, 400 well under 10% of all voters ✓); Large Counts: $np = 168 \ge 10$, $n(1-p) = 232 \ge 10$ ✓.
+
+Model: $\hat{p} \approx N\!\left(p,\ \sqrt{\tfrac{p(1-p)}{n}}\right) = N(0.42,\ 0.0247)$.
+
+Probability: $z = \dfrac{0.45 - 0.42}{0.0247} \approx 1.21$; $P(Z \ge 1.21) \approx 0.113$.
+
+Interpretation: even with a perfectly conducted poll, there's about an 11%
+chance of reporting 45%+ when true support is 42%. A three-point lead can
+be luck. That's why honest poll reporting carries margins of error.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+For $p = 0.30$, $n = 100$: give the mean, SD, and shape of the sampling distribution of $\hat{p}$.
+
+<Hint>Center needs no calculation beyond stating $p$; spread is $\sqrt{p(1-p)/n}$.</Hint>
+
+<Answer>Mean 0.30; SD = $\sqrt{0.21/100} = 0.0458$; approximately normal since $np = 30$ and $n(1-p) = 70$ both ≥ 10.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+How large must $n$ be for the SD of $\hat{p}$ to be at most 0.02 when $p = 0.5$?
+
+<Hint>Solve $\sqrt{p(1-p)/n} \le 0.02$ for $n$.</Hint>
+
+<Answer>$\sqrt{0.25/n} \le 0.02 \Rightarrow n \ge 0.25/0.0004 = 625$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A poll of 1000 finds $\hat{p} = 0.53$. If the true proportion were really 0.50, is a sample proportion this high surprising?
+
+<Hint>Compute the SD under $p = 0.50$ and a z-score.</Hint>
+
+<Answer>SD = $\sqrt{0.25/1000} = 0.0158$; $z = (0.53 - 0.50)/0.0158 \approx 1.90$; $P \approx 0.029$ — unusual (about a 3% chance), suggesting true support exceeds 0.50, though it is not decisive evidence.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Bigger populations need bigger samples.">
+The population size barely matters, provided the sample is a small fraction
+of it (the 10% condition). What governs the margin of error is the sample
+size alone — a random sample of 1000 works for a city or a continent. The
+hard part is making it *random*.
+</Misconception>
+
+<Misconception claim="p̂ equals p if the sample is random.">
+Randomness protects against *systematic* bias, not *sampling* variability.
+Every individual random sample misses the parameter by a random amount;
+the sampling distribution quantifies exactly how much, which is why
+"random" never means "exact."
+</Misconception>
+
+<Misconception claim="The 1/√n law means errors shrink linearly.">
+Quadrupling n halves the error; multiplying n by 100 divides the SD by 10.
+Diminishing returns are built in — which is why national polls hover around
+n ≈ 1000 regardless of budget.
+</Misconception>
+
+## Applications and connections
+
+- **Chemistry (Unit 7–8)** — replicate titrations: the spread of replicate
+  equivalence volumes is a sampling distribution of a statistic.
+- **Research methods** — every margin of error in a published paper, and
+  every power calculation in a proposal, is this derivation in disguise.
+- **Civics** — reading poll methodology: random sampling frame, sample
+  size, and nonresponse rate.
+
+## Active recall
+
+<ol>
+<li>
+
+Define parameter vs statistic, and population vs sample, in one sentence each.
+
+</li>
+<li>
+
+Derive E[p̂] = p and σ_p̂ = √(p(1−p)/n) from X ~ Binomial(n, p).
+
+</li>
+<li>
+
+State the two conditions for the normal model for p̂ and what failure of each actually breaks.
+
+</li>
+<li>
+
+Why does quadrupling the sample size halve the standard deviation?
+
+</li>
+<li>
+
+A poll has n = 1000. Can its margin of error differ between a city election and a national one?
+
+</li>
+</ol>
+
+## Mastery check
+
+Given a population proportion and sample size: describe $\hat{p}$'s
+sampling distribution fully (shape, center, spread), verify conditions
+explicitly, and explain in plain language why the spread obeys $1/\sqrt{n}$.

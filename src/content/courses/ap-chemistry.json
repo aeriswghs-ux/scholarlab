@@ -1,0 +1,156 @@
+{
+  "id": "ap-chemistry",
+  "title": "AP Chemistry",
+  "subject": "chemistry",
+  "tagline": "From atomic structure to thermodynamics: chemistry as particles, energy, and equilibrium.",
+  "description": "AP Chemistry connects three levels of chemical understanding — symbolic equations, particulate models, and observable phenomena — across nine units. ScholarLab emphasizes virtual laboratories and data interpretation. Unit exam weightings for this course are pending transcription from the official CED and are marked accordingly.",
+  "level": "Grade 10–12 · prerequisite: general chemistry recommended",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-chemistry",
+  "units": [
+    {
+      "id": "1",
+      "title": "Atomic Structure and Properties",
+      "topics": [
+        { "id": "1.1", "title": "Moles and Molar Mass" },
+        { "id": "1.2", "title": "Mass Spectroscopy of Elements" },
+        { "id": "1.3", "title": "Elemental Composition of Pure Substances" },
+        { "id": "1.4", "title": "Composition of Mixtures" },
+        { "id": "1.5", "title": "Atomic Structure and Electron Configuration" },
+        { "id": "1.6", "title": "Photoelectron Spectroscopy" },
+        { "id": "1.7", "title": "Periodic Trends" },
+        { "id": "1.8", "title": "Valence Electrons and Ionic Compounds" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Molecular and Ionic Compound Structure and Properties",
+      "topics": [
+        { "id": "2.1", "title": "Types of Chemical Bonds" },
+        { "id": "2.2", "title": "Intramolecular Force and Potential Energy" },
+        { "id": "2.3", "title": "Structure of Ionic Solids" },
+        { "id": "2.4", "title": "Structure of Metals and Alloys" },
+        { "id": "2.5", "title": "Lewis Diagrams" },
+        { "id": "2.6", "title": "Resonance and Formal Charge" },
+        { "id": "2.7", "title": "VSEPR and Bond Hybridization" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Intermolecular Forces and Properties",
+      "topics": [
+        { "id": "3.1", "title": "Intermolecular Forces" },
+        { "id": "3.2", "title": "Properties of Solids" },
+        { "id": "3.3", "title": "Solubility" },
+        { "id": "3.4", "title": "Separation of Solutions and Mixtures" },
+        { "id": "3.5", "title": "Chromatography" },
+        { "id": "3.6", "title": "Ideal Gas Law" },
+        { "id": "3.7", "title": "Kinetic Molecular Theory" },
+        { "id": "3.8", "title": "Real Gases" },
+        { "id": "3.9", "title": "Solutions and Mixtures" },
+        { "id": "3.10", "title": "Solubility and pH" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Chemical Reactions",
+      "topics": [
+        { "id": "4.1", "title": "Introduction to Reactions" },
+        { "id": "4.2", "title": "Net Ionic Equations" },
+        { "id": "4.3", "title": "Representations of Reactions" },
+        { "id": "4.4", "title": "Physical and Chemical Changes" },
+        { "id": "4.5", "title": "Stoichiometry" },
+        { "id": "4.6", "title": "Introduction to Titration" },
+        { "id": "4.7", "title": "Types of Chemical Reactions" },
+        { "id": "4.8", "title": "Introduction to Acid–Base Reactions" },
+        { "id": "4.9", "title": "Oxidation–Reduction (Redox) Reactions" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Kinetics",
+      "topics": [
+        { "id": "5.1", "title": "Reaction Rates" },
+        { "id": "5.2", "title": "Introduction to Rate Law" },
+        { "id": "5.3", "title": "Concentration Changes Over Time" },
+        { "id": "5.4", "title": "Elementary Reactions" },
+        { "id": "5.5", "title": "Collision Model" },
+        { "id": "5.6", "title": "Reaction Energy Profile" },
+        { "id": "5.7", "title": "Introduction to Reaction Mechanisms" },
+        { "id": "5.8", "title": "Reaction Mechanism and Rate Law" },
+        { "id": "5.9", "title": "Steady-State Approximation" },
+        { "id": "5.10", "title": "Multistep Reaction Energy and Catalysts" }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Thermodynamics",
+      "topics": [
+        { "id": "6.1", "title": "Endothermic and Exothermic Processes" },
+        { "id": "6.2", "title": "Energy Diagrams" },
+        { "id": "6.3", "title": "Heat Transfer and Thermal Equilibrium" },
+        { "id": "6.4", "title": "Heat Capacity and Calorimetry" },
+        { "id": "6.5", "title": "Energy of Phase Changes" },
+        { "id": "6.6", "title": "Introduction to Enthalpy of Reaction" },
+        { "id": "6.7", "title": "Bond Enthalpies" },
+        { "id": "6.8", "title": "Enthalpy of Formation" },
+        { "id": "6.9", "title": "Hess's Law" },
+        { "id": "6.10", "title": "Introduction to Entropy" },
+        { "id": "6.11", "title": "Gibbs Free Energy" }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Equilibrium",
+      "weighting": "7–9%",
+      "topics": [
+        { "id": "7.1", "title": "Introduction to Equilibrium" },
+        { "id": "7.2", "title": "Direction of Reversible Reactions" },
+        { "id": "7.3", "title": "Reaction Quotient and Equilibrium Constant" },
+        { "id": "7.4", "title": "Calculating the Equilibrium Constant" },
+        { "id": "7.5", "title": "Magnitude of the Equilibrium Constant" },
+        { "id": "7.6", "title": "Properties of the Equilibrium Constant" },
+        { "id": "7.7", "title": "Calculating Equilibrium Concentrations" },
+        { "id": "7.8", "title": "Representations of Equilibrium" },
+        { "id": "7.9", "title": "Introduction to Le Châtelier's Principle" },
+        { "id": "7.10", "title": "Reaction Concentration and Le Châtelier's Principle" },
+        { "id": "7.11", "title": "Temperature and Le Châtelier's Principle" },
+        { "id": "7.12", "title": "Solubility Equilibria and Ksp" }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Acids and Bases",
+      "topics": [
+        { "id": "8.1", "title": "Introduction to Acids and Bases" },
+        { "id": "8.2", "title": "pH and pOH of Strong Acids and Bases" },
+        { "id": "8.3", "title": "Weak Acid and Base Equilibria" },
+        { "id": "8.4", "title": "Acid–Base Reactions and Buffers" },
+        { "id": "8.5", "title": "Acid–Base Titrations", "lesson": "acid-base-titration" },
+        { "id": "8.6", "title": "Molecular Structure of Acids and Bases" }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Applications of Thermodynamics",
+      "topics": [
+        { "id": "9.1", "title": "Introduction to Entropy" },
+        { "id": "9.2", "title": "Absolute Entropy and Entropy Change" },
+        { "id": "9.3", "title": "Gibbs Free Energy and Thermodynamic Favorability" },
+        { "id": "9.4", "title": "Thermodynamic and Kinetic Control" },
+        { "id": "9.5", "title": "Free Energy and Equilibrium" },
+        { "id": "9.6", "title": "Coupled Reactions" },
+        { "id": "9.7", "title": "Galvanic (Voltaic) Cells" },
+        { "id": "9.8", "title": "Cell Potential and Free Energy" },
+        { "id": "9.9", "title": "Cell Potential Under Nonstandard Conditions" },
+        { "id": "9.10", "title": "Electrolytic Cells" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "OpenStax — Chemistry 2e", "url": "https://openstax.org/details/books/chemistry-2e", "type": "free textbook (CC BY)" },
+    { "label": "PhET — Chemistry simulations", "url": "https://phet.colorado.edu/en/simulations/filter?subjects=chemistry", "type": "virtual labs (CC BY)" },
+    { "label": "Chemistry LibreTexts", "url": "https://chem.libretexts.org/", "type": "open textbook library" },
+    { "label": "Khan Academy — AP Chemistry", "url": "https://www.khanacademy.org/science/ap-chemistry", "type": "lessons + practice" },
+    { "label": "MIT OCW — Introduction to Solid State Chemistry", "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/", "type": "college course" }
+  ]
+}

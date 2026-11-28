@@ -1,0 +1,82 @@
+# ScholarLab
+
+A free, open-source academic learning and research platform for high school
+students. ScholarLab combines structured course content aligned to official
+curricula, interactive visualizations built on first-principles reasoning, and
+a private, local-first personal workspace — with no accounts, no ads, and no
+tracking.
+
+**Status:** Phase 1–2 foundation (research, architecture, course navigation,
+lesson rendering, sample lessons). See `ROADMAP.md`.
+
+## What works today
+
+- **Course catalog and navigation** for 9 courses: AP Calculus BC, AP Physics C:
+  Mechanics, AP Physics C: E&M, AP Chemistry, AP Statistics, AP United States
+  History, AP English Language and Composition, Aerospace Engineering, and
+  PCIS / Independent Research.
+- **Machine-readable curriculum registry** (`resources/curriculum-registry.json`)
+  tracking official College Board CED versions, effective years, retrieval
+  dates, and verification status — including both the legacy and revised
+  (Fall 2026) AP Statistics frameworks.
+- **Educational resource registry** (`resources/source-registry.json`) mapping
+  reputable external resources to courses with license and verification data.
+- **One complete sample lesson per course**, following the universal lesson
+  architecture (objectives, intuition, first-principles reasoning, interactive
+  visualization, worked examples, practice, misconceptions, references).
+- **Interactive laboratory** — 9 reusable simulation components with stated
+  assumptions, units, and limitations.
+- **Local full-text search** (Fuse.js) over all public content.
+- Light/dark themes, responsive layout, keyboard-navigable UI, KaTeX math.
+
+## Quick start
+
+```bash
+npm install
+npm run dev        # local dev server
+npm run build      # static build to dist/
+npm test           # validate registries against schemas
+```
+
+## Architecture
+
+- **Astro 5** static site with **React islands** for interactive components
+- **Tailwind CSS 4** with a near-monochrome, editorial design system
+- **MDX + remark-math/rehype-katex** for lessons with LaTeX
+- **Zod**-validated content collections (`src/content/`) and registries
+- **Fuse.js** client-side search — no backend, no paid API
+- **Local-first by design:** the full public site is static; the personal
+  workspace (Phases 3+) stores all private data in the student's browser
+  (IndexedDB). Nothing private ever leaves the device without explicit consent.
+
+## Repository layout
+
+```
+curriculum/            per-course outlines (mirrors the registry)
+resources/             curriculum-registry.json, source-registry.json
+src/content/           courses (data) and lessons (MDX, Zod-validated)
+src/components/        Astro + React components, simulations/
+src/pages/             routes (catalog, courses, lessons, lab, search, …)
+src/layouts/           base layout, theme script, SEO
+tests/                 registry/schema validation (Vitest)
+docs/                  design and architecture notes
+.github/               issue/PR templates, CI workflow
+```
+
+## Contributing
+
+ScholarLab is a genuine open-source project; see `CONTRIBUTING.md` for lesson,
+question, visualization, and curriculum-update templates. Educational content
+requires human review before publication. All original content is CC BY 4.0
+(`CONTENT_LICENSE.md`); code is MIT.
+
+## Privacy
+
+No accounts are required. No analytics or tracking are included. Any future
+optional cloud features require explicit opt-in. See `SECURITY.md`.
+
+## Trademark notice
+
+AP® and Advanced Placement® are registered trademarks of the College Board,
+which was not involved in the production of, and does not endorse, this
+material. Official curriculum documents are linked, not reproduced.

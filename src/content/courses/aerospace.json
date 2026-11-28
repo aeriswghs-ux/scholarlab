@@ -1,0 +1,63 @@
+{
+  "id": "aerospace",
+  "title": "Aerospace Engineering",
+  "subject": "engineering",
+  "provisional": true,
+  "tagline": "How vehicles fly and orbit: propulsion, aerodynamics, and mission design built on math and physics.",
+  "description": "PROVISIONAL CURRICULUM — not an official College Board course. A clearly labeled scaffold covering foundational civil aerospace topics, designed to be customized with a school-specific syllabus. Lessons connect rocket propulsion to the rocket equation (logarithms and momentum), aerodynamics to fluids and calculus, and mission design to statistics and decision-making. Built from public NASA educational resources with documented assumptions.",
+  "level": "Grades 10–12 · algebra and physics recommended",
+  "units": [
+    {
+      "id": "1",
+      "title": "Foundations: Flight Mechanics and Aerodynamics",
+      "topics": [
+        { "id": "1.1", "title": "Forces of Flight and the Standard Atmosphere" },
+        { "id": "1.2", "title": "Airfoils, Lift, and Drag" },
+        { "id": "1.3", "title": "Stability and Control Surfaces" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Propulsion and Rocketry",
+      "topics": [
+        { "id": "2.1", "title": "Conservation of Momentum and Thrust" },
+        { "id": "2.2", "title": "The Rocket Equation", "lesson": "rocket-equation" },
+        { "id": "2.3", "title": "Propellants and Engine Types" },
+        { "id": "2.4", "title": "Staging and Mass Fractions" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Orbits and Astrodynamics",
+      "topics": [
+        { "id": "3.1", "title": "Orbits as Conic Sections" },
+        { "id": "3.2", "title": "Vis-Viva and Orbital Energy" },
+        { "id": "3.3", "title": "Hohmann Transfers and Mission Planning" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Structures and Materials",
+      "topics": [
+        { "id": "4.1", "title": "Loads and Stresses" },
+        { "id": "4.2", "title": "Materials for Flight" },
+        { "id": "4.3", "title": "Mass Budgeting and Trade Studies" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Systems, Stability, and Mission Design",
+      "topics": [
+        { "id": "5.1", "title": "Systems Engineering Overview" },
+        { "id": "5.2", "title": "Safety, Risk, and Reliability" },
+        { "id": "5.3", "title": "Capstone Mission Design Project" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "NASA Glenn — Beginner's Guide to Aeronautics", "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/", "type": "educational guides (US gov, public domain)" },
+    { "label": "NASA Technical Reports Server", "url": "https://ntrs.nasa.gov/", "type": "technical reports" },
+    { "label": "NASA Earthdata", "url": "https://www.earthdata.nasa.gov/", "type": "datasets" },
+    { "label": "MIT OCW — Introduction to Aerospace Engineering", "url": "https://ocw.mit.edu/courses/16-00-introduction-to-aerospace-engineering-and-design-spring-2003/", "type": "college course" }
+  ]
+}

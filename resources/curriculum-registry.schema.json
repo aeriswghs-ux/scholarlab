@@ -1,0 +1,81 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://scholarlab.org/curriculum-registry.schema.json",
+  "title": "ScholarLab Curriculum Registry",
+  "type": "object",
+  "required": ["registryVersion", "generated", "courses"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "registryVersion": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "generated": { "type": "string", "format": "date" },
+    "maintainerNote": { "type": "string" },
+    "courses": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "subject", "provider", "status", "curriculum"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "title": { "type": "string", "minLength": 3 },
+          "subject": { "type": "string" },
+          "provider": { "type": "string", "enum": ["college-board", "scholarlab-provisional"] },
+          "status": { "type": "string", "enum": ["active", "provisional", "planned"] },
+          "trademarkNotice": { "type": "string" },
+          "curriculum": {
+            "type": "object",
+            "required": ["versions", "units"],
+            "properties": {
+              "activeVersion": { "type": "string" },
+              "versions": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": ["versionId", "label", "effective", "verificationStatus"],
+                  "properties": {
+                    "versionId": { "type": "string" },
+                    "label": { "type": "string" },
+                    "effective": { "type": "string" },
+                    "appliesToExamsFrom": { "type": "string" },
+                    "firstExam": { "type": "string" },
+                    "lastExam": { "type": "string" },
+                    "sourceUrl": { "type": ["string", "null"], "format": "uri" },
+                    "revisionNotesUrl": { "type": "string", "format": "uri" },
+                    "retrieved": { "type": "string", "format": "date" },
+                    "verificationStatus": { "type": "string", "enum": ["verified", "partial", "pending", "secondary-source", "provisional"] },
+                    "notes": { "type": "string" }
+                  }
+                }
+              },
+              "units": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["id", "title"],
+                  "properties": {
+                    "id": { "type": "string" },
+                    "title": { "type": "string" },
+                    "examWeighting": { "type": ["string", "null"] },
+                    "verificationStatus": { "type": "string", "enum": ["verified", "pending", "provisional", "secondary-source"] },
+                    "version": { "type": "string" },
+                    "topics": { "type": "array", "items": { "type": "string" } }
+                  }
+                }
+              },
+              "legacyUnits": { "type": "array" },
+              "exam": {
+                "type": ["object", "null"],
+                "properties": {
+                  "format": { "type": "string" },
+                  "asOf": { "type": "string", "format": "date" },
+                  "notes": { "type": "string" }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

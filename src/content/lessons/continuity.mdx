@@ -1,0 +1,113 @@
+---
+title: "Continuity"
+course: ap-calculus-bc
+unit: "1"
+topics: ["1.9", "1.10", "1.11", "1.12"]
+objectives:
+  - "Determine if a function is continuous at a point."
+  - "Identify and classify types of discontinuities."
+  - "Remove removable discontinuities by redefining function values."
+prerequisites:
+  - "Limit concepts (Unit 1, topics 1.1–1.2)"
+  - "Function evaluation and composition"
+essentialQuestion: "What does it mean for a function's graph to have no gaps, jumps,
+  or holes at a point?"
+difficulty: core
+order: 3
+masteryCheck: "I can test continuity at a point with the three conditions and classify a discontinuity from its graph."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 1 topics 1.9–1.15 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+---
+
+## The Intuitive Idea
+
+A function is continuous at a point if you can draw its graph at that point
+without lifting your pencil. More formally, three conditions must all be met:
+
+1. $f(c)$ is defined (the function has a value at $x = c$).
+2. $\lim_{x\to c} f(x)$ exists (the left and right limits agree).
+3. $\lim_{x\to c} f(x) = f(c)$ (the limit equals the function value).
+
+If any of these fail, the function is discontinuous at $c$.
+
+## Types of Discontinuities
+
+### Removable Discontinuity (Hole)
+
+The limit exists, but either $f(c)$ is undefined or $f(c)$ differs from the
+limit. The graph has a hole at $x = c$.
+
+**Example:** $f(x) = \frac{x^2 - 4}{x - 2}$ at $x = 2$. 
+Factoring: $f(x) = \frac{(x-2)(x+2)}{x-2} = x + 2$ for $x \neq 2$.
+The limit as $x \to 2$ is 4, but $f(2)$ is undefined. 
+
+**Removal:** Redefine $f(2) = 4$ to make the function continuous.
+
+### Jump Discontinuity
+
+The left-hand limit and right-hand limit exist but are different. The graph
+"jumps" from one value to another.
+
+**Example:** Piecewise function:
+$$
+f(x) = \begin{cases} x+1 & x < 0 \\ x-1 & x \ge 0 \end{cases}
+$$
+Left limit at 0 is 1, right limit at 0 is -1. The limit does not exist.
+
+### Infinite Discontinuity
+
+The function grows without bound near $x = c$. Often associated with vertical
+asymptotes.
+
+**Example:** $f(x) = \frac{1}{x}$ at $x = 0$. 
+As $x \to 0^+$, $f(x) \to \infty$. As $x \to 0^-$, $f(x) \to -\infty$.
+
+### Oscillating Discontinuity
+
+The function oscillates infinitely often as $x \to c$, so no limit exists.
+
+**Example:** $f(x) = \sin(1/x)$ at $x = 0$. 
+The function oscillates between -1 and 1 infinitely often as $x \to 0$.
+
+## Continuity on an Interval
+
+A function is continuous on an interval if it is continuous at every point in
+that interval. Polynomials, exponential functions, and trigonometric functions
+are continuous everywhere (on their domains). Rational functions are continuous
+where their denominators are non-zero.
+
+## The Intermediate Value Theorem (IVT)
+
+If $f$ is continuous on a closed interval $[a, b]$ and $N$ is any number
+between $f(a)$ and $f(b)$, then there exists at least one $c \in (a, b)$ such
+that $f(c) = N$. 
+
+**Key requirement:** The function must be continuous on the entire interval.
+
+**Example:** Show that $f(x) = x^3 - x - 2$ has a root in $[2, 3]$.
+
+$f(2) = 8 - 2 - 2 = 4$
+$f(3) = 27 - 3 - 2 = 22$
+Since 0 is not between 4 and 22, this doesn't work. Let's try $[1, 2]$:
+
+$f(1) = 1 - 1 - 2 = -2$
+$f(2) = 8 - 2 - 2 = 4$
+Since 0 is between -2 and 4, and $f$ is continuous (it's a polynomial),
+there exists a $c \in (1, 2)$ such that $f(c) = 0$.
+
+## Active Recall
+
+1. What are the three conditions for continuity at a point?
+2. How is a removable discontinuity different from a jump discontinuity?
+3. State the Intermediate Value Theorem carefully, including the continuity
+   requirement.
+
+## Mastery Check
+
+Let $f(x) = \begin{cases} x^2 & x < 1 \\ ax + 3 & x \ge 1 \end{cases}$. Find the value of $a$ that
+makes $f$ continuous at $x = 1$.
+
+**Answer:** For continuity at $x = 1$, we need $\lim_{x\to 1^-} f(x) = \lim_{x\to 1^+} f(x) = f(1)$.
+$\lim_{x\to 1^-} f(x) = 1^2 = 1$. $\lim_{x\to 1^+} f(x) = a(1) + 3 = a + 3$. Setting them equal:
+$1 = a + 3 \implies a = -2$.

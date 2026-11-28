@@ -1,0 +1,163 @@
+---
+title: "Regression Analysis"
+course: ap-statistics
+unit: "5"
+topics: ["5.1", "5.2", "5.3", "5.4"]
+objectives:
+  - "Construct and interpret scatterplots for bivariate quantitative data."
+  - "Calculate and interpret the correlation coefficient r."
+  - "Fit and interpret least-squares regression lines."
+  - "Use residual plots to assess model appropriateness."
+  - "Construct and interpret confidence intervals for the slope."
+  - "Conduct significance tests for the slope of a regression line."
+  - "Use the regression model for prediction within appropriate bounds."
+prerequisites:
+  - "Scatterplots and describing associations"
+  - "Normal calculations and z-scores"
+  - "Probability and random variables"
+essentialQuestion: "How do we model and analyze the linear relationship between
+two quantitative variables?"
+difficulty: core
+order: 8
+masteryCheck: "I can interpret a regression slope confidence interval and test in context."
+references:
+  - label: "AP Statistics Course and Exam Description — Unit 5 topics 5.1–5.4 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-statistics"
+  - label: "Seeing Theory, 'Regression'"
+    url: "https://seeing-theory.brown.edu/"
+---
+
+## Scatterplots and Association
+
+A **scatterplot** displays the relationship between two quantitative variables.
+- The **explanatory variable** (independent) is plotted on the $x$-axis.
+- The **response variable** (dependent) is plotted on the $y$-axis.
+
+We describe the relationship by its:
+1. **Form:** Linear, curved, or no pattern.
+2. **Direction:** Positive (both increase), negative (one increases as the other
+   decreases), or neither.
+3. **Strength:** How tightly the points cluster around a form.
+4. **Outliers:** Points that depart from the overall pattern.
+
+## Correlation coefficient $r$
+
+The **correlation coefficient** measures the strength and direction of a linear
+relationship between two quantitative variables.
+
+**Properties of $r$:**
+- $-1 \le r \le 1$.
+- $r > 0$ indicates positive association; $r < 0$ indicates negative association.
+- $r = 1$ or $r = -1$ indicates a perfect linear relationship.
+- $r$ is unaffected by changes in units of measurement.
+- $r$ only measures linear strength; it misses curved relationships.
+- $r$ is not resistant — outliers can strongly influence $r$.
+
+**Caution:** Correlation does not imply causation. A strong correlation does
+not establish a cause-effect relationship.
+
+## Least-Squares Regression Line
+
+The **regression line** $\hat{y} = a + bx$ models the average relationship.
+The line is chosen to minimize the sum of squared residuals (the differences
+between observed and predicted values).
+
+### Slope and Intercept
+
+- **Slope:** $b = r \cdot \frac{s_y}{s_x}$, where $s_y$ and $s_x$ are the standard
+deviations of $y$ and $x$. The slope tells us the average change in $y$ for a
+one-unit increase in $x$.
+- **Intercept:** $a = \bar{y} - b \bar{x}$, where $\bar{y}$ and $\bar{x}$ are
+the means of $y$ and $x$. The intercept is the predicted value of $y$ when $x = 0$ 
+(may not be meaningful if $x = 0$ is outside the data range).
+
+### Regression Output from Technology
+Technology (calculator, Fathom, R, etc.) provides:
+- The slope $b$ and intercept $a$.
+- The correlation coefficient $r$ and $r^2$ (coefficient of determination).
+- Residuals, standard error of the regression, and other diagnostics.
+
+## $r^2$ — Coefficient of Determination
+
+$r^2$ measures the proportion of variation in the response variable $y$ that is
+explained by the regression line and the explanatory variable $x$.
+
+- $0 \le r^2 \le 1$. 
+- An $r^2$ of 0.80 means 80% of the variation in $y$ is explained by the linear
+  relationship with $x$; the remaining 20% is unexplained (other factors,
+  curved patterns, measurement error, etc.).
+
+## Residual Analysis
+
+A **residual** is the difference between the observed value and the predicted
+value: $e = y - \hat{y}$.
+
+**Residual plot:** A scatterplot of residuals vs. the explanatory variable.
+
+**What to look for:**
+- Random scatter around 0 → linear model is appropriate.
+- Curved pattern → a curved (nonlinear) model may be better.
+- Increasing/decreasing spread → transformation may be needed.
+- Outliers → investigate influential points.
+
+## Inference for Regression Slope
+### Conditions for Inference on the Slope
+
+1. **Linearity:** The relationship between $x$ and $y$ is linear (checked via
+   residual plot).
+2. **Independence:** Observations are independent (random sample or experiment).
+3. **Normality:** The residuals are approximately normally distributed (checked
+   via normal probability plot or Shapiro-Wilk test).
+4. **Equal variance:** The variability of residuals is constant across all values
+of $x$ (checked via residual plot).
+
+### Confidence Interval for the Slope
+
+$$
+b \pm t^* \cdot SE(b)
+$$
+
+where $b$ is the least-squares slope, $t^*$ is the critical value from the
+t-$n-2$ distribution (df = $n - 2$), and $SE(b)$ is the standard error of the
+slope (provided by regression technology).
+
+**Interpretation:** We are $C\%$ confident that the true slope of the population
+regression line is between $b - t^* \cdot SE(b)$ and $b + t^* \cdot SE(b)$.
+
+### Significance Test for the Slope
+
+- Null hypothesis: $H_0: \beta = 0$ (no linear relationship)
+- Alternative hypothesis: $H_a: \beta \neq 0$ (two-sided), $H_a: \beta < 0$ (left-
+  sided), or $H_a: \beta > 0$ (right-sided)
+
+- Test statistic: $t = \frac{b}{SE(b)}$, which follows a $t_{n-2}$ distribution.
+- P-value: Probability of observing a $t$-statistic as extreme as observed,
+  assuming $H_0$ is true.
+- If $p \le \alpha$, we reject $H_0$ and conclude there is a statistically
+  significant linear relationship.
+
+## Influential Points and Cautionary Notes
+
+An **influential point** is an observation that, if removed, would markedly
+change the regression model. Outliers in the $x$-direction are often influential.
+
+**Beware:**
+- Extrapolation beyond the data range is unreliable.
+- Correlation ≠ causation even with a strong linear model.
+- Lurking variables may explain the association.
+
+## Active Recall
+
+1. What does the slope of the regression line represent?
+2. What does $r^2$ measure? How is it different from $r$?
+3. What pattern in a residual plot suggests a nonlinear model is more
+   appropriate?
+
+## Mastery Check
+
+Given a least-squares regression line $\hat{y} = 3 + 2x$ with $r = 0.8$ and $r^2 = 0.64$, 
+if a student studies 5 hours ($x = 5$), what is the predicted exam score ($\hat{y}$)?
+
+**Solution.** $\hat{y} = 3 + 2(5) = 13$. Since $r^2 = 0.64$, 64% of the variation
+in exam scores is explained by study time, but the remaining 36% is due to
+other factors.

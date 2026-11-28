@@ -1,0 +1,20 @@
+name: New course
+about: Propose adding a course to the platform
+title: "[course] "
+labels: [content, course]
+body:
+  - type: input
+    id: course
+    attributes: { label: Course name }
+    validations: { required: true }
+  - type: input
+    id: ced
+    attributes: { label: Official curriculum document + effective year }
+    validations: { required: true }
+  - type: textarea
+    id: units
+    attributes: { label: Unit outline with topic identifiers }
+    validations: { required: true }
+  - type: textarea
+    id: resources
+    attributes: { label: Vetted external resources with licenses }

@@ -1,0 +1,225 @@
+---
+title: "From Curiosity to Testable Question"
+course: independent-research
+unit: "1"
+topics: ["1.1"]
+objectives:
+  - "Distinguish a topic, a question, and a testable question — and convert one into the next."
+  - "Apply the FINER criteria (Feasible, Interesting, Novel, Ethical, Relevant) to evaluate candidate questions."
+  - "Identify the variables (independent, dependent, controlled) a question implies."
+  - "Rewrite a vague question into a specific, measurable, bounded one."
+prerequisites:
+  - "None — this is where research begins"
+essentialQuestion: "What makes a question *researchable* — and how is that different from merely interesting?"
+difficulty: introductory
+simulation: questionbuilder
+masteryCheck: "Take one vague question from your own curiosity, run it through the decoder, and defend each FINER verdict with one concrete sentence."
+order: 1
+references:
+  - label: "Hulley et al., Designing Clinical Research — source of the FINER criteria"
+    url: "https://www.wolterskluwer.com/en/solutions/ovid/designing-clinical-research"
+  - label: "Open Science Framework — preregistration practice"
+    url: "https://osf.io/"
+  - label: "OpenAlex — exploring what is already known (CC0 metadata)"
+    url: "https://openalex.org/"
+---
+
+<Def term="Testable question">
+  A question that specifies **variables that can be measured** and a
+  **comparison or relationship** that evidence could settle. Not "is social
+  media bad?" but "does daily screen-time category predict self-reported
+  sleep duration among 10th graders at my school, accounting for caffeine
+  intake?"
+</Def>
+
+## Why question quality decides everything downstream
+
+Every research failure is cheaper to fix at the question stage than later:
+a vague question survives into a vague method, a vague dataset, and a vague
+conclusion that no one can falsify — including you. Professional researchers
+spend what looks like an embarrassing amount of time on the question alone.
+That time is the highest-leverage time in the project.
+
+The pattern to internalize:
+
+> **Topic** (an area: sleep and phones) → **Question** (a genuine
+> unknown: does phone use before bed change sleep?) → **Testable question**
+> (variables, population, measurable relationship: *"Among students in my
+> grade, does self-reported phone use in the hour before bed predict
+> actigraphy-measured sleep onset latency?"*)
+
+## The FINER criteria
+
+Evaluate every candidate question against five bars (Hulley et al.):
+
+1. **Feasible** — can *you*, with your time, equipment, access, and skills,
+   actually collect the data? "Feasible for a lab with a $2M microscope"
+   is not feasible for a semester project.
+2. **Interesting** — would the answer matter to anyone besides you? "To whom,
+   and why?" must have an answer.
+3. **Novel** — does the answer already exist? An afternoon in Google Scholar
+   or OpenAlex settles most novelty claims. Replicating a known result can
+   still be worth doing — but then *that* is your contribution: a check.
+4. **Ethical** — no harm, informed consent where people are involved, honest
+   reporting even when results disappoint.
+5. **Relevant** — connected to the existing literature or a real decision;
+   not orphaned from what anyone knows.
+
+<Callout type="insight">
+A question can fail FINER for different reasons with different fixes.
+"Not feasible" → narrow the population or the measure. "Not novel" →
+change the population, the condition, or the method. "Not interesting" →
+usually a framing problem: find the stakeholder who would use the answer.
+</Callout>
+
+<SimPanel sim="questionbuilder" title="Research question decoder"
+  objective="Convert a vague curiosity into a FINER-scored, variable-explicit testable question."
+  assumptions="FINER scoring is judgment, not measurement; the decoder makes your judgment explicit and revisable."
+  units="Scores 1–5 per FINER criterion; variables are qualitative slots."
+  limitations="A scaffold for thinking, not a verdict. Mentor review matters precisely because the judgment calls are yours to defend.">
+
+Type a question you're genuinely curious about. First predict: which
+FINER criterion will be weakest? Then build it into testable form and
+watch the variables fill in. Save the final version — this is the
+seed of your Phase 7 research workspace.
+
+</SimPanel>
+
+## Variables: what your question quietly assumes
+
+Every testable question contains:
+
+- **Independent variable** — what you manipulate or compare (phone-use
+  category, fertilizer dose, algorithm variant).
+- **Dependent variable** — what you measure (sleep onset latency, plant
+  height, sorting time). Must be *operationalized*: defined as a specific
+  measurement procedure, not a vibe.
+- **Controlled variables** — everything else you hold constant or measure
+  so it can't masquerade as your effect (caffeine, soil batch, input size
+  distribution).
+
+A question is vague exactly when any of these slots is empty. "Does music
+help studying?" — which music, which help, which measure of studying, for
+whom, against what baseline?
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Vague question: \"Are plant-based milks better?\" Build it into a testable research question.
+
+<Solution>
+
+Step 1 — Topic sharpen: 'better' must become a measurable dimension. Nutrition? Taste? Environmental cost? Choose *one* per study. Nutrition: protein content per 250 mL serving.
+
+Step 2 — Comparison: 'plant-based milks' vs what, and which milks? Population: the four top-selling plant milks at my local store (soy, oat, almond, coconut) vs 2% dairy milk.
+
+Step 3 — Testable form: *Among the four top-selling plant milks and 2% dairy milk sold at [store], how does protein content per 250 mL (label-verified) compare, and how does protein-per-dollar differ?*
+
+Step 4 — FINER: Feasible (labels + a spreadsheet, one afternoon ✓); Interesting (dietary decisions, school cafeteria ✓); Novel (local, price-adjusted comparison unlikely published ✓); Ethical (no human subjects ✓); Relevant (nutrition literacy ✓).
+
+Step 5 — Variables: IV = milk type; DV = protein g/250 mL (and protein/$); controlled = serving definition, same store, same date (price volatility!).
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+'Do video games make people violent?' Convert to testable form.
+
+<Hint>Pick ONE measurable proxy, ONE population you can reach, ONE comparison.</Hint>
+
+<Answer>Sample: Among 50 volunteers from my school, does 30 minutes of a competitive vs. non-competitive video game condition change scores on a validated state-aggression questionnaire immediately after play, controlling for baseline score? (Note the ethics step: IRB/parental consent, debriefing.)</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Your question: 'Does studying with flashcards beat re-reading?' Apply FINER and find the weakest criterion.
+
+<Hint>Feasibility and novelty are where student versions usually break.</Hint>
+
+<Answer>Feasible ✓ (volunteers, two study sessions, a quiz). Interesting ✓. Novel ✗✗ — testing effects is a vast literature (retrieval-practice research); student replication is legitimate, but the novelty claim must become 'replication with [my population/method]'. Ethical ✓. Relevant ✓. Weakest: Novelty — reframe as a preregistered replication.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Name the IV, DV, and two controls for: 'How does temperature affect enzyme reaction rate?'
+
+<Hint>Operationalize 'rate' — what exactly is counted, over what interval?</Hint>
+
+<Answer>IV: temperature (°C, fixed levels, water-bath controlled). DV: reaction rate, operationalized e.g. as mL O₂ evolved per minute (or absorbance change per minute). Controls: enzyme and substrate concentrations, pH/buffer, reaction volume, timing start point, same enzyme batch.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A testable question must have an experiment with fancy equipment.">
+Observational and computational questions are fully testable: "Is AP enrollment at my school correlated with zip-code median income?" is a
+research-grade question answerable with public data. Testable means
+*evidence could settle it*, not *there is a beaker*.
+</Misconception>
+
+<Misconception claim="The hypothesis comes first; the question is decoration.">
+Strong projects iterate: question → literature → sharper question. A
+hypothesis stated before you know the field is a guess with confidence.
+Read ten abstracts first; the hypothesis will mostly write itself.
+</Misconception>
+
+<Misconception claim="If my result is 'not significant,' the project failed.">
+A well-run study that narrows the plausible range of an effect is
+knowledge. Science's replication crisis came partly from treating
+'not significant' as 'nothing there.' Report what you measured, with
+uncertainty, and let the field update.
+</Misconception>
+
+## Applications and connections
+
+- **Statistics (Units 1–4)** — your question type *selects* your procedure:
+  comparison of means, association, or goodness of fit. The question
+  decoder and the statistical question decoder are the same skill.
+- **Chemistry/Physics** — every lab report's 'purpose' is a shrunken
+  research question; write it in testable form and the procedure designs
+  itself.
+- **Research workspace (Phase 7)** — your scored question becomes a
+  preregistration entry in the ScholarLab research academy.
+
+## Active recall
+
+<ol>
+<li>
+
+Recite FINER and give a one-sentence fix for failing each criterion.
+
+</li>
+<li>
+
+Distinguish topic, question, testable question with your own example.
+
+</li>
+<li>
+
+Why must the dependent variable be operationalized? Give a bad and good version.
+
+</li>
+<li>
+
+How would you check novelty in under an hour without a library?
+
+</li>
+<li>
+
+Why is a preregistered replication a contribution rather than a failure of novelty?
+
+</li>
+</ol>
+
+## Mastery check
+
+Take one vague question from your own curiosity, run it through the
+decoder: sharpen to a testable form, name IV/DV/controls, score FINER,
+and write one sentence defending your weakest criterion.

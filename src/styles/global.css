@@ -1,0 +1,282 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ------------------------------------------------------------------
+   ScholarLab design system — near-monochrome editorial.
+   Light: off-white paper #FCFCFC, ink #282828 (reference palette).
+   Dark:  #1E1E1E ground, off-white ink (inverted-state monochrome).
+   Hierarchy comes from type (serif display / grotesque body / mono
+   metadata) and structure, not color.
+   ------------------------------------------------------------------ */
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-mute: var(--mute);
+  --color-faint: var(--faint);
+  --color-line: var(--line);
+  --font-serif: var(--font-serif-stack);
+  --font-sans: var(--font-sans-stack);
+  --font-mono: var(--font-mono-stack);
+}
+
+:root {
+  --paper: #fcfcfc;
+  --panel: #f3f3f1;
+  --ink: #282828;
+  --ink-soft: #595959;
+  --mute: #767676;
+  --faint: #9a9a9a;
+  --line: #e3e3e0;
+  --font-serif-stack: "Source Serif 4", "Iowan Old Style", Georgia, serif;
+  --font-sans-stack: "Archivo", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --font-mono-stack: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+.dark {
+  --paper: #1e1e1e;
+  --panel: #262626;
+  --ink: #f2f2f0;
+  --ink-soft: #c9c9c6;
+  --mute: #9c9c99;
+  --faint: #6d6d6b;
+  --line: #3a3a38;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-paper text-ink font-sans antialiased;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+
+::selection {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+/* Visible focus everywhere */
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.dark :focus-visible {
+  outline-color: var(--paper);
+}
+
+/* Typographic furniture */
+.kicker {
+  @apply font-mono uppercase;
+  font-size: 0.6875rem;
+  letter-spacing: 0.18em;
+  color: var(--mute);
+}
+
+.display {
+  font-family: var(--font-serif-stack);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+
+.mono-tag {
+  @apply font-mono inline-flex items-center gap-1;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--mute);
+  border: 1px solid var(--line);
+  padding: 0.2rem 0.55rem;
+}
+
+/* Lesson / longform prose */
+.lesson-body {
+  max-width: 46rem;
+}
+
+.lesson-body h2 {
+  font-family: var(--font-serif-stack);
+  font-size: 1.65rem;
+  line-height: 1.25;
+  font-weight: 500;
+  margin: 3rem 0 1rem;
+  letter-spacing: -0.01em;
+}
+
+.lesson-body h3 {
+  font-family: var(--font-serif-stack);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 2rem 0 0.75rem;
+}
+
+.lesson-body p {
+  margin: 1rem 0;
+}
+
+.lesson-body ul,
+.lesson-body ol {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+.lesson-body ul li {
+  list-style: none;
+  position: relative;
+  margin: 0.4rem 0;
+}
+
+.lesson-body ul li::before {
+  content: "—";
+  position: absolute;
+  left: -1.5rem;
+  color: var(--faint);
+}
+
+.lesson-body ol li {
+  margin: 0.4rem 0;
+  padding-left: 0.35rem;
+}
+
+.lesson-body blockquote {
+  border-left: 2px solid var(--ink);
+  padding-left: 1.25rem;
+  margin: 1.5rem 0;
+  font-family: var(--font-serif-stack);
+  font-size: 1.125rem;
+}
+
+.lesson-body strong {
+  font-weight: 650;
+}
+
+.lesson-body a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+.lesson-body a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.lesson-body code {
+  @apply font-mono;
+  font-size: 0.85em;
+  background: var(--panel);
+  padding: 0.1em 0.35em;
+  border-radius: 3px;
+}
+
+.lesson-body .katex-display {
+  margin: 1.5rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
+
+.lesson-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.95rem;
+}
+
+.lesson-body th {
+  @apply font-mono uppercase;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 2px solid var(--ink);
+}
+
+.lesson-body td {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+/* Generic content column */
+.prose-tight p {
+  margin: 0.75rem 0;
+  max-width: 65ch;
+}
+
+/* Details / progressive disclosure */
+details.practice details {
+  margin: 0.35rem 0;
+}
+
+details.practice summary,
+details.spec summary {
+  cursor: pointer;
+  @apply font-mono uppercase;
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  color: var(--ink-soft);
+  padding: 0.35rem 0;
+  list-style: none;
+}
+
+details.practice summary::-webkit-details-marker,
+details.spec summary::-webkit-details-marker {
+  display: none;
+}
+
+details.practice summary::before,
+details.spec summary::before {
+  content: "+";
+  display: inline-block;
+  width: 1.1em;
+  color: var(--faint);
+}
+
+details.practice[open] summary::before,
+details.spec[open] summary::before {
+  content: "−";
+}
+
+details.practice summary:hover,
+details.spec summary:hover {
+  color: var(--ink);
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Skip link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 50;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 0.5rem 1rem;
+  @apply font-mono uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+}
+
+.skip-link:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+}

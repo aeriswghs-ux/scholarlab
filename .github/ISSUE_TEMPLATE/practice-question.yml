@@ -1,0 +1,15 @@
+name: Practice question
+about: Contribute an original practice question
+title: "[question] "
+labels: [content, question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question (original — never from secure AP materials)
+    validations: { required: true }
+  - type: textarea
+    id: meta
+    attributes:
+      label: Topic ID, difficulty, answer, rubric, explanation, common mistakes, hints
+    validations: { required: true }

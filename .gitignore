@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.astro/
+
+# Local env / editors
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# Never commit personal student data (see SECURITY.md)
+*.pdf
+!public/**/*.pdf
+workspace-backup/
+
+.vercel
+
+# Vercel local project link
+.vercel/

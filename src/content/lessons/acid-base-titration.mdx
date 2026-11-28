@@ -1,0 +1,229 @@
+---
+title: "Acid–Base Titrations: Reading a Chemical Conversation"
+course: ap-chemistry
+unit: "8"
+topics: ["8.5"]
+objectives:
+  - "Sketch and interpret a strong acid–strong base titration curve, identifying equivalence point, buffer region, and regions of excess."
+  - "Calculate pH at key points of a strong–strong and weak–strong titration using stoichiometry first, equilibrium second."
+  - "Select an appropriate indicator from its transition range."
+  - "Explain the shape of the curve at the particulate level."
+prerequisites:
+  - "Stoichiometry and molarity (Unit 4)"
+  - "Equilibrium and K_a (Units 7–8)"
+  - "Logarithms and pH = −log[H₃O⁺]"
+essentialQuestion: "Why does pH change so little for most of a titration — and then change all at once?"
+difficulty: core
+simulation: titration
+masteryCheck: "Given a new titration (analyte, titrant, concentrations, volumes), predict the curve's shape, compute the pH at the start, half-equivalence, equivalence, and excess points, and justify each with one particulate-level sentence."
+order: 1
+references:
+  - label: "AP Chemistry CED — Unit 8 topic 8.5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-chemistry"
+  - label: "OpenStax Chemistry 2e, §14.7 (CC BY 4.0)"
+    url: "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations"
+  - label: "PhET — Acid-Base Solutions (CC BY 4.0)"
+    url: "https://phet.colorado.edu/en/simulations/acid-base-solutions"
+---
+
+<Def term="Titration">
+  A controlled neutralization experiment: a solution of known concentration
+  (the **titrant**) is added gradually to a measured volume of unknown
+  (the **analyte**) until reaction is complete — signaled by a sharp pH
+  change at the **equivalence point**, where moles of titrant exactly
+  consume the moles of analyte.
+</Def>
+
+## The intuitive idea
+
+Pour base into acid, and for a long time almost nothing dramatic happens to
+the pH: each drop of OH⁻ finds an H₃O⁺, neutralizes it, and the mixture
+stays acidic — just less so, a little at a time. Then, suddenly, one drop
+lands in a solution that has no acid left to eat it. The OH⁻ concentration
+jumps by orders of magnitude, and the pH rockets through the scale. Titration
+is the art of locating *that drop* precisely, because its volume tells you
+exactly how much acid was in the flask to begin with.
+
+The curve's flatness and its cliff are both consequences of the same fact:
+pH is a **logarithm**. Adding base changes [H₃O⁺] by fixed ratios per
+volume, and log compresses ratios into gentle slopes — until the numerator
+or denominator runs out and the ratio explodes.
+
+## First principles: two regimes, two tools
+
+Everything in titration arithmetic comes from applying two ideas in the
+correct order:
+
+1. **Stoichiometry first.** Neutralization is (to excellent approximation)
+   complete and irreversible:
+   $$
+   \mathrm{H_3O^+ + OH^- \rightarrow 2H_2O}
+   $$
+   Until equivalence, compute the *remaining* moles of the excess species by
+   subtraction. The equilibrium lies so far right that treating it as total
+   is an excellent approximation.
+2. **Equilibrium second.** At equivalence (strong–strong), the water autoionization
+   and salt hydrolysis set the pH; with a weak species involved, set up the
+   weak-acid (or weak-base) equilibrium with the concentrations that remain.
+
+The point that separates the regimes is found from pure stoichiometry:
+
+$$
+V_{\text{eq}} = \frac{M_{\text{analyte}}\, V_{\text{analyte}}}{M_{\text{titrant}}}
+\quad \text{(for 1:1 stoichiometry)}
+$$
+
+**Strong acid into strong base** (or vice versa): at equivalence pH = 7 —
+the solution is a neutral salt of a strong acid and strong base.
+
+**Weak acid with strong base**: at equivalence the solution contains the
+conjugate base A⁻, which hydrolyzes:
+$$
+K_b = \frac{K_w}{K_a}, \qquad \mathrm{pH > 7}
+$$
+The curve is higher at the start (weak acid partially ionizes), has a
+**buffer region** centered on half-equivalence where pH = p$K_a$, and an
+equivalence point above 7.
+
+At **half-equivalence**, exactly half the weak acid has been converted to
+its conjugate base: $[\mathrm{HA}] = [\mathrm{A^-}]$, the Henderson–Hasselbalch
+ratio is 1, and therefore **pH = p$K_a$**. This is the single most useful
+fact on the AP exam about weak-system titrations — and it is pure
+logarithm: $\log(1) = 0$.
+
+<SimPanel sim="titration" title="Titration curve explorer"
+  objective="Explore strong–strong and weak–strong titration curves; locate equivalence and half-equivalence; watch the pH 'jump' sharpen with concentration."
+  assumptions="25.0 °C; monoprotic acids; activity ≈ concentration (ideal dilute solutions); K_w = 1.0×10⁻¹⁴; titrant NaOH; weak acid K_a adjustable, default acetic acid K_a = 1.8×10⁻⁵."
+  units="Concentrations in mol/L; volumes in mL; pH dimensionless."
+  limitations="One proton per acid; no polyprotic systems, no activity corrections, CO₂ absorption ignored — as in most textbook treatments. Conceptual and calculation practice, not analytical-grade prediction.">
+
+Run a strong–strong titration first and find the equivalence volume. Now
+switch to weak acid and answer **before** you add base: where does the
+curve start? What happens at *half* the equivalence volume? Slide the
+$K_a$ slider and explain in one sentence why the initial pH and the buffer
+plateau both move.
+
+</SimPanel>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** 25.0 mL of 0.100 M HCl is titrated with 0.100 M NaOH. Find the pH (a) initially, (b) after 12.5 mL of NaOH, (c) at 25.0 mL, (d) after 30.0 mL.
+
+<Solution>
+
+Setup: strong acid + strong base, 1:1, equivalence at exactly 25.0 mL.
+
+(a) Initially: [H₃O⁺] = 0.100 M → pH = 1.00.
+
+(b) 12.5 mL added: moles OH⁻ = 0.100 × 0.0125 = 1.25 mmol; initial H₃O⁺ = 2.50 mmol; remaining H₃O⁺ = 1.25 mmol in 37.5 mL → [H₃O⁺] = 0.0333 M → pH = 1.48. Halfway to equivalence, only one pH unit up — the curve is flat.
+
+(c) 25.0 mL: exact neutralization → solution of NaCl in water → pH = 7.00 (autoionization dominates; strong–strong equivalence is neutral).
+
+(d) 30.0 mL: excess OH⁻ = 0.100 × 0.0050 = 0.50 mmol in 55.0 mL → [OH⁻] = 0.0091 M → pOH = 2.04 → pH = 11.96. Five milliliters past equivalence and the pH has climbed ten units — that is the cliff.
+
+Check: the jump is centered exactly at the equivalence volume, symmetric for strong–strong, and every regime used the correct tool — stoichiometry in (b) and (d), water equilibrium in (c). ✓
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+30.0 mL of 0.0500 M acetic acid ($K_a = 1.8\times10^{-5}$) is titrated with 0.100 M NaOH. Find the pH at half-equivalence.
+
+<Hint>At half-equivalence, what is the ratio $[\mathrm{A^-}]/[\mathrm{HA}]$?</Hint>
+
+<Answer>The ratio is 1, so pH = $-\log K_a = 4.74$. (Equivalence needs 1.50 mmol OH⁻ = 15.0 mL, so half-equivalence is at 7.5 mL.)</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Why does a strong–strong titration have equivalence at pH 7 while a weak acid–strong base titration's equivalence is above 7?
+
+<Hint>What ion remains in solution at each equivalence point, and what does it do in water?</Hint>
+
+<Answer>Strong–strong leaves a spectator-ion salt (e.g., Na⁺Cl⁻): neither ion hydrolyzes, so pH = 7. Weak acid + strong base leaves the conjugate base A⁻, a weak base that accepts protons from water: A⁻ + H₂O ⇌ HA + OH⁻, raising pH above 7.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Choose an indicator for the acetic acid titration above and justify.
+
+<Hint>The indicator's transition range must bracket the equivalence pH, which you can estimate from $K_b$ of the acetate.</Hint>
+
+<Answer>Equivalence contains ~0.033 M acetate with $K_b = 5.6\times10^{-10}$: $[\mathrm{OH^-}] \approx \sqrt{K_b c} \approx 4.3\times10^{-6}$, pH ≈ 8.6. An indicator transitioning near pH 8–10 (e.g., phenolphthalein, ~8.2–10) is appropriate; methyl orange (~3–4.5) would change far too early.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Equivalence point means pH 7.">
+Equivalence means *stoichiometric completion* — equal moles of acid and
+base consumed. Whether the resulting solution is neutral depends on what
+ions remain. Only strong–strong titrations land at pH 7; weak-acid titrations
+land basic, weak-base titrations land acidic.
+</Misconception>
+
+<Misconception claim="The buffer region means nothing is reacting there.">
+Quite the opposite: the buffer region is where reaction is *active* and
+balanced — HA is continuously converted to A⁻, and the reservoir of both
+keeps the pH stable. Buffers are dynamic equilibrium, not inert mixtures.
+</Misconception>
+
+<Misconception claim="Dilution changes the equivalence volume.">
+Equivalence volume depends only on moles: $M_aV_a = M_bV_b$ (for 1:1
+stoichiometry). Diluting the analyte changes the curve's sharpness, not the
+volume at which equivalence occurs.
+</Misconception>
+
+## Applications and connections
+
+- **Statistics (Units 6–7)** — real titrations are run to an endpoint with
+  measurement error; replicate trials and uncertainty reporting turn this
+  curve into a data set.
+- **Equilibrium (Unit 7)** — titration is Le Châtelier's principle in
+  action: adding OH⁻ pulls every weak-acid equilibrium toward A⁻.
+- **Research methods** — pH electrodes must be calibrated (titration of a
+  standard); calibration curves are linear regression.
+
+## Active recall
+
+<ol>
+<li>
+
+Why does the titration curve stay flat before equivalence and then jump? (Think logarithms and stoichiometry.)
+
+</li>
+<li>
+
+State the two-tool strategy: which regime uses stoichiometry, which uses equilibrium?
+
+</li>
+<li>
+
+Derive pH = p$K_a$ at half-equivalence from Henderson–Hasselbalch.
+
+</li>
+<li>
+
+Where does a weak-acid/strong-base titration's equivalence pH sit, and why?
+
+</li>
+<li>
+
+What single condition must an indicator satisfy?
+
+</li>
+</ol>
+
+## Mastery check
+
+Given a new titration: sketch the curve's shape before computing; find pH
+at start, half-equivalence, equivalence, and one point past equivalence;
+and justify each value with one particulate-level sentence.

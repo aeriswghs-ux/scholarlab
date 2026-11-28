@@ -1,0 +1,127 @@
+---
+import 'katex/dist/katex.min.css';
+import '../styles/global.css';
+import ThemeToggle from '../components/ThemeToggle';
+
+interface Props {
+  title: string;
+  description: string;
+  path?: string;
+  noindex?: boolean;
+}
+
+const { title, description, path = Astro.url.pathname, noindex = false } = Astro.props;
+const site = Astro.site ?? new URL('https://scholarlab-edu.github.io');
+const canonical = new URL(path, site).href;
+const nav = [
+  { href: '/', label: 'Dashboard' },
+  { href: '/courses/', label: 'Catalog' },
+  { href: '/lab/', label: 'Laboratory' },
+  { href: '/search/', label: 'Search' },
+  { href: '/about/', label: 'About' },
+];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} · ScholarLab</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta property="og:title" content={`${title} · ScholarLab`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta name="theme-color" content="#fcfcfc" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1e1e1e" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href={`${import.meta.env.BASE_URL}favicon.svg`} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;650&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,300..700&display=swap"
+      rel="stylesheet"
+    />
+    <script is:inline>
+      (function () {
+        try {
+          var t = localStorage.getItem('scholarlab-theme');
+          var dark = t ? t === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (dark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="min-h-dvh flex flex-col">
+    <a href="#main" class="skip-link">Skip to content</a>
+    <header class="border-b border-line sticky top-0 bg-paper/95 backdrop-blur z-40">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-stretch justify-between">
+        <a
+          href={`${import.meta.env.BASE_URL}`}
+          class="flex items-center gap-3 py-3 pr-4 no-underline"
+          aria-label="ScholarLab home"
+        >
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" class="shrink-0">
+            <rect x="1" y="1" width="20" height="20" stroke="currentColor" stroke-width="2" />
+            <path d="M5 16 C 8 4, 14 4, 17 16" stroke="currentColor" stroke-width="2" fill="none" />
+          </svg>
+          <span class="display text-xl leading-none">ScholarLab</span>
+          <span class="kicker hidden sm:inline mt-1">open learning</span>
+        </a>
+        <nav class="flex items-stretch" aria-label="Primary">
+          {nav.map((item) => {
+            const href = `${import.meta.env.BASE_URL}${item.href === '/' ? '' : item.href.slice(1)}`;
+            const active = item.href === '/' ? path === '/' : path.startsWith(item.href);
+            return (
+              <a
+                href={href}
+                aria-current={active ? 'page' : undefined}
+                class:list={[
+                  'flex items-center px-3 sm:px-4 font-mono uppercase text-[0.7rem] tracking-[0.14em] border-l border-line no-underline',
+                  active ? 'text-ink' : 'text-mute hover:text-ink',
+                ]}
+              >
+                {item.label}
+              </a>
+            );
+          })}
+          <div class="flex items-center px-3 border-l border-line">
+            <ThemeToggle client:load />
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="flex-1 w-full">
+      <slot />
+    </main>
+    <footer class="border-t border-line mt-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid gap-8 sm:grid-cols-3">
+        <div>
+          <p class="display text-lg mb-2">ScholarLab</p>
+          <p class="text-ink-soft text-sm leading-relaxed">
+            A free, open-source academic learning and research platform.
+            Local-first: your private materials never leave your device.
+          </p>
+        </div>
+        <div>
+          <p class="kicker mb-3">Project</p>
+          <ul class="space-y-1.5 text-sm">
+            <li><a class="text-ink-soft hover:text-ink" href={`${import.meta.env.BASE_URL}about/`}>About &amp; philosophy</a></li>
+            <li><a class="text-ink-soft hover:text-ink" href={`${import.meta.env.BASE_URL}sources/`}>Sources &amp; verification</a></li>
+            <li><a class="text-ink-soft hover:text-ink" href={`${import.meta.env.BASE_URL}privacy/`}>Privacy commitments</a></li>
+            <li><a class="text-ink-soft hover:text-ink" href="https://github.com/scholarlab-edu/scholarlab" rel="noopener noreferrer">GitHub ↗</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="kicker mb-3">Notices</p>
+          <p class="text-mute text-xs leading-relaxed">
+            AP® and Advanced Placement® are registered trademarks of the College Board,
+            which was not involved in the production of, and does not endorse, this
+            material. Content: CC BY 4.0 · Code: MIT.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

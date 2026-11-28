@@ -1,0 +1,13 @@
+---
+interface Props {
+  term: string;
+}
+const { term } = Astro.props;
+---
+<div class="my-6 border border-line px-5 py-4">
+  <p class="kicker mb-1">Definition</p>
+  <p class="font-serif text-lg font-semibold mb-1.5">{term}</p>
+  <div class="text-[0.98rem] leading-relaxed text-ink-soft [&_p]:m-0">
+    <slot />
+  </div>
+</div>

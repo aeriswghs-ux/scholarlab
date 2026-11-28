@@ -1,0 +1,14 @@
+name: Scientific / mathematical correction
+description: An error in math, physics, chemistry, statistics, or history content
+title: "[correction] "
+labels: [content, correction]
+body:
+  - type: textarea
+    id: error
+    attributes: { label: The incorrect statement (quote the lesson) }
+    validations: { required: true }
+  - type: textarea
+    id: fix
+    attributes:
+      label: The correction, with a verifiable source or derivation
+    validations: { required: true }

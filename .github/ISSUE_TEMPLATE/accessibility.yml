@@ -1,0 +1,14 @@
+name: Accessibility improvement
+description: Keyboard, screen-reader, contrast, motion, or readability fix
+title: "[a11y] "
+labels: [accessibility]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Keyboard navigation, Screen reader, Contrast, Reduced motion, Text size/readability, Chart/simulation alternative]
+  - type: textarea
+    id: detail
+    attributes: { label: What is the barrier and for whom }
+    validations: { required: true }

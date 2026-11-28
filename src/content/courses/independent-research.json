@@ -1,0 +1,65 @@
+{
+  "id": "independent-research",
+  "title": "PCIS and Independent Research",
+  "subject": "research",
+  "provisional": true,
+  "tagline": "From curiosity to defensible claim: question, literature, method, analysis, presentation.",
+  "description": "PROVISIONAL CURRICULUM — not an official College Board course. A customizable scaffold for independent research programs covering research-question development, source evaluation, literature reviews, methodology, statistical interpretation, documentation, reproducibility, and presentation. Designed to adapt to different school programs and mentor requirements.",
+  "level": "Grades 9–12",
+  "units": [
+    {
+      "id": "1",
+      "title": "Research Question Development",
+      "topics": [
+        { "id": "1.1", "title": "From Curiosity to Testable Question", "lesson": "research-question" },
+        { "id": "1.2", "title": "Background Knowledge and Preliminary Reading" },
+        { "id": "1.3", "title": "Scoping: Feasibility, Ethics, and Resources" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Literature Review and Source Evaluation",
+      "topics": [
+        { "id": "2.1", "title": "Finding Literature (Scholar, OpenAlex, Crossref)" },
+        { "id": "2.2", "title": "Reading Abstracts and Judging Relevance" },
+        { "id": "2.3", "title": "Citation Chains and Research Groups" },
+        { "id": "2.4", "title": "Annotated Bibliographies" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Methodology and Experimental Design",
+      "topics": [
+        { "id": "3.1", "title": "Hypotheses and Predictions" },
+        { "id": "3.2", "title": "Variables, Controls, and Sampling" },
+        { "id": "3.3", "title": "Data Management Plans" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Analysis, Interpretation, and Limitations",
+      "topics": [
+        { "id": "4.1", "title": "Choosing Statistical Procedures" },
+        { "id": "4.2", "title": "Distinguishing Evidence from Noise" },
+        { "id": "4.3", "title": "Limitations and Alternative Explanations" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Documentation, Reproducibility, and Presentation",
+      "topics": [
+        { "id": "5.1", "title": "Lab Notebooks and Versioned Analysis" },
+        { "id": "5.2", "title": "Reproducibility Checklists and Preregistration" },
+        { "id": "5.3", "title": "Writing and Presenting Research" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "Google Scholar", "url": "https://scholar.google.com/", "type": "literature search" },
+    { "label": "Semantic Scholar", "url": "https://www.semanticscholar.org/", "type": "literature search" },
+    { "label": "OpenAlex", "url": "https://openalex.org/", "type": "open metadata (CC0)" },
+    { "label": "Crossref", "url": "https://www.crossref.org/", "type": "DOI metadata" },
+    { "label": "Zotero", "url": "https://www.zotero.org/", "type": "reference manager" },
+    { "label": "Open Science Framework", "url": "https://osf.io/", "type": "preregistration & data" }
+  ]
+}

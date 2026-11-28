@@ -1,0 +1,105 @@
+{
+  "id": "ap-us-history",
+  "title": "AP United States History",
+  "subject": "history",
+  "tagline": "Nine periods of American history: context, causation, continuity, and evidence-based argument.",
+  "description": "AP US History develops historical thinking skills — contextualization, comparison, causation, continuity and change over time, and sourcing — across nine chronological periods. ScholarLab lessons build timelines and causation maps from primary sources and prepare students for original SAQ, DBQ, and LEQ practice. Contested topics are presented from multiple documented perspectives.",
+  "level": "Grade 10–12",
+  "cedLink": "https://apcentral.collegeboard.org/courses/ap-united-states-history",
+  "units": [
+    {
+      "id": "1",
+      "title": "Period 1: 1491–1607",
+      "topics": [
+        { "id": "1.1", "title": "Native American Societies Before European Contact" },
+        { "id": "1.2", "title": "European Exploration and Early Settlement" },
+        { "id": "1.3", "title": "The Columbian Exchange and Early Labor Systems" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Period 2: 1607–1754",
+      "topics": [
+        { "id": "2.1", "title": "Colonial Settlement and Regional Economies" },
+        { "id": "2.2", "title": "Slavery and the Atlantic World" },
+        { "id": "2.3", "title": "Colonial Society and Culture" },
+        { "id": "2.4", "title": "Imperial Conflict and the Road to Revolution" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Period 3: 1754–1800",
+      "topics": [
+        { "id": "3.1", "title": "The Seven Years' War and Imperial Crisis" },
+        { "id": "3.2", "title": "The American Revolution", "lesson": "revolution-causation" },
+        { "id": "3.3", "title": "The Constitution and the New Republic" },
+        { "id": "3.4", "title": "The Early Republic's Political Developments" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Period 4: 1800–1848",
+      "topics": [
+        { "id": "4.1", "title": "Market Revolution and Economic Change" },
+        { "id": "4.2", "title": "Slavery, Abolition, and Reform" },
+        { "id": "4.3", "title": "Expansion, Migration, and Manifest Destiny" },
+        { "id": "4.4", "title": "The Mexican–American War and Sectional Crisis" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Period 5: 1844–1877",
+      "topics": [
+        { "id": "5.1", "title": "The Civil War: Causes and Course" },
+        { "id": "5.2", "title": "Reconstruction" },
+        { "id": "5.3", "title": "The Failure of Reconstruction and the Rise of Jim Crow" }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Period 6: 1865–1898",
+      "topics": [
+        { "id": "6.1", "title": "Industrialization and the Gilded Age" },
+        { "id": "6.2", "title": "Labor, Immigration, and Urbanization" },
+        { "id": "6.3", "title": "The West and American Indians" },
+        { "id": "6.4", "title": "Populism and Agrarian Protest" }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Period 7: 1890–1945",
+      "topics": [
+        { "id": "7.1", "title": "Progressivism and the Progressive Era" },
+        { "id": "7.2", "title": "American Imperialism and World War I" },
+        { "id": "7.3", "title": "The 1920s and the Great Depression" },
+        { "id": "7.4", "title": "The New Deal" },
+        { "id": "7.5", "title": "World War II and the Home Front" }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Period 8: 1945–1980",
+      "topics": [
+        { "id": "8.1", "title": "The Cold War and Containment" },
+        { "id": "8.2", "title": "Postwar Society and the Civil Rights Movement" },
+        { "id": "8.3", "title": "The Vietnam Era and Great Society" },
+        { "id": "8.4", "title": "Conservative Resurgence and the 1970s" }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Period 9: 1980–Present",
+      "topics": [
+        { "id": "9.1", "title": "Reagan and the End of the Cold War" },
+        { "id": "9.2", "title": "Globalization and the Post-Cold War World" },
+        { "id": "9.3", "title": "21st-Century Challenges" }
+      ]
+    }
+  ],
+  "resources": [
+    { "label": "The American Yawp (CC BY-NC-SA)", "url": "https://www.americanyawp.com/", "type": "free textbook" },
+    { "label": "Library of Congress — primary sources", "url": "https://www.loc.gov/", "type": "primary sources" },
+    { "label": "National Archives", "url": "https://www.archives.gov/", "type": "primary sources" },
+    { "label": "Khan Academy — AP US History", "url": "https://www.khanacademy.org/humanities/us-history", "type": "lessons + practice" }
+  ]
+}

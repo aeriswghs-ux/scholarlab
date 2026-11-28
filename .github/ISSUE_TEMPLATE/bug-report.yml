@@ -1,0 +1,21 @@
+name: Bug report
+about: Something is broken or incorrect
+title: "[bug] "
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Page/URL, what you expected, what you saw instead.
+    validations: { required: true }
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Category
+      options: [Content error, Broken link, Visual/layout, Accessibility, Performance, Other]
+  - type: textarea
+    id: source
+    attributes:
+      label: Source (required for content errors)
+      description: Link or citation supporting the correction. Unverifiable reports cannot be merged.

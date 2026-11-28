@@ -1,0 +1,111 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+const courses = (await getCollection('courses')).sort((a, b) => a.data.title.localeCompare(b.data.title));
+const lessons = (await getCollection('lessons')).sort((a, b) => a.data.order - b.data.order);
+---
+
+<Base
+  title="Understand deeply, not just pass"
+  description="ScholarLab is a free, open-source academic learning platform: interactive lessons, an honest laboratory, original practice, and local-first privacy for high school students."
+  path="/"
+>
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-14 pb-8">
+    <p class="kicker mb-4">Free · Open-source · Local-first</p>
+    <h1 class="display text-5xl sm:text-7xl leading-[1.02] max-w-4xl mb-6">
+      Understand deeply,<br />not just pass.
+    </h1>
+    <p class="max-w-2xl font-serif text-xl sm:text-2xl text-ink-soft leading-relaxed mb-8">
+      ScholarLab builds real understanding — interactive visualizations you can interrogate,
+      derivations from first principles, and original practice questions — for the courses that
+      matter most.
+    </p>
+    <div class="flex flex-wrap gap-3 mb-14">
+      <a class="mono-tag no-underline px-4! py-2! hover:border-ink transition-colors" href={`${import.meta.env.BASE_URL}courses/`}>
+        Browse the catalog
+      </a>
+      <a class="mono-tag no-underline px-4! py-2! hover:border-ink transition-colors" href={`${import.meta.env.BASE_URL}lab/`}>
+        Enter the laboratory
+      </a>
+    </div>
+  </div>
+
+  <div class="border-t border-line">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <div class="flex items-baseline justify-between mb-6">
+        <h2 class="display text-3xl">Your courses</h2>
+        <a class="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-mute hover:text-ink no-underline" href={`${import.meta.env.BASE_URL}courses/`}>
+          Full catalog →
+        </a>
+      </div>
+      <div class="grid gap-px border border-line bg-line sm:grid-cols-3">
+        {courses.slice(0, 9).map((course) => (
+          <a
+            href={`${import.meta.env.BASE_URL}courses/${course.data.id}/`}
+            class="block bg-paper p-5 no-underline hover:bg-panel transition-colors"
+          >
+            <p class="kicker mb-2">{course.data.subject}</p>
+            <h3 class="display text-xl mb-1">{course.data.title}</h3>
+            <p class="text-ink-soft text-sm leading-relaxed">{course.data.tagline}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </div>
+
+  <div class="border-t border-line">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <div class="flex items-baseline justify-between mb-6">
+        <h2 class="display text-3xl">Latest lessons</h2>
+        <a class="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-mute hover:text-ink no-underline" href={`${import.meta.env.BASE_URL}search/`}>
+          Search all →
+        </a>
+      </div>
+      <ul class="divide-y divide-line border-y border-line">
+        {lessons.slice(0, 5).map((lesson) => (
+          <li>
+            <a
+              href={`${import.meta.env.BASE_URL}lessons/${lesson.id}/`}
+              class="flex items-baseline justify-between gap-4 py-4 no-underline group"
+            >
+              <span class="font-serif text-lg group-hover:underline decoration-line underline-offset-4">{lesson.data.title}</span>
+              <span class="shrink-0 font-mono text-[0.7rem] uppercase tracking-[0.12em] text-faint">
+                Unit {lesson.data.unit} · {lesson.data.course}
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p class="mt-4 text-sm text-mute">
+        Progress tracking is stored only in your browser — nothing leaves your device.
+      </p>
+    </div>
+  </div>
+
+  <div class="border-t border-line">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 grid gap-8 sm:grid-cols-3">
+      <section>
+        <p class="kicker mb-2">Honest simulations</p>
+        <p class="text-ink-soft text-sm leading-relaxed">
+          Every visualization discloses its objective, parameters, units, assumptions, equations,
+          expected behavior, limitations, and how to reset. Play, then read the model.
+        </p>
+      </section>
+      <section>
+        <p class="kicker mb-2">Verified curriculum</p>
+        <p class="text-ink-soft text-sm leading-relaxed">
+          Course structures are mapped to official CEDs — linked and versioned with retrieval
+          dates, never copied. Revised AP Statistics (Fall 2026) is tracked alongside the legacy CED.
+        </p>
+      </section>
+      <section>
+        <p class="kicker mb-2">Local-first privacy</p>
+        <p class="text-ink-soft text-sm leading-relaxed">
+          No accounts, no ads, no tracking. Your notes, PDFs, and progress live in your browser's
+          IndexedDB. External processing only ever happens with explicit, per-action consent.
+        </p>
+      </section>
+    </div>
+  </div>
+</Base>

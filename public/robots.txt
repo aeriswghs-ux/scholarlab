@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://scholarlab-edu.github.io/sitemap-index.xml

@@ -1,0 +1,69 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+const lessons = await getCollection('lessons');
+const sims = [
+  { key: 'riemann', title: 'Riemann Sum Explorer', course: 'ap-calculus-bc', blurb: 'Watch left, right, midpoint, and trapezoidal sums converge as you refine the partition.' },
+  { key: 'kinematics', title: 'Kinematics Grapher', course: 'ap-physics-c-mechanics', blurb: 'Scrub time across position, velocity, and acceleration for three motion scenarios.' },
+  { key: 'efield', title: 'Electric Field Mapper', course: 'ap-physics-c-em', blurb: 'Place charges, probe the field, and verify the inverse-square law point by point.' },
+  { key: 'titration', title: 'Titration Curve Laboratory', course: 'ap-chemistry', blurb: 'Strong or weak analyte, adjustable Ka — watch equivalence and half-equivalence emerge.' },
+  { key: 'sampling', title: 'Sampling Distribution Studio', course: 'ap-statistics', blurb: 'Draw thousands of samples and compare the observed spread with theory.' },
+  { key: 'causation', title: 'Revolution Causation Chain', course: 'ap-us-history', blurb: 'Weight structural and trigger causes of the American Revolution and defend the strongest link.' },
+  { key: 'rhetoric', title: 'Rhetorical Situation Analyzer', course: 'ap-language', blurb: 'Analyze the Gettysburg Address choice by choice, then compare with a model reading.' },
+  { key: 'rocket', title: 'Rocket Equation Explorer', course: 'aerospace', blurb: 'Size stages, trade exhaust velocity against mass ratio, and see the LEO bar.' },
+  { key: 'questionbuilder', title: 'Research Question Builder', course: 'independent-research', blurb: 'Turn a vague topic into a testable, FINER-scored question with an exportable preregistration.' },
+];
+const lessonFor = (sim: string) => lessons.find((l) => l.data.simulation === sim);
+---
+
+<Base
+  title="Laboratory"
+  description="Every ScholarLab simulation, each with its full model specification: objective, parameters, units, assumptions, equations, expected behavior, and limitations."
+  path="/lab/"
+>
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+    <p class="kicker mb-3">Laboratory</p>
+    <h1 class="display text-4xl sm:text-5xl mb-4">The honest laboratory</h1>
+    <p class="max-w-2xl text-ink-soft leading-relaxed mb-10">
+      A simulation is a model, and a model is an argument. Every instrument here states its
+      objective, parameters, units, assumptions, governing equations, expected behavior, and
+      limitations — open the <em>Model specification</em> panel under each one. Then play,
+      predict, and check yourself against the equations.
+    </p>
+
+    <div class="grid gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+      {sims.map((sim) => {
+        const lesson = lessonFor(sim.key);
+        return (
+          <a
+            href={lesson ? `${import.meta.env.BASE_URL}lessons/${lesson.id}/` : '#'}
+            class="block bg-paper p-6 no-underline hover:bg-panel transition-colors"
+          >
+            <p class="kicker mb-2">{sim.course}</p>
+            <h2 class="display text-xl mb-2">{sim.title}</h2>
+            <p class="text-ink-soft text-sm leading-relaxed mb-3">{sim.blurb}</p>
+            <p class="font-mono text-[0.68rem] uppercase tracking-[0.14em] text-faint">
+              {lesson ? 'Opens in lesson context →' : 'Standalone app planned'}
+            </p>
+          </a>
+        );
+      })}
+    </div>
+
+    <section class="mt-12 max-w-2xl">
+      <h2 class="display text-2xl mb-3">Validation policy</h2>
+      <p class="text-ink-soft text-sm leading-relaxed mb-3">
+        Each simulation ships with scripted checks (run in CI) covering its governing equation,
+        boundary behavior, and reset semantics. When a model is conceptual rather than
+        predictive — as with the causation and rhetoric tools — its specification panel says so
+        explicitly. We would rather label an approximation than hide it.
+      </p>
+      <p class="text-ink-soft text-sm leading-relaxed">
+        Found a discrepancy between a simulation and its stated equations? File a
+        <em>scientific-correction</em> issue — those are treated with the same urgency as security
+        reports.
+      </p>
+    </section>
+  </div>
+</Base>

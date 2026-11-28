@@ -1,0 +1,92 @@
+---
+title: "The Derivative: Introduction"
+course: ap-calculus-bc
+unit: "2"
+topics: ["2.1", "2.2", "2.3"]
+objectives:
+  - "Understand the derivative as an instantaneous rate of change."
+  - "Use the limit definition to compute derivatives."
+  - "Connect the derivative to the slope of the tangent line."
+prerequisites:
+  - "Limit concepts (Unit 1)"
+  - "Average rate of change"
+essentialQuestion: "How do we measure how fast something is changing at an
+  exact moment?"
+difficulty: core
+order: 4
+masteryCheck: "I can define the derivative as a limit and estimate it from a graph or table."
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 2 topics 2.1–2.10 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+---
+
+## The Intuitive Idea
+
+Suppose you're driving and your position is given by $s(t)$. Your average
+velocity over a time interval from $t$ to $t + \Delta t$ is:
+$$
+\text{avg velocity} = \frac{s(t + \Delta t) - s(t)}{\Delta t}.
+$$
+
+But what if we want the velocity *at* a single instant $t$? We can't just
+plug in $\Delta t = 0$ because we'd get $0/0$. Instead, we look at the
+trend as the interval gets smaller and smaller.
+
+The **instantaneous velocity** is the limit of the average velocity as
+$\Delta t \to 0$:
+$$
+v(t) = \lim_{\Delta t \to 0} \frac{s(t + \Delta t) - s(t)}{\Delta t}.
+$$
+
+In calculus, this limit is called the **derivative** of $s$ at $t$, denoted
+$s'(t)$ or $\frac{ds}{dt}$.
+
+## The Limit Definition of the Derivative
+
+The derivative of $f$ at $x = a$ is defined as:
+$$
+f'(a) = \lim_{h \to 0} \frac{f(a + h) - f(a)}{h},
+$$
+if this limit exists. Equivalently, using $x \to a$:
+
+$$
+f'(a) = \lim_{x \to a} \frac{f(x) - f(a)}{x - a}.
+$$
+
+## Slope of the Tangent Line
+
+Geometrically, $f'(a)$ is the slope of the tangent line to the graph of $f$
+at the point $(a, f(a))$. The tangent line is the best linear approximation
+to the function near $x = a$.
+
+**Tangent line equation:** $y = f(a) + f'(a)(x - a)$.
+
+## Worked Example
+
+**Problem.** Find the derivative of $f(x) = x^2$ at $x = 3$ using the limit
+definition.
+
+**Solution.**
+
+Using $f'(a) = \lim_{h \to 0} \frac{f(a + h) - f(a)}{h}$:
+
+$$
+f'(3) = \lim_{h \to 0} \frac{(3 + h)^2 - 3^2}{h} = \lim_{h \to 0} \frac{9 + 6h + h^2 - 9}{h} = \lim_{h \to 0} \frac{6h + h^2}{h} = \lim_{h \to 0} (6 + h) = 6
+$$
+
+So $f'(3) = 6$, which is the slope of the tangent line to $y = x^2$ at $(3, 9)$.
+
+## Active Recall
+
+1. What does the derivative measure? (Answer: Instantaneous rate of change.)
+2. Write the limit definition of the derivative using $h$. 
+3. What does $f'(a)$ represent geometrically? (Answer: Slope of the tangent
+   line at $(a, f(a))$.)
+
+## Mastery Check
+
+Find $g'(2)$ for $g(x) = \sqrt{x}$ using the limit definition.
+
+**Solution.** $g'(2) = \lim_{h \to 0} \frac{\sqrt{2 + h} - \sqrt{2}}{h}$. 
+Multiply numerator and denominator by the conjugate:
+$\frac{(\sqrt{2 + h} - \sqrt{2})(\sqrt{2 + h} + \sqrt{2})}{h(\sqrt{2 + h} + \sqrt{2})} = \frac{(2 + h) - 2}{h(\sqrt{2 + h} + \sqrt{2})} = \frac{h}{h(\sqrt{2 + h} + \sqrt{2})} = \frac{1}{\sqrt{2 + h} + \sqrt{2}}$. Taking the limit as $h \to 0$: $g'(2) = \frac{1}{\sqrt{2} + \sqrt{2}} = \frac{1}{2\sqrt{2}} = \frac{\sqrt{2}}{4}$.

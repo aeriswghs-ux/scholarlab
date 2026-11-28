@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base
+  title="Privacy"
+  description="ScholarLab's local-first privacy commitments: no accounts, no tracking, data stays on your device, external processing only with explicit consent."
+  path="/privacy/"
+>
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 py-12">
+    <p class="kicker mb-3">Privacy</p>
+    <h1 class="display text-4xl sm:text-5xl mb-6">Your data never leaves your device</h1>
+
+    <div class="lesson-body">
+      <p>
+        This page is a commitment, not a legal hedge. ScholarLab's architecture makes the
+        strong version of privacy the default, and every future feature must preserve it.
+      </p>
+
+      <h2>What this site does today</h2>
+      <ul>
+        <li><strong>No accounts.</strong> There is nothing to sign up for and nothing to leak.</li>
+        <li><strong>No analytics or tracking.</strong> The static site ships no beacons, no
+        fingerprinting, no session recording.</li>
+        <li><strong>Local storage only.</strong> Theme choice and studied-lesson progress are
+        kept in your browser's localStorage, readable and deletable by you at any time.</li>
+        <li><strong>Local search.</strong> The search index is a static JSON file; matching runs
+        in your browser. Queries are never transmitted.</li>
+        <li><strong>Fonts via CDN.</strong> Typefaces load from Google Fonts, which sees a
+        standard font request from your browser. Nothing else is fetched from third parties.</li>
+      </ul>
+
+      <h2>Commitments for features under development</h2>
+      <ul>
+        <li><strong>Personal workspace.</strong> Notes, imported PDFs, flashcards, and research
+        materials will live in your browser's IndexedDB. They are never committed to the
+        repository, never synced to a server by default, and never transmitted externally
+        without explicit, per-action consent.</li>
+        <li><strong>PDF reader.</strong> Will run locally (PDF.js). Uploaded documents are
+        untrusted data: embedded code is never executed, and processing happens on-device.</li>
+        <li><strong>No API keys, no secrets.</strong> The client ships with no credentials, so
+        there are none to extract.</li>
+        <li><strong>Consent is per-action.</strong> If a future feature ever offers external
+        processing (e.g., an optional AI explanation), it must ask each time, state exactly what
+        leaves the device, and work — degraded but functional — when declined.</li>
+      </ul>
+
+      <h2>Open-source enforcement</h2>
+      <p>
+        These commitments are enforced in the open: the repository's CI, security policy, and
+        issue templates treat privacy regressions as security bugs. Anyone can audit the code —
+        that is the point of building in public.
+      </p>
+    </div>
+  </div>
+</Base>

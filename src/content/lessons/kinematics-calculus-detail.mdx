@@ -1,0 +1,118 @@
+---
+title: "Kinematics: Calculus and Motion"
+course: ap-physics-c-mechanics
+unit: "1"
+topics: ["1.2", "1.3", "1.4", "1.5"]
+objectives:
+  - "Use calculus to model motion: position, velocity, and acceleration."
+  - "Relate position, velocity, and acceleration through differentiation and
+  integration."
+  - "Solve motion problems with changing velocity."
+prerequisites:
+  - "Derivatives and basic differentiation rules"
+  - "Definite integrals and accumulation"
+essentialQuestion: "How do calculus and physics combine to describe how objects
+move?"
+difficulty: core
+order: 9
+masteryCheck: "I can relate position, velocity, and acceleration graphs using derivatives and integrals."
+references:
+  - label: "AP Physics C: Mechanics Course and Exam Description — Unit 1 topics 1.1–1.5 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "MIT OCW, 8.01SC Classical Mechanics"
+    url: "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/"
+---
+
+## Position, Velocity, and Acceleration
+
+Let $s(t)$ be the position of an object along a line at time $t$. Then:
+
+- **Velocity:** $v(t) = s'(t)$ is the derivative of position.
+  It gives the instantaneous velocity (rate of change of position).
+- **Acceleration:** $a(t) = v'(t) = s''(t)$ is the derivative of velocity.
+  It gives the instantaneous acceleration (rate of change of velocity).
+
+## The Fundamental Connections
+
+### From Acceleration to Velocity
+If acceleration $a(t)$ is known, velocity is the antiderivative (indefinite
+integral):
+$$
+v(t) = \int a(t)\,dt + C,
+$$
+where $C$ is determined by initial conditions (e.g., $v(0)$ known).
+
+### From Velocity to Position
+Similarly, position is the antiderivative of velocity:
+$$
+s(t) = \int v(t)\,dt + C,
+$$
+where $C$ is determined by initial position $s(0)$.
+
+## Definite Integral for Displacement
+The **definite integral** of velocity gives the net displacement:
+$$
+\Delta s = \int_{t_1}^{t_2} v(t)\,dt.
+$$
+
+**Important:** This gives *net* displacement, not total distance traveled.
+If velocity changes sign, the total distance is:\
+$$
+ext{Distance} = \int_{t_1}^{t_2} |v(t)|\,dt.
+$$
+
+## Worked Example
+
+**Problem.** A particle moves along a line with velocity $v(t) = 3t^2 - 12t + 9$ m/s.
+If $s(0) = 5$ m, find the position function $s(t)$.
+
+**Solution.**
+
+$v(t) = s'(t) = 3t^2 - 12t + 9$. Integrate to find $s(t)$:
+$$
+s(t) = \int (3t^2 - 12t + 9)\,dt = t^3 - 6t^2 + 9t + C
+$$
+
+Using $s(0) = 5$: $s(0) = 0 - 0 + 0 + C = 5 \implies C = 5$.
+Thus $s(t) = t^3 - 6t^2 + 9t + 5$.
+
+**When is the particle at rest?** Set $v(t) = 0$:
+$3t^2 - 12t + 9 = 0 \implies t^2 - 4t + 3 = 0 \implies (t-1)(t-3) = 0$.
+The particle is at rest at $t = 1$ s and $t = 3$ s.
+
+**Total distance traveled** from $t = 0$ to $t = 4$: 
+First determine where $v(t)$ changes sign on $[0, 4]$:
+- $v(0) = 9 > 0$ (positive)
+- $v(1) = 0$
+- $v(2) = 3(4) - 12(2) + 9 = -3 < 0$ (negative)
+- $v(3) = 0$
+- $v(4) = 3(16) - 12(4) + 9 = 9 > 0$ (positive)
+
+So $v(t) > 0$ on $(0, 1)$, $v(t) < 0$ on $(1, 3)$, $v(t) > 0$ on $(3, 4)$.
+
+Total distance = $\int_0^1 v(t)\,dt + \int_1^3 -v(t)\,dt + \int_3^4 v(t)\,dt$.
+
+$\int_0^1 (3t^2 - 12t + 9)\,dt = [t^3 - 6t^2 + 9t]_0^1 = (1 - 6 + 9) - 0 = 4$.
+
+$\int_1^3 -(3t^2 - 12t + 9)\,dt = -[t^3 - 6t^2 + 9t]_1^3 = -[(27 - 54 + 27) - (1 - 6 + 9)] = -[0 - 4] = 4$.
+
+$\int_3^4 (3t^2 - 12t + 9)\,dt = [t^3 - 6t^2 + 9t]_3^4 = (64 - 96 + 36) - (27 - 54 + 9) = 4 - 0 = 4$.
+
+Total distance = $4 + 4 + 4 = 12$ m.
+
+## Active Recall
+
+1. If $s(t)$ is position, $v(t) = s'(t)$ is velocity, and $a(t) = v'(t)$ is
+   acceleration. State the relationship in words.
+2. What is the difference between displacement and total distance traveled?
+3. If velocity is positive, what does the definite integral of velocity give?
+
+## Mastery Check
+
+An object has acceleration $a(t) = 6t - 4$ m/s$^2$, initial velocity $v(0) = 2$ m/s,
+and initial position $s(0) = 7$ m. Find $v(t)$ and $s(t)$.
+
+**Solution.** $v(t) = \int a(t)\,dt + C = \int (6t - 4)\,dt + C = 3t^2 - 4t + C$.
+$v(0) = 2 \implies 0 - 0 + C = 2 \implies C = 2$, so $v(t) = 3t^2 - 4t + 2$.
+$s(t) = \int v(t)\,dt + D = \int (3t^2 - 4t + 2)\,dt + D = t^3 - 2t^2 + 2t + D$.
+$s(0) = 7 \implies 0 - 0 + 0 + D = 7 \implies D = 7$, so $s(t) = t^3 - 2t^2 + 2t + 7$.

@@ -1,0 +1,25 @@
+name: New lesson
+about: Propose a lesson for an existing course
+title: "[lesson] "
+labels: [content, lesson]
+body:
+  - type: input
+    id: course
+    attributes: { label: Course }
+    validations: { required: true }
+  - type: input
+    id: topic
+    attributes:
+      label: CED unit/topic identifiers
+      description: Must exist in resources/curriculum-registry.json
+    validations: { required: true }
+  - type: textarea
+    id: summary
+    attributes:
+      label: Essential question and outline
+      description: Follow docs/lesson-architecture.md
+    validations: { required: true }
+  - type: textarea
+    id: sources
+    attributes: { label: Verified sources }
+    validations: { required: true }

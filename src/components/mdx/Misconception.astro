@@ -1,0 +1,13 @@
+---
+interface Props {
+  claim: string;
+}
+const { claim } = Astro.props;
+---
+<div class="my-6 border-l-2 border-l-faint pl-5">
+  <p class="kicker mb-2">Misconception</p>
+  <p class="font-serif italic text-[1.05rem] leading-relaxed mb-2">“{claim}”</p>
+  <div class="text-[0.97rem] leading-relaxed text-ink-soft">
+    <slot />
+  </div>
+</div>

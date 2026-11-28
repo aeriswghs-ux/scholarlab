@@ -1,0 +1,13 @@
+name: Source correction
+about: Fix a link, date, version, or curriculum claim
+title: "[source] "
+labels: [source]
+body:
+  - type: textarea
+    id: current
+    attributes: { label: What the registry/page currently says }
+    validations: { required: true }
+  - type: textarea
+    id: corrected
+    attributes: { label: What it should say, with official source link }
+    validations: { required: true }

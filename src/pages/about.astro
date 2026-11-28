@@ -1,0 +1,58 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base
+  title="About"
+  description="What ScholarLab is, the educational philosophy behind it, and how the project verifies curriculum facts."
+  path="/about/"
+>
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 py-12">
+    <p class="kicker mb-3">About</p>
+    <h1 class="display text-4xl sm:text-5xl mb-6">A public laboratory for learning</h1>
+
+    <div class="lesson-body">
+      <p>
+        ScholarLab is a free, open-source academic platform for high school students. It teaches
+        the courses that gatekeep ambition — AP Calculus, Physics, Chemistry, Statistics, US
+        History, English Language — alongside Aerospace Engineering and Independent Research,
+        and it treats <em>understanding</em> as the product, not test-prep throughput.
+      </p>
+
+      <h2>Principles</h2>
+      <p><strong>From first principles.</strong> A derivative is introduced as the limit of average
+      rates before any rule is named; the rocket equation is derived from momentum conservation
+      before it is used. Notation arrives after intuition, not before.</p>
+      <p><strong>Interrogate the model.</strong> Every simulation carries its full specification —
+      objective, parameters, units, assumptions, equations, expected behavior, limitations —
+      because a model you cannot question is a model you do not understand.</p>
+      <p><strong>Original practice only.</strong> We never reproduce restricted exam materials.
+      Practice questions are written from scratch, mapped to topics by our own curriculum
+      registry, and reviewed openly on GitHub.</p>
+      <p><strong>Local-first.</strong> No accounts, no ads, no analytics. Your materials and
+      progress stay on your device, in your browser's storage. Any external processing requires
+      explicit, per-action consent — and the static site performs none at all.</p>
+      <p><strong>Honest metadata.</strong> Curriculum claims cite official Course and Exam
+      Descriptions with version and retrieval dates. Where a fact is unverified — an exam
+      weighting we have not yet transcribed, a provisional course — the registry says so
+      plainly instead of implying certainty.</p>
+
+      <h2>Status</h2>
+      <p>
+        ScholarLab is in early development (Phase 1–2 of the public roadmap). Nine courses are
+        scaffolded with verified unit structures, one complete lesson each demonstrates the
+        20-element architecture, and the laboratory ships nine validated interactive models.
+        The personal workspace, PDF reader, and practice engine are planned and designed, not
+        yet built. See <code>ROADMAP.md</code> in the repository for the phased plan.
+      </p>
+
+      <h2>Contribute</h2>
+      <p>
+        ScholarLab is a community project. Lesson corrections, new original questions,
+        simulation improvements, accessibility audits, and curriculum updates all follow the
+        open issue templates — including a dedicated scientific-correction track, because an
+        educational platform's correctness <em>is</em> its security posture.
+      </p>
+    </div>
+  </div>
+</Base>

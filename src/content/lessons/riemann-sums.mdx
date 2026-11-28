@@ -1,0 +1,263 @@
+---
+title: "Riemann Sums: Measuring Area Under a Curve"
+course: ap-calculus-bc
+unit: "6"
+topics: ["6.2", "6.3"]
+objectives:
+  - "Approximate the area between a curve and the x-axis using left, right, midpoint, and trapezoidal Riemann sums."
+  - "Express a Riemann sum in summation (sigma) notation and convert between notation and area."
+  - "Explain, from first principles, why refining the partition lets the sum converge to the definite integral."
+  - "Identify when a left or right sum over- or underestimates for increasing and decreasing functions."
+prerequisites:
+  - "Function notation and graphing (precalculus)"
+  - "Area of rectangles and trapezoids"
+essentialQuestion: "How can we measure a continuously changing quantity when all we can compute is the area of simple shapes?"
+difficulty: core
+simulation: riemann
+masteryCheck: "Given a new function and interval, choose a Riemann-sum method, bound the error sign, write the sigma-notation limit, and explain in one sentence why the limit exists."
+order: 1
+references:
+  - label: "AP Calculus BC Course and Exam Description — Unit 6 topics 6.2–6.3 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-calculus-bc"
+  - label: "3Blue1Brown, 'Integration and the fundamental theorem of calculus'"
+    url: "https://www.3blue1brown.com/lessons/area-and-slope"
+  - label: "OpenStax Calculus Vol. 1, §5.1–5.2 (CC BY 4.0)"
+    url: "https://openstax.org/books/calculus-volume-1/pages/5-1-approximating-areas"
+---
+
+<Def term="Accumulation problem">
+  A question of the form "how much of a quantity accumulated while some rate
+  was changing?" — distance traveled under a changing velocity, water volume
+  under a changing flow rate, force applied over a changing distance.
+</Def>
+
+## The intuitive idea
+
+You are driving. Your velocity changes every second. How far did you travel
+between 9:00 and 9:10? The speedometer gives you a *rate*, and you want an
+*accumulated amount*.
+
+If the velocity were constant, this would be trivial: distance = rate × time,
+which is the area of a rectangle. The whole difficulty is that the rate
+*changes*. So here is the move that calculus makes, in one sentence:
+
+> **Approximate the changing rate by a rate that doesn't change — but only
+> over a very short window — and add up the pieces.**
+
+Slice the 10-minute drive into one-minute windows. Within one minute your
+velocity barely changes, so pretend it is constant in that window: pick a
+sample velocity (say, the velocity at the start of the minute) and compute
+the little rectangle rate × time. Each rectangle is slightly wrong. But add
+ten of them and you have a decent estimate of the distance. Add six hundred
+(one per second) and it is better. The curve of velocity is being replaced
+by a staircase, and the staircase's total area approximates the car's
+travel.
+
+<Callout type="insight">
+The same geometric construction answers an enormous family of questions —
+accumulated pollution, work by a varying force, total revenue under changing
+marginal cost — because they all ask for the area under a rate curve.
+</Callout>
+
+## First principles: why refinement must converge
+
+Here is the reasoning with no formulas. Let the velocity curve be
+*continuous* — no jumps — on a closed interval. Slice the interval into $n$
+equal pieces of width $\Delta t$. In each piece, the true velocity stays
+within some range; the largest rectangle you could draw (using the maximum
+velocity in the window) definitely overestimates the distance through that
+window, and the smallest rectangle definitely underestimates it.
+
+So for every $n$:
+
+$$
+\text{(lower sum)} \;\le\; \text{true distance} \;\le\; \text{(upper sum)}
+$$
+
+Now let $n$ grow. As the windows shrink, the maximum and minimum velocities
+in each window get squeezed together — that is exactly what continuity
+guarantees. The gap between the upper and lower sums, which is the sum of
+the per-window gaps, shrinks toward zero. A quantity pinned between two
+quantities that approach each other has nowhere to go: **it converges to a
+definite number.** That number is what we call the definite integral.
+
+This argument is why the limit *exists* rather than being a hopeful
+assumption. Functions with jumps need care, and some wild functions defeat
+it — but every function you will meet in this course behaves.
+
+## The formal construction
+
+Given a continuous function $f$ on $[a, b]$, partition the interval into $n$
+subintervals of equal width
+
+$$
+\Delta x = \frac{b-a}{n}, \qquad x_i = a + i\,\Delta x
+$$
+
+**Left Riemann sum:** sample at the left edge of each subinterval:
+
+$$
+L_n = \sum_{i=0}^{n-1} f(x_i)\, \Delta x
+$$
+
+**Right Riemann sum:** sample at the right edge:
+
+$$
+R_n = \sum_{i=1}^{n} f(x_i)\, \Delta x
+$$
+
+**Midpoint sum** samples at $\bar{x}_i = \tfrac{x_{i-1}+x_i}{2}$, and the
+**trapezoidal sum** averages the left and right values, equivalent to
+summing trapezoid areas $\tfrac{f(x_{i-1}) + f(x_i)}{2}\,\Delta x$.
+
+<Def term="Definite integral">
+
+$$
+\int_a^b f(x)\,dx = \lim_{n\to\infty} \sum_{i=1}^{n} f(x_i^*)\,\Delta x
+$$
+
+The limit of Riemann sums as the number of subintervals grows without bound,
+where $x_i^*$ is any sample point in the $i$-th subinterval. The limit is
+independent of that choice for continuous functions.
+</Def>
+
+<SimPanel sim="riemann" title="Riemann sum explorer"
+  objective="See how left, right, midpoint, and trapezoidal sums approximate the area under f(x) = 4 − x²/4 on [0, 4], and watch the error shrink as n grows."
+  assumptions="f is continuous and non-negative on the interval; equal-width subintervals; the 'true' value shown is the exact integral 32/3 ≈ 10.667, computed analytically."
+  units="x and f(x) in arbitrary consistent units; areas in their product."
+  limitations="A smooth polynomial. Oscillatory or discontinuous functions converge more slowly and may need many more subintervals for the same accuracy.">
+
+Use the sliders to change the number of rectangles $n$ and the sampling
+method. Then answer the prediction questions *before* you drag: for an
+increasing function, does a left sum over- or underestimate? Does your
+answer flip for a decreasing function? The trapezoidal rule is the average
+of left and right — what happens to its error compared to each?
+
+</SimPanel>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** Estimate $\displaystyle\int_0^2 x^2\,dx$ using a right Riemann sum with $n = 4$, then write the limit definition that gives the exact value.
+
+<Solution>
+
+Step 1 — geometry of the partition: $\Delta x = \frac{2-0}{4} = 0.5$; sample points $x_i = 0.5, 1, 1.5, 2$.
+
+Step 2 — sample values: $f(x_i) = 0.25, 1, 2.25, 4$.
+
+Step 3 — sum: $R_4 = 0.5\,(0.25 + 1 + 2.25 + 4) = 0.5 \times 7.5 = 3.75$. Since $x^2$ is increasing on $[0,2]$, a right sum overestimates; indeed the exact value is $8/3 \approx 2.667$, and $3.75 > 2.667$ as predicted.
+
+Step 4 — exact value as a limit: $\displaystyle\int_0^2 x^2\,dx = \lim_{n\to\infty} \sum_{i=1}^{n} \left(\frac{2i}{n}\right)^{\!2} \frac{2}{n} = \lim_{n\to\infty} \frac{8}{n^3}\sum_{i=1}^n i^2 = \lim_{n\to\infty}\frac{8}{n^3}\cdot\frac{n(n+1)(2n+1)}{6} = \frac{8}{3}.$
+
+The last step uses $\sum_{i=1}^n i^2 = \frac{n(n+1)(2n+1)}{6}$, which your teacher can help you prove by induction — a satisfying payoff for computing a *limit* that we usually dodge with the Fundamental Theorem.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+For $f(x) = \sqrt{x}$ on $[0,4]$, $n = 4$: compute $L_4$. Does it over- or underestimate the true area?
+
+<Hint>Left edges are 0, 1, 2, 3 with $\Delta x = 1$.</Hint>
+
+<Answer>$L_4 = 0 + 1 + \sqrt{2} + \sqrt{3} \approx 3.146$; since $\sqrt{x}$ is increasing on $[0,4]$, a left sum underestimates.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+Write the midpoint sum with $n$ subintervals for $f(x)=\sin x$ on $[0, \pi]$ in sigma notation.
+
+<Hint>Midpoints sit at $(x_{i-1}+x_i)/2 = \pi(i - \tfrac12)/n$.</Hint>
+
+<Answer>$M_n = \displaystyle\sum_{i=1}^{n} \sin\!\left(\frac{\pi(i-\tfrac12)}{n}\right)\frac{\pi}{n}$, which converges to $2$ as $n \to \infty$.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A car's velocity is $v(t) = 3t^2$ m/s. Estimate the distance traveled in the first 2 s with a trapezoidal sum, $n = 4$.
+
+<Hint>$\Delta t = 0.5$; trapezoids average consecutive samples.</Hint>
+
+<Answer>Samples $v(0), v(0.5), v(1), v(1.5), v(2) = 0, 0.75, 3, 6.75, 12$. Then $T_4 = 0.5\left(\tfrac{0}{2} + 0.75 + 3 + 6.75 + \tfrac{12}{2}\right) = 8.25$ m. Exact: $\int_0^2 3t^2\,dt = 8$ m — a small overestimate, as expected for a convex function.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="A Riemann sum is just a rough guess, so the choice of method doesn't matter.">
+Sign and error size both matter. For a monotone function, left and right sums
+have *opposite, predictable* biases, and the trapezoidal rule cancels the
+leading error term, typically landing an order of magnitude closer. In
+applied work (numerical integration) the method choice is a real engineering
+decision.
+</Misconception>
+
+<Misconception claim="The definite integral is an antiderivative.">
+Not yet! At this point the integral is a *limit of sums* — a number. The
+Fundamental Theorem of Calculus (topics 6.4 and 6.7) connects that number to
+antiderivatives, and that connection is so powerful it can feel like a
+definition. Keep the two ideas separate until the theorem glues them.
+</Misconception>
+
+<Misconception claim="If the curve dips below the x-axis, area 'cancels' and the integral is always positive anyway.">
+If $f$ dips below the x-axis, its region contributes *negative* signed area. The net integral
+can be smaller than the total area between the curve and the axis. Questions
+asking for "area" (always non-negative) and questions asking for the
+"integral" (signed) have different answers whenever the curve crosses the
+axis.
+</Misconception>
+
+## Applications and connections
+
+- **Physics C: Mechanics** — impulse $\int F\,dt$ and work
+  $\int F\,dx$ are Riemann sums of rates; Topic 3.2 integrates a force
+  function exactly this way.
+- **Economics** — consumer surplus is an area between a demand curve and a
+  price line.
+- **Probability (AP Statistics, Unit 2)** — a continuous probability
+  density's total area must equal 1; probabilities *are* areas under curves.
+- **Numerical methods** — every definite integral your calculator evaluates
+  uses a refined descendant of these sums.
+
+## Active recall
+
+<ol>
+<li>
+
+State the one-sentence idea of a Riemann sum without using the word 'rectangle' twice.
+
+</li>
+<li>
+
+Why does refining the partition guarantee convergence for a continuous function? (Upper and lower sums.)
+
+</li>
+<li>
+
+For a decreasing function, does $L_n$ over- or underestimate $\int_a^b f$? Why?
+
+</li>
+<li>
+
+Write $R_n$ for $f(x)=x^3$ on $[1,3]$ in sigma notation.
+
+</li>
+<li>
+
+What does the integral measure when the rate curve goes below the x-axis?
+
+</li>
+</ol>
+
+## Mastery check
+
+Given a new function and interval: choose a Riemann-sum method, predict the
+sign of its error, write the sigma-notation limit, and explain in one
+sentence why that limit exists.

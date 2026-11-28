@@ -1,0 +1,108 @@
+---
+import { getCollection, getEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+
+export async function getStaticPaths() {
+  const courses = await getCollection('courses');
+  return courses.map((course) => ({
+    params: { course: course.data.id },
+    props: { course },
+  }));
+}
+
+const { course } = Astro.props;
+const lessons = (await getCollection('lessons'))
+  .filter((l) => l.data.course === course.data.id)
+  .sort((a, b) => a.data.order - b.data.order);
+---
+
+<Base
+  title={course.data.title}
+  description={course.data.description}
+  path={`/courses/${course.data.id}/`}
+>
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 py-12">
+    <nav class="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-mute mb-6" aria-label="Breadcrumb">
+      <a class="hover:text-ink" href={`${import.meta.env.BASE_URL}courses/`}>Catalog</a>
+      <span class="mx-2 text-faint">/</span>
+      <span class="text-ink">{course.data.title}</span>
+    </nav>
+
+    <p class="kicker mb-3">Course</p>
+    <h1 class="display text-4xl sm:text-5xl mb-3">{course.data.title}</h1>
+    <p class="max-w-2xl font-serif text-xl text-ink-soft leading-relaxed mb-4">{course.data.tagline}</p>
+    <p class="max-w-2xl text-ink-soft leading-relaxed mb-6">{course.data.description}</p>
+
+    <div class="flex flex-wrap gap-2 mb-10">
+      {course.data.provisional && <span class="mono-tag">Provisional course</span>}
+      {course.data.level && <span class="mono-tag">{course.data.level}</span>}
+      {course.data.cedLink && (
+        <a class="mono-tag no-underline hover:border-ink transition-colors" href={course.data.cedLink} rel="noopener noreferrer">
+          Official CED ↗
+        </a>
+      )}
+    </div>
+
+    <h2 class="display text-2xl mb-4">Units &amp; topics</h2>
+    <div class="space-y-6 mb-12">
+      {course.data.units.map((unit) => (
+        <section class="border border-line">
+          <header class="px-5 py-3 border-b border-line flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="font-serif text-lg">Unit {unit.id} — {unit.title}</h3>
+            {unit.weighting && (
+              <span class="font-mono text-[0.68rem] uppercase tracking-[0.14em] text-faint">
+                exam weight {unit.weighting}
+              </span>
+            )}
+          </header>
+          <ul>
+            {unit.topics.map((topic) => {
+              const lesson = topic.lesson ? lessons.find((l) => l.id === topic.lesson) : null;
+              return (
+                <li class="px-5 py-2.5 border-b border-line last:border-b-0 flex items-baseline justify-between gap-4 text-sm">
+                  <span class="text-ink-soft">
+                    <span class="font-mono text-[0.72rem] text-faint mr-2">{topic.id}</span>
+                    {topic.title ?? 'Topic title pending verification'}
+                  </span>
+                  {lesson ? (
+                    <a
+                      class="shrink-0 font-mono text-[0.7rem] uppercase tracking-[0.12em] text-ink underline decoration-line underline-offset-4 hover:decoration-ink whitespace-nowrap"
+                      href={`${import.meta.env.BASE_URL}lessons/${lesson.id}/`}
+                    >
+                      Lesson →
+                    </a>
+                  ) : (
+                    <span class="shrink-0 font-mono text-[0.7rem] uppercase tracking-[0.12em] text-faint whitespace-nowrap">
+                      Planned
+                    </span>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))}
+    </div>
+
+    {course.data.resources.length > 0 && (
+      <section aria-labelledby="resources-heading">
+        <h2 class="display text-2xl mb-4" id="resources-heading">External resources</h2>
+        <p class="text-ink-soft text-sm leading-relaxed mb-4">
+          Curated, freely licensed or official materials. Full provenance and license notes live in the
+          <a class="underline decoration-line underline-offset-4 hover:decoration-ink" href={`${import.meta.env.BASE_URL}sources/`}>source registry</a>.
+        </p>
+        <ul class="space-y-2 text-sm">
+          {course.data.resources.map((res) => (
+            <li class="flex gap-2">
+              <span class="text-faint" aria-hidden="true">→</span>
+              <a class="text-ink-soft hover:text-ink underline decoration-line underline-offset-4" href={res.url} rel="noopener noreferrer">
+                {res.label}
+              </a>
+              <span class="font-mono text-[0.68rem] uppercase tracking-[0.12em] text-faint">{res.type}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+  </div>
+</Base>

@@ -1,0 +1,231 @@
+---
+title: "Kinematics with Calculus: From Position to Acceleration"
+course: ap-physics-c-mechanics
+unit: "1"
+topics: ["1.1", "1.2"]
+objectives:
+  - "Define instantaneous velocity and acceleration as derivatives, and recover position and velocity by integration."
+  - "Translate fluently among position–time, velocity–time, and acceleration–time graphs."
+  - "Solve constant-acceleration problems symbolically and check limiting cases."
+  - "Use dimensional analysis to validate derived expressions."
+prerequisites:
+  - "Basic derivatives and integrals of polynomials"
+  - "Vectors in one and two dimensions"
+essentialQuestion: "If acceleration is what velocity does over time, what do position, velocity, and acceleration have to say to each other?"
+difficulty: core
+simulation: kinematics
+masteryCheck: "Given an unfamiliar x(t), produce v(t) and a(t) as formulas and as graphs, and state the two operations that undo differentiation."
+order: 1
+references:
+  - label: "AP Physics C: Mechanics CED — Unit 1 topics 1.1–1.2 (College Board, linked not reproduced)"
+    url: "https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics"
+  - label: "OpenStax University Physics Vol. 1, §3.3–3.5 (CC BY 4.0)"
+    url: "https://openstax.org/books/university-physics-volume-1/pages/3-3-instantaneous-velocity-and-speed"
+---
+
+<Def term="Kinematics">
+  The description of motion — position, velocity, acceleration, and time —
+  without reference to causes (forces). Physics C is *calculus-based*:
+  velocity and acceleration are defined as derivatives, not as slopes of
+  secant lines you compute once.
+</Def>
+
+## The intuitive idea
+
+Watch a cyclist. At each instant she is *somewhere* (position), she is
+*moving at some rate* (velocity), and her rate itself is *changing at some
+rate* (acceleration). Three descriptions, one motion, chained together:
+
+each is the rate of change of the one before it.
+
+Differentiation walks down that chain; integration walks back up. That
+round trip — down by differentiating, up by integrating — is the engine of
+all mechanics, and it is why this course carries a calculus corequisite.
+
+## First principles: why velocity is a derivative
+
+Average velocity over $[t, t+\Delta t]$ is $\bar v = \dfrac{x(t+\Delta t) -
+x(t)}{\Delta t}$. Nothing controversial — total displacement over total
+time. Now shrink $\Delta t$. If the position function is smooth (and physical
+motions are, at this scale), the secant line's slope settles down to one
+definite number. *That* number is the instantaneous velocity:
+
+$$
+v(t) = \lim_{\Delta t \to 0} \frac{x(t+\Delta t) - x(t)}{\Delta t} = \frac{dx}{dt}
+$$
+
+The same argument one level down defines acceleration:
+
+$$
+a(t) = \frac{dv}{dt} = \frac{d^2 x}{dt^2}
+$$
+
+And each derivative is undone by an integral with a known starting value —
+this is the Fundamental Theorem in work clothes:
+
+$$
+v(t) = v_0 + \int_0^t a(\tau)\,d\tau, \qquad
+x(t) = x_0 + \int_0^t v(\tau)\,d\tau
+$$
+
+<Callout type="insight">
+Integration needs an initial condition to pin down the constant of
+integration. "Where was the car at $t = 0$?" is not pedantry — without it,
+the velocity history determines only *changes* in position.
+</Callout>
+
+## Constant acceleration: derive, don't memorize
+
+Suppose $a(t) = a$ is constant. Integrate once:
+
+$$
+v(t) = v_0 + \int_0^t a\,d\tau = v_0 + at
+$$
+
+Integrate again:
+
+$$
+x(t) = x_0 + \int_0^t (v_0 + a\tau)\,d\tau = x_0 + v_0 t + \tfrac{1}{2}at^2
+$$
+
+Eliminating $t$ between these gives $v^2 = v_0^2 + 2a(x - x_0)$. Three
+lines, two integrals, zero memorization — and each limiting case checks
+itself: set $a = 0$ and you recover constant-velocity motion; set $v_0 = 0$
+and position grows like $t^2$, which is exactly the signature of uniform
+acceleration in every ticker-tape lab.
+
+**Dimensional check:** $[\tfrac12 a t^2] = (\mathrm{m/s^2})(\mathrm{s^2}) =
+\mathrm{m}$. ✓ If your formula for a position contains a term that isn't a
+length, it is wrong — full stop, before any numbers are plugged in.
+
+<SimPanel sim="kinematics" title="x–v–a graph explorer"
+  objective="Choose a motion scenario and watch position, velocity, and acceleration graphs stay synchronized; then predict one graph from another."
+  assumptions="One-dimensional motion; smooth analytic position functions; constant g = 9.8 m/s² where gravity appears; no air resistance."
+  units="SI: meters, seconds, m/s, m/s²."
+  limitations="Conceptual kinematics only — forces come in Unit 2. Air resistance and relativistic speeds are ignored; results are illustrative, not trajectory-grade predictions.">
+
+Pick a scenario, then **predict before you look**: where on the position
+curve is velocity zero? Where is acceleration zero? Now scrub the time slider
+and watch all three graphs respond. The red dot marks the current instant —
+read each graph at that instant and confirm the chain $x \to v \to a$.
+
+</SimPanel>
+
+## Worked example
+
+<WorkedExample>
+
+**Problem.** A rocket sled starts from rest at $x = 0$ with acceleration $a(t) = (6 - 2t)\ \mathrm{m/s^2}$. Find $v(t)$, $x(t)$, and the time when the sled stops moving forward.
+
+<Solution>
+
+Integrate acceleration: $v(t) = \int_0^t (6 - 2\tau)\,d\tau = 6t - t^2$ (m/s), using $v_0 = 0$.
+
+Integrate velocity: $x(t) = \int_0^t (6\tau - \tau^2)\,d\tau = 3t^2 - \tfrac{t^3}{3}$ (m), using $x_0 = 0$.
+
+The sled stops moving forward when $v = 0$: $6t - t^2 = t(6 - t) = 0$ gives $t = 6\ \mathrm{s}$ (besides $t=0$). At that instant $x(6) = 3(36) - \tfrac{216}{3} = 36$ m.
+
+Check the physics: acceleration is positive for $t < 3$ s (speeding up) and negative after (slowing), and indeed the maximum speed $v(3) = 9$ m/s occurs at $t = 3$ s, halfway to the stop — exactly what a symmetric parabola should do.
+
+</Solution>
+
+</WorkedExample>
+
+## Guided practice
+
+<ol>
+<PracticeItem>
+
+Given $x(t) = 2t^3 - 9t^2 + 12t$ (m), find the times when the particle is instantaneously at rest.
+
+<Hint>Solve $v(t) = 0$; you will get a quadratic.</Hint>
+
+<Answer>$v = 6t^2 - 18t + 12 = 6(t-1)(t-2)$, so $t = 1$ s and $t = 2$ s.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+A particle has $a(t) = 4\ \mathrm{m/s^2}$, $v(0) = -3\ \mathrm{m/s}$, $x(0) = 5$ m. Find $x(2)$.
+
+<Hint>Integrate twice, applying one initial condition per integral.</Hint>
+
+<Answer>$v(t) = -3 + 4t$; $x(t) = 5 - 3t + 2t^2$; $x(2) = 5 - 6 + 8 = 7$ m.</Answer>
+
+</PracticeItem>
+<PracticeItem>
+
+For a velocity graph that is positive, increasing, and concave-down, sketch $x(t)$ and $a(t)$ qualitatively.
+
+<Hint>$a$ is the slope of $v$; $x$ accumulates $v$.</Hint>
+
+<Answer>$a(t) > 0$ and decreasing toward zero; $x(t)$ increasing with slope increasing but flattening — concave up, with concavity decreasing.</Answer>
+
+</PracticeItem>
+</ol>
+
+## Common misconceptions
+
+<Misconception claim="Speeding up means acceleration is positive.">
+Speeding up means speed — the *magnitude* of velocity — is increasing. When
+velocity and acceleration share a sign, the object speeds up; when they
+oppose, it slows down. A car braking while moving forward has negative
+acceleration but positive velocity: it is slowing down.
+</Misconception>
+
+<Misconception claim="Zero velocity implies zero acceleration.">
+At the top of a ball's flight, $v = 0$ instantaneously — yet $a = -g$ the
+whole time, which is precisely why it comes back down. "Zero rate" and
+"zero rate of change of the rate" are different claims.
+</Misconception>
+
+<Misconception claim="The constant-acceleration equations work for any motion.">
+They encode *one integral of a constant*. The moment acceleration varies —
+rocket thrust profiles, drag — you must integrate $a(t)$ itself. Reaching
+for $x = x_0 + v_0 t + \tfrac12 at^2$ outside its assumptions is the most
+common error on Physics C free response.
+</Misconception>
+
+## Applications and connections
+
+- **Calculus BC (Unit 6)** — accumulation functions $x(t) = x_0 +
+  \int_0^t v\,d\tau$ are exactly the accumulation functions of topic 6.4.
+- **Aerospace** — staging and drag make real rocket acceleration deeply
+  non-constant; mission analysis integrates the actual $a(t)$ numerically.
+- **Statistics** — motion-sensor lab data analysis: fitting $x(t)$ and
+  propagating measurement uncertainty.
+
+## Active recall
+
+<ol>
+<li>
+
+Define instantaneous velocity as a limit, then as a derivative.
+
+</li>
+<li>
+
+Which two pieces of information does integration need to reconstruct position from acceleration?
+
+</li>
+<li>
+
+Derive $v = v_0 + at$ from $a = \text{const}$ in two lines.
+
+</li>
+<li>
+
+An object has positive velocity and negative acceleration. Is it speeding up or slowing down?
+
+</li>
+<li>
+
+State the dimensional-analysis check for an expression claiming to be a position.
+
+</li>
+</ol>
+
+## Mastery check
+
+Given an unfamiliar $x(t)$: produce $v(t)$ and $a(t)$ as formulas and as
+qualitative graphs, reconstruct $x(t)$ from $a(t)$ given initial conditions,
+and validate one derived expression by dimensions and by a limiting case.
