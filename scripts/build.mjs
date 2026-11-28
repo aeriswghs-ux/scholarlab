@@ -35,9 +35,11 @@ function rm(target) {
   }
 }
 
+const EXCLUDES = ['--exclude=./node_modules', '--exclude=./dist', '--exclude=./.git', '--exclude=./.astro'];
+
 /** Copy a directory tree via tar stream (more reliable than fs.cpSync on the mount). */
 function copyTree(from, to) {
-  const tarOut = spawnSync('tar', ['-C', from, '-cf', '-', '.'], { encoding: 'buffer', maxBuffer: 1 << 30 });
+  const tarOut = spawnSync('tar', ['-C', from, '-cf', '-', ...EXCLUDES, '.'], { encoding: 'buffer', maxBuffer: 1 << 30 });
   if (tarOut.status !== 0) throw new Error(`tar pack failed for ${from}`);
   const tarIn = spawnSync('tar', ['-C', to, '-xf', '-'], { input: tarOut.stdout, maxBuffer: 1 << 30 });
   if (tarIn.status !== 0) throw new Error(`tar unpack failed for ${to}`);
@@ -50,6 +52,7 @@ try {
     tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'scholarlab-build-'));
     copyTree(projectRoot, tmp);
     rm(path.join(tmp, 'dist'));
+    rm(path.join(tmp, 'node_modules'));
     fs.symlinkSync(path.join(projectRoot, 'node_modules'), path.join(tmp, 'node_modules'));
 
     const result = spawnSync('npx', ['astro', 'build'], {
