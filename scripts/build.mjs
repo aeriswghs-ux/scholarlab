@@ -64,6 +64,7 @@ try {
         stdio: 'inherit',
         cwd: projectRoot,
         env: process.env,
+        shell: true,
       });
       process.exit(direct.status ?? 1);
     }
@@ -72,6 +73,7 @@ try {
       stdio: 'inherit',
       cwd: tmp,
       env: process.env,
+      shell: true,
     });
 
     if (result.status === 0) {
