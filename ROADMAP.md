@@ -78,18 +78,18 @@ Phases follow the project specification. Completed items are marked.
 - [x] AP African American Studies (registry and 74-topic course map; lessons next)
 - [x] AP Art History (registry and 37-topic course map; lessons next)
 - [x] AP Music Theory (registry and 54-topic course map; lessons next)
-- [x] AP 2-D Art and Design (registry and 15-topic course map; lessons next)
-- [x] AP 3-D Art and Design (registry and 15-topic course map; lessons next)
-- [x] AP Drawing (registry and 15-topic course map; lessons next)
-- [x] AP Seminar (registry and 17-topic course map; lessons next)
-- [x] AP Research (registry and 18-topic course map; lessons next)
+- [x] AP 2-D Art and Design (registry, course map, and 15 lessons)
+- [x] AP 3-D Art and Design (registry, course map, and 15 lessons)
+- [x] AP Drawing (registry, course map, and 15 lessons)
+- [x] AP Seminar (registry, course map, and 17 lessons)
+- [x] AP Research (registry, course map, and 18 lessons)
 - [x] AP Chinese Language and Culture (registry and 28-topic course map; lessons next)
 - [x] AP French Language and Culture (registry and 28-topic course map; lessons next)
 - [x] AP German Language and Culture (registry and 28-topic course map; lessons next)
 - [x] AP Italian Language and Culture (registry and 28-topic course map; lessons next)
 - [x] AP Japanese Language and Culture (registry and 28-topic course map; lessons next)
 - [x] AP Latin (registry and 28-topic course map; lessons next)
-- [x] AP Spanish Language and Culture (registry and 28-topic course map; lessons next)
+- [x] AP Spanish Language and Culture (registry, course map, and 28 lessons)
 - [x] AP Spanish Literature and Culture (registry and 40-topic course map; lessons next)
 - [x] AP Business with Personal Finance (registry and 31-topic course map; lessons next)
 - [x] AP Cybersecurity (registry and 24-topic course map; lessons next)
@@ -98,7 +98,7 @@ Phases follow the project specification. Completed items are marked.
       (Organization, WebSite, Course, LearningResource, BreadcrumbList),
       generated robots.txt, sitemap priorities, and keyword-rich course/lesson pages
 - [ ] SAT prep
-- [ ] Lessons for the thirty-two staged course maps above
+- [ ] Lessons for the twenty-six staged course maps above
       (registry already supports adding courses without core changes)
 
 ## Phase 7 — Research academy
