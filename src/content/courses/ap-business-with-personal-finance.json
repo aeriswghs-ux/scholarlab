@@ -12,14 +12,14 @@
       "title": "Businesses, Competition, and New Ideas",
       "weighting": "20–30%",
       "topics": [
-        { "id": "1.1", "title": "What Is a Business?" },
-        { "id": "1.2", "title": "Markets and Competitive Advantage" },
-        { "id": "1.3", "title": "PESTEL Factors and the Business Environment" },
-        { "id": "1.4", "title": "How Do Business Ideas Originate?" },
-        { "id": "1.5", "title": "Vision" },
-        { "id": "1.6", "title": "Business Ethics" },
-        { "id": "1.7", "title": "Organization, Roles, and Responsibilities" },
-        { "id": "1.8", "title": "Supply Chains" }
+        { "id": "1.1", "title": "What Is a Business?", "lesson": "business-what-is-a-business" },
+        { "id": "1.2", "title": "Markets and Competitive Advantage", "lesson": "business-markets-and-competitive-advantage" },
+        { "id": "1.3", "title": "PESTEL Factors and the Business Environment", "lesson": "business-pestel-factors-and-the-business-environment" },
+        { "id": "1.4", "title": "How Do Business Ideas Originate?", "lesson": "business-how-do-business-ideas-originate" },
+        { "id": "1.5", "title": "Vision", "lesson": "business-vision" },
+        { "id": "1.6", "title": "Business Ethics", "lesson": "business-business-ethics" },
+        { "id": "1.7", "title": "Organization, Roles, and Responsibilities", "lesson": "business-organization-roles-and-responsibilities" },
+        { "id": "1.8", "title": "Supply Chains", "lesson": "business-supply-chains" }
       ]
     },
     {
@@ -27,13 +27,13 @@
       "title": "Marketing",
       "weighting": "20–30%",
       "topics": [
-        { "id": "2.1", "title": "Marketing to Customers" },
-        { "id": "2.2", "title": "Consumer Behavior" },
-        { "id": "2.3", "title": "Market Research" },
-        { "id": "2.4", "title": "Product" },
-        { "id": "2.5", "title": "Price" },
-        { "id": "2.6", "title": "Place and Channels" },
-        { "id": "2.7", "title": "Promotion and Marketing Communications" }
+        { "id": "2.1", "title": "Marketing to Customers", "lesson": "business-marketing-to-customers" },
+        { "id": "2.2", "title": "Consumer Behavior", "lesson": "business-consumer-behavior" },
+        { "id": "2.3", "title": "Market Research", "lesson": "business-market-research" },
+        { "id": "2.4", "title": "Product", "lesson": "business-product" },
+        { "id": "2.5", "title": "Price", "lesson": "business-price" },
+        { "id": "2.6", "title": "Place and Channels", "lesson": "business-place-and-channels" },
+        { "id": "2.7", "title": "Promotion and Marketing Communications", "lesson": "business-promotion-and-marketing-communications" }
       ]
     },
     {
@@ -41,15 +41,15 @@
       "title": "Personal Saving and Borrowing; Business Finance and Accounting",
       "weighting": "25–35%",
       "topics": [
-        { "id": "3.1", "title": "Saving for Future Purchases" },
-        { "id": "3.2", "title": "Borrowing, Credit, and Debt" },
-        { "id": "3.3", "title": "Accounting and Financial Management" },
-        { "id": "3.4", "title": "Business Expenses" },
-        { "id": "3.5", "title": "Financial Capital" },
-        { "id": "3.6", "title": "The Income Statement" },
-        { "id": "3.7", "title": "The Balance Sheet and Net Worth" },
-        { "id": "3.8", "title": "The Cash Flow Statement" },
-        { "id": "3.9", "title": "Ethics and Financial Reporting" }
+        { "id": "3.1", "title": "Saving for Future Purchases", "lesson": "business-saving-for-future-purchases" },
+        { "id": "3.2", "title": "Borrowing, Credit, and Debt", "lesson": "business-borrowing-credit-and-debt" },
+        { "id": "3.3", "title": "Accounting and Financial Management", "lesson": "business-accounting-and-financial-management" },
+        { "id": "3.4", "title": "Business Expenses", "lesson": "business-business-expenses" },
+        { "id": "3.5", "title": "Financial Capital", "lesson": "business-financial-capital" },
+        { "id": "3.6", "title": "The Income Statement", "lesson": "business-the-income-statement" },
+        { "id": "3.7", "title": "The Balance Sheet and Net Worth", "lesson": "business-the-balance-sheet-and-net-worth" },
+        { "id": "3.8", "title": "The Cash Flow Statement", "lesson": "business-the-cash-flow-statement" },
+        { "id": "3.9", "title": "Ethics and Financial Reporting", "lesson": "business-ethics-and-financial-reporting" }
       ]
     },
     {
@@ -57,19 +57,19 @@
       "title": "Management and Strategy",
       "weighting": "15–20%",
       "topics": [
-        { "id": "4.1", "title": "Management and Leadership" },
-        { "id": "4.2", "title": "Evaluating Performance Using KPIs" },
-        { "id": "4.3", "title": "Strategy and Decision Making" },
-        { "id": "4.4", "title": "Strategic Frameworks: Porter's Five Forces and SWOT Analysis" }
+        { "id": "4.1", "title": "Management and Leadership", "lesson": "business-management-and-leadership" },
+        { "id": "4.2", "title": "Evaluating Performance Using KPIs", "lesson": "business-evaluating-performance-using-kpis" },
+        { "id": "4.3", "title": "Strategy and Decision Making", "lesson": "business-strategy-and-decision-making" },
+        { "id": "4.4", "title": "Strategic Frameworks: Porter's Five Forces and SWOT Analysis", "lesson": "business-strategic-frameworks-porter-s-five-forces-and-swot-analysis" }
       ]
     },
     {
       "id": "5",
       "title": "Personal Goals, Budgeting, and Investing",
       "topics": [
-        { "id": "5.1", "title": "Taxes, Net Income, and Budgeting" },
-        { "id": "5.2", "title": "Managing Personal Risk" },
-        { "id": "5.3", "title": "Saving and Investing for Education, Housing, and Retirement Goals" }
+        { "id": "5.1", "title": "Taxes, Net Income, and Budgeting", "lesson": "business-taxes-net-income-and-budgeting" },
+        { "id": "5.2", "title": "Managing Personal Risk", "lesson": "business-managing-personal-risk" },
+        { "id": "5.3", "title": "Saving and Investing for Education, Housing, and Retirement Goals", "lesson": "business-saving-and-investing-for-education-housing-and-retirement-goals" }
       ]
     }
   ],

@@ -11,46 +11,46 @@
       "id": "1",
       "title": "Managing My Connections",
       "topics": [
-        { "id": "1.1", "title": "Fixing What's Slowing Me Down: Troubleshooting Issues on My Device" },
-        { "id": "1.2", "title": "Getting the Most Out of My Network: Connecting and Optimizing My Device" },
-        { "id": "1.3", "title": "What Could Go Wrong: Identifying the Security Needs of My Device" },
-        { "id": "1.4", "title": "Locking It Down: Securing My Device" }
+        { "id": "1.1", "title": "Fixing What's Slowing Me Down: Troubleshooting Issues on My Device", "lesson": "network-fixing-what-s-slowing-me-down-troubleshooting-issues-on-my-device" },
+        { "id": "1.2", "title": "Getting the Most Out of My Network: Connecting and Optimizing My Device", "lesson": "network-getting-the-most-out-of-my-network-connecting-and-optimizing-my-device" },
+        { "id": "1.3", "title": "What Could Go Wrong: Identifying the Security Needs of My Device", "lesson": "network-what-could-go-wrong-identifying-the-security-needs-of-my-device" },
+        { "id": "1.4", "title": "Locking It Down: Securing My Device", "lesson": "network-locking-it-down-securing-my-device" }
       ]
     },
     {
       "id": "2",
       "title": "Managing My Shared Connections",
       "topics": [
-        { "id": "2.1", "title": "Missed Connection: Troubleshooting My SOHO Network" },
-        { "id": "2.2", "title": "Identification Needed: Documenting My Network" },
-        { "id": "2.3", "title": "Smart Moves: Upgrading My Network" },
-        { "id": "2.4", "title": "Leveling Up: Advanced Features on My Network" },
-        { "id": "2.5", "title": "Guarding My Network: Identifying Security Needs" },
-        { "id": "2.6", "title": "Applying Defense: Securing My Network" }
+        { "id": "2.1", "title": "Missed Connection: Troubleshooting My SOHO Network", "lesson": "network-missed-connection-troubleshooting-my-soho-network" },
+        { "id": "2.2", "title": "Identification Needed: Documenting My Network", "lesson": "network-identification-needed-documenting-my-network" },
+        { "id": "2.3", "title": "Smart Moves: Upgrading My Network", "lesson": "network-smart-moves-upgrading-my-network" },
+        { "id": "2.4", "title": "Leveling Up: Advanced Features on My Network", "lesson": "network-leveling-up-advanced-features-on-my-network" },
+        { "id": "2.5", "title": "Guarding My Network: Identifying Security Needs", "lesson": "network-guarding-my-network-identifying-security-needs" },
+        { "id": "2.6", "title": "Applying Defense: Securing My Network", "lesson": "network-applying-defense-securing-my-network" }
       ]
     },
     {
       "id": "3",
       "title": "Managing Many Connections",
       "topics": [
-        { "id": "3.1", "title": "Planning a Network: Choosing the Right Devices and Connections" },
-        { "id": "3.2", "title": "Creating a Network: Switching and Topologies" },
-        { "id": "3.3", "title": "Making It Work: Connecting, Configuring, and Verifying Access" },
-        { "id": "3.4", "title": "Building the Boundaries: Identifying Segmentation Security" },
-        { "id": "3.5", "title": "Controlling the Traffic: Firewalls and Filtering" },
-        { "id": "3.6", "title": "Restored Connections: Documenting, Diagnosing, and Fixing a Segmented LAN" }
+        { "id": "3.1", "title": "Planning a Network: Choosing the Right Devices and Connections", "lesson": "network-planning-a-network-choosing-the-right-devices-and-connections" },
+        { "id": "3.2", "title": "Creating a Network: Switching and Topologies", "lesson": "network-creating-a-network-switching-and-topologies" },
+        { "id": "3.3", "title": "Making It Work: Connecting, Configuring, and Verifying Access", "lesson": "network-making-it-work-connecting-configuring-and-verifying-access" },
+        { "id": "3.4", "title": "Building the Boundaries: Identifying Segmentation Security", "lesson": "network-building-the-boundaries-identifying-segmentation-security" },
+        { "id": "3.5", "title": "Controlling the Traffic: Firewalls and Filtering", "lesson": "network-controlling-the-traffic-firewalls-and-filtering" },
+        { "id": "3.6", "title": "Restored Connections: Documenting, Diagnosing, and Fixing a Segmented LAN", "lesson": "network-restored-connections-documenting-diagnosing-and-fixing-a-segmented-lan" }
       ]
     },
     {
       "id": "4",
       "title": "Managing Our Global Connections",
       "topics": [
-        { "id": "4.1", "title": "What Happens When Networks Break or Fail?" },
-        { "id": "4.2", "title": "The Language of the Network: Protocols and the OSI and TCP/IP Models" },
-        { "id": "4.3", "title": "Tools of Network Analysts: Using the CLI" },
-        { "id": "4.4", "title": "How Data Travel the Internet: Routing, Metrics, and Paths" },
-        { "id": "4.5", "title": "From the Inside Out: Monitoring and Defending a Large Network" },
-        { "id": "4.6", "title": "Moving Forward: Designing for Reliability and Growth" }
+        { "id": "4.1", "title": "What Happens When Networks Break or Fail?", "lesson": "network-what-happens-when-networks-break-or-fail" },
+        { "id": "4.2", "title": "The Language of the Network: Protocols and the OSI and TCP/IP Models", "lesson": "network-the-language-of-the-network-protocols-and-the-osi-and-tcp-ip-models" },
+        { "id": "4.3", "title": "Tools of Network Analysts: Using the CLI", "lesson": "network-tools-of-network-analysts-using-the-cli" },
+        { "id": "4.4", "title": "How Data Travel the Internet: Routing, Metrics, and Paths", "lesson": "network-how-data-travel-the-internet-routing-metrics-and-paths" },
+        { "id": "4.5", "title": "From the Inside Out: Monitoring and Defending a Large Network", "lesson": "network-from-the-inside-out-monitoring-and-defending-a-large-network" },
+        { "id": "4.6", "title": "Moving Forward: Designing for Reliability and Growth", "lesson": "network-moving-forward-designing-for-reliability-and-growth" }
       ]
     }
   ],

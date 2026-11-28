@@ -12,10 +12,10 @@
       "title": "Creative Development",
       "weighting": "10–13%",
       "topics": [
-        { "id": "1.1", "title": "Collaboration" },
-        { "id": "1.2", "title": "Program Function and Purpose" },
-        { "id": "1.3", "title": "Program Design and Development" },
-        { "id": "1.4", "title": "Identifying and Correcting Errors" }
+        { "id": "1.1", "title": "Collaboration", "lesson": "csp-collaboration" },
+        { "id": "1.2", "title": "Program Function and Purpose", "lesson": "csp-program-function-and-purpose" },
+        { "id": "1.3", "title": "Program Design and Development", "lesson": "csp-program-design-and-development" },
+        { "id": "1.4", "title": "Identifying and Correcting Errors", "lesson": "csp-identifying-and-correcting-errors" }
       ]
     },
     {
@@ -23,10 +23,10 @@
       "title": "Data",
       "weighting": "17–22%",
       "topics": [
-        { "id": "2.1", "title": "Binary Numbers" },
-        { "id": "2.2", "title": "Data Compression" },
-        { "id": "2.3", "title": "Extracting Information from Data" },
-        { "id": "2.4", "title": "Using Programs with Data" }
+        { "id": "2.1", "title": "Binary Numbers", "lesson": "csp-binary-numbers" },
+        { "id": "2.2", "title": "Data Compression", "lesson": "csp-data-compression" },
+        { "id": "2.3", "title": "Extracting Information from Data", "lesson": "csp-extracting-information-from-data" },
+        { "id": "2.4", "title": "Using Programs with Data", "lesson": "csp-using-programs-with-data" }
       ]
     },
     {
@@ -34,24 +34,24 @@
       "title": "Algorithms and Programming",
       "weighting": "30–35%",
       "topics": [
-        { "id": "3.1", "title": "Variables and Assignments" },
-        { "id": "3.2", "title": "Data Abstraction" },
-        { "id": "3.3", "title": "Mathematical Expressions" },
-        { "id": "3.4", "title": "Strings" },
-        { "id": "3.5", "title": "Boolean Expressions" },
-        { "id": "3.6", "title": "Conditionals" },
-        { "id": "3.7", "title": "Nested Conditionals" },
-        { "id": "3.8", "title": "Iteration" },
-        { "id": "3.9", "title": "Developing Algorithms" },
-        { "id": "3.10", "title": "Lists" },
-        { "id": "3.11", "title": "Binary Search" },
-        { "id": "3.12", "title": "Calling Procedures" },
-        { "id": "3.13", "title": "Developing Procedures" },
-        { "id": "3.14", "title": "Libraries" },
-        { "id": "3.15", "title": "Random Values" },
-        { "id": "3.16", "title": "Simulations" },
-        { "id": "3.17", "title": "Algorithmic Efficiency" },
-        { "id": "3.18", "title": "Undecidable Problems" }
+        { "id": "3.1", "title": "Variables and Assignments", "lesson": "csp-variables-and-assignments" },
+        { "id": "3.2", "title": "Data Abstraction", "lesson": "csp-data-abstraction" },
+        { "id": "3.3", "title": "Mathematical Expressions", "lesson": "csp-mathematical-expressions" },
+        { "id": "3.4", "title": "Strings", "lesson": "csp-strings" },
+        { "id": "3.5", "title": "Boolean Expressions", "lesson": "csp-boolean-expressions" },
+        { "id": "3.6", "title": "Conditionals", "lesson": "csp-conditionals" },
+        { "id": "3.7", "title": "Nested Conditionals", "lesson": "csp-nested-conditionals" },
+        { "id": "3.8", "title": "Iteration", "lesson": "csp-iteration" },
+        { "id": "3.9", "title": "Developing Algorithms", "lesson": "csp-developing-algorithms" },
+        { "id": "3.10", "title": "Lists", "lesson": "csp-lists" },
+        { "id": "3.11", "title": "Binary Search", "lesson": "csp-binary-search" },
+        { "id": "3.12", "title": "Calling Procedures", "lesson": "csp-calling-procedures" },
+        { "id": "3.13", "title": "Developing Procedures", "lesson": "csp-developing-procedures" },
+        { "id": "3.14", "title": "Libraries", "lesson": "csp-libraries" },
+        { "id": "3.15", "title": "Random Values", "lesson": "csp-random-values" },
+        { "id": "3.16", "title": "Simulations", "lesson": "csp-simulations" },
+        { "id": "3.17", "title": "Algorithmic Efficiency", "lesson": "csp-algorithmic-efficiency" },
+        { "id": "3.18", "title": "Undecidable Problems", "lesson": "csp-undecidable-problems" }
       ]
     },
     {
@@ -59,9 +59,9 @@
       "title": "Computer Systems and Networks",
       "weighting": "11–15%",
       "topics": [
-        { "id": "4.1", "title": "The Internet" },
-        { "id": "4.2", "title": "Fault Tolerance" },
-        { "id": "4.3", "title": "Parallel and Distributed Computing" }
+        { "id": "4.1", "title": "The Internet", "lesson": "csp-the-internet" },
+        { "id": "4.2", "title": "Fault Tolerance", "lesson": "csp-fault-tolerance" },
+        { "id": "4.3", "title": "Parallel and Distributed Computing", "lesson": "csp-parallel-and-distributed-computing" }
       ]
     },
     {
@@ -69,12 +69,12 @@
       "title": "Impact of Computing",
       "weighting": "21–26%",
       "topics": [
-        { "id": "5.1", "title": "Beneficial and Harmful Effects" },
-        { "id": "5.2", "title": "Digital Divide" },
-        { "id": "5.3", "title": "Computing Bias" },
-        { "id": "5.4", "title": "Crowdsourcing" },
-        { "id": "5.5", "title": "Legal and Ethical Concerns" },
-        { "id": "5.6", "title": "Safe Computing" }
+        { "id": "5.1", "title": "Beneficial and Harmful Effects", "lesson": "csp-beneficial-and-harmful-effects" },
+        { "id": "5.2", "title": "Digital Divide", "lesson": "csp-digital-divide" },
+        { "id": "5.3", "title": "Computing Bias", "lesson": "csp-computing-bias" },
+        { "id": "5.4", "title": "Crowdsourcing", "lesson": "csp-crowdsourcing" },
+        { "id": "5.5", "title": "Legal and Ethical Concerns", "lesson": "csp-legal-and-ethical-concerns" },
+        { "id": "5.6", "title": "Safe Computing", "lesson": "csp-safe-computing" }
       ]
     }
   ],
