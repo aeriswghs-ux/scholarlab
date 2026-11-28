@@ -38,6 +38,16 @@ npm run build      # static build to dist/
 npm test           # validate registries against schemas
 ```
 
+## Live site and deployments
+
+- Production: https://kimi-school-starter.vercel.app/
+- Source: https://github.com/aeriswghs-ux/scholarlab
+
+Pushes to `main` deploy automatically to Vercel production, and pull requests
+get preview URLs. `npm run build` emits a fully static `dist/`; to also host it
+on GitHub Pages, set the `ENABLE_PAGES` repository variable to `true` and choose
+"GitHub Actions" as the Pages source.
+
 ## Architecture
 
 - **Astro 5** static site with **React islands** for interactive components
