@@ -53,7 +53,20 @@ try {
     copyTree(projectRoot, tmp);
     rm(path.join(tmp, 'dist'));
     rm(path.join(tmp, 'node_modules'));
-    fs.symlinkSync(path.join(projectRoot, 'node_modules'), path.join(tmp, 'node_modules'));
+    try {
+      fs.symlinkSync(path.join(projectRoot, 'node_modules'), path.join(tmp, 'node_modules'));
+    } catch {
+      // Symlinks unavailable (e.g. Windows without Developer Mode). The temp-copy
+      // workaround only exists for the sandbox mount, so build in place instead.
+      rm(tmp);
+      tmp = undefined;
+      const direct = spawnSync('npx', ['astro', 'build'], {
+        stdio: 'inherit',
+        cwd: projectRoot,
+        env: process.env,
+      });
+      process.exit(direct.status ?? 1);
+    }
 
     const result = spawnSync('npx', ['astro', 'build'], {
       stdio: 'inherit',
