@@ -122,14 +122,18 @@ export default function CourseCatalog({
           {visible.map((course) => {
             const mine = isMine(course.id);
             return (
-              <article key={course.id} className="course-card" data-subject={course.subject}>
-                <div className="flex h-full flex-col p-5 pl-6 sm:p-6 sm:pl-7">
-                  <div className="flex items-center justify-between gap-3 mb-1.5">
-                    <p className="text-[0.72rem] font-bold text-mute">{course.subjectLabel}</p>
+              <article key={course.id} className="mission-card" data-subject={course.subject}>
+                <div className="mission-cover">
+                  <img loading="lazy" src={`${base}images/course-make.jpg`} alt={`${course.title} project work`} width="640" height="360" />
+                </div>
+                <div className="flex h-full flex-col p-5 sm:p-6">
+                  <div className="flex items-center justify-between gap-2 mb-2">
+                    <span className="make-pill">Project inside</span>
                     <p className="text-[0.72rem] font-semibold text-mute tabular-nums">
-                      {course.lessonCount} lessons
+                      {course.lessonCount} mini-lessons
                     </p>
                   </div>
+                  <p className="text-[0.72rem] font-bold text-mute">{course.subjectLabel}</p>
                   <h2 className="display text-[1.45rem] leading-tight mb-1.5">
                     <a
                       className="no-underline text-ink hover:underline decoration-[1.5px] underline-offset-4"
@@ -149,10 +153,10 @@ export default function CourseCatalog({
 
                   <div className="mt-auto flex flex-wrap items-center justify-between gap-3 pt-1">
                     <a
-                      className="text-sm font-semibold text-ink no-underline hover:underline decoration-[1.5px] underline-offset-4"
+                      className="btn btn-primary btn-sm no-underline"
                       href={`${base}courses/${course.id}/`}
                     >
-                      Open course
+                      Start making →
                     </a>
                     <button
                       type="button"

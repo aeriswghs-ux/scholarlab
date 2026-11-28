@@ -65,20 +65,25 @@ const base = import.meta.env.BASE_URL;
   <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-10 sm:pt-16 pb-10 sm:pb-14">
     <div class="grid lg:grid-cols-[1.15fr_1fr] gap-10 lg:gap-14 items-start">
       <div>
-        <p class="kicker mb-5">Free AP courses · No account needed</p>
+        <p class="kicker mb-5">Free for students · No account needed</p>
         <h1 class="display text-[clamp(2.5rem,5.8vw,3.9rem)] leading-[1.02] mb-5">
-          Understand it.<br />Then walk in ready.
+          Pick a project.<br />Learn it by making it.
         </h1>
-        <p class="text-lg sm:text-xl text-ink-soft leading-relaxed max-w-xl mb-8">
-          AP lessons written to be understood, not memorised — worked examples, practice with
-          hints, and interactive labs for <span class="mark">12 AP courses</span>.
+        <p class="text-lg sm:text-xl text-ink-soft leading-relaxed max-w-xl mb-6">
+          Short lessons, real things to build, and quick videos to watch first. Made for
+          <span class="mark">ages 13–16</span> — no boring textbook voice, we promise.
         </p>
+        <ul class="flex flex-wrap gap-2 mb-8" aria-label="How it works">
+          <li class="make-pill">1 · Watch (2 min)</li>
+          <li class="make-pill">2 · Make something</li>
+          <li class="make-pill">3 · Show what you learned</li>
+        </ul>
         <div class="flex flex-wrap gap-3">
-          <a class="btn btn-primary" href={`${base}courses/`}>Browse all courses</a>
-          <a class="btn btn-ghost" href={`${base}lab/`}>Open a lab</a>
+          <a class="btn btn-primary" href={`${base}courses/`}>Find your project</a>
+          <a class="btn btn-ghost" href={`${base}lab/`}>Try a quick build</a>
         </div>
         <p class="mt-6 text-sm text-mute">
-          {lessons.length} lessons · No ads · Progress stays in this browser
+          {lessons.length} bite-size lessons · {cards.length} courses · No ads · Stays in this browser
         </p>
       </div>
 
@@ -108,6 +113,98 @@ const base = import.meta.env.BASE_URL;
         </a>
       </div>
     </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-12">
+    <div class="flex flex-wrap items-end justify-between gap-3 mb-5">
+      <div>
+        <h2 class="display text-2xl sm:text-3xl mb-1">Start with a mission</h2>
+        <p class="text-sm text-ink-soft">Three favorites to build this week. Each takes about 30 minutes.</p>
+      </div>
+      <a class="text-sm font-semibold text-ink-soft no-underline hover:text-ink underline decoration-line decoration-2 underline-offset-4" href={`${base}courses/`}>See all missions</a>
+    </div>
+    <ul class="grid gap-4 sm:grid-cols-3">
+      <li class="mission-card">
+        <div class="mission-cover">
+          <img loading="lazy" src={`${base}images/mission-filter.jpg`} alt="Colorful science beakers fizzing during a hands-on experiment" width="640" height="360" />
+        </div>
+        <div class="p-5">
+          <p><span class="make-pill">Make · 30 min</span></p>
+          <h3 class="font-display text-lg font-semibold mt-2 mb-1">Build a water filter</h3>
+          <p class="text-sm text-ink-soft leading-relaxed mb-3">Layer sand, gravel, and cotton. Then test what got cleaner — and why.</p>
+          <a class="text-sm font-semibold" href={`${base}courses/`}>Start this mission →</a>
+        </div>
+      </li>
+      <li class="mission-card">
+        <div class="mission-cover">
+          <img loading="lazy" src={`${base}images/mission-explainer.jpg`} alt="Student learning on a laptop at home, ready to film an explainer" width="640" height="360" />
+        </div>
+        <div class="p-5">
+          <p><span class="make-pill">Make · 25 min</span></p>
+          <h3 class="font-display text-lg font-semibold mt-2 mb-1">Film a 60-second explainer</h3>
+          <p class="text-sm text-ink-soft leading-relaxed mb-3">Pick one idea, teach it to a friend on camera. If they get it, you get it.</p>
+          <a class="text-sm font-semibold" href={`${base}lab/`}>Grab the script →</a>
+        </div>
+      </li>
+      <li class="mission-card">
+        <div class="mission-cover">
+          <img loading="lazy" src={`${base}images/mission-sat.jpg`} alt="Open notebook and study notes on a calm desk" width="640" height="360" />
+        </div>
+        <div class="p-5">
+          <p><span class="make-pill">Make · 20 min</span></p>
+          <h3 class="font-display text-lg font-semibold mt-2 mb-1">Design your SAT game plan</h3>
+          <p class="text-sm text-ink-soft leading-relaxed mb-3">Take a 5-question warm-up, then get a plan that fits your week.</p>
+          <a class="text-sm font-semibold" href={`${base}courses/sat-math/`}>Make my plan →</a>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-12">
+    <div class="flex flex-wrap items-end justify-between gap-3 mb-5">
+      <div>
+        <h2 class="display text-2xl sm:text-3xl mb-1">Watch first, then make</h2>
+        <p class="text-sm text-ink-soft">Tap a picture to watch. Two minutes, then you try it. Photos: Unsplash.</p>
+      </div>
+    </div>
+    <ul class="grid gap-4 sm:grid-cols-3">
+      <li>
+        <a class="mission-card video-card no-underline group" href="https://www.youtube.com/results?search_query=khan+academy+digital+SAT+math+tips" target="_blank" rel="noopener">
+          <span class="relative block overflow-hidden">
+            <img loading="lazy" src={`${base}images/video-math.jpg`} alt="Hand writing math notes in a notebook" width="640" height="360" />
+            <span class="absolute inset-0 flex items-center justify-center" aria-hidden="true"><span class="flex w-12 h-12 items-center justify-center rounded-full bg-white/95 text-lg font-bold">▶</span></span>
+          </span>
+          <span class="p-4 block">
+            <span class="watch-pill">Video · 2 min</span>
+            <span class="block font-semibold text-ink mt-2 group-hover:underline">SAT math: the 5 moves that show up every time</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="mission-card video-card no-underline group" href="https://www.youtube.com/results?search_query=college+board+digital+SAT+reading+tips" target="_blank" rel="noopener">
+          <span class="relative block overflow-hidden">
+            <img loading="lazy" src={`${base}images/video-reading.jpg`} alt="School supplies and books laid out for reading practice" width="640" height="360" />
+            <span class="absolute inset-0 flex items-center justify-center" aria-hidden="true"><span class="flex w-12 h-12 items-center justify-center rounded-full bg-white/95 text-lg font-bold">▶</span></span>
+          </span>
+          <span class="p-4 block">
+            <span class="watch-pill">Video · 3 min</span>
+            <span class="block font-semibold text-ink mt-2 group-hover:underline">Reading: find the answer hiding in the passage</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="mission-card video-card no-underline group" href="https://www.youtube.com/results?search_query=fun+science+project+water+filter+kids" target="_blank" rel="noopener">
+          <span class="relative block overflow-hidden">
+            <img loading="lazy" src={`${base}images/video-build.jpg`} alt="Students building and testing a project together in class" width="640" height="360" />
+            <span class="absolute inset-0 flex items-center justify-center" aria-hidden="true"><span class="flex w-12 h-12 items-center justify-center rounded-full bg-white/95 text-lg font-bold">▶</span></span>
+          </span>
+          <span class="p-4 block">
+            <span class="watch-pill">Video · 4 min</span>
+            <span class="block font-semibold text-ink mt-2 group-hover:underline">Build it: a water filter from kitchen stuff</span>
+          </span>
+        </a>
+      </li>
+    </ul>
   </section>
 
   <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-14">
@@ -166,10 +263,9 @@ const base = import.meta.env.BASE_URL;
   </section>
 
   <section class="max-w-6xl mx-auto px-4 sm:px-6 py-14">
-    <h2 class="display text-2xl sm:text-3xl mb-2">Built for actually learning it</h2>
+    <h2 class="display text-2xl sm:text-3xl mb-2">How every lesson works</h2>
     <p class="text-ink-soft max-w-2xl mb-7">
-      Three things every lesson gets right, whether you are catching up or reviewing the week
-      before the exam.
+      No long lectures. Each lesson is a tiny project: watch a bit, build a bit, check you got it.
     </p>
     <div class="grid gap-4 sm:grid-cols-3">
       <section class="card p-6">
@@ -178,10 +274,9 @@ const base = import.meta.env.BASE_URL;
             <path d="M3 15V7m6 8V3m6 12v-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
           </svg>
         </span>
-        <h3 class="font-display text-lg font-semibold mb-1.5">Labs you can interrogate</h3>
+        <h3 class="font-display text-lg font-semibold mb-1.5">Try it first</h3>
         <p class="text-ink-soft text-sm leading-relaxed">
-          Every visualisation states its objective, parameters, units, assumptions, equations, and
-          limitations. Play first, then read the model.
+          Every lesson starts with something to touch, draw, or test — then we explain what just happened.
         </p>
       </section>
       <section class="card p-6">
@@ -191,10 +286,9 @@ const base = import.meta.env.BASE_URL;
             <path d="M6.5 9h5M6.5 12h3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
           </svg>
         </span>
-        <h3 class="font-display text-lg font-semibold mb-1.5">Mapped to the real CED</h3>
+        <h3 class="font-display text-lg font-semibold mb-1.5">You make something</h3>
         <p class="text-ink-soft text-sm leading-relaxed">
-          Course structures are linked and versioned against official Course and Exam
-          Descriptions — never copied. The registry says what is verified and what is pending.
+          A mini poster, a model, a 60-second video. If you can make it, you really know it.
         </p>
       </section>
       <section class="card p-6">
@@ -204,10 +298,9 @@ const base = import.meta.env.BASE_URL;
             <path d="M6.2 7.5V6a2.8 2.8 0 1 1 5.6 0v1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
           </svg>
         </span>
-        <h3 class="font-display text-lg font-semibold mb-1.5">Private by default</h3>
+        <h3 class="font-display text-lg font-semibold mb-1.5">Private and chill</h3>
         <p class="text-ink-soft text-sm leading-relaxed">
-          No accounts, ads, or tracking. Notes, PDFs, and progress live in your browser. Anything
-          else only ever happens when you explicitly allow it.
+          No accounts, no ads, no tracking. Your checkmarks and notes stay in this browser — only you see them.
         </p>
       </section>
     </div>

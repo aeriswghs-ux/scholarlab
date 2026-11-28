@@ -46,14 +46,18 @@ export default function MyCourses({
             key={course.id}
             href={`${base}courses/${course.id}/`}
             data-subject={course.subject}
-            className="course-card no-underline"
+            className="mission-card no-underline"
           >
-            <div className="flex h-full flex-col p-5 pl-6">
+            <div className="mission-cover">
+              <img loading="lazy" src={`${base}images/course-make.jpg`} alt={`${course.title} project work`} width="640" height="360" />
+            </div>
+            <div className="flex h-full flex-col p-5">
+              <p className="mb-1.5"><span className="make-pill">Project inside</span></p>
               <p className="text-[0.7rem] font-bold text-mute mb-1">{course.subjectLabel}</p>
               <h3 className="display text-[1.2rem] leading-tight mb-1 text-ink">{course.title}</h3>
               <p className="text-[0.85rem] text-ink-soft leading-relaxed line-clamp-2">{course.tagline}</p>
               <p className="mt-3 text-[0.72rem] font-semibold text-mute tabular-nums">
-                {course.lessonCount} lessons
+                {course.lessonCount} mini-lessons
               </p>
             </div>
           </a>

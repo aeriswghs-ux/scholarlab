@@ -130,9 +130,36 @@ const base = import.meta.env.BASE_URL;
   </article>
 
   <div class="max-w-[42rem] mx-auto px-4 sm:px-6 mt-12" data-subject={course?.data.subject}>
-    <section class="rounded-2xl border-[1.5px] border-line bg-[color-mix(in_srgb,var(--marker)_18%,var(--surface))] p-5 sm:p-6" aria-labelledby="mastery-heading">
-      <p class="kicker mb-2" id="mastery-heading">Mastery check</p>
-      <p class="text-ink leading-relaxed">{lesson.data.masteryCheck}</p>
+    <section class="rounded-2xl border-[1.5px] border-line bg-[var(--sage-soft)] p-5 sm:p-6" aria-labelledby="make-heading">
+      <p class="mb-2"><span class="make-pill" id="make-heading">Your turn · Make it real</span></p>
+      <p class="text-ink leading-relaxed">Can you show this to a friend in 60 seconds? Draw it, build it, or act it out — then tap a picture below to see it explained another way.</p>
+    </section>
+
+    <section class="mt-8" aria-labelledby="watch-heading">
+      <h2 class="display text-xl mb-1" id="watch-heading">Watch first (2 min)</h2>
+      <p class="text-sm text-ink-soft mb-3">Tap a picture to watch, then come back and try the make above.</p>
+      <div class="grid gap-3 sm:grid-cols-2">
+        <a class="mission-card video-card no-underline group" href={`https://www.youtube.com/results?search_query=${encodeURIComponent(lesson.data.title)}+explained+for+teens`} target="_blank" rel="noopener">
+          <span class="relative block overflow-hidden">
+            <img loading="lazy" src={`${base}images/lesson-action.jpg`} alt={`Students studying ${lesson.data.title} together`} width="640" height="360" />
+            <span class="absolute inset-0 flex items-center justify-center" aria-hidden="true"><span class="flex w-11 h-11 items-center justify-center rounded-full bg-white/95 text-base font-bold">▶</span></span>
+          </span>
+          <span class="p-3.5 block">
+            <span class="watch-pill">Video · tap to play</span>
+            <span class="block text-sm font-semibold text-ink mt-1.5 group-hover:underline">See {lesson.data.title} in action</span>
+          </span>
+        </a>
+        <a class="mission-card video-card no-underline group" href={`https://www.youtube.com/results?search_query=${encodeURIComponent(courseTitle)}+project+for+students`} target="_blank" rel="noopener">
+          <span class="relative block overflow-hidden">
+            <img loading="lazy" src={`${base}images/mission-filter.jpg`} alt={`Hands-on ${courseTitle} project with lab materials`} width="640" height="360" />
+            <span class="absolute inset-0 flex items-center justify-center" aria-hidden="true"><span class="flex w-11 h-11 items-center justify-center rounded-full bg-white/95 text-base font-bold">▶</span></span>
+          </span>
+          <span class="p-3.5 block">
+            <span class="make-pill">Project · tap to play</span>
+            <span class="block text-sm font-semibold text-ink mt-1.5 group-hover:underline">Build a {courseTitle} mini-project</span>
+          </span>
+        </a>
+      </div>
     </section>
 
     {related.length > 0 && (

@@ -3,10 +3,10 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /* ------------------------------------------------------------------
-   ScholarLab design system — study desk.
-   Warm paper, ink-navy text, highlighter yellow for emphasis, one
-   blue for action. Cards are tactile (soft radius, subject spine,
-   hard offset shadow) so a student can spot their course instantly.
+   ScholarLab design system — project table (kid-friendly, 13-16).
+   60-30-10: 60 warm off-white, 30 soft blue, 10 sage + slate.
+   One slate-blue action color, one sage make-color. No rainbow.
+   Cards are chunky, rounded, and calm so projects stand out.
    Display: Bricolage Grotesque. Reading: Source Serif 4.
    UI: Archivo. Metadata: system mono.
    ------------------------------------------------------------------ */
@@ -32,24 +32,28 @@
 }
 
 :root {
-  --paper: #fbf9f4;
+  --paper: #faf7f1;
   --surface: #ffffff;
-  --panel: #f3efe4;
-  --ink: #141a2e;
-  --ink-soft: #454d63;
-  --mute: #565d73;
-  --faint: #666d80;
-  --line: #e3ded0;
-  --accent: #2643d8;
-  --accent-soft: #e8ebff;
+  --panel: #e8eef5;
+  --ink: #223140;
+  --ink-soft: #45566a;
+  --mute: #5d7186;
+  --faint: #76889c;
+  --line: #d9e0ea;
+  --accent: #2f4a5e;
+  --accent-soft: #e3eaf3;
   --on-accent: #ffffff;
-  --marker: #ffd84d;
-  --marker-wash: color-mix(in srgb, #ffd84d 92%, transparent);
-  --warn: #a63c22;
-  --warn-soft: #fdeee8;
-  --code-bg: #141a2e;
-  --code-ink: #f2f0e8;
-  --shadow: rgba(20, 26, 46, 0.14);
+  --marker: #cfe3c2;
+  --marker-wash: color-mix(in srgb, #cfe3c2 92%, transparent);
+  --sage: #5f8a6e;
+  --sage-soft: #e4efe6;
+  --sky: #7fa8c9;
+  --sky-soft: #e7eff6;
+  --warn: #9a4a2e;
+  --warn-soft: #fbe9df;
+  --code-bg: #223140;
+  --code-ink: #f4f1e8;
+  --shadow: rgba(34, 49, 64, 0.12);
   --font-display-stack: "Bricolage Grotesque", "Archivo", "Helvetica Neue", Arial, system-ui, sans-serif;
   --font-sans-stack: "Archivo", "Helvetica Neue", Arial, system-ui, sans-serif;
   --font-serif-stack: "Source Serif 4", "Iowan Old Style", Georgia, serif;
@@ -58,65 +62,36 @@
 }
 
 .dark {
-  --paper: #101320;
-  --surface: #171b29;
-  --panel: #1e2333;
-  --ink: #f6f4ec;
-  --ink-soft: #c3c7d6;
-  --mute: #a3a9bc;
-  --faint: #8d93a6;
-  --line: #2b3143;
-  --accent: #9aabff;
-  --accent-soft: #1d2340;
-  --on-accent: #10142a;
-  --marker: #ffd84d;
-  --marker-wash: color-mix(in srgb, #ffd84d 34%, transparent);
-  --warn: #ffb199;
-  --warn-soft: #3a211a;
-  --code-bg: #0a0d17;
-  --code-ink: #e9e7de;
-  --shadow: rgba(0, 0, 0, 0.55);
+  --paper: #18222d;
+  --surface: #202d3a;
+  --panel: #27374a;
+  --ink: #f4f1e8;
+  --ink-soft: #c3ccd8;
+  --mute: #a7b4c4;
+  --faint: #8d9cae;
+  --line: #33465a;
+  --accent: #b9d4e8;
+  --accent-soft: #2b3e52;
+  --on-accent: #18222d;
+  --marker: #9dc39a;
+  --marker-wash: color-mix(in srgb, #9dc39a 38%, transparent);
+  --sage: #9dc39a;
+  --sage-soft: #2b3e34;
+  --sky: #8db8d8;
+  --sky-soft: #2b3e52;
+  --warn: #ffb59a;
+  --warn-soft: #3d2620;
+  --code-bg: #101823;
+  --code-ink: #ece9dd;
+  --shadow: rgba(0, 0, 0, 0.5);
   color-scheme: dark;
 }
 
-/* Subject identity — the spine and dot on course cards. */
-[data-subject="mathematics"] { --subject: #2a45e0; }
-[data-subject="physics"] { --subject: #7433d6; }
-[data-subject="chemistry"] { --subject: #0b7a5f; }
-[data-subject="biology"] { --subject: #2f7d32; }
-[data-subject="environmental-science"] { --subject: #4d7c0f; }
-[data-subject="statistics"] { --subject: #0d6d97; }
-[data-subject="history"] { --subject: #a53c26; }
-[data-subject="english"] { --subject: #9c2368; }
-[data-subject="arts"] { --subject: #4c4290; }
-[data-subject="world-languages"] { --subject: #8a5a2b; }
-[data-subject="social-science"] { --subject: #5b21b6; }
-[data-subject="engineering"] { --subject: #5c6b00; }
-[data-subject="economics"] { --subject: #96610a; }
-[data-subject="computer-science"] { --subject: #0f766e; }
-[data-subject="research"] { --subject: #4b5568; }
-[data-subject="aerospace"] { --subject: #0c5f8a; }
-[data-subject="independent-research"] { --subject: #4b5568; }
-[data-subject="sat-prep"] { --subject: #be123c; }
-
-.dark [data-subject="mathematics"] { --subject: #93a3ff; }
-.dark [data-subject="physics"] { --subject: #bda3ff; }
-.dark [data-subject="chemistry"] { --subject: #5fd6b0; }
-.dark [data-subject="biology"] { --subject: #86e08a; }
-.dark [data-subject="environmental-science"] { --subject: #d9f99d; }
-.dark [data-subject="statistics"] { --subject: #6fc9ee; }
-.dark [data-subject="history"] { --subject: #ff9f86; }
-.dark [data-subject="english"] { --subject: #ff9ad2; }
-.dark [data-subject="arts"] { --subject: #b7b2ff; }
-.dark [data-subject="world-languages"] { --subject: #e8b489; }
-.dark [data-subject="social-science"] { --subject: #c4b5fd; }
-.dark [data-subject="engineering"] { --subject: #cbdc6a; }
-.dark [data-subject="economics"] { --subject: #f0c164; }
-.dark [data-subject="computer-science"] { --subject: #5eead4; }
-.dark [data-subject="research"] { --subject: #b3bdd1; }
-.dark [data-subject="aerospace"] { --subject: #6fc3e8; }
-.dark [data-subject="independent-research"] { --subject: #b3bdd1; }
-.dark [data-subject="sat-prep"] { --subject: #fda4af; }
+/* Subject identity — unified, not a rainbow. Every subject uses the
+   same calm slate-blue + sage pair so the site reads as one place.
+   The 10% sage is for "make" moments only. */
+[data-subject] { --subject: #3d6b87; }
+.dark [data-subject] { --subject: #a8cce2; }
 
 html {
   scroll-behavior: smooth;
@@ -342,13 +317,67 @@ button.mono-tag:hover {
 .card {
   background: var(--surface);
   border: 1.5px solid var(--line);
-  border-radius: 1rem;
+  border-radius: 1.4rem;
+  box-shadow: 0 1px 0 var(--shadow);
 }
 
 .card-quiet {
   background: var(--panel);
   border: 1.5px solid var(--line);
-  border-radius: 1rem;
+  border-radius: 1.4rem;
+}
+
+/* Friendly project + video cards. Chunky, rounded, one blue + one sage. */
+.mission-card {
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  border-radius: 1.4rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.mission-cover {
+  aspect-ratio: 16 / 9;
+  background: var(--panel);
+  overflow: hidden;
+  border-bottom: 1.5px solid var(--line);
+}
+.mission-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.video-card img {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  width: 100%;
+  display: block;
+  background: var(--panel);
+}
+.make-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border-radius: 999px;
+  padding: 0.3rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background: var(--sage-soft);
+  color: var(--ink);
+  border: 1.5px solid color-mix(in srgb, var(--sage) 35%, var(--line));
+}
+.watch-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border-radius: 999px;
+  padding: 0.3rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background: var(--accent-soft);
+  color: var(--ink);
+  border: 1.5px solid var(--line);
 }
 
 .course-card {
@@ -363,11 +392,7 @@ button.mono-tag:hover {
 }
 
 .course-card::before {
-  content: "";
-  position: absolute;
-  inset: 0 auto 0 0;
-  width: 6px;
-  background: var(--subject, var(--accent));
+  content: none;
 }
 
 .course-card:hover,
@@ -506,8 +531,10 @@ button.mono-tag:hover {
 }
 
 .lesson-body blockquote {
-  border-left: 3px solid var(--subject, var(--accent));
-  padding-left: 1.25rem;
+  background: var(--sky-soft);
+  border: 1.5px solid var(--line);
+  border-radius: 1rem;
+  padding: 1rem 1.25rem;
   margin: 1.5rem 0;
   font-family: var(--font-serif-stack);
   font-size: 1.125rem;
