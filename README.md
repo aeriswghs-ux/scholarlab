@@ -27,18 +27,11 @@ tracking.
   Composition, Aerospace Engineering, and PCIS / Independent Research.
 - **SEO foundation** — canonical URLs, Open Graph/Twitter cards, JSON-LD for
   courses and lessons, a generated `robots.txt`, and a keyword-rich sitemap.
-- **645 free lessons** covering every assessed CED topic in the supported
-  courses. Twenty-six staged course maps list their full CED topic structure
-  with lessons still to come, so their topics show as planned: AP Biology,
-  AP Calculus AB, AP Psychology, AP U.S. Government and Politics, AP
-  Environmental Science, AP Physics 1, AP Physics 2, AP Computer Science
-  Principles, AP World History: Modern, AP Human Geography, AP European
-  History, AP Comparative Government and Politics, AP English Literature and
-  Composition, AP African American Studies, AP Art History, AP Music Theory,
-  the six world-language courses (Chinese, French, German, Italian, Japanese,
-  Latin), AP Spanish Literature and Culture, and the three AP Career
-  Kickstart courses (Business with Personal Finance, Cybersecurity,
-  Networking).
+- **1,858 lessons** covering every topic in all 45 course maps, including
+  the three AP Career Kickstart courses (Business with Personal Finance,
+  Cybersecurity, Networking). The newest batch (courses that previously
+  showed topics as planned) is a structured first pass awaiting human
+  review per `CONTRIBUTING.md`.
 - **A personal course list** — visitors hide the courses they are not taking.
   The choice lives in that browser's localStorage only: no account, no server,
   and a separate list per browser profile.
