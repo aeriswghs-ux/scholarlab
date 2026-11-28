@@ -12,13 +12,13 @@
       "title": "The Global Tapestry",
       "weighting": "8–10%",
       "topics": [
-        { "id": "1.1", "title": "Developments in East Asia from c. 1200 to c. 1450" },
-        { "id": "1.2", "title": "Developments in Dar al-Islam from c. 1200 to c. 1450" },
-        { "id": "1.3", "title": "Developments in South and Southeast Asia from c. 1200 to c. 1450" },
-        { "id": "1.4", "title": "State Building in the Americas" },
-        { "id": "1.5", "title": "State Building in Africa" },
-        { "id": "1.6", "title": "Developments in Europe from c. 1200 to c. 1450" },
-        { "id": "1.7", "title": "Comparison in the Period from c. 1200 to c. 1450" }
+        { "id": "1.1", "title": "Developments in East Asia from c. 1200 to c. 1450", "lesson": "world-hist-developments-in-east-asia-from-c-1200-to-c-1450" },
+        { "id": "1.2", "title": "Developments in Dar al-Islam from c. 1200 to c. 1450", "lesson": "world-hist-developments-in-dar-al-islam-from-c-1200-to-c-1450" },
+        { "id": "1.3", "title": "Developments in South and Southeast Asia from c. 1200 to c. 1450", "lesson": "world-hist-developments-in-south-and-southeast-asia-from-c-1200-to-c-1450" },
+        { "id": "1.4", "title": "State Building in the Americas", "lesson": "world-hist-state-building-in-the-americas" },
+        { "id": "1.5", "title": "State Building in Africa", "lesson": "world-hist-state-building-in-africa" },
+        { "id": "1.6", "title": "Developments in Europe from c. 1200 to c. 1450", "lesson": "world-hist-developments-in-europe-from-c-1200-to-c-1450" },
+        { "id": "1.7", "title": "Comparison in the Period from c. 1200 to c. 1450", "lesson": "world-hist-comparison-in-the-period-from-c-1200-to-c-1450" }
       ]
     },
     {
@@ -26,13 +26,13 @@
       "title": "Networks of Exchange",
       "weighting": "8–10%",
       "topics": [
-        { "id": "2.1", "title": "The Silk Roads" },
-        { "id": "2.2", "title": "The Mongol Empire and the Making of the Modern World" },
-        { "id": "2.3", "title": "Exchange in the Indian Ocean" },
-        { "id": "2.4", "title": "Trans-Saharan Trade Routes" },
-        { "id": "2.5", "title": "Cultural Consequences of Connectivity" },
-        { "id": "2.6", "title": "Environmental Consequences of Connectivity" },
-        { "id": "2.7", "title": "Comparison of Economic Exchange" }
+        { "id": "2.1", "title": "The Silk Roads", "lesson": "world-hist-the-silk-roads" },
+        { "id": "2.2", "title": "The Mongol Empire and the Making of the Modern World", "lesson": "world-hist-the-mongol-empire-and-the-making-of-the-modern-world" },
+        { "id": "2.3", "title": "Exchange in the Indian Ocean", "lesson": "world-hist-exchange-in-the-indian-ocean" },
+        { "id": "2.4", "title": "Trans-Saharan Trade Routes", "lesson": "world-hist-trans-saharan-trade-routes" },
+        { "id": "2.5", "title": "Cultural Consequences of Connectivity", "lesson": "world-hist-cultural-consequences-of-connectivity" },
+        { "id": "2.6", "title": "Environmental Consequences of Connectivity", "lesson": "world-hist-environmental-consequences-of-connectivity" },
+        { "id": "2.7", "title": "Comparison of Economic Exchange", "lesson": "world-hist-comparison-of-economic-exchange" }
       ]
     },
     {
@@ -40,10 +40,10 @@
       "title": "Land-Based Empires",
       "weighting": "12–15%",
       "topics": [
-        { "id": "3.1", "title": "Empires Expand" },
-        { "id": "3.2", "title": "Empires: Administration" },
-        { "id": "3.3", "title": "Empires: Belief Systems" },
-        { "id": "3.4", "title": "Comparison in Land-Based Empires" }
+        { "id": "3.1", "title": "Empires Expand", "lesson": "world-hist-empires-expand" },
+        { "id": "3.2", "title": "Empires: Administration", "lesson": "world-hist-empires-administration" },
+        { "id": "3.3", "title": "Empires: Belief Systems", "lesson": "world-hist-empires-belief-systems" },
+        { "id": "3.4", "title": "Comparison in Land-Based Empires", "lesson": "world-hist-comparison-in-land-based-empires" }
       ]
     },
     {
@@ -51,14 +51,14 @@
       "title": "Transoceanic Interconnections",
       "weighting": "12–15%",
       "topics": [
-        { "id": "4.1", "title": "Technological Innovations from 1450 to 1750" },
-        { "id": "4.2", "title": "Exploration: Causes and Events from 1450 to 1750" },
-        { "id": "4.3", "title": "The Columbian Exchange" },
-        { "id": "4.4", "title": "Maritime Empires Established" },
-        { "id": "4.5", "title": "Maritime Empires Maintained and Developed" },
-        { "id": "4.6", "title": "Internal and External Challenges to State Power from 1450 to 1750" },
-        { "id": "4.7", "title": "Changing Social Hierarchies from 1450 to 1750" },
-        { "id": "4.8", "title": "Continuity and Change from 1450 to 1750" }
+        { "id": "4.1", "title": "Technological Innovations from 1450 to 1750", "lesson": "world-hist-technological-innovations-from-1450-to-1750" },
+        { "id": "4.2", "title": "Exploration: Causes and Events from 1450 to 1750", "lesson": "world-hist-exploration-causes-and-events-from-1450-to-1750" },
+        { "id": "4.3", "title": "The Columbian Exchange", "lesson": "world-hist-the-columbian-exchange" },
+        { "id": "4.4", "title": "Maritime Empires Established", "lesson": "world-hist-maritime-empires-established" },
+        { "id": "4.5", "title": "Maritime Empires Maintained and Developed", "lesson": "world-hist-maritime-empires-maintained-and-developed" },
+        { "id": "4.6", "title": "Internal and External Challenges to State Power from 1450 to 1750", "lesson": "world-hist-internal-and-external-challenges-to-state-power-from-1450-to-1750" },
+        { "id": "4.7", "title": "Changing Social Hierarchies from 1450 to 1750", "lesson": "world-hist-changing-social-hierarchies-from-1450-to-1750" },
+        { "id": "4.8", "title": "Continuity and Change from 1450 to 1750", "lesson": "world-hist-continuity-and-change-from-1450-to-1750" }
       ]
     },
     {
@@ -66,16 +66,16 @@
       "title": "Revolutions",
       "weighting": "12–15%",
       "topics": [
-        { "id": "5.1", "title": "The Enlightenment" },
-        { "id": "5.2", "title": "Nationalism and Revolutions in the Period from 1750 to 1900" },
-        { "id": "5.3", "title": "Industrial Revolution Begins" },
-        { "id": "5.4", "title": "Industrialization Spreads in the Period from 1750 to 1900" },
-        { "id": "5.5", "title": "Technology in the Industrial Age" },
-        { "id": "5.6", "title": "Industrialization: Government's Role from 1750 to 1900" },
-        { "id": "5.7", "title": "Economic Developments and Innovations in the Industrial Age" },
-        { "id": "5.8", "title": "Reactions to Industrialization from 1750 to 1900" },
-        { "id": "5.9", "title": "Society and the Industrial Age" },
-        { "id": "5.10", "title": "Continuity and Change in the Industrial Age" }
+        { "id": "5.1", "title": "The Enlightenment", "lesson": "world-hist-the-enlightenment" },
+        { "id": "5.2", "title": "Nationalism and Revolutions in the Period from 1750 to 1900", "lesson": "world-hist-nationalism-and-revolutions-in-the-period-from-1750-to-1900" },
+        { "id": "5.3", "title": "Industrial Revolution Begins", "lesson": "world-hist-industrial-revolution-begins" },
+        { "id": "5.4", "title": "Industrialization Spreads in the Period from 1750 to 1900", "lesson": "world-hist-industrialization-spreads-in-the-period-from-1750-to-1900" },
+        { "id": "5.5", "title": "Technology in the Industrial Age", "lesson": "world-hist-technology-in-the-industrial-age" },
+        { "id": "5.6", "title": "Industrialization: Government's Role from 1750 to 1900", "lesson": "world-hist-industrialization-government-s-role-from-1750-to-1900" },
+        { "id": "5.7", "title": "Economic Developments and Innovations in the Industrial Age", "lesson": "world-hist-economic-developments-and-innovations-in-the-industrial-age" },
+        { "id": "5.8", "title": "Reactions to Industrialization from 1750 to 1900", "lesson": "world-hist-reactions-to-industrialization-from-1750-to-1900" },
+        { "id": "5.9", "title": "Society and the Industrial Age", "lesson": "world-hist-society-and-the-industrial-age" },
+        { "id": "5.10", "title": "Continuity and Change in the Industrial Age", "lesson": "world-hist-continuity-and-change-in-the-industrial-age" }
       ]
     },
     {
@@ -83,14 +83,14 @@
       "title": "Consequences of Industrialization",
       "weighting": "12–15%",
       "topics": [
-        { "id": "6.1", "title": "Rationales for Imperialism from 1750 to 1900" },
-        { "id": "6.2", "title": "State Expansion from 1750 to 1900" },
-        { "id": "6.3", "title": "Indigenous Responses to State Expansion from 1750 to 1900" },
-        { "id": "6.4", "title": "Global Economic Development from 1750 to 1900" },
-        { "id": "6.5", "title": "Economic Imperialism from 1750 to 1900" },
-        { "id": "6.6", "title": "Causes of Migration in an Interconnected World" },
-        { "id": "6.7", "title": "Effects of Migration" },
-        { "id": "6.8", "title": "Causation in the Imperial Age" }
+        { "id": "6.1", "title": "Rationales for Imperialism from 1750 to 1900", "lesson": "world-hist-rationales-for-imperialism-from-1750-to-1900" },
+        { "id": "6.2", "title": "State Expansion from 1750 to 1900", "lesson": "world-hist-state-expansion-from-1750-to-1900" },
+        { "id": "6.3", "title": "Indigenous Responses to State Expansion from 1750 to 1900", "lesson": "world-hist-indigenous-responses-to-state-expansion-from-1750-to-1900" },
+        { "id": "6.4", "title": "Global Economic Development from 1750 to 1900", "lesson": "world-hist-global-economic-development-from-1750-to-1900" },
+        { "id": "6.5", "title": "Economic Imperialism from 1750 to 1900", "lesson": "world-hist-economic-imperialism-from-1750-to-1900" },
+        { "id": "6.6", "title": "Causes of Migration in an Interconnected World", "lesson": "world-hist-causes-of-migration-in-an-interconnected-world" },
+        { "id": "6.7", "title": "Effects of Migration", "lesson": "world-hist-effects-of-migration" },
+        { "id": "6.8", "title": "Causation in the Imperial Age", "lesson": "world-hist-causation-in-the-imperial-age" }
       ]
     },
     {
@@ -98,15 +98,15 @@
       "title": "Global Conflict",
       "weighting": "8–10%",
       "topics": [
-        { "id": "7.1", "title": "Shifting Power After 1900" },
-        { "id": "7.2", "title": "Causes and Consequences of World War I" },
-        { "id": "7.3", "title": "Conducting World War I" },
-        { "id": "7.4", "title": "Economy in the Interwar Period" },
-        { "id": "7.5", "title": "Unresolved Tensions After World War I" },
-        { "id": "7.6", "title": "Causes of World War II" },
-        { "id": "7.7", "title": "Conducting World War II" },
-        { "id": "7.8", "title": "Mass Atrocities After 1900" },
-        { "id": "7.9", "title": "Causation in Global Conflict" }
+        { "id": "7.1", "title": "Shifting Power After 1900", "lesson": "world-hist-shifting-power-after-1900" },
+        { "id": "7.2", "title": "Causes and Consequences of World War I", "lesson": "world-hist-causes-and-consequences-of-world-war-i" },
+        { "id": "7.3", "title": "Conducting World War I", "lesson": "world-hist-conducting-world-war-i" },
+        { "id": "7.4", "title": "Economy in the Interwar Period", "lesson": "world-hist-economy-in-the-interwar-period" },
+        { "id": "7.5", "title": "Unresolved Tensions After World War I", "lesson": "world-hist-unresolved-tensions-after-world-war-i" },
+        { "id": "7.6", "title": "Causes of World War II", "lesson": "world-hist-causes-of-world-war-ii" },
+        { "id": "7.7", "title": "Conducting World War II", "lesson": "world-hist-conducting-world-war-ii" },
+        { "id": "7.8", "title": "Mass Atrocities After 1900", "lesson": "world-hist-mass-atrocities-after-1900" },
+        { "id": "7.9", "title": "Causation in Global Conflict", "lesson": "world-hist-causation-in-global-conflict" }
       ]
     },
     {
@@ -114,15 +114,15 @@
       "title": "Cold War and Decolonization",
       "weighting": "8–10%",
       "topics": [
-        { "id": "8.1", "title": "Setting the Stage for the Cold War and Decolonization" },
-        { "id": "8.2", "title": "The Cold War" },
-        { "id": "8.3", "title": "Effects of the Cold War" },
-        { "id": "8.4", "title": "Spread of Communism After 1900" },
-        { "id": "8.5", "title": "Decolonization After 1900" },
-        { "id": "8.6", "title": "Newly Independent States" },
-        { "id": "8.7", "title": "Global Resistance to Established Order After 1900" },
-        { "id": "8.8", "title": "End of the Cold War" },
-        { "id": "8.9", "title": "Causation in the Age of the Cold War and Decolonization" }
+        { "id": "8.1", "title": "Setting the Stage for the Cold War and Decolonization", "lesson": "world-hist-setting-the-stage-for-the-cold-war-and-decolonization" },
+        { "id": "8.2", "title": "The Cold War", "lesson": "world-hist-the-cold-war" },
+        { "id": "8.3", "title": "Effects of the Cold War", "lesson": "world-hist-effects-of-the-cold-war" },
+        { "id": "8.4", "title": "Spread of Communism After 1900", "lesson": "world-hist-spread-of-communism-after-1900" },
+        { "id": "8.5", "title": "Decolonization After 1900", "lesson": "world-hist-decolonization-after-1900" },
+        { "id": "8.6", "title": "Newly Independent States", "lesson": "world-hist-newly-independent-states" },
+        { "id": "8.7", "title": "Global Resistance to Established Order After 1900", "lesson": "world-hist-global-resistance-to-established-order-after-1900" },
+        { "id": "8.8", "title": "End of the Cold War", "lesson": "world-hist-end-of-the-cold-war" },
+        { "id": "8.9", "title": "Causation in the Age of the Cold War and Decolonization", "lesson": "world-hist-causation-in-the-age-of-the-cold-war-and-decolonization" }
       ]
     },
     {
@@ -130,15 +130,15 @@
       "title": "Globalization",
       "weighting": "8–10%",
       "topics": [
-        { "id": "9.1", "title": "Advances in Technology and Exchange After 1900" },
-        { "id": "9.2", "title": "Technological Advances and Limitations After 1900: Disease" },
-        { "id": "9.3", "title": "Technological Advances: Debates About the Environment After 1900" },
-        { "id": "9.4", "title": "Economics in the Global Age" },
-        { "id": "9.5", "title": "Calls for Reform and Responses After 1900" },
-        { "id": "9.6", "title": "Globalized Culture After 1900" },
-        { "id": "9.7", "title": "Resistance to Globalization After 1900" },
-        { "id": "9.8", "title": "Institutions Developing in a Globalized World" },
-        { "id": "9.9", "title": "Continuity and Change in a Globalized World" }
+        { "id": "9.1", "title": "Advances in Technology and Exchange After 1900", "lesson": "world-hist-advances-in-technology-and-exchange-after-1900" },
+        { "id": "9.2", "title": "Technological Advances and Limitations After 1900: Disease", "lesson": "world-hist-technological-advances-and-limitations-after-1900-disease" },
+        { "id": "9.3", "title": "Technological Advances: Debates About the Environment After 1900", "lesson": "world-hist-technological-advances-debates-about-the-environment-after-1900" },
+        { "id": "9.4", "title": "Economics in the Global Age", "lesson": "world-hist-economics-in-the-global-age" },
+        { "id": "9.5", "title": "Calls for Reform and Responses After 1900", "lesson": "world-hist-calls-for-reform-and-responses-after-1900" },
+        { "id": "9.6", "title": "Globalized Culture After 1900", "lesson": "world-hist-globalized-culture-after-1900" },
+        { "id": "9.7", "title": "Resistance to Globalization After 1900", "lesson": "world-hist-resistance-to-globalization-after-1900" },
+        { "id": "9.8", "title": "Institutions Developing in a Globalized World", "lesson": "world-hist-institutions-developing-in-a-globalized-world" },
+        { "id": "9.9", "title": "Continuity and Change in a Globalized World", "lesson": "world-hist-continuity-and-change-in-a-globalized-world" }
       ]
     }
   ],

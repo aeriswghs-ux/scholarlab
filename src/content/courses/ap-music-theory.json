@@ -11,102 +11,102 @@
       "id": "1",
       "title": "Music Fundamentals I: Pitch, Major Scales and Key Signatures, Rhythm, Meter, and Expressive Elements",
       "topics": [
-        { "id": "1.1", "title": "Pitch and Pitch Notation" },
-        { "id": "1.2", "title": "Rhythmic Values" },
-        { "id": "1.3", "title": "Half Steps and Whole Steps" },
-        { "id": "1.4", "title": "Major Scales and Scale Degrees" },
-        { "id": "1.5", "title": "Major Keys and Key Signatures" },
-        { "id": "1.6", "title": "Simple and Compound Beat Division" },
-        { "id": "1.7", "title": "Meter and Time Signature" },
-        { "id": "1.8", "title": "Rhythmic Patterns" },
-        { "id": "1.9", "title": "Tempo" },
-        { "id": "1.10", "title": "Dynamics and Articulation" }
+        { "id": "1.1", "title": "Pitch and Pitch Notation", "lesson": "music-pitch-and-pitch-notation" },
+        { "id": "1.2", "title": "Rhythmic Values", "lesson": "music-rhythmic-values" },
+        { "id": "1.3", "title": "Half Steps and Whole Steps", "lesson": "music-half-steps-and-whole-steps" },
+        { "id": "1.4", "title": "Major Scales and Scale Degrees", "lesson": "music-major-scales-and-scale-degrees" },
+        { "id": "1.5", "title": "Major Keys and Key Signatures", "lesson": "music-major-keys-and-key-signatures" },
+        { "id": "1.6", "title": "Simple and Compound Beat Division", "lesson": "music-simple-and-compound-beat-division" },
+        { "id": "1.7", "title": "Meter and Time Signature", "lesson": "music-meter-and-time-signature" },
+        { "id": "1.8", "title": "Rhythmic Patterns", "lesson": "music-rhythmic-patterns" },
+        { "id": "1.9", "title": "Tempo", "lesson": "music-tempo" },
+        { "id": "1.10", "title": "Dynamics and Articulation", "lesson": "music-dynamics-and-articulation" }
       ]
     },
     {
       "id": "2",
       "title": "Music Fundamentals II: Minor Scales and Key Signatures, Melody, Timbre, and Texture",
       "topics": [
-        { "id": "2.1", "title": "Minor Scales: Natural, Harmonic, and Melodic" },
-        { "id": "2.2", "title": "Relative Keys: Determining Relative Minor Key and Notating Key Signatures" },
-        { "id": "2.3", "title": "Key Relationships: Parallel, Closely Related, and Distantly Related Keys" },
-        { "id": "2.4", "title": "Other Scales: Chromatic, Whole-Tone, and Pentatonic" },
-        { "id": "2.5", "title": "Interval Size and Quality" },
-        { "id": "2.6", "title": "Interval Inversion and Compound Intervals" },
-        { "id": "2.7", "title": "Transposing Instruments" },
-        { "id": "2.8", "title": "Timbre" },
-        { "id": "2.9", "title": "Melodic Features" },
-        { "id": "2.10", "title": "Melodic Transposition" },
-        { "id": "2.11", "title": "Texture and Texture Types" },
-        { "id": "2.12", "title": "Texture Devices" },
-        { "id": "2.13", "title": "Rhythmic Devices" }
+        { "id": "2.1", "title": "Minor Scales: Natural, Harmonic, and Melodic", "lesson": "music-minor-scales-natural-harmonic-and-melodic" },
+        { "id": "2.2", "title": "Relative Keys: Determining Relative Minor Key and Notating Key Signatures", "lesson": "music-relative-keys-determining-relative-minor-key-and-notating-key-signatures" },
+        { "id": "2.3", "title": "Key Relationships: Parallel, Closely Related, and Distantly Related Keys", "lesson": "music-key-relationships-parallel-closely-related-and-distantly-related-keys" },
+        { "id": "2.4", "title": "Other Scales: Chromatic, Whole-Tone, and Pentatonic", "lesson": "music-other-scales-chromatic-whole-tone-and-pentatonic" },
+        { "id": "2.5", "title": "Interval Size and Quality", "lesson": "music-interval-size-and-quality" },
+        { "id": "2.6", "title": "Interval Inversion and Compound Intervals", "lesson": "music-interval-inversion-and-compound-intervals" },
+        { "id": "2.7", "title": "Transposing Instruments", "lesson": "music-transposing-instruments" },
+        { "id": "2.8", "title": "Timbre", "lesson": "music-timbre" },
+        { "id": "2.9", "title": "Melodic Features", "lesson": "music-melodic-features" },
+        { "id": "2.10", "title": "Melodic Transposition", "lesson": "music-melodic-transposition" },
+        { "id": "2.11", "title": "Texture and Texture Types", "lesson": "music-texture-and-texture-types" },
+        { "id": "2.12", "title": "Texture Devices", "lesson": "music-texture-devices" },
+        { "id": "2.13", "title": "Rhythmic Devices", "lesson": "music-rhythmic-devices" }
       ]
     },
     {
       "id": "3",
       "title": "Music Fundamentals III: Triads and Seventh Chords",
       "topics": [
-        { "id": "3.1", "title": "Triad and Chord Qualities (M, m, d, A)" },
-        { "id": "3.2", "title": "Diatonic Chords and Roman Numerals" },
-        { "id": "3.3", "title": "Chord Inversions and Figures: Introduction to Figured Bass" },
-        { "id": "3.4", "title": "Seventh Chords" },
-        { "id": "3.5", "title": "Seventh Chord Inversions and Figures" }
+        { "id": "3.1", "title": "Triad and Chord Qualities (M, m, d, A)", "lesson": "music-triad-and-chord-qualities-m-m-d-a" },
+        { "id": "3.2", "title": "Diatonic Chords and Roman Numerals", "lesson": "music-diatonic-chords-and-roman-numerals" },
+        { "id": "3.3", "title": "Chord Inversions and Figures: Introduction to Figured Bass", "lesson": "music-chord-inversions-and-figures-introduction-to-figured-bass" },
+        { "id": "3.4", "title": "Seventh Chords", "lesson": "music-seventh-chords" },
+        { "id": "3.5", "title": "Seventh Chord Inversions and Figures", "lesson": "music-seventh-chord-inversions-and-figures" }
       ]
     },
     {
       "id": "4",
       "title": "Harmony and Voice Leading I: Chord Function, Cadence, and Phrase",
       "topics": [
-        { "id": "4.1", "title": "Soprano-Bass Counterpoint" },
-        { "id": "4.2", "title": "SATB Voice Leading" },
-        { "id": "4.3", "title": "Harmonic Progression, Functional Harmony, and Cadences" },
-        { "id": "4.4", "title": "Voice Leading with Seventh Chords" },
-        { "id": "4.5", "title": "Voice Leading with Seventh Chords in Inversions" }
+        { "id": "4.1", "title": "Soprano-Bass Counterpoint", "lesson": "music-soprano-bass-counterpoint" },
+        { "id": "4.2", "title": "SATB Voice Leading", "lesson": "music-satb-voice-leading" },
+        { "id": "4.3", "title": "Harmonic Progression, Functional Harmony, and Cadences", "lesson": "music-harmonic-progression-functional-harmony-and-cadences" },
+        { "id": "4.4", "title": "Voice Leading with Seventh Chords", "lesson": "music-voice-leading-with-seventh-chords" },
+        { "id": "4.5", "title": "Voice Leading with Seventh Chords in Inversions", "lesson": "music-voice-leading-with-seventh-chords-in-inversions" }
       ]
     },
     {
       "id": "5",
       "title": "Harmony and Voice Leading II: Chord Progressions and Predominant Function",
       "topics": [
-        { "id": "5.1", "title": "Adding Predominant Function IV (iv) and ii (ii°) to a Melodic Phrase" },
-        { "id": "5.2", "title": "The vi (VI) Chord" },
-        { "id": "5.3", "title": "Predominant Seventh Chords" },
-        { "id": "5.4", "title": "The iii (III) Chord" },
-        { "id": "5.5", "title": "Cadences and Predominant Function" },
-        { "id": "5.6", "title": "Cadential 6/4 Chords" },
-        { "id": "5.7", "title": "Additional 6/4 Chords" }
+        { "id": "5.1", "title": "Adding Predominant Function IV (iv) and ii (ii°) to a Melodic Phrase", "lesson": "music-adding-predominant-function-iv-iv-and-ii-ii-to-a-melodic-phrase" },
+        { "id": "5.2", "title": "The vi (VI) Chord", "lesson": "music-the-vi-vi-chord" },
+        { "id": "5.3", "title": "Predominant Seventh Chords", "lesson": "music-predominant-seventh-chords" },
+        { "id": "5.4", "title": "The iii (III) Chord", "lesson": "music-the-iii-iii-chord" },
+        { "id": "5.5", "title": "Cadences and Predominant Function", "lesson": "music-cadences-and-predominant-function" },
+        { "id": "5.6", "title": "Cadential 6/4 Chords", "lesson": "music-cadential-6-4-chords" },
+        { "id": "5.7", "title": "Additional 6/4 Chords", "lesson": "music-additional-6-4-chords" }
       ]
     },
     {
       "id": "6",
       "title": "Harmony and Voice Leading III: Embellishments, Motives, and Melodic Devices",
       "topics": [
-        { "id": "6.1", "title": "Embellishing Tones: Identifying Passing Tones and Neighbor Tones" },
-        { "id": "6.2", "title": "Embellishing Tones: Writing Passing Tones and Neighbor Tones" },
-        { "id": "6.3", "title": "Embellishing Tones: Identifying Anticipations, Escape Tones, Appoggiaturas, and Pedal Points" },
-        { "id": "6.4", "title": "Embellishing Tones: Identifying and Writing Suspensions; Identifying Upward-Resolving Suspensions" },
-        { "id": "6.5", "title": "Motive and Motivic Transformation" },
-        { "id": "6.6", "title": "Melodic Sequence" },
-        { "id": "6.7", "title": "Harmonic Sequence" }
+        { "id": "6.1", "title": "Embellishing Tones: Identifying Passing Tones and Neighbor Tones", "lesson": "music-embellishing-tones-identifying-passing-tones-and-neighbor-tones" },
+        { "id": "6.2", "title": "Embellishing Tones: Writing Passing Tones and Neighbor Tones", "lesson": "music-embellishing-tones-writing-passing-tones-and-neighbor-tones" },
+        { "id": "6.3", "title": "Embellishing Tones: Identifying Anticipations, Escape Tones, Appoggiaturas, and Pedal Points", "lesson": "music-embellishing-tones-identifying-anticipations-escape-tones-appoggiaturas-and-pedal-points" },
+        { "id": "6.4", "title": "Embellishing Tones: Identifying and Writing Suspensions; Identifying Upward-Resolving Suspensions", "lesson": "music-embellishing-tones-identifying-and-writing-suspensions-identifying-upward-resolving-suspensions" },
+        { "id": "6.5", "title": "Motive and Motivic Transformation", "lesson": "music-motive-and-motivic-transformation" },
+        { "id": "6.6", "title": "Melodic Sequence", "lesson": "music-melodic-sequence" },
+        { "id": "6.7", "title": "Harmonic Sequence", "lesson": "music-harmonic-sequence" }
       ]
     },
     {
       "id": "7",
       "title": "Harmony and Voice Leading IV: Secondary Function",
       "topics": [
-        { "id": "7.1", "title": "Tonicization through Secondary Dominant Chords" },
-        { "id": "7.2", "title": "Part Writing of Secondary Dominant Chords" },
-        { "id": "7.3", "title": "Tonicization through Secondary Leading Tone Chords" },
-        { "id": "7.4", "title": "Part Writing of Secondary Leading Tone Chords" }
+        { "id": "7.1", "title": "Tonicization through Secondary Dominant Chords", "lesson": "music-tonicization-through-secondary-dominant-chords" },
+        { "id": "7.2", "title": "Part Writing of Secondary Dominant Chords", "lesson": "music-part-writing-of-secondary-dominant-chords" },
+        { "id": "7.3", "title": "Tonicization through Secondary Leading Tone Chords", "lesson": "music-tonicization-through-secondary-leading-tone-chords" },
+        { "id": "7.4", "title": "Part Writing of Secondary Leading Tone Chords", "lesson": "music-part-writing-of-secondary-leading-tone-chords" }
       ]
     },
     {
       "id": "8",
       "title": "Modes and Form",
       "topics": [
-        { "id": "8.1", "title": "Modes" },
-        { "id": "8.2", "title": "Phrase Relationships" },
-        { "id": "8.3", "title": "Common Formal Sections" }
+        { "id": "8.1", "title": "Modes", "lesson": "music-modes" },
+        { "id": "8.2", "title": "Phrase Relationships", "lesson": "music-phrase-relationships" },
+        { "id": "8.3", "title": "Common Formal Sections", "lesson": "music-common-formal-sections" }
       ]
     }
   ],

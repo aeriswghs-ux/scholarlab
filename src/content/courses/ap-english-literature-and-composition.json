@@ -11,93 +11,93 @@
       "id": "1",
       "title": "Short Fiction I",
       "topics": [
-        { "id": "1.1", "title": "Character in short fiction I" },
-        { "id": "1.2", "title": "Setting in short fiction I" },
-        { "id": "1.3", "title": "Structure in short fiction I" },
-        { "id": "1.4", "title": "Narration in short fiction I" },
-        { "id": "1.5", "title": "Literary argumentation in short fiction I" }
+        { "id": "1.1", "title": "Character in short fiction I", "lesson": "eng-lit-character-in-short-fiction-i" },
+        { "id": "1.2", "title": "Setting in short fiction I", "lesson": "eng-lit-setting-in-short-fiction-i" },
+        { "id": "1.3", "title": "Structure in short fiction I", "lesson": "eng-lit-structure-in-short-fiction-i" },
+        { "id": "1.4", "title": "Narration in short fiction I", "lesson": "eng-lit-narration-in-short-fiction-i" },
+        { "id": "1.5", "title": "Literary argumentation in short fiction I", "lesson": "eng-lit-literary-argumentation-in-short-fiction-i" }
       ]
     },
     {
       "id": "2",
       "title": "Poetry I",
       "topics": [
-        { "id": "2.1", "title": "Character in poetry I" },
-        { "id": "2.2", "title": "Structure in poetry I" },
-        { "id": "2.3", "title": "Figurative language in poetry I" },
-        { "id": "2.4", "title": "Literary argumentation in poetry I" }
+        { "id": "2.1", "title": "Character in poetry I", "lesson": "eng-lit-character-in-poetry-i" },
+        { "id": "2.2", "title": "Structure in poetry I", "lesson": "eng-lit-structure-in-poetry-i" },
+        { "id": "2.3", "title": "Figurative language in poetry I", "lesson": "eng-lit-figurative-language-in-poetry-i" },
+        { "id": "2.4", "title": "Literary argumentation in poetry I", "lesson": "eng-lit-literary-argumentation-in-poetry-i" }
       ]
     },
     {
       "id": "3",
       "title": "Longer Fiction or Drama I",
       "topics": [
-        { "id": "3.1", "title": "Character in longer fiction or drama I" },
-        { "id": "3.2", "title": "Setting in longer fiction or drama I" },
-        { "id": "3.3", "title": "Structure in longer fiction or drama I" },
-        { "id": "3.4", "title": "Literary argumentation in longer fiction or drama I" }
+        { "id": "3.1", "title": "Character in longer fiction or drama I", "lesson": "eng-lit-character-in-longer-fiction-or-drama-i" },
+        { "id": "3.2", "title": "Setting in longer fiction or drama I", "lesson": "eng-lit-setting-in-longer-fiction-or-drama-i" },
+        { "id": "3.3", "title": "Structure in longer fiction or drama I", "lesson": "eng-lit-structure-in-longer-fiction-or-drama-i" },
+        { "id": "3.4", "title": "Literary argumentation in longer fiction or drama I", "lesson": "eng-lit-literary-argumentation-in-longer-fiction-or-drama-i" }
       ]
     },
     {
       "id": "4",
       "title": "Short Fiction II",
       "topics": [
-        { "id": "4.1", "title": "Character in short fiction II" },
-        { "id": "4.2", "title": "Setting in short fiction II" },
-        { "id": "4.3", "title": "Structure in short fiction II" },
-        { "id": "4.4", "title": "Narration in short fiction II" },
-        { "id": "4.5", "title": "Literary argumentation in short fiction II" }
+        { "id": "4.1", "title": "Character in short fiction II", "lesson": "eng-lit-character-in-short-fiction-ii" },
+        { "id": "4.2", "title": "Setting in short fiction II", "lesson": "eng-lit-setting-in-short-fiction-ii" },
+        { "id": "4.3", "title": "Structure in short fiction II", "lesson": "eng-lit-structure-in-short-fiction-ii" },
+        { "id": "4.4", "title": "Narration in short fiction II", "lesson": "eng-lit-narration-in-short-fiction-ii" },
+        { "id": "4.5", "title": "Literary argumentation in short fiction II", "lesson": "eng-lit-literary-argumentation-in-short-fiction-ii" }
       ]
     },
     {
       "id": "5",
       "title": "Poetry II",
       "topics": [
-        { "id": "5.1", "title": "Structure in poetry II" },
-        { "id": "5.2", "title": "Figurative language in poetry II" },
-        { "id": "5.3", "title": "Literary argumentation in poetry II" }
+        { "id": "5.1", "title": "Structure in poetry II", "lesson": "eng-lit-structure-in-poetry-ii" },
+        { "id": "5.2", "title": "Figurative language in poetry II", "lesson": "eng-lit-figurative-language-in-poetry-ii" },
+        { "id": "5.3", "title": "Literary argumentation in poetry II", "lesson": "eng-lit-literary-argumentation-in-poetry-ii" }
       ]
     },
     {
       "id": "6",
       "title": "Longer Fiction or Drama II",
       "topics": [
-        { "id": "6.1", "title": "Character in longer fiction or drama II" },
-        { "id": "6.2", "title": "Structure in longer fiction or drama II" },
-        { "id": "6.3", "title": "Narration in longer fiction or drama II" },
-        { "id": "6.4", "title": "Figurative language in longer fiction or drama II" },
-        { "id": "6.5", "title": "Literary argumentation in longer fiction or drama II" }
+        { "id": "6.1", "title": "Character in longer fiction or drama II", "lesson": "eng-lit-character-in-longer-fiction-or-drama-ii" },
+        { "id": "6.2", "title": "Structure in longer fiction or drama II", "lesson": "eng-lit-structure-in-longer-fiction-or-drama-ii" },
+        { "id": "6.3", "title": "Narration in longer fiction or drama II", "lesson": "eng-lit-narration-in-longer-fiction-or-drama-ii" },
+        { "id": "6.4", "title": "Figurative language in longer fiction or drama II", "lesson": "eng-lit-figurative-language-in-longer-fiction-or-drama-ii" },
+        { "id": "6.5", "title": "Literary argumentation in longer fiction or drama II", "lesson": "eng-lit-literary-argumentation-in-longer-fiction-or-drama-ii" }
       ]
     },
     {
       "id": "7",
       "title": "Short Fiction III",
       "topics": [
-        { "id": "7.1", "title": "Character in short fiction III" },
-        { "id": "7.2", "title": "Setting in short fiction III" },
-        { "id": "7.3", "title": "Structure in short fiction III" },
-        { "id": "7.4", "title": "Narration in short fiction III" },
-        { "id": "7.5", "title": "Figurative language in short fiction III" },
-        { "id": "7.6", "title": "Literary argumentation in short fiction III" }
+        { "id": "7.1", "title": "Character in short fiction III", "lesson": "eng-lit-character-in-short-fiction-iii" },
+        { "id": "7.2", "title": "Setting in short fiction III", "lesson": "eng-lit-setting-in-short-fiction-iii" },
+        { "id": "7.3", "title": "Structure in short fiction III", "lesson": "eng-lit-structure-in-short-fiction-iii" },
+        { "id": "7.4", "title": "Narration in short fiction III", "lesson": "eng-lit-narration-in-short-fiction-iii" },
+        { "id": "7.5", "title": "Figurative language in short fiction III", "lesson": "eng-lit-figurative-language-in-short-fiction-iii" },
+        { "id": "7.6", "title": "Literary argumentation in short fiction III", "lesson": "eng-lit-literary-argumentation-in-short-fiction-iii" }
       ]
     },
     {
       "id": "8",
       "title": "Poetry III",
       "topics": [
-        { "id": "8.1", "title": "Structure in poetry III" },
-        { "id": "8.2", "title": "Figurative language in poetry III" },
-        { "id": "8.3", "title": "Literary argumentation in poetry III" }
+        { "id": "8.1", "title": "Structure in poetry III", "lesson": "eng-lit-structure-in-poetry-iii" },
+        { "id": "8.2", "title": "Figurative language in poetry III", "lesson": "eng-lit-figurative-language-in-poetry-iii" },
+        { "id": "8.3", "title": "Literary argumentation in poetry III", "lesson": "eng-lit-literary-argumentation-in-poetry-iii" }
       ]
     },
     {
       "id": "9",
       "title": "Longer Fiction or Drama III",
       "topics": [
-        { "id": "9.1", "title": "Character in longer fiction or drama III" },
-        { "id": "9.2", "title": "Structure in longer fiction or drama III" },
-        { "id": "9.3", "title": "Narration in longer fiction or drama III" },
-        { "id": "9.4", "title": "Literary argumentation in longer fiction or drama III" }
+        { "id": "9.1", "title": "Character in longer fiction or drama III", "lesson": "eng-lit-character-in-longer-fiction-or-drama-iii" },
+        { "id": "9.2", "title": "Structure in longer fiction or drama III", "lesson": "eng-lit-structure-in-longer-fiction-or-drama-iii" },
+        { "id": "9.3", "title": "Narration in longer fiction or drama III", "lesson": "eng-lit-narration-in-longer-fiction-or-drama-iii" },
+        { "id": "9.4", "title": "Literary argumentation in longer fiction or drama III", "lesson": "eng-lit-literary-argumentation-in-longer-fiction-or-drama-iii" }
       ]
     }
   ],

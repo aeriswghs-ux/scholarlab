@@ -12,9 +12,9 @@
       "title": "Global Prehistory, 30,000–500 BCE",
       "weighting": "~4%",
       "topics": [
-        { "id": "1.1", "title": "Cultural Influences on Prehistoric Art" },
-        { "id": "1.2", "title": "Materials, Processes, and Techniques in Prehistoric Art" },
-        { "id": "1.3", "title": "Theories and Interpretations of Prehistoric Art" }
+        { "id": "1.1", "title": "Cultural Influences on Prehistoric Art", "lesson": "art-hist-cultural-influences-on-prehistoric-art" },
+        { "id": "1.2", "title": "Materials, Processes, and Techniques in Prehistoric Art", "lesson": "art-hist-materials-processes-and-techniques-in-prehistoric-art" },
+        { "id": "1.3", "title": "Theories and Interpretations of Prehistoric Art", "lesson": "art-hist-theories-and-interpretations-of-prehistoric-art" }
       ]
     },
     {
@@ -22,10 +22,10 @@
       "title": "Ancient Mediterranean, 3500 BCE–300 CE",
       "weighting": "~15%",
       "topics": [
-        { "id": "2.1", "title": "Cultural Contexts of Ancient Mediterranean Art" },
-        { "id": "2.2", "title": "Interactions Within and Across Cultures in Ancient Mediterranean Art" },
-        { "id": "2.3", "title": "Purpose and Audience in Ancient Mediterranean Art" },
-        { "id": "2.4", "title": "Theories and Interpretations of Ancient Mediterranean Art" }
+        { "id": "2.1", "title": "Cultural Contexts of Ancient Mediterranean Art", "lesson": "art-hist-cultural-contexts-of-ancient-mediterranean-art" },
+        { "id": "2.2", "title": "Interactions Within and Across Cultures in Ancient Mediterranean Art", "lesson": "art-hist-interactions-within-and-across-cultures-in-ancient-mediterranean-art" },
+        { "id": "2.3", "title": "Purpose and Audience in Ancient Mediterranean Art", "lesson": "art-hist-purpose-and-audience-in-ancient-mediterranean-art" },
+        { "id": "2.4", "title": "Theories and Interpretations of Ancient Mediterranean Art", "lesson": "art-hist-theories-and-interpretations-of-ancient-mediterranean-art" }
       ]
     },
     {
@@ -33,11 +33,11 @@
       "title": "Early Europe and Colonial Americas, 200–1750 CE",
       "weighting": "~21%",
       "topics": [
-        { "id": "3.1", "title": "Cultural Contexts of Early European and Colonial American Art" },
-        { "id": "3.2", "title": "Interactions Within and Across Cultures in Early European and Colonial American Art" },
-        { "id": "3.3", "title": "Materials, Processes, and Techniques in Early European and Colonial American Art" },
-        { "id": "3.4", "title": "Purpose and Audience in Early European and Colonial American Art" },
-        { "id": "3.5", "title": "Theories and Interpretations of Early European and Colonial American Art" }
+        { "id": "3.1", "title": "Cultural Contexts of Early European and Colonial American Art", "lesson": "art-hist-cultural-contexts-of-early-european-and-colonial-american-art" },
+        { "id": "3.2", "title": "Interactions Within and Across Cultures in Early European and Colonial American Art", "lesson": "art-hist-interactions-within-and-across-cultures-in-early-european-and-colonial-american-art" },
+        { "id": "3.3", "title": "Materials, Processes, and Techniques in Early European and Colonial American Art", "lesson": "art-hist-materials-processes-and-techniques-in-early-european-and-colonial-american-art" },
+        { "id": "3.4", "title": "Purpose and Audience in Early European and Colonial American Art", "lesson": "art-hist-purpose-and-audience-in-early-european-and-colonial-american-art" },
+        { "id": "3.5", "title": "Theories and Interpretations of Early European and Colonial American Art", "lesson": "art-hist-theories-and-interpretations-of-early-european-and-colonial-american-art" }
       ]
     },
     {
@@ -45,10 +45,10 @@
       "title": "Later Europe and Americas, 1750–1980 CE",
       "weighting": "~21%",
       "topics": [
-        { "id": "4.1", "title": "Interactions Within and Across Cultures in Later European and American Art" },
-        { "id": "4.2", "title": "Purpose and Audience in Later European and American Art" },
-        { "id": "4.3", "title": "Materials, Processes, and Techniques in Later European and American Art" },
-        { "id": "4.4", "title": "Theories and Interpretations of Later European and American Art" }
+        { "id": "4.1", "title": "Interactions Within and Across Cultures in Later European and American Art", "lesson": "art-hist-interactions-within-and-across-cultures-in-later-european-and-american-art" },
+        { "id": "4.2", "title": "Purpose and Audience in Later European and American Art", "lesson": "art-hist-purpose-and-audience-in-later-european-and-american-art" },
+        { "id": "4.3", "title": "Materials, Processes, and Techniques in Later European and American Art", "lesson": "art-hist-materials-processes-and-techniques-in-later-european-and-american-art" },
+        { "id": "4.4", "title": "Theories and Interpretations of Later European and American Art", "lesson": "art-hist-theories-and-interpretations-of-later-european-and-american-art" }
       ]
     },
     {
@@ -56,10 +56,10 @@
       "title": "Indigenous Americas, 1000 BCE–1980 CE",
       "weighting": "~6%",
       "topics": [
-        { "id": "5.1", "title": "Interactions Within and Across Cultures in Indigenous American Art" },
-        { "id": "5.2", "title": "Materials, Processes, and Techniques in Indigenous American Art" },
-        { "id": "5.3", "title": "Purpose and Audience in Indigenous American Art" },
-        { "id": "5.4", "title": "Theories and Interpretations of Indigenous American Art" }
+        { "id": "5.1", "title": "Interactions Within and Across Cultures in Indigenous American Art", "lesson": "art-hist-interactions-within-and-across-cultures-in-indigenous-american-art" },
+        { "id": "5.2", "title": "Materials, Processes, and Techniques in Indigenous American Art", "lesson": "art-hist-materials-processes-and-techniques-in-indigenous-american-art" },
+        { "id": "5.3", "title": "Purpose and Audience in Indigenous American Art", "lesson": "art-hist-purpose-and-audience-in-indigenous-american-art" },
+        { "id": "5.4", "title": "Theories and Interpretations of Indigenous American Art", "lesson": "art-hist-theories-and-interpretations-of-indigenous-american-art" }
       ]
     },
     {
@@ -67,9 +67,9 @@
       "title": "Africa, 1100–1980 CE",
       "weighting": "~6%",
       "topics": [
-        { "id": "6.1", "title": "Cultural Contexts of African Art" },
-        { "id": "6.2", "title": "Purpose and Audience in African Art" },
-        { "id": "6.3", "title": "Theories and Interpretations of African Art" }
+        { "id": "6.1", "title": "Cultural Contexts of African Art", "lesson": "art-hist-cultural-contexts-of-african-art" },
+        { "id": "6.2", "title": "Purpose and Audience in African Art", "lesson": "art-hist-purpose-and-audience-in-african-art" },
+        { "id": "6.3", "title": "Theories and Interpretations of African Art", "lesson": "art-hist-theories-and-interpretations-of-african-art" }
       ]
     },
     {
@@ -77,9 +77,9 @@
       "title": "West and Central Asia, 500 BCE–1980 CE",
       "weighting": "~4%",
       "topics": [
-        { "id": "7.1", "title": "Materials, Processes, and Techniques in West and Central Asian Art" },
-        { "id": "7.2", "title": "Purpose and Audience in West and Central Asian Art" },
-        { "id": "7.3", "title": "Interactions Within and Across Cultures in West and Central Asian Art" }
+        { "id": "7.1", "title": "Materials, Processes, and Techniques in West and Central Asian Art", "lesson": "art-hist-materials-processes-and-techniques-in-west-and-central-asian-art" },
+        { "id": "7.2", "title": "Purpose and Audience in West and Central Asian Art", "lesson": "art-hist-purpose-and-audience-in-west-and-central-asian-art" },
+        { "id": "7.3", "title": "Interactions Within and Across Cultures in West and Central Asian Art", "lesson": "art-hist-interactions-within-and-across-cultures-in-west-and-central-asian-art" }
       ]
     },
     {
@@ -87,10 +87,10 @@
       "title": "South, East, and Southeast Asia, 300 BCE–1980 CE",
       "weighting": "~8%",
       "topics": [
-        { "id": "8.1", "title": "Materials, Processes, and Techniques in South, East, and Southeast Asian Art" },
-        { "id": "8.2", "title": "Purpose and Audience in South, East, and Southeast Asian Art" },
-        { "id": "8.3", "title": "Interactions Within and Across Cultures in South, East, and Southeast Asian Art" },
-        { "id": "8.4", "title": "Theories and Interpretations of South, East, and Southeast Asian Art" }
+        { "id": "8.1", "title": "Materials, Processes, and Techniques in South, East, and Southeast Asian Art", "lesson": "art-hist-materials-processes-and-techniques-in-south-east-and-southeast-asian-art" },
+        { "id": "8.2", "title": "Purpose and Audience in South, East, and Southeast Asian Art", "lesson": "art-hist-purpose-and-audience-in-south-east-and-southeast-asian-art" },
+        { "id": "8.3", "title": "Interactions Within and Across Cultures in South, East, and Southeast Asian Art", "lesson": "art-hist-interactions-within-and-across-cultures-in-south-east-and-southeast-asian-art" },
+        { "id": "8.4", "title": "Theories and Interpretations of South, East, and Southeast Asian Art", "lesson": "art-hist-theories-and-interpretations-of-south-east-and-southeast-asian-art" }
       ]
     },
     {
@@ -98,9 +98,9 @@
       "title": "The Pacific, 700–1980 CE",
       "weighting": "~4%",
       "topics": [
-        { "id": "9.1", "title": "Materials, Processes, and Techniques in Pacific Art" },
-        { "id": "9.2", "title": "Interactions Within and Across Cultures in Pacific Art" },
-        { "id": "9.3", "title": "Theories and Interpretations of Pacific Art" }
+        { "id": "9.1", "title": "Materials, Processes, and Techniques in Pacific Art", "lesson": "art-hist-materials-processes-and-techniques-in-pacific-art" },
+        { "id": "9.2", "title": "Interactions Within and Across Cultures in Pacific Art", "lesson": "art-hist-interactions-within-and-across-cultures-in-pacific-art" },
+        { "id": "9.3", "title": "Theories and Interpretations of Pacific Art", "lesson": "art-hist-theories-and-interpretations-of-pacific-art" }
       ]
     },
     {
@@ -108,10 +108,10 @@
       "title": "Global Contemporary, 1980 CE to Present",
       "weighting": "~11%",
       "topics": [
-        { "id": "10.1", "title": "Materials, Processes, and Techniques in Global Contemporary Art" },
-        { "id": "10.2", "title": "Purpose and Audience in Global Contemporary Art" },
-        { "id": "10.3", "title": "Interactions Within and Across Cultures in Global Contemporary Art" },
-        { "id": "10.4", "title": "Theories and Interpretations of Global Contemporary Art" }
+        { "id": "10.1", "title": "Materials, Processes, and Techniques in Global Contemporary Art", "lesson": "art-hist-materials-processes-and-techniques-in-global-contemporary-art" },
+        { "id": "10.2", "title": "Purpose and Audience in Global Contemporary Art", "lesson": "art-hist-purpose-and-audience-in-global-contemporary-art" },
+        { "id": "10.3", "title": "Interactions Within and Across Cultures in Global Contemporary Art", "lesson": "art-hist-interactions-within-and-across-cultures-in-global-contemporary-art" },
+        { "id": "10.4", "title": "Theories and Interpretations of Global Contemporary Art", "lesson": "art-hist-theories-and-interpretations-of-global-contemporary-art" }
       ]
     }
   ],

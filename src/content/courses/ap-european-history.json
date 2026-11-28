@@ -12,17 +12,17 @@
       "title": "Renaissance and Exploration",
       "weighting": "10–15%",
       "topics": [
-        { "id": "1.1", "title": "Contextualizing Renaissance and Discovery" },
-        { "id": "1.2", "title": "Italian Renaissance" },
-        { "id": "1.3", "title": "Northern Renaissance" },
-        { "id": "1.4", "title": "Printing" },
-        { "id": "1.5", "title": "New Monarchies" },
-        { "id": "1.6", "title": "Technological Advances and the Age of Exploration" },
-        { "id": "1.7", "title": "Rivals on the World Stage" },
-        { "id": "1.8", "title": "Colonial Expansion and the Columbian Exchange" },
-        { "id": "1.9", "title": "The Slave Trade" },
-        { "id": "1.10", "title": "The Commercial Revolution" },
-        { "id": "1.11", "title": "Causation in the Renaissance and Age of Discovery" }
+        { "id": "1.1", "title": "Contextualizing Renaissance and Discovery", "lesson": "euro-hist-contextualizing-renaissance-and-discovery" },
+        { "id": "1.2", "title": "Italian Renaissance", "lesson": "euro-hist-italian-renaissance" },
+        { "id": "1.3", "title": "Northern Renaissance", "lesson": "euro-hist-northern-renaissance" },
+        { "id": "1.4", "title": "Printing", "lesson": "euro-hist-printing" },
+        { "id": "1.5", "title": "New Monarchies", "lesson": "euro-hist-new-monarchies" },
+        { "id": "1.6", "title": "Technological Advances and the Age of Exploration", "lesson": "euro-hist-technological-advances-and-the-age-of-exploration" },
+        { "id": "1.7", "title": "Rivals on the World Stage", "lesson": "euro-hist-rivals-on-the-world-stage" },
+        { "id": "1.8", "title": "Colonial Expansion and the Columbian Exchange", "lesson": "euro-hist-colonial-expansion-and-the-columbian-exchange" },
+        { "id": "1.9", "title": "The Slave Trade", "lesson": "euro-hist-the-slave-trade" },
+        { "id": "1.10", "title": "The Commercial Revolution", "lesson": "euro-hist-the-commercial-revolution" },
+        { "id": "1.11", "title": "Causation in the Renaissance and Age of Discovery", "lesson": "euro-hist-causation-in-the-renaissance-and-age-of-discovery" }
       ]
     },
     {
@@ -30,14 +30,14 @@
       "title": "Age of Reformation",
       "weighting": "10–15%",
       "topics": [
-        { "id": "2.1", "title": "Contextualizing 16th- and 17th-Century Challenges and Developments" },
-        { "id": "2.2", "title": "Luther and the Protestant Reformation" },
-        { "id": "2.3", "title": "Protestant Reform Continues" },
-        { "id": "2.4", "title": "Wars of Religion" },
-        { "id": "2.5", "title": "The Catholic Reformation" },
-        { "id": "2.6", "title": "16th-Century Society and Politics" },
-        { "id": "2.7", "title": "Art of the 16th Century: Mannerism and Baroque Art" },
-        { "id": "2.8", "title": "Causation in the Age of Reformation and the Wars of Religion" }
+        { "id": "2.1", "title": "Contextualizing 16th- and 17th-Century Challenges and Developments", "lesson": "euro-hist-contextualizing-16th-and-17th-century-challenges-and-developments" },
+        { "id": "2.2", "title": "Luther and the Protestant Reformation", "lesson": "euro-hist-luther-and-the-protestant-reformation" },
+        { "id": "2.3", "title": "Protestant Reform Continues", "lesson": "euro-hist-protestant-reform-continues" },
+        { "id": "2.4", "title": "Wars of Religion", "lesson": "euro-hist-wars-of-religion" },
+        { "id": "2.5", "title": "The Catholic Reformation", "lesson": "euro-hist-the-catholic-reformation" },
+        { "id": "2.6", "title": "16th-Century Society and Politics", "lesson": "euro-hist-16th-century-society-and-politics" },
+        { "id": "2.7", "title": "Art of the 16th Century: Mannerism and Baroque Art", "lesson": "euro-hist-art-of-the-16th-century-mannerism-and-baroque-art" },
+        { "id": "2.8", "title": "Causation in the Age of Reformation and the Wars of Religion", "lesson": "euro-hist-causation-in-the-age-of-reformation-and-the-wars-of-religion" }
       ]
     },
     {
@@ -45,14 +45,14 @@
       "title": "Absolutism and Constitutionalism",
       "weighting": "10–15%",
       "topics": [
-        { "id": "3.1", "title": "Contextualizing State Building" },
-        { "id": "3.2", "title": "The English Civil War and the Glorious Revolution" },
-        { "id": "3.3", "title": "Continuities and Changes to Economic Practice and Development" },
-        { "id": "3.4", "title": "Economic Development and Mercantilism" },
-        { "id": "3.5", "title": "The Dutch Golden Age" },
-        { "id": "3.6", "title": "Balance of Power" },
-        { "id": "3.7", "title": "Absolutist Approaches to Power" },
-        { "id": "3.8", "title": "Comparison in the Age of Absolutism and Constitutionalism" }
+        { "id": "3.1", "title": "Contextualizing State Building", "lesson": "euro-hist-contextualizing-state-building" },
+        { "id": "3.2", "title": "The English Civil War and the Glorious Revolution", "lesson": "euro-hist-the-english-civil-war-and-the-glorious-revolution" },
+        { "id": "3.3", "title": "Continuities and Changes to Economic Practice and Development", "lesson": "euro-hist-continuities-and-changes-to-economic-practice-and-development" },
+        { "id": "3.4", "title": "Economic Development and Mercantilism", "lesson": "euro-hist-economic-development-and-mercantilism" },
+        { "id": "3.5", "title": "The Dutch Golden Age", "lesson": "euro-hist-the-dutch-golden-age" },
+        { "id": "3.6", "title": "Balance of Power", "lesson": "euro-hist-balance-of-power" },
+        { "id": "3.7", "title": "Absolutist Approaches to Power", "lesson": "euro-hist-absolutist-approaches-to-power" },
+        { "id": "3.8", "title": "Comparison in the Age of Absolutism and Constitutionalism", "lesson": "euro-hist-comparison-in-the-age-of-absolutism-and-constitutionalism" }
       ]
     },
     {
@@ -60,13 +60,13 @@
       "title": "Scientific, Philosophical, and Political Developments",
       "weighting": "10–15%",
       "topics": [
-        { "id": "4.1", "title": "The Scientific Revolution" },
-        { "id": "4.2", "title": "The Enlightenment" },
-        { "id": "4.3", "title": "Causation in the Age of the Scientific Revolution and the Enlightenment" },
-        { "id": "4.4", "title": "18th-Century Society and Demographics" },
-        { "id": "4.5", "title": "18th-Century Art" },
-        { "id": "4.6", "title": "Enlightened and Other Approaches to Power" },
-        { "id": "4.7", "title": "Causation in 18th-Century Politics and Society" }
+        { "id": "4.1", "title": "The Scientific Revolution", "lesson": "euro-hist-the-scientific-revolution" },
+        { "id": "4.2", "title": "The Enlightenment", "lesson": "euro-hist-the-enlightenment" },
+        { "id": "4.3", "title": "Causation in the Age of the Scientific Revolution and the Enlightenment", "lesson": "euro-hist-causation-in-the-age-of-the-scientific-revolution-and-the-enlightenment" },
+        { "id": "4.4", "title": "18th-Century Society and Demographics", "lesson": "euro-hist-18th-century-society-and-demographics" },
+        { "id": "4.5", "title": "18th-Century Art", "lesson": "euro-hist-18th-century-art" },
+        { "id": "4.6", "title": "Enlightened and Other Approaches to Power", "lesson": "euro-hist-enlightened-and-other-approaches-to-power" },
+        { "id": "4.7", "title": "Causation in 18th-Century Politics and Society", "lesson": "euro-hist-causation-in-18th-century-politics-and-society" }
       ]
     },
     {
@@ -74,15 +74,15 @@
       "title": "Conflict, Crisis, and Reaction in the Late 18th Century",
       "weighting": "10–15%",
       "topics": [
-        { "id": "5.1", "title": "Contextualizing 18th-Century States" },
-        { "id": "5.2", "title": "The Rise of Global Markets" },
-        { "id": "5.3", "title": "Britain's Ascendency" },
-        { "id": "5.4", "title": "The French Revolution" },
-        { "id": "5.5", "title": "The French Revolution's Effects" },
-        { "id": "5.6", "title": "Napoleon's Rise, Dominance, and Defeat" },
-        { "id": "5.7", "title": "The Congress of Vienna" },
-        { "id": "5.8", "title": "Romanticism" },
-        { "id": "5.9", "title": "Continuity and Change in the 18th Century" }
+        { "id": "5.1", "title": "Contextualizing 18th-Century States", "lesson": "euro-hist-contextualizing-18th-century-states" },
+        { "id": "5.2", "title": "The Rise of Global Markets", "lesson": "euro-hist-the-rise-of-global-markets" },
+        { "id": "5.3", "title": "Britain's Ascendency", "lesson": "euro-hist-britain-s-ascendency" },
+        { "id": "5.4", "title": "The French Revolution", "lesson": "euro-hist-the-french-revolution" },
+        { "id": "5.5", "title": "The French Revolution's Effects", "lesson": "euro-hist-the-french-revolution-s-effects" },
+        { "id": "5.6", "title": "Napoleon's Rise, Dominance, and Defeat", "lesson": "euro-hist-napoleon-s-rise-dominance-and-defeat" },
+        { "id": "5.7", "title": "The Congress of Vienna", "lesson": "euro-hist-the-congress-of-vienna" },
+        { "id": "5.8", "title": "Romanticism", "lesson": "euro-hist-romanticism" },
+        { "id": "5.9", "title": "Continuity and Change in the 18th Century", "lesson": "euro-hist-continuity-and-change-in-the-18th-century" }
       ]
     },
     {
@@ -90,16 +90,16 @@
       "title": "Industrialization and Its Effects",
       "weighting": "10–15%",
       "topics": [
-        { "id": "6.1", "title": "Contextualizing Industrialization and Its Origins and Effects" },
-        { "id": "6.2", "title": "The Spread of Industry Throughout Europe" },
-        { "id": "6.3", "title": "Second Wave Industrialization and Its Effects" },
-        { "id": "6.4", "title": "Social Effects of Industrialization" },
-        { "id": "6.5", "title": "The Concert of Europe and European Conservatism" },
-        { "id": "6.6", "title": "Reactions and Revolutions" },
-        { "id": "6.7", "title": "Ideologies of Change and Reform Movements" },
-        { "id": "6.8", "title": "19th-Century Social Reform" },
-        { "id": "6.9", "title": "Institutional Responses and Reform" },
-        { "id": "6.10", "title": "Causation in the Age of Industrialization" }
+        { "id": "6.1", "title": "Contextualizing Industrialization and Its Origins and Effects", "lesson": "euro-hist-contextualizing-industrialization-and-its-origins-and-effects" },
+        { "id": "6.2", "title": "The Spread of Industry Throughout Europe", "lesson": "euro-hist-the-spread-of-industry-throughout-europe" },
+        { "id": "6.3", "title": "Second Wave Industrialization and Its Effects", "lesson": "euro-hist-second-wave-industrialization-and-its-effects" },
+        { "id": "6.4", "title": "Social Effects of Industrialization", "lesson": "euro-hist-social-effects-of-industrialization" },
+        { "id": "6.5", "title": "The Concert of Europe and European Conservatism", "lesson": "euro-hist-the-concert-of-europe-and-european-conservatism" },
+        { "id": "6.6", "title": "Reactions and Revolutions", "lesson": "euro-hist-reactions-and-revolutions" },
+        { "id": "6.7", "title": "Ideologies of Change and Reform Movements", "lesson": "euro-hist-ideologies-of-change-and-reform-movements" },
+        { "id": "6.8", "title": "19th-Century Social Reform", "lesson": "euro-hist-19th-century-social-reform" },
+        { "id": "6.9", "title": "Institutional Responses and Reform", "lesson": "euro-hist-institutional-responses-and-reform" },
+        { "id": "6.10", "title": "Causation in the Age of Industrialization", "lesson": "euro-hist-causation-in-the-age-of-industrialization" }
       ]
     },
     {
@@ -107,15 +107,15 @@
       "title": "19th-Century Perspectives and Political Developments",
       "weighting": "10–15%",
       "topics": [
-        { "id": "7.1", "title": "Contextualizing 19th-Century Perspectives and Political Developments" },
-        { "id": "7.2", "title": "Nationalism" },
-        { "id": "7.3", "title": "National Unification and Diplomatic Tensions" },
-        { "id": "7.4", "title": "Darwinism and Social Darwinism" },
-        { "id": "7.5", "title": "The Age of Progress and Modernity" },
-        { "id": "7.6", "title": "New Imperialism: Motivations and Methods" },
-        { "id": "7.7", "title": "Imperialism's Global Effects" },
-        { "id": "7.8", "title": "19th-Century Culture and Arts" },
-        { "id": "7.9", "title": "Causation in 19th-Century Perspectives and Political Developments" }
+        { "id": "7.1", "title": "Contextualizing 19th-Century Perspectives and Political Developments", "lesson": "euro-hist-contextualizing-19th-century-perspectives-and-political-developments" },
+        { "id": "7.2", "title": "Nationalism", "lesson": "euro-hist-nationalism" },
+        { "id": "7.3", "title": "National Unification and Diplomatic Tensions", "lesson": "euro-hist-national-unification-and-diplomatic-tensions" },
+        { "id": "7.4", "title": "Darwinism and Social Darwinism", "lesson": "euro-hist-darwinism-and-social-darwinism" },
+        { "id": "7.5", "title": "The Age of Progress and Modernity", "lesson": "euro-hist-the-age-of-progress-and-modernity" },
+        { "id": "7.6", "title": "New Imperialism: Motivations and Methods", "lesson": "euro-hist-new-imperialism-motivations-and-methods" },
+        { "id": "7.7", "title": "Imperialism's Global Effects", "lesson": "euro-hist-imperialism-s-global-effects" },
+        { "id": "7.8", "title": "19th-Century Culture and Arts", "lesson": "euro-hist-19th-century-culture-and-arts" },
+        { "id": "7.9", "title": "Causation in 19th-Century Perspectives and Political Developments", "lesson": "euro-hist-causation-in-19th-century-perspectives-and-political-developments" }
       ]
     },
     {
@@ -123,17 +123,17 @@
       "title": "20th-Century Global Conflicts",
       "weighting": "10–15%",
       "topics": [
-        { "id": "8.1", "title": "Contextualizing 20th-Century Global Conflicts" },
-        { "id": "8.2", "title": "The First World War" },
-        { "id": "8.3", "title": "The Russian Revolution and Its Effects" },
-        { "id": "8.4", "title": "Versailles Conference and Peace Settlement" },
-        { "id": "8.5", "title": "Global Economic Crisis" },
-        { "id": "8.6", "title": "Fascism and Totalitarianism" },
-        { "id": "8.7", "title": "Europe During the Interwar Period" },
-        { "id": "8.8", "title": "World War II" },
-        { "id": "8.9", "title": "The Holocaust" },
-        { "id": "8.10", "title": "20th-Century Cultural, Intellectual, and Artistic Developments" },
-        { "id": "8.11", "title": "Continuity and Changes in an Age of Global Conflict" }
+        { "id": "8.1", "title": "Contextualizing 20th-Century Global Conflicts", "lesson": "euro-hist-contextualizing-20th-century-global-conflicts" },
+        { "id": "8.2", "title": "The First World War", "lesson": "euro-hist-the-first-world-war" },
+        { "id": "8.3", "title": "The Russian Revolution and Its Effects", "lesson": "euro-hist-the-russian-revolution-and-its-effects" },
+        { "id": "8.4", "title": "Versailles Conference and Peace Settlement", "lesson": "euro-hist-versailles-conference-and-peace-settlement" },
+        { "id": "8.5", "title": "Global Economic Crisis", "lesson": "euro-hist-global-economic-crisis" },
+        { "id": "8.6", "title": "Fascism and Totalitarianism", "lesson": "euro-hist-fascism-and-totalitarianism" },
+        { "id": "8.7", "title": "Europe During the Interwar Period", "lesson": "euro-hist-europe-during-the-interwar-period" },
+        { "id": "8.8", "title": "World War II", "lesson": "euro-hist-world-war-ii" },
+        { "id": "8.9", "title": "The Holocaust", "lesson": "euro-hist-the-holocaust" },
+        { "id": "8.10", "title": "20th-Century Cultural, Intellectual, and Artistic Developments", "lesson": "euro-hist-20th-century-cultural-intellectual-and-artistic-developments" },
+        { "id": "8.11", "title": "Continuity and Changes in an Age of Global Conflict", "lesson": "euro-hist-continuity-and-changes-in-an-age-of-global-conflict" }
       ]
     },
     {
@@ -141,21 +141,21 @@
       "title": "Cold War and Contemporary Europe",
       "weighting": "10–15%",
       "topics": [
-        { "id": "9.1", "title": "Contextualizing Cold War and Contemporary Europe" },
-        { "id": "9.2", "title": "Rebuilding Europe" },
-        { "id": "9.3", "title": "The Cold War" },
-        { "id": "9.4", "title": "Two Superpowers Emerge" },
-        { "id": "9.5", "title": "Postwar Nationalism, Ethnic Conflict, and Atrocities" },
-        { "id": "9.6", "title": "Contemporary Western Democracies" },
-        { "id": "9.7", "title": "The Fall of Communism" },
-        { "id": "9.8", "title": "20th-Century Feminism" },
-        { "id": "9.9", "title": "Decolonization" },
-        { "id": "9.10", "title": "The European Union" },
-        { "id": "9.11", "title": "Migration and Immigration" },
-        { "id": "9.12", "title": "Technology" },
-        { "id": "9.13", "title": "Globalization" },
-        { "id": "9.14", "title": "20th- and 21st-Century Culture, Arts, and Demographic Trends" },
-        { "id": "9.15", "title": "Continuity and Change in the 20th and 21st Centuries" }
+        { "id": "9.1", "title": "Contextualizing Cold War and Contemporary Europe", "lesson": "euro-hist-contextualizing-cold-war-and-contemporary-europe" },
+        { "id": "9.2", "title": "Rebuilding Europe", "lesson": "euro-hist-rebuilding-europe" },
+        { "id": "9.3", "title": "The Cold War", "lesson": "euro-hist-the-cold-war" },
+        { "id": "9.4", "title": "Two Superpowers Emerge", "lesson": "euro-hist-two-superpowers-emerge" },
+        { "id": "9.5", "title": "Postwar Nationalism, Ethnic Conflict, and Atrocities", "lesson": "euro-hist-postwar-nationalism-ethnic-conflict-and-atrocities" },
+        { "id": "9.6", "title": "Contemporary Western Democracies", "lesson": "euro-hist-contemporary-western-democracies" },
+        { "id": "9.7", "title": "The Fall of Communism", "lesson": "euro-hist-the-fall-of-communism" },
+        { "id": "9.8", "title": "20th-Century Feminism", "lesson": "euro-hist-20th-century-feminism" },
+        { "id": "9.9", "title": "Decolonization", "lesson": "euro-hist-decolonization" },
+        { "id": "9.10", "title": "The European Union", "lesson": "euro-hist-the-european-union" },
+        { "id": "9.11", "title": "Migration and Immigration", "lesson": "euro-hist-migration-and-immigration" },
+        { "id": "9.12", "title": "Technology", "lesson": "euro-hist-technology" },
+        { "id": "9.13", "title": "Globalization", "lesson": "euro-hist-globalization" },
+        { "id": "9.14", "title": "20th- and 21st-Century Culture, Arts, and Demographic Trends", "lesson": "euro-hist-20th-and-21st-century-culture-arts-and-demographic-trends" },
+        { "id": "9.15", "title": "Continuity and Change in the 20th and 21st Centuries", "lesson": "euro-hist-continuity-and-change-in-the-20th-and-21st-centuries" }
       ]
     }
   ],
